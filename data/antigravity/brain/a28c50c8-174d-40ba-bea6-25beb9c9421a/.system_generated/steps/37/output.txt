@@ -1,0 +1,15 @@
+
+The command exited with code 1.
+Output:
+At line:4 char:47
++ Write-Output ('Antigravity size: {0:N2} MB' -f )
++                                               ~
+You must provide a value expression following the '-f' operator.
+At line:5 char:42
++ Write-Output ('Claude size: {0:N2} MB' -f )
++                                          ~
+You must provide a value expression following the '-f' operator.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedValueExpression
+ 
+

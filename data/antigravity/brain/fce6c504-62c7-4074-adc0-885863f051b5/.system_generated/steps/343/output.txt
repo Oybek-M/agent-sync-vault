@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+0x272ae: b'%s.provider'
+0x27365: b'%s/.ui.surequest.SuRequestActivity'
+0x273c0: b'%s:i:%d'
+0x273c5: b'%d'
+0x273c8: b'%s:b:%s'
+0x273cd: b'%s'
+0x273d0: b'%s:s:%s'
+0x273d5: b'%s'
+0x27450: b'%d: %s\n'
+0x27454: b'%s\n'
+0x274cc: b'%u)\n'
+0x274fc: b'%d/cwd'
+

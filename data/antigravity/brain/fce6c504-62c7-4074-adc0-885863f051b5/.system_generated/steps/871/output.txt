@@ -1,0 +1,36 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-869
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-869.log
+Log output:
+<truncated 77 lines>
+ackage:com.fast.free.unblock.secure.vpn
+package:com.xiaomi.wearable
+package:com.samsung.android.game.gamelab
+package:com.valvesoftware.android.steam.community
+package:uz.egov.oneId
+package:uz.codingtech.messengerapp
+package:com.sec.android.app.popupcalculator
+package:com.sec.penup
+package:com.samsung.android.perf_z
+package:com.google.android.apps.translate
+package:com.androxus.playback
+package:com.linkedin.android
+package:com.anthropic.claude
+package:com.google.android.safetycore
+package:com.abs.cpu_z_advance
+package:com.torg.torg
+package:uz.imv.moliyachi
+package:hr.pcp.fpprtrl
+package:com.xbuddymobile.app
+package:com.azure.authenticator
+package:maps.jaoloonda.android.aaad_16ed2d
+package:io.supercent.pizzaidle
+package:com.cpuid.cpu_z
+package:net.wargaming.wot.blitz
+package:cn.wps.moffice_eng
+package:com.snapchat.android
+package:air.com.ssdsoftwaresolutions.clickuz
+package:com.google.android.inputmethod.latin
+package:com.samsung.android.game.gameboosterplus
+
+Last progress: 0s ago

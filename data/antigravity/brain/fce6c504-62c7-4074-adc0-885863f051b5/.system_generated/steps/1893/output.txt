@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+Interface: 192.168.1.2 --- 0x10
+  192.168.1.1           c4-e6-11-d6-9e-80     dynamic   
+  192.168.1.255         ff-ff-ff-ff-ff-ff     static    
+
+
+

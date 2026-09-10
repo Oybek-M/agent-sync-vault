@@ -1,0 +1,20 @@
+
+The command exited with code 1.
+Output:
+
+Exception occurred while executing 'start':
+java.lang.IllegalArgumentException: Unknown option: --help
+	at android.content.Intent.parseCommandArgs(Intent.java:8614)
+	at com.android.server.am.ActivityManagerShellCommand.makeIntent(ActivityManagerShellCommand.java:367)
+	at com.android.server.am.ActivityManagerShellCommand.runStartActivity(ActivityManagerShellCommand.java:471)
+	at com.android.server.am.ActivityManagerShellCommand.onCommand(ActivityManagerShellCommand.java:201)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.am.ActivityManagerService.onShellCommand(ActivityManagerService.java:10429)
+	at android.os.Binder.shellCommand(Binder.java:986)
+	at android.os.Binder.onTransact(Binder.java:860)
+	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:6049)
+	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:3034)
+	at android.os.Binder.execTransactInternal(Binder.java:1220)
+	at android.os.Binder.execTransact(Binder.java:1179)
+

@@ -1,0 +1,17 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_db.h. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -12,6 +12,9 @@
+ 
+ namespace CustomDB {
+ 
++// K1: barcha faollik va arvoh o'qishlarni tozalash hamda qabul filtri uchun yagona muddat.
++constexpr int kActivityRetentionDays = 30;
++
+ // FAQAT sync outbox uchun. Boshqa modul bu tutqichni olmasin --
+ // baza ulanishining egasi custom_db.cpp bo'lib qoladi.
+ [[nodiscard]] sqlite3 *RawHandle();
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.
+
+We did our best to apply changes despite some inaccuracies. Double check if the edit applied is what you intended.

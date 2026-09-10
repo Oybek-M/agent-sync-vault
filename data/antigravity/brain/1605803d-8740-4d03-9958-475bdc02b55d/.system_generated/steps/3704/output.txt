@@ -1,0 +1,26 @@
+
+The command exited with code 0.
+Output:
+commit 9f9b7e6aa73fea4f3caa058e703dc95d581311e4
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Thu Sep 10 12:03:45 2026 +0500
+
+    feat: add retention policy model and pure evaluator with protective floor
+    
+    Introduces RetentionPolicyEntity, EF Core migration, and a pure synchronous
+    RetentionEvaluator to provide a single, deterministic path for data lifecycle
+    decisions without creating tombstones. Pre-existing retention.<kind>_days
+    settings are integrated as lowest-priority implicit policies instead of remaining
+    dead configuration, while a strict retention.min_days floor prevents any policy
+    from deleting data younger than the client's own retention window.
+
+ .../Entities/RetentionPolicyEntity.cs              |  59 +++
+ ...20260910070021_AddRetentionPolicies.Designer.cs | 584 +++++++++++++++++++++
+ .../20260910070021_AddRetentionPolicies.cs         |  48 ++
+ .../Migrations/SyncDbContextModelSnapshot.cs       |  57 ++
+ src/CustomSync.Data/SyncDbContext.cs               |   8 +
+ src/CustomSync.Services/SettingsService.cs         |   2 +-
+ src/CustomSync.Services/Storage/RetentionPolicy.cs | 237 +++++++++
+ tests/CustomSync.Tests/RetentionPolicyTests.cs     | 288 ++++++++++
+ 8 files changed, 1282 insertions(+), 1 deletion(-)
+

@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+Asset Name                | Curr    | iOS Ending      | Android Start   | Delta          
+-----------------------------------------------------------------------------------------
+Cash - Pocket             | UZS_UZS |        58000.00 |        58000.00 |            0.00
+IpakYuli Bank - UzCard    | UZS_UZS |      1050000.00 |      1050000.00 |            0.00
+Hamkor Bank - UzCard      | UZS_UZS |       230092.51 |       230095.51 |            3.00
+Cash - Wallet (USD)       | UZS_USD |          400.00 |          400.00 |            0.00
+Hamkor Bank - HUMO        | UZS_UZS |       317255.82 |       277362.42 |       -39893.40
+Hamkor Bank - VISA        | UZS_USD |            1.18 |            1.43 |            0.25
+UZUM - VISA               | UZS_UZS |         1413.00 |         1413.00 |            0.00
+Saving (UZS)              | UZS_UZS |      3000000.00 |      3000000.00 |            0.00
+Cash - Wallet (UZS)       | UZS_UZS |      1736000.00 |      1736000.00 |            0.00
+Tanga (UZS)               | UZS_UZS |         9610.00 |        10100.00 |          490.00
+NBU - HUMO                | UZS_UZS |       694479.00 |       694479.00 |           -0.00
+

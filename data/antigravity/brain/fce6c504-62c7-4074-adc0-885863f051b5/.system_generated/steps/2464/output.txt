@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+=== IPHONE ENDING BALANCES (as of 2026-08-10) ===
+  Cash (Wallet - UZS)       (UID 1                                   ): Balance = 5042460.96
+  Card                      (UID 3                                   ): Balance = -200000.0
+  UzCard (HB)               (UID 079C430E-5830-461E-A079-13CE8DF1E42B): Balance = 230092.51
+  Humo (HB)                 (UID A1B16599-168A-4CF2-B24D-E2CEFB8D9A78): Balance = 317255.82
+  VISA (HB)                 (UID FD80A9BC-8389-4363-9F94-D308D01275B0): Balance = 2455161.29
+  Cash B-day (UZS)          (UID 488F6987-6B0B-43DB-9457-941A259B44AB): Balance = 2985000.0
+  Tanga                     (UID D86BF2DD-9475-471C-8867-26567472CBE0): Balance = 9610.0
+  ATTO (Virtual)            (UID 14E5DB53-47A3-4B18-9F6F-17E9ED4F0702): Balance = 2000.0
+  Humo (NBU)                (UID 1D24817F-39CD-4B3A-A6E2-F30ED2BFCFAC): Balance = 694479.0
+  Cash (Pocket)             (UID 6EF0DD5A-0D97-4261-BAB4-76E7C933C5B4): Balance = 125000.0
+  VISA (UZUM)               (UID BC41BD8D-95CA-464F-A295-0A8AFE26C39D): Balance = 1413.0
+  UzCard (Ipak yuli)        (UID C29D3020-1723-42C9-8877-35C8ED317733): Balance = 1050000.0
+  Cash (Wallet - USD)       (UID 84787323-FB8E-4382-A2B7-0CF4CEE108B1): Balance = 5117389.15
+

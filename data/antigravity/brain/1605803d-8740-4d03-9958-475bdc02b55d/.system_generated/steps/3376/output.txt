@@ -1,0 +1,36 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -75,6 +75,11 @@
+     if (!CustomSettings::SyncEnabled()) {
+         return;
+     }
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++    if (_client) {
++        _client->startWebSocket();
++    }
++#endif
+     // Interval CustomSettings::SyncIntervalSeconds() dan har safar o'qiladi
+     SchedulerState state;
+     state.enabled = true;
+@@ -81,5 +81,6 @@
+     state.consecutiveFailures = _consecutiveFailures;
+     state.hasMore = false;
++    state.pendingNotify = _pendingNotify;
+     state.catchUpCycles = 0;
+     state.intervalSeconds = CustomSettings::SyncIntervalSeconds();
+     arm(NextAction(state));
+@@ -86,6 +86,11 @@
+ 
+ void Orchestrator::stop() {
+     _timer->stop();
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++    if (_client) {
++        _client->stopWebSocket();
++    }
++#endif
+ }
+ 
+ void Orchestrator::syncNow() {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

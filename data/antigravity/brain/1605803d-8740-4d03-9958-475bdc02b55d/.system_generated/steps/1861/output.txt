@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_db.h. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -592,7 +592,7 @@
+ // 2026-08-24: muddat 365 -> 30 kun (foydalanuvchi qarori). Last-seen
+ // yozuvlari kuniga ~10 600 ta; 365 kunda jadval ~3.9 mln qatorga yetardi.
+ // 30 kunda ~320 ming qatorda barqarorlashadi.
+-void PruneStaleActivityHistory(int days = 30);
++void PruneStaleActivityHistory(int days = kActivityRetentionDays);
+ 
+ // 2026-08-24: faollik keshi FON oqimida yuklanadi — startup'ni bloklamaydi.
+ // Tayyor bo'lmaguncha RecordField() status yozuvini o'tkazib yuborishi
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

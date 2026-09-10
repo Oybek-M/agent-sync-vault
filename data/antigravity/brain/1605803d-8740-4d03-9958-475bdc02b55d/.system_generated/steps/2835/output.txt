@@ -1,0 +1,22 @@
+
+The command exited with code 0.
+Output:
+actioned_messages.db 62713856
+actioned_messages.db-shm 32768
+actioned_messages.db-wal 140112
+actioned_messages.db.bak-20260826-163059 62713856
+actioned_messages.db.manual-20260828-171341.bak 62713856
+actioned_messages.db.photo-cleanup-20260902-102556.bak 62713856
+actioned_messages.db.prebuild-20260828-114950.bak 62713856
+actioned_messages.db.premigrate-v10-20260829-153839.bak 62713856
+actioned_messages.db.premigrate-v11-20260830-144322.bak 62713856
+actioned_messages.db.premigrate-v12-20260901-014516.bak 62713856
+actioned_messages.db.premigrate-v13-20260905-160535.bak 62713856
+actioned_messages.db.premigrate-v14-20260907-145414.bak 62713856
+actioned_messages.db.premigrate-v15-manual-20260905-161948.bak 62713856
+actioned_messages.db.premigrate-v9-20260827-185720.bak 62713856
+actioned_messages.db.storybackfill-20260829-161542.bak 62713856
+actioned_messages.db.storyrefill-20260830-151445.bak 62713856
+actioned_messages.db.zulayxo-import-20260901-020542.bak 62713856
+CORRUPT-20260827-1629.db 700416
+

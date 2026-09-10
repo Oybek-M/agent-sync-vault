@@ -1,0 +1,61 @@
+
+The command exited with code 0.
+Output:
+640:    data/stickers/data_custom_emoji.cpp
+641:    data/stickers/data_custom_emoji.h
+851:    dialogs/suggestions/suggestion_custom_promo.cpp
+948:    history/view/media/history_view_custom_emoji.cpp
+949:    history/view/media/history_view_custom_emoji.h
+1131:    custom_archive.cpp
+1132:    custom_archive.h
+1133:    custom_media_quota.cpp
+1134:    custom_media_quota.h
+1135:    custom_db.cpp
+1136:    custom_db.h
+1137:    custom_peer_key.cpp
+1138:    custom_peer_key.h
+1139:    custom_sync_record.cpp
+1140:    custom_sync_record.h
+1141:    custom_sync_crypto.cpp
+1142:    custom_sync_crypto.h
+1143:    custom_sync_outbox.cpp
+1144:    custom_sync_outbox.h
+1145:    custom_sync_keystore.cpp
+1146:    custom_sync_keystore.h
+1147:    custom_sync_client.cpp
+1148:    custom_sync_client.h
+1149:    custom_sync_payload.cpp
+1150:    custom_sync_payload.h
+1151:    custom_settings.cpp
+1152:    custom_settings.h
+1153:    custom_upstream_checker.cpp
+1154:    custom_upstream_checker.h
+1155:    custom_activity_history.cpp
+1156:    custom_activity_history.h
+1157:    custom_activity_history_box.cpp
+1158:    custom_activity_history_box.h
+1159:    custom_branding.cpp
+1160:    custom_branding.h
+1161:    custom_mod_window.cpp
+1162:    custom_mod_window.h
+1163:    custom_tab_activity.cpp
+1164:    custom_tab_appearance.cpp
+1165:    custom_tab_archive.cpp
+1166:    custom_tab_chats.cpp
+1167:    custom_tab_common.cpp
+1168:    custom_tab_common.h
+1169:    custom_tab_privacy.cpp
+1170:    custom_tab_storage.cpp
+1171:    custom_tab_system.cpp
+1985:    test/test_custom_emoji.cpp
+1986:    test/test_custom_emoji.h
+2030:    ui/controls/custom_emoji_toast_icon.cpp
+2031:    ui/controls/custom_emoji_toast_icon.h
+2261:    # add_custom_command(
+2291:            add_custom_command(
+2300:            add_custom_command(
+2337:    add_custom_command(TARGET Telegram
+2352:        add_custom_command(TARGET Telegram
+2379:    add_custom_command(TARGET Telegram
+2589:        add_custom_command(TARGET Updater
+

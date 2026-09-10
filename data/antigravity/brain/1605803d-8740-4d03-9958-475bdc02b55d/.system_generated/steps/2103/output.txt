@@ -1,0 +1,83 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_db.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -3695,6 +3695,77 @@
+     return deleted;
+ }
+ 
++// Task 7c: Sinxronizatsiya orqali kelgan tombstone uchun faollik yozuvini o'chiradi.
++// `source != 'observed'` to'sig'i bu yerda ATAYLAB YO'Q:
++// DeleteActivityEntry() oddiy foydalanuvchi tizim kuzatgan ma'lumotlarni tasodifan
++// o'chirib yubormasligi uchun himoyalangan, ammo tombstone boshqa qurilmada
++// ongli ravishda o'chirilgan yozuvni sinxronlashtiradi.
++// O'chirilgan yozuv eng so'nggi holat keshida bo'lsa, kesh ham yangilanadi.
++bool DeleteActivityEntryForSync(qint64 id) {
++    Init();
++    if (!gDb || id <= 0) return false;
++
++    QString peerId;
++    QString field;
++    qint64 obsAt = 0;
++    {
++        sqlite3_stmt *stmt = nullptr;
++        if (sqlite3_prepare_v2(gDb,
++                "SELECT peer_id, field, observed_at FROM activity_history WHERE id = ?",
++                -1, &stmt, nullptr) == SQLITE_OK) {
++            sqlite3_bind_int64(stmt, 1, id);
++            if (sqlite3_step(stmt) == SQLITE_ROW) {
++                peerId = colText(stmt, 0);
++                field = colText(stmt, 1);
++                obsAt = sqlite3_column_int64(stmt, 2);
++            }
++            sqlite3_finalize(stmt);
++        }
++    }
++
++    bool deleted = false;
++    sqlite3_stmt *stmt = nullptr;
++    if (sqlite3_prepare_v2(gDb,
++            "DELETE FROM activity_history WHERE id = ?",
++            -1, &stmt, nullptr) == SQLITE_OK) {
++        sqlite3_bind_int64(stmt, 1, id);
++        if (sqlite3_step(stmt) == SQLITE_DONE) {
++            deleted = (sqlite3_changes(gDb) > 0);
++        }
++        sqlite3_finalize(stmt);
++    }
++
++    // In-memory keshni yangilaymiz: agar gActivityLatestCache da shu yozuv saqlangan bo'lsa
++    if (deleted && !peerId.isEmpty() && !field.isEmpty()) {
++        QMutexLocker locker(&gCacheMutex);
++        auto peerIt = gActivityLatestCache.find(peerId);
++        if (peerIt != gActivityLatestCache.end()) {
++            auto fieldIt = peerIt->find(field);
++            if (fieldIt != peerIt->end() && fieldIt.value().observedAt == obsAt) {
++                fieldIt->observedAt = 0;
++                fieldIt->value.clear();
++                sqlite3_stmt *s = nullptr;
++                if (sqlite3_prepare_v2(gDb,
++                        "SELECT new_value, observed_at FROM activity_history "
++                        "WHERE peer_id = ? AND field = ? "
++                        "ORDER BY observed_at DESC, id DESC LIMIT 1",
++                        -1, &s, nullptr) == SQLITE_OK) {
++                    bindText(s, 1, peerId);
++                    bindText(s, 2, field);
++                    if (sqlite3_step(s) == SQLITE_ROW) {
++                        fieldIt->value = colText(s, 0);
++                        fieldIt->observedAt = sqlite3_column_int64(s, 1);
++                    } else {
++                        peerIt->erase(fieldIt);
++                    }
++                    sqlite3_finalize(s);
++                }
++            }
++        }
++    }
++    return deleted;
++}
++
+ // ---------------------------------------------------------------------------
+ // Media file saving
+ // ---------------------------------------------------------------------------
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

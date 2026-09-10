@@ -1,0 +1,39 @@
+
+The command exited with code 0.
+Output:
+= : The term '=' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:2
++  = Get-Content 'C:\Users\Oybek\.gemini\antigravity\brain\1605803d-874 ...
++  ~
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+= : The term '=' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:216
++ ... {  -match '" type\:\USER_INPUT\' } | Select-Object -Last 1; = | Conve ...
++                                                                 ~
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.content : The term '.content' is not recognized as the name of a cmdlet, function, script file, or operable program. 
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:238
++ ... T\' } | Select-Object -Last 1; = | ConvertFrom-Json; .content | Out-F ...
++                                                          ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.content:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Get-Content : Cannot find path 
+'C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\scratch\prompt_10.txt' because it does 
+not exist.
+At line:1 char:387
++ ... ding utf8; (Get-Content 'C:\Users\Oybek\.gemini\antigravity\brain\160 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Oybek\...h\prompt_10.txt:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+0
+

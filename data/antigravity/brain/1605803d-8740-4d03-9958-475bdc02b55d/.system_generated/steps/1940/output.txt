@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+
+Telegram\SourceFiles\custom_db.cpp:50:static QMutex gCacheMutex;
+Telegram\SourceFiles\custom_db.cpp:51:static QHash<PeerKey, QSet<long long>> gDeletedCache;
+Telegram\SourceFiles\custom_db.cpp:52:static QHash<PeerKey, QHash<long long, QString>> gEditedCache;
+Telegram\SourceFiles\custom_db.cpp:58:static QSet<PeerKey> gLoadedPeers;
+Telegram\SourceFiles\custom_db.cpp:68:static QHash<QString, QHash<QString, CachedLatest>> gActivityLatestCache;
+Telegram\SourceFiles\custom_db.cpp:69:static QSet<QString> gActivityLoadedPeers;
+Telegram\SourceFiles\custom_db.cpp:71:static bool gActivityCacheLoadedAll = false;
+Telegram\SourceFiles\custom_db.cpp:72:static bool gActivityCacheLoading = false;
+Telegram\SourceFiles\custom_db.cpp:83:static QSet<PeerKey> gPeersWithDeleted;
+Telegram\SourceFiles\custom_db.cpp:84:static bool gPeersWithDeletedLoaded = false;
+
+
+

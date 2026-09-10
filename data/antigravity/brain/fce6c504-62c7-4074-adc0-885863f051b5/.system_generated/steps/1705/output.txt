@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+-rw-rw---- 1 root everybody 605K 2026-09-05 23:26 /sdcard/Download/contacts_fix_and_complete.vcf
+

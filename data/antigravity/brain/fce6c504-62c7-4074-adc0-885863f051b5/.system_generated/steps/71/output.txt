@@ -1,0 +1,6 @@
+
+The command exited with code 1.
+Output:
+Starting service: Intent { cmp=dcu.c.pwgbmtsqcty/G.m4 }
+Error: Not found; no service started.
+

@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+AND ASSETGROUP ['DEVICE_ID', 'uid', 'IS_DEL', 'USETIME', 'ACC_GROUP_NAME', 'TYPE', 'ORDERSEQ', 'isSynced', 'syncTime', 'syncVersion']
+  [(1, '1', 0, 1786452666646, 'Accounts', 1, 2, 0, None, None), (2, '2', 0, 1786452666646, 'Card', 2, 3, 0, None, None)]
+IOS ZASSETGROUP ['Z_PK', 'Z_ENT', 'Z_OPT', 'ZORDER', 'ZSTATUS', 'ZAID', 'ZISDEL', 'ZISSYNCED', 'ZSYNCCHECK', 'ZSYNCVERSION', 'ZUTIME', 'ZSYNCTIME', 'ZASSETGROUPNAME', 'ZCONTENT', 'ZUID']
+  [(1, 2, 1, 103, 2, 2, None, 0, 0, 0, 1731080474918, None, 'Card', None, '2'), (2, 2, 1, 110, 10, 10, None, 0, 0, 0, 1731080474918, None, 'Insurance', None, '10')]
+

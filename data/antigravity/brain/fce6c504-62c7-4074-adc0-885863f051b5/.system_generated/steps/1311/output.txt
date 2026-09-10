@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+Loaded existing Note 10+ dataset: 209 unique phones, 1051 unique names.
+Loaded 22 contact photos from AddressBookImages.
+=== NATIJA ===
+Jami iPhone 13 Pro kontaktlari: 1050
+Note 10+ dagi mavjud kontaktlar bilan bir xil (dublikat bo'lishi mumkin bo'lgan): 910
+Mutlaqo yangi kontaktlar soni: 140
+Fayl 1 (Barcha kontaktlar): C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\contacts_iphone_all.vcf
+Fayl 2 (Faqat yangi kontaktlar): C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\contacts_iphone_new_only.vcf
+

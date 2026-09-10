@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+0xb254: string at 0x27404 -> b'/dev/socket/'
+0xb30c: string at 0x27001 -> b'nt...]]\n\nOptions:\n  -c, --command COMMAND         pass COMMAND to the invoked shell\n  -h, --help                    display this help message and exit\n  -, -l, --login                pretend the shell to be a login shell\n  -m, -p,\n  --preserve-environment        preserve the entire environment\n  -s, --shell SHELL             use SHELL instead of the default /system/bin/sh\n  -v, --version                 display version number and exit\n  -V                            display version code and exit\n  -mm, -M,\n  --mount-master                force run in the global mount namespace\n'
+0xb34c: string at 0x2742b -> b'fifo'
+0xb47c: string at 0x2544d -> b'post-fs-data'
+

@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+
+DriveLetter     : C
+FileSystemLabel : 
+FileSystem      : NTFS
+DriveType       : Fixed
+SizeRemaining   : 31403085824
+Size            : 511987150848
+
+
+
+

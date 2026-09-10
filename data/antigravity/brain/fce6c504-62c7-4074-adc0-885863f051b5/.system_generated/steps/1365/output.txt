@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Found in AddressBook: (1896, 'Zilola', '| A', 'School', 'Gg', 1, 'Card', '+998 93-733-85-50')
+Found in AddressBook: (1896, 'Zilola', '| A', 'School', 'Gg', 1, 'Card', '+998 99-327-66-05')
+

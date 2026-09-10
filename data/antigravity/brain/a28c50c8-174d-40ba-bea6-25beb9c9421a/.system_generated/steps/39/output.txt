@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Antigravity size: 772.78 MB
+Claude size: 554.42 MB
+

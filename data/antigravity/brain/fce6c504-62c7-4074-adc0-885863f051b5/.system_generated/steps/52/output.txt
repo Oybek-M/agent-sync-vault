@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+Starting: Intent { cmp=org.telegram.messenger/org.telegram.ui.LaunchActivity }
+Error type 3
+Error: Activity class {org.telegram.messenger/org.telegram.ui.LaunchActivity} does not exist.
+

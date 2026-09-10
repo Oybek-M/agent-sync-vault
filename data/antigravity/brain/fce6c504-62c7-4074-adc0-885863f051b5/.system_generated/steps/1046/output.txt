@@ -1,0 +1,26 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\note10_optimization_log.md. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -12,13 +12,13 @@
+ 
+ ---
+ 
+-## 🎨 0. Animatsiyalar Tezligi (0.35x Custom Scale)
+-
+-### Amalga oshirilgan o'zgarishlar:
+-Standart Developer options'da yo'q bo'lgan, `0.5x` dan tezroq va `0.0x` kabi sakramaydigan optimal oraliq qiymat o'rnatildi:
+-- `window_animation_scale`: `0.35`
+-- `transition_animation_scale`: `0.35`
+-- `animator_duration_scale`: `0.35`
++## 🎨 0. Animatsiyalar Tezligi (0.4x Custom Scale)
++
++### Amalga oshirilgan o'zgarishlar:
++Standart Developer options'da faqat `0.5x` va `1.0x` bor. ADB orqali silliqlik va tezlik balansi eng yaxshi bo'lgan maxsus qiymat o'rnatildi:
++- `window_animation_scale`: `0.4`
++- `transition_animation_scale`: `0.4`
++- `animator_duration_scale`: `0.4`
+ 
+ ### 🔄 Rollback (0.5x yoki 1.0x ga qaytarish buyrug'i):
+ ```bash
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

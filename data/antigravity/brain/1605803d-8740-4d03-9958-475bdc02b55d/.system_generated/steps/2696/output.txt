@@ -1,0 +1,13 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\tools\sync-selftest\main.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -15,6 +15,7 @@
+ #include "custom_sync_crypto.h"
+ #include "custom_sync_keystore.h"
+ #include "custom_sync.h"
++#include "custom_sync_keyshare.h"
+ 
+ namespace {
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

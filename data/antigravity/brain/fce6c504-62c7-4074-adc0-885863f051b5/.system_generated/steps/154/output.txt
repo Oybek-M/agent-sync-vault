@@ -1,0 +1,37 @@
+The search for ""magisk --sqlite" github source" returned the following summary:
+The `magisk --sqlite` command is a built-in function of the Magisk binary that allows you to directly query or modify the internal Magisk SQLite database (`/data/adb/magisk.db`)[1][2][3]. This database stores critical configuration data, including Superuser policies, settings, and DenyList entries[4][2].
+
+### How it Works
+Because `magisk` is the primary management interface for the systemless root environment, it includes this flag to provide an interface for interacting with its database without needing to manually pull the file or use a separate `sqlite3` binary[2].
+
+**Typical Usage Syntax:**
+```bash
+magisk --sqlite "<query>"
+```
+*Example (removing a package from the DenyList or modifying a policy):*
+```bash
+su -c 'magisk --sqlite "DELETE FROM policies WHERE uid=2000;"'
+```
+
+### Where to Find the Source
+The command is part of the core Magisk project maintained by **topjohnwu**. You can find the source code and official documentation in the main repository:
+
+*   **Official GitHub Repository:** [https://github.com/topjohnwu/Magisk](https://github.com/topjohnwu/Magisk)[1][5]
+*   **Documentation:** Technical documentation regarding CLI tools, including the `--sqlite` flag, is available in the repository's documentation section[2].
+
+### Important Considerations
+*   **Privileges:** You must have root access to execute this command, as it interacts with protected files in `/data/adb/`[6][2].
+*   **Caution:** Directly modifying the `magisk.db` via SQL can cause instability or break root functionality if queries are incorrect[7]. Always ensure you have a backup or a clear understanding of the database schema if performing manual edits[2].
+*   **Alternatives:** If you are trying to install a standalone `sqlite3` binary (for use in terminal emulators or scripts), you can find various "SQLite 3" Magisk modules in the [Magisk-Modules-Repo](https://github.com/Magisk-Modules-Repo) or other community repositories, though these are separate from the internal `magisk --sqlite` function[8][9][10].
+
+Sources:
+[1] [magiskguide.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH2rum90ZMHpf4ADVcwwL0ydHmJliip5rFXMAt7iNC98C39pwURdYKTYYVIrDzRB0QcQw6Z7rOfXsroW73ko4WdtGwHKT8rOYDrBXD1HrcwyGqRw==)
+[2] [magiskguide.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH2rum90ZMHpf4ADVcwwL0ydHmJliip5rFXMAt7iNC98C39pwURdYKTYYVIrDzRB0QcQw6Z7rOfXsroW73ko4WdtGwHKT8rOYDrBXD1HrcwyGqRw==)
+[3] [medium.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJvv8AcFzCqopKnbaBKdoCZpasoGVwoHgOQ1mcsQjDVY_GnRZdxzuFgq-xTatDmfnN5DmhrXqLRVu36XKNHy9xDZa4wQMUL_mowUMU9nW4lA5hIujW5sp0bZ8UybaSSwR0kWmECnH9N00MAKp-t6XN1yaA2SdFiw0dX2E-AMd3Xtm_C1YsF5R7CmzuW360YcH0)
+[4] [deepwiki.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWmgIKGVIUdKYE16HlHkNh0Z0BLzq8iwL4Ey5c9Ylg18jft6duYJCt6v6gEok4ouxs7c0IcNRgGTIw9zAKdl_Twn4OO80UtGY3bQznM0glHzuIgh20-vgHMHj2)
+[5] [wikipedia.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrG-H6dbtY1qaj_VN8FEwqqd1uw0o1_GyvpedQWa3zT_2_G9U9NCyK3Nq3iq7LxCtla1itUqzIR4-2dLwWPOmwaz2rU4xezrb-gnNlZwxFBf0GF7CU89uytXuUGtyL6xVOtZpfqA==)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzFznLSNlOr51LtFs-rq_6edRj8pCcdrRLTiTnQpRVin0fGFh1OKqaLZHFfiyYZFZkcdfRGH2nFjTrCF8QJad4AdjkxiR0RvlICBdv9fUrGqG4oCfeLWhu3cVJIWs6J_oEh4phvC3VQ2fvx6WVghhauGGX-uhrWP2gfHAlrLvXhVk=)
+[7] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFhDdhTOGDa4SRRvwzGWAhDF7EgyDzxGYN-BYUGxMdoi8vKRDsoTzXDRax8j9XgJAA9ZBgfKHMSIFyuZHei-1Yvlfq05BY-J0S0UGlXyhjUd69gK0Fiq7TzajUqZDYetTP9DYzJ2DlFH4-dwlmEWodKzuQ9ohKakIOr22tAzFbpNQNaO4ut20ZdGQUJP2teyDoQVk=)
+[8] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMsN2flgupce8YzCaolcgLatQhz7c2kaDbIpul4b-gm9gvzR-27Itj-dosnAJsGM0jxFCKDs5fe1oU8yJWUlKXFW5C0SRdKZgYYqZ16FSDo5iWacCPDWxc-UVCZE823Wh7FpuUs1YiNVMksbulP23sIDb1Wnk_CfVW40hAUXDfk-Bw2majxgZcFQFL91GVjzRi)
+[9] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOKEJ3zRmFgpDGNA6yTMDoAi8yjNACBvdo5tUqCc8ATWbCrwD65JSqwrFgK0_Z5EMSQMUVxO-FyCgEMNVs93HI7gtNPEYKV4iVX-7ZkzRKL_6NA0pTjnnLci7wJkU8IGaooQoa_gyTges=)
+[10] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOjh80IQuvaz90LDkuLG-c3pwD5PoDSW5II0T4pRjuCef848isDY9p8hrQwZuk2uRSGV0s6FQXm3J7-ogOA4G3MfekuRCOijjm7qyOMfu9sznP9wJM3r8fSk8EY5Nfgp34ly64sIc2OQ==)

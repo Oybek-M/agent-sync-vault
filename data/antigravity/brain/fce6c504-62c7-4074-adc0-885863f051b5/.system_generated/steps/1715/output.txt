@@ -1,0 +1,55 @@
+
+The command exited with code 1.
+Output:
+<string>:4: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+\))
+print('Search Mubina in raw_contacts:')
+print(q(\SELECT : The term '\))
+print('Search Mubina in raw_contacts:')
+print(q(\SELECT' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:8 char:120
++ ... raw_contacts WHERE display_name LIKE '%Zohidillo%' AND deleted=0;\"))
++                                                                      ~~~~
+    + CategoryInfo          : ObjectNotFound: (\))
+print('Sea...print(q(\SELECT:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+\))
+print('Search phone 2300701 in data:')
+print(q(\SELECT : The term '\))
+print('Search phone 2300701 in data:')
+print(q(\SELECT' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:11 char:117
++ ... OM raw_contacts WHERE display_name LIKE '%Mubina%' AND deleted=0;\"))
++                                                                      ~~~~
+    + CategoryInfo          : ObjectNotFound: (\))
+print('Sea...print(q(\SELECT:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+\))
+print('Search phone 7990730 in data:')
+print(q(\SELECT : The term '\))
+print('Search phone 7990730 in data:')
+print(q(\SELECT' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:14 char:79
++ ... ECT raw_contact_id, data1 FROM data WHERE data1 LIKE '%2300701%';\"))
++                                                                      ~~~~
+    + CategoryInfo          : ObjectNotFound: (\))
+print('Sea...print(q(\SELECT:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+\))
+ : The term '\))
+' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the 
+name, or if a path was included, verify that the path is correct and try again.
+At line:17 char:79
++ ... ECT raw_contact_id, data1 FROM data WHERE data1 LIKE '%7990730%';\"))
++                                                                      ~~~~
+    + CategoryInfo          : ObjectNotFound: (\))
+:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

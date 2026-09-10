@@ -1,0 +1,8 @@
+Found 7 results
+Telegram/Resources/animations/cloud_password/password_input.tgs
+Telegram/SourceFiles/settings/cloud_password/settings_cloud_password_input.cpp
+Telegram/SourceFiles/settings/cloud_password/settings_cloud_password_input.h
+Telegram/lib_ui/ui/widgets/fields/password_input.cpp
+Telegram/lib_ui/ui/widgets/fields/password_input.h
+out/Telegram/Telegram.dir/Release/settings_cloud_password_input.obj
+out/Telegram/lib_ui/lib_ui.dir/Release/password_input.obj

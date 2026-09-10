@@ -1,0 +1,32 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\.gemini\antigravity
+
+
+Mode          LastWriteTime Length Name                     
+----          ------------- ------ ----                     
+d-----    9/10/26  10:45 PM        annotations              
+d-----     9/4/26   3:52 PM        bin                      
+d-----    9/10/26   9:53 PM        brain                    
+d-----     9/3/26   6:00 PM        builtin                  
+d-----   12/21/25  10:14 PM        code_tracker             
+d-----   12/21/25  10:12 PM        context_state            
+d-----    9/10/26  10:45 PM        conversations            
+d-----    9/10/26   9:51 PM        crashes                  
+d-----     6/2/26   8:47 PM        html_artifacts           
+d-----    3/17/26   3:20 PM        implicit                 
+d-----    1/28/26   4:12 PM        knowledge                
+d-----    7/25/26   7:05 PM        mcp                      
+d-----   12/21/25  10:14 PM        playground               
+d-----     9/7/26   3:19 PM        scratch                  
+-a----    9/10/26  10:45 PM   4522 agyhub_summaries_proto.pb
+-a----    9/10/26   3:51 PM    927 antigravity_state.pbtxt  
+-a----   12/21/25  10:12 PM     36 installation_id          
+-a---l    6/24/26   3:58 PM      0 mcp_config.json          
+-a----    1/26/26   3:03 PM     25 user_settings.pb         
+
+
+

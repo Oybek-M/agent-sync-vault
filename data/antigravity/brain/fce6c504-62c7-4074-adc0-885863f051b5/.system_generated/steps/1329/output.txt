@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+Accounts in ContactsProvider:
+org.telegram.messenger (1474449522): 3065 raw contacts
+air.com.ssdsoftwaresolutions.clickuz (Click): 197 raw contacts
+vnd.sec.contact.sim (primary.sim.account_name): 153 raw contacts
+com.google (oybekmuxtaraliyev@gmail.com): 88 raw contacts
+com.whatsapp (WhatsApp): 88 raw contacts
+ru.ok.tamtam (Oybek): 31 raw contacts
+com.google.android.apps.tachyon (Meet): 13 raw contacts
+org.telegram.messenger (6607303857): 11 raw contacts
+com.samsung.android.coreapps (oybekmuxtaraliyev@gmail.com): 6 raw contacts
+
+Registered Google Accounts on device:
+  Account {name=oybekmuxtaraliyev@gmail.com, type=com.google}
+  Account {name=muxtaraliyevoybek@gmail.com, type=com.google}
+  Account {name=Meet, type=com.google.android.apps.tachyon}
+

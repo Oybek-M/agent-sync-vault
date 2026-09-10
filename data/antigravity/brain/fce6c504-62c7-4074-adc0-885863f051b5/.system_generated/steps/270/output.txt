@@ -1,0 +1,11 @@
+The search for ""su_request_timeout" site:github.com/topjohnwu/Magisk" returned the following summary:
+The term `su_request_timeout` is defined as a preference key within the Magisk codebase[1]. Specifically, it is found in the `Config.kt` file, which manages various application settings and configuration keys for the Magisk app[1].
+
+In the context of the Magisk app's configuration:
+*   **Purpose:** It acts as a key for storing the user-defined timeout duration for superuser (root) permission requests[1].
+*   **File Location:** `app/core/src/main/java/com/topjohnwu/magisk/core/Config.kt`[1][2].
+*   **Implementation:** It is categorized under the `Key` object within the `Config` class, alongside other settings like `su_auto_response`, `su_notification`, and `su_reauth`[1].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKAPcbwk8-xAnxf7sx_xVOUaw3a1LfQH9IMzGZWaWpg0LCGxhaatK8T3JbwenEzRmd8HY2hzEp66PzszqJCxAErf9Oq5y9kIj_wB4CUZ0d93riZou7_bWbHW3B6NUQ39TwrW5Bxlf3kHbV7mabuIdqZuLKtjPHPiAo6EUurIStJWZS0dv5-pT5PCLT6n_7cxE84UsLCM-8Qcm-fiMP0uJJ)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKAPcbwk8-xAnxf7sx_xVOUaw3a1LfQH9IMzGZWaWpg0LCGxhaatK8T3JbwenEzRmd8HY2hzEp66PzszqJCxAErf9Oq5y9kIj_wB4CUZ0d93riZou7_bWbHW3B6NUQ39TwrW5Bxlf3kHbV7mabuIdqZuLKtjPHPiAo6EUurIStJWZS0dv5-pT5PCLT6n_7cxE84UsLCM-8Qcm-fiMP0uJJ)

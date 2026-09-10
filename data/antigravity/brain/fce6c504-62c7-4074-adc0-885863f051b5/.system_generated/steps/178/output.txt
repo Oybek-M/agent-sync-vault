@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+        5848d1b com.google.android.webview/com.android.webview.chromium.SafeModeAppDoctorReceiver
+  com.google.android.webview/org.chromium.android_webview.services.SafeModeContentProvider:
+    Provider{a46ebc1 com.google.android.webview/org.chromium.android_webview.services.SafeModeContentProvider}
+  com.google.android.webview/org.chromium.android_webview.services.SafeModeVariationsSeedContentProvider:
+    Provider{5592b9e com.google.android.webview/org.chromium.android_webview.services.SafeModeVariationsSeedContentProvider}
+  [com.google.android.webview.SafeModeContentProvider]:
+    Provider{a46ebc1 com.google.android.webview/org.chromium.android_webview.services.SafeModeContentProvider}
+  [com.google.android.webview.SafeModeVariationsSeedContentProvider]:
+    Provider{5592b9e com.google.android.webview/org.chromium.android_webview.services.SafeModeVariationsSeedContentProvider}
+

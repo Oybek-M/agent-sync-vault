@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+(5, '7', 'UZS_USD', '4776729.847200001', '400.0', 400.0, 'Difference')
+(15, '0', 'UZS_USD', '3582547.39', '300.0', 300.0, 'Sotdim')
+(46, '7', 'UZS_USD', '17076.80920374', '1.43', 1.43, 'Difference')
+(60, '7', 'UZS_USD', '29973.979791179998', '2.51', 2.51, 'Difference')
+(98, '1', 'UZS_USD', '2388364.92', '200.0', 200.0, '"Muhammad Ilyos | Oshnam"ga')
+(188, '0', 'UZS_USD', '1194182.46', '100.0', 100.0, '"Muhammad Ilyos | Oshnam"dan')
+(197, '0', 'UZS_USD', '1791.27', '0.15', 0.15, 'Difference')
+(198, '1', 'UZS_USD', '267496.87', '22.4', 22.4, 'Claude Ai Pro Plan')
+

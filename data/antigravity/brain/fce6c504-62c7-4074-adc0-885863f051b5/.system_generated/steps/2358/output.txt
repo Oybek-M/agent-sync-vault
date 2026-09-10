@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+Extracting Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/money.sqlite...
+WARN: decrypted 1388544 bytes of 'C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\iphone_money_real.sqlite', expected 1441792 bytes!
+Extracted to C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\iphone_money_real.sqlite, size = 1388544 bytes
+Tables in REAL iPhone money.sqlite (23):
+  ZASSET: 15 rows
+  ZASSETGROUP: 11 rows
+  ZCATEGORY: 62 rows
+  ZCURRENCY: 2 rows
+  ZETC: 32 rows
+  ZINOUTCOME: 3087 rows
+  ZMESSAGEMACRO2: 366 rows
+  ZTAG: 2 rows
+  Z_METADATA: 1 rows
+  Z_MODELCACHE: 1 rows
+  Z_PRIMARYKEY: 20 rows
+

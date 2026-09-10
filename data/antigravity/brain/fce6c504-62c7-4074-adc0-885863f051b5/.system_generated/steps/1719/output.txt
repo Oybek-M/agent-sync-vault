@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+Search Zohidillo in raw_contacts:
+
+
+Search Mubina in raw_contacts:
+
+
+Search phone 2300701 in data:
+
+
+Search phone 7990730 in data:
+
+

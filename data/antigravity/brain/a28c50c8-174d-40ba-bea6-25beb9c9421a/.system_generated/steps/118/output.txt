@@ -1,0 +1,17 @@
+
+The command exited with code 1.
+Output:
+
+--- AGENT-SYNC HOLATI ---
+Filial (Branch): master
+Remote URL:     Ulanmagan (Lokal)
+Antigravity saqlangan suhbatlar: 0 ta
+Claude saqlangan loyihalar:     0 ta
+git : fatal: your current branch 'master' does not have any commits yet
+At C:\Users\Oybek\agent-sync-vault\agent-sync.ps1:269 char:19
++     $lastCommit = git log -1 --pretty=format:"%h - %s (%cr)" 2>$null
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: your cur...any commits yet:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

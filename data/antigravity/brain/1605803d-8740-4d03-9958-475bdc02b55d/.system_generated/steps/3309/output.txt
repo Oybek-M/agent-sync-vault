@@ -1,0 +1,13 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -17,6 +17,7 @@
+     bool inFlight = false;       // hozir sikl ishlayapti
+     int consecutiveFailures = 0;
+     bool hasMore = false;        // server yana yozuvlar borligini bildirdi
++    bool pendingNotify = false;  // sikl davomida WebSocket xabarnomasi kelgan
+     int catchUpCycles = 0;       // ketma-ket tez sikllar soni
+     int intervalSeconds = 0;     // CustomSettings::SyncIntervalSeconds()
+ };
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

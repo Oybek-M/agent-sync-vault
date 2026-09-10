@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+iOS INOUTCOME ZISDEL: [(None, 41), (0, 3018), (1, 28)]
+iOS ZUID=3 txs ZISDEL: [(45, 0, 'Dori darmon'), (50, 0, 'MuhammadAli akaga'), (59, 1, 'Difference')]
+

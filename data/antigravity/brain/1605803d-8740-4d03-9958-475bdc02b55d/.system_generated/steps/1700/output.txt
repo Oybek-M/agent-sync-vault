@@ -1,0 +1,96 @@
+
+The command exited with code 0.
+Output:
+
+> Telegram\SourceFiles\custom_db.cpp:289:    execSql("CREATE TABLE IF NOT EXISTS actioned_messages ("
+  Telegram\SourceFiles\custom_db.cpp:290:            "id INTEGER PRIMARY KEY AUTOINCREMENT, "
+  Telegram\SourceFiles\custom_db.cpp:291:            "peer_id TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:292:            "msg_id INTEGER, "
+  Telegram\SourceFiles\custom_db.cpp:293:            "type TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:294:            "original_text TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:295:            "new_text TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:296:            "media_path TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:297:            "is_out INTEGER DEFAULT 0, "
+  Telegram\SourceFiles\custom_db.cpp:298:            "msg_date INTEGER DEFAULT 0, "
+  Telegram\SourceFiles\custom_db.cpp:299:            "timestamp TEXT)");
+  Telegram\SourceFiles\custom_db.cpp:300:
+  Telegram\SourceFiles\custom_db.cpp:301:    // T27: Background AntiEdit cache.
+  Telegram\SourceFiles\custom_db.cpp:302:    // Telegram tray/minimize holatda ham kelgan xabar matnlarini saqlaymiz
+  Telegram\SourceFiles\custom_db.cpp:303:    // (faqat AntiEdit yoqilgan peerlar uchun) - keyin edit kelganda
+  Telegram\SourceFiles\custom_db.cpp:304:    // eski matnni shu yerdan olib applyEdition logikasini bajaramiz.
+  Telegram\SourceFiles\custom_db.cpp:305:    execSql("CREATE TABLE IF NOT EXISTS text_cache ("
+  Telegram\SourceFiles\custom_db.cpp:306:            "peer_id TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:307:            "msg_id INTEGER, "
+  Telegram\SourceFiles\custom_db.cpp:308:            "text TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:309:            "is_out INTEGER DEFAULT 0, "
+> Telegram\SourceFiles\custom_db.cpp:319:    execSql("CREATE TABLE IF NOT EXISTS activity_history ("
+  Telegram\SourceFiles\custom_db.cpp:320:            "id INTEGER PRIMARY KEY AUTOINCREMENT, "
+  Telegram\SourceFiles\custom_db.cpp:321:            "peer_id TEXT NOT NULL, "
+  Telegram\SourceFiles\custom_db.cpp:322:            "field TEXT NOT NULL, "
+  Telegram\SourceFiles\custom_db.cpp:323:            "old_value TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:324:            "new_value TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:325:            "observed_at INTEGER NOT NULL)");
+  Telegram\SourceFiles\custom_db.cpp:326:    execSql("CREATE INDEX IF NOT EXISTS idx_activity_history_peer "
+  Telegram\SourceFiles\custom_db.cpp:327:            "ON activity_history(peer_id, observed_at DESC)");
+  Telegram\SourceFiles\custom_db.cpp:328:
+  Telegram\SourceFiles\custom_db.cpp:329:    RunMigrations();
+  Telegram\SourceFiles\custom_db.cpp:330:}
+  Telegram\SourceFiles\custom_db.cpp:331:
+  Telegram\SourceFiles\custom_db.cpp:332:void RunMigrations() {
+  Telegram\SourceFiles\custom_db.cpp:333:    if (!gDb) return;
+  Telegram\SourceFiles\custom_db.cpp:334:
+  Telegram\SourceFiles\custom_db.cpp:335:    int version = 0;
+  Telegram\SourceFiles\custom_db.cpp:336:    {
+  Telegram\SourceFiles\custom_db.cpp:337:        sqlite3_stmt *stmt = nullptr;
+  Telegram\SourceFiles\custom_db.cpp:338:        if (sqlite3_prepare_v2(gDb,
+  Telegram\SourceFiles\custom_db.cpp:339:                "SELECT version FROM schema_version WHERE rowid = 1",
+> Telegram\SourceFiles\custom_db.cpp:421:            "CREATE TABLE IF NOT EXISTS media_index ("
+  Telegram\SourceFiles\custom_db.cpp:422:            "    peer_id     TEXT    NOT NULL,"
+  Telegram\SourceFiles\custom_db.cpp:423:            "    msg_id      INTEGER NOT NULL,"
+  Telegram\SourceFiles\custom_db.cpp:424:            "    kind        TEXT    NOT NULL,"   // image | video | voice | 
+file
+  Telegram\SourceFiles\custom_db.cpp:425:            "    file_name   TEXT,"
+  Telegram\SourceFiles\custom_db.cpp:426:            "    rel_path    TEXT,"               // arxiv ildizidan nisbiy
+  Telegram\SourceFiles\custom_db.cpp:427:            "    size        INTEGER NOT NULL DEFAULT 0,"
+  Telegram\SourceFiles\custom_db.cpp:428:            "    sha256      TEXT,"
+  Telegram\SourceFiles\custom_db.cpp:429:            "    msg_date    INTEGER,"
+  Telegram\SourceFiles\custom_db.cpp:430:            "    archived_at INTEGER,"
+  Telegram\SourceFiles\custom_db.cpp:431:            "    layer       TEXT,"               // l1 | l2 | l3
+  Telegram\SourceFiles\custom_db.cpp:432:            "    status      TEXT    NOT NULL,"   // present | pending | 
+missing
+  Telegram\SourceFiles\custom_db.cpp:433:            "    reason      TEXT,"
+  Telegram\SourceFiles\custom_db.cpp:434:            "    PRIMARY KEY (peer_id, msg_id))");
+  Telegram\SourceFiles\custom_db.cpp:435:        execSql("CREATE INDEX IF NOT EXISTS idx_mi_status ON 
+media_index(status)");
+  Telegram\SourceFiles\custom_db.cpp:436:        execSql("CREATE INDEX IF NOT EXISTS idx_mi_peer   ON 
+media_index(peer_id)");
+  Telegram\SourceFiles\custom_db.cpp:437:    }
+  Telegram\SourceFiles\custom_db.cpp:438:
+  Telegram\SourceFiles\custom_db.cpp:439:    // v7  v8: activity_history uchun ikkita YETISHMAYOTGAN indeks.
+  Telegram\SourceFiles\custom_db.cpp:440:    //
+  Telegram\SourceFiles\custom_db.cpp:441:    // Jadval 362 ming qatorga yetgan (95% - last-seen o'zgarishlari) va
+> Telegram\SourceFiles\custom_db.cpp:531:        execSql("CREATE TABLE IF NOT EXISTS media_index_v10 ("
+  Telegram\SourceFiles\custom_db.cpp:532:                "account_id  INTEGER NOT NULL DEFAULT 0,"
+  Telegram\SourceFiles\custom_db.cpp:533:                "peer_id     TEXT    NOT NULL,"
+  Telegram\SourceFiles\custom_db.cpp:534:                "msg_id      INTEGER NOT NULL,"
+  Telegram\SourceFiles\custom_db.cpp:535:                "kind        TEXT    NOT NULL,"
+  Telegram\SourceFiles\custom_db.cpp:536:                "file_name   TEXT,"
+  Telegram\SourceFiles\custom_db.cpp:537:                "rel_path    TEXT,"
+  Telegram\SourceFiles\custom_db.cpp:538:                "size        INTEGER NOT NULL DEFAULT 0,"
+  Telegram\SourceFiles\custom_db.cpp:539:                "sha256      TEXT,"
+  Telegram\SourceFiles\custom_db.cpp:540:                "msg_date    INTEGER,"
+  Telegram\SourceFiles\custom_db.cpp:541:                "archived_at INTEGER,"
+  Telegram\SourceFiles\custom_db.cpp:542:                "layer       TEXT,"
+  Telegram\SourceFiles\custom_db.cpp:543:                "status      TEXT    NOT NULL,"
+  Telegram\SourceFiles\custom_db.cpp:544:                "reason      TEXT,"
+  Telegram\SourceFiles\custom_db.cpp:545:                "PRIMARY KEY (account_id, peer_id, msg_id))");
+  Telegram\SourceFiles\custom_db.cpp:546:        execSql("INSERT INTO media_index_v10 (account_id, peer_id, msg_id, 
+kind, "
+  Telegram\SourceFiles\custom_db.cpp:547:                "file_name, rel_path, size, sha256, msg_date, archived_at, "
+  Telegram\SourceFiles\custom_db.cpp:548:                "layer, status, reason) "
+  Telegram\SourceFiles\custom_db.cpp:549:                "SELECT 0, peer_id, msg_id, kind, file_name, rel_path, size, "
+  Telegram\SourceFiles\custom_db.cpp:550:                "sha256, msg_date, archived_at, layer, status, reason "
+  Telegram\SourceFiles\custom_db.cpp:551:                "FROM media_index");
+
+
+

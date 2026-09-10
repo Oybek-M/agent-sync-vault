@@ -1,0 +1,84 @@
+
+The command exited with code 0.
+Output:
+
+  Telegram\SourceFiles\custom_db.cpp:67:};
+> Telegram\SourceFiles\custom_db.cpp:68:static QHash<QString, QHash<QString, CachedLatest>> gActivityLatestCache;
+  Telegram\SourceFiles\custom_db.cpp:69:static QSet<QString> gActivityLoadedPeers;
+  Telegram\SourceFiles\custom_db.cpp:70:// 2026-08-24: butun activity keshi bir marta yuklanadi (peer-bo'yicha emas).
+  Telegram\SourceFiles\custom_db.cpp:71:static bool gActivityCacheLoadedAll = false;
+  Telegram\SourceFiles\custom_db.cpp:72:static bool gActivityCacheLoading = false;
+  Telegram\SourceFiles\custom_db.cpp:73:
+  Telegram\SourceFiles\custom_db.cpp:733:    QMutexLocker locker(&gCacheMutex);
+> Telegram\SourceFiles\custom_db.cpp:734:    gDeletedCache.clear();
+  Telegram\SourceFiles\custom_db.cpp:735:    gEditedCache.clear();
+  Telegram\SourceFiles\custom_db.cpp:736:    gLoadedPeers.clear();
+> Telegram\SourceFiles\custom_db.cpp:737:    gActivityLatestCache.clear();
+  Telegram\SourceFiles\custom_db.cpp:738:    gActivityLoadedPeers.clear();
+  Telegram\SourceFiles\custom_db.cpp:739:    gActivityCacheLoadedAll = false; // keyingi murojaatda qayta yuklansin
+  Telegram\SourceFiles\custom_db.cpp:740:    gActivityCacheLoading = false;
+  Telegram\SourceFiles\custom_db.cpp:741:    gPeersWithDeleted.clear();
+  Telegram\SourceFiles\custom_db.cpp:742:    gPeersWithDeletedLoaded = false;
+  Telegram\SourceFiles\custom_db.cpp:2372:        if (gDeletedCache.contains(key)) {
+> Telegram\SourceFiles\custom_db.cpp:2373:            gDeletedCache[key].remove(msgId);
+  Telegram\SourceFiles\custom_db.cpp:2374:        }
+  Telegram\SourceFiles\custom_db.cpp:2375:        if (gEditedCache.contains(key)) {
+> Telegram\SourceFiles\custom_db.cpp:2376:            gEditedCache[key].remove(msgId);
+  Telegram\SourceFiles\custom_db.cpp:2377:        }
+  Telegram\SourceFiles\custom_db.cpp:2378:    }
+  Telegram\SourceFiles\custom_db.cpp:2379:    // Drop any queued (unflushed) writes for this message.
+  Telegram\SourceFiles\custom_db.cpp:2380:    gPendingWrites.erase(
+  Telegram\SourceFiles\custom_db.cpp:2381:        std::remove_if(gPendingWrites.begin(), gPendingWrites.end(),
+  Telegram\SourceFiles\custom_db.cpp:3169:        QMutexLocker locker(&gCacheMutex);
+> Telegram\SourceFiles\custom_db.cpp:3170:        gDeletedCache.clear();
+  Telegram\SourceFiles\custom_db.cpp:3171:        gPeersWithDeleted.clear(); // endi hech kimda 'deleted' yo'q
+  Telegram\SourceFiles\custom_db.cpp:3172:    }
+  Telegram\SourceFiles\custom_db.cpp:3173:}
+  Telegram\SourceFiles\custom_db.cpp:3174:
+  Telegram\SourceFiles\custom_db.cpp:3175:void ClearEditedArchive() {
+  Telegram\SourceFiles\custom_db.cpp:3188:        QMutexLocker locker(&gCacheMutex);
+> Telegram\SourceFiles\custom_db.cpp:3189:        gDeletedCache.clear();
+  Telegram\SourceFiles\custom_db.cpp:3190:        gEditedCache.clear();
+  Telegram\SourceFiles\custom_db.cpp:3191:        gPeersWithDeleted.clear(); // endi hech kimda 'deleted' yo'q
+  Telegram\SourceFiles\custom_db.cpp:3192:    }
+  Telegram\SourceFiles\custom_db.cpp:3193:}
+  Telegram\SourceFiles\custom_db.cpp:3194:
+  Telegram\SourceFiles\custom_db.cpp:3198:
+> Telegram\SourceFiles\custom_db.cpp:3199:// Loads one peer's latest-value-per-field into gActivityLatestCache on
+  Telegram\SourceFiles\custom_db.cpp:3200:// first touch, unless already loaded - mirrors EnsurePeerCacheLoaded()
+  Telegram\SourceFiles\custom_db.cpp:3201:// above, applied to the activity_history table.
+  Telegram\SourceFiles\custom_db.cpp:3202:// 2026-08-24 (performance): peer-bo'yicha lazy yuklash BITTA umumiy
+  Telegram\SourceFiles\custom_db.cpp:3203:// yuklashga almashtirildi.
+  Telegram\SourceFiles\custom_db.cpp:3204://
+  Telegram\SourceFiles\custom_db.cpp:3268:        QMutexLocker locker(&gCacheMutex);
+> Telegram\SourceFiles\custom_db.cpp:3269:        auto &slot = gActivityLatestCache[key.peerId][field];
+  Telegram\SourceFiles\custom_db.cpp:3270:        if (observedAt >= slot.observedAt) {
+  Telegram\SourceFiles\custom_db.cpp:3271:            slot.value = newValue;
+  Telegram\SourceFiles\custom_db.cpp:3272:            slot.observedAt = observedAt;
+  Telegram\SourceFiles\custom_db.cpp:3273:        }
+  Telegram\SourceFiles\custom_db.cpp:3274:        gActivityLoadedPeers.insert(key.peerId);
+  Telegram\SourceFiles\custom_db.cpp:3370:        for (auto it = all.constBegin(); it != all.constEnd(); ++it) {
+> Telegram\SourceFiles\custom_db.cpp:3371:            auto &target = gActivityLatestCache[it.key()];
+  Telegram\SourceFiles\custom_db.cpp:3372:            for (auto f = it->constBegin(); f != it->constEnd(); ++f) {
+  Telegram\SourceFiles\custom_db.cpp:3373:                auto &slot = target[f.key()];
+  Telegram\SourceFiles\custom_db.cpp:3374:                if (f.value().observedAt >= slot.observedAt) {
+  Telegram\SourceFiles\custom_db.cpp:3375:                    slot = f.value();
+  Telegram\SourceFiles\custom_db.cpp:3376:                }
+  Telegram\SourceFiles\custom_db.cpp:3489:            QMutexLocker locker(&gCacheMutex);
+> Telegram\SourceFiles\custom_db.cpp:3490:            gActivityLatestCache.clear();
+  Telegram\SourceFiles\custom_db.cpp:3491:            gActivityCacheLoadedAll = false;
+  Telegram\SourceFiles\custom_db.cpp:3492:        }
+  Telegram\SourceFiles\custom_db.cpp:3493:        StartActivityCacheLoad();
+  Telegram\SourceFiles\custom_db.cpp:3494:    });
+  Telegram\SourceFiles\custom_db.cpp:3495:}
+  Telegram\SourceFiles\custom_db.cpp:3511:    QMutexLocker locker(&gCacheMutex);
+> Telegram\SourceFiles\custom_db.cpp:3512:    const auto peerIt = gActivityLatestCache.constFind(peerId);
+> Telegram\SourceFiles\custom_db.cpp:3513:    if (peerIt == gActivityLatestCache.constEnd()) return false;
+  Telegram\SourceFiles\custom_db.cpp:3514:    const auto fieldIt = peerIt->constFind(field);
+  Telegram\SourceFiles\custom_db.cpp:3515:    if (fieldIt == peerIt->constEnd()) return false;
+  Telegram\SourceFiles\custom_db.cpp:3516:    outValue = fieldIt.value().value;
+  Telegram\SourceFiles\custom_db.cpp:3517:    return true;
+  Telegram\SourceFiles\custom_db.cpp:3518:}
+
+
+

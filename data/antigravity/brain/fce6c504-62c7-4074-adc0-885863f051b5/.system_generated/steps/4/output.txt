@@ -1,0 +1,177 @@
+
+The command exited with code 0.
+Output:
+<truncated 163 lines>
+  name : SKTHiddenMenu.apk
+  name : SKTMemberShip.apk
+  name : SKTOneStore.apk
+  name : SYSdll.apk
+  name : SafetyCleaner.apk
+  name : SelfCareMobile-6.0.3-prod-signed.apk
+  name : SktUsimService.apk
+  name : SmartPush.apk
+  name : TPhoneOnePackage.apk
+  name : TPhoneSetup.apk
+  name : TelcelContenedor_Full.apk
+  name : Upday.apk
+  name : UserManual.apk
+  name : VivoAppsClube.apk
+  name : VivoMaisApps.apk
+  name : ZVV_STK2_RRO.apk
+  name : ZVV_STK_RRO.apk
+  name : appcloud_oobe_hutchison-release_V3.24.3.0.apk
+  name : appcloud_oobe_samsungVodafone-release_V4.3.4.5.apk
+  name : che_notification_6.apk
+  name : com.zentity.vodafone-3.5.1_20181011.apk
+  name : companion-release.apk
+  name : entel_peru_7-6-1.apk
+  name : idapk-1.0.0.2-1.apk
+  name : idapk-1.0.0.51-92.apk
+  name : instagram-stub-BR.apk
+  name : instagram-stub_45-1-22.apk
+  name : instagram-stub_52-0-3.apk
+  name : instagram_stub.apk
+  name : kolbi_5.0.19.apk
+  name : messenger-stub-BR.apk
+  name : messenger-stub_45-1-22.apk
+  name : messenger-stub_52-0-3.apk
+  name : miTelcel_Stub.apk
+  name : mobileTworld.apk
+  name : myflow_cww_6-9-0-174.apk
+  name : noticias_aro_146.apk
+  name : rro_psn_stk1.apk
+  name : rro_uwt_srk1.apk
+  name : rro_uwt_stk2.apk
+  name : rro_ztm_stk1.apk
+  name : rro_ztm_stk2.apk
+  name : rro_ztr_stk1.apk
+  name : rro_ztr_stk2.apk
+  name : tickantel_1-8-1.apk
+  name : trendy_aro_28.apk
+  name : tuapp_4-0-2-4.apk
+  name : veramas_1-17-5.apk
+  name : veratv_2-4-0.apk
+  name : vfgr-myvf-4.6.3.1-3568AL-d180791-REL.apk
+  name : yandex.search.apk
+  name : SearchSelector.apk
+
+Queries:
+  system apps queryable: false
+  queries via package name:
+  queries via intent:
+    ru.galya.drawjoust:
+      dcu.c.pwgbmtsqcty
+    com.instagram.android:
+      dcu.c.pwgbmtsqcty
+    com.MISHIKinc.CaucasusParking:
+      dcu.c.pwgbmtsqcty
+    com.frontrow.vlog:
+      dcu.c.pwgbmtsqcty
+    uz.uzum.app:
+      dcu.c.pwgbmtsqcty
+    jp.konami.pesam:
+      dcu.c.pwgbmtsqcty
+    air.com.ssdsoftwaresolutions.clickuz:
+      dcu.c.pwgbmtsqcty
+    com.imo.android.imoim:
+      dcu.c.pwgbmtsqcty
+    org.aka.messenger:
+      dcu.c.pwgbmtsqcty
+    com.bigwinepot.nwdn.international:
+      dcu.c.pwgbmtsqcty
+    com.whatsapp:
+      dcu.c.pwgbmtsqcty
+    ru.yandex.taxi:
+      dcu.c.pwgbmtsqcty
+    com.facebook.katana:
+      dcu.c.pwgbmtsqcty
+    com.vkontakte.android:
+      dcu.c.pwgbmtsqcty
+    com.chatgpt.aichat.gpt3.aichatbot:
+      dcu.c.pwgbmtsqcty
+    com.harii.videodownloaderplayer:
+      dcu.c.pwgbmtsqcty
+    ru.yandex.searchplugin:
+      dcu.c.pwgbmtsqcty
+    com.tencent.ig:
+      dcu.c.pwgbmtsqcty
+    com.lemon.lvoverseas:
+      dcu.c.pwgbmtsqcty
+    com.hdvideoplayer.allvideosaver.sxvideodownloader:
+      dcu.c.pwgbmtsqcty
+  queryable via interaction:
+    User 0:
+  queryable via uses-library:
+
+Package Changes:
+  Sequence number=29
+  User 0:
+    seq=5, package=com.google.android.gms
+    seq=7, package=com.samsung.android.app.routines
+    seq=9, package=com.sec.android.app.samsungapps
+    seq=17, package=com.sec.unifiedwfc
+    seq=19, package=com.samsung.android.mdagent
+    seq=20, package=com.tencent.ig
+    seq=24, package=com.samsung.android.forest
+    seq=26, package=com.samsung.android.app.sharelive
+    seq=28, package=com.sec.android.daemonapp
+
+
+Dexopt state:
+  [dcu.c.pwgbmtsqcty]
+    path: /data/app/~~Q8bmUkkUn5DHaFvJzH7saw==/dcu.c.pwgbmtsqcty-YqhQZDZEa63W5EMjOgUxaA==/base.apk
+      arm64: [status=verify] [reason=install]
+
+
+HeimdAllFS state:
+  HeimdAllFS does not supported.
+
+
+Compiler stats:
+  [dcu.c.pwgbmtsqcty]
+     base.apk - 339
+
+Active install Logging info:
+  []
+    1788461308350: "Ver":"", "Session":"0", "Write":"17", 
+Snapshot statistics
+   Unrecorded-hits: 5324  Cork-level: 0
+   Summary stats               TotBlds     TotUsed     TotCork     BigBlds    ShortLvd     TotTime     MaxTime
+          0:57         now           0           0           0           0           0           0           0
+          1:57        0:57           0           0           0           0           0           0           0
+          2:57        1:57           0           0           0           0           0           0           0
+          3:57        2:57           0           0           0           0           0           0           0
+          4:57        3:57           0           0           0           0           0           0           0
+          5:57        4:57           1       10795           0           0           0           1           1
+          6:57        5:57           0           0           0           0           0           0           0
+          7:57        6:57           2       86627           0           0           0           4           2
+          8:57        7:57           0           0           0           0           0           0           0
+          9:57        8:57           0           0           0           0           0           0           0
+      01:52:35         now         507     1400139           0           4          52         589          22
+
+   Build times                  <= 1ms      <= 2ms      <= 5ms     <= 10ms     <= 20ms     <= 50ms    <= 100ms     > 100ms
+          0:57         now           0           0           0           0           0           0           0           0
+          1:57        0:57           0           0           0           0           0           0           0           0
+          2:57        1:57           0           0           0           0           0           0           0           0
+          3:57        2:57           0           0           0           0           0           0           0           0
+          4:57        3:57           0           0           0           0           0           0           0           0
+          5:57        4:57           1           0           0           0           0           0           0           0
+          6:57        5:57           0           0           0           0           0           0           0           0
+          7:57        6:57           0           2           0           0           0           0           0           0
+          8:57        7:57           0           0           0           0           0           0           0           0
+          9:57        8:57           0           0           0           0           0           0           0           0
+      01:52:35         now         460          24          15           4           3           1           0           0
+
+   Use counters                   <= 1        <= 2        <= 5       <= 10       <= 20       <= 50      <= 100       > 100
+          0:57         now           0           0           0           0           0           0           0           0
+          1:57        0:57           0           0           0           0           0           0           0           0
+          2:57        1:57           0           0           0           0           0           0           0           0
+          3:57        2:57           0           0           0           0           0           0           0           0
+          4:57        3:57           0           0           0           0           0           0           0           0
+          5:57        4:57           0           0           0           0           0           0           0           1
+          6:57        5:57           0           0           0           0           0           0           0           0
+          7:57        6:57           0           0           0           0           0           0           0           2
+          8:57        7:57           0           0           0           0           0           0           0           0
+          9:57        8:57           0           0           0           0           0           0           0           0
+      01:52:35         now          44           1           6          17          23          69          48         298
+

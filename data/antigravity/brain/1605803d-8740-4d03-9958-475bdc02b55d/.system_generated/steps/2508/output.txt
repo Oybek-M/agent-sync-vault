@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                    LastWriteTime     
+--------                                    -------------     
+C:\TBuild\tdesktop\out\Release\Telegram.exe 9/5/26 04:29:52 PM
+
+
+

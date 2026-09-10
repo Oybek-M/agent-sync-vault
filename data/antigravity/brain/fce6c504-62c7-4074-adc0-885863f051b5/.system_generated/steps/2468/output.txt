@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+AND INOUTCOME has 16 rows with DO_TYPE=7
+  Sample: [(1, '3d738c4a-9426-4486-95bb-3848bc4d6fd1', '9d9ad568-80a7-4da4-aafb-3f25678ed7f0', '0', '-4', '', 'Difference', '1786471165765', '2026-08-11', None, None, '7', '3000000.0', '', '', None, '3000000.0', None, None, '', '', 0, None, None, None, 0, 1786471165766, 'UZS_UZS', 3000000.0, None, None, None, 0, None, 0), (2, '0922da09-de45-46ba-baec-bd8d758f8b3c', 'eeec9cdb-b9fa-400b-8ece-6ef5e0e59457', '0', '-4', '', 'Difference', '1786471315716', '2026-08-11', None, None, '7', '10100.0', '', '', None, '10100.0', None, None, '', '', 0, None, None, None, 0, 1786471315717, 'UZS_UZS', 10100.0, None, None, None, 0, None, 0), (3, '6d115ebc-21e8-4553-aa2c-f9af6e91d03c', '223a82bd-4a40-4125-a90c-d8b6c800900f', '0', '-4', '', 'Difference', '1786471412033', '2026-08-11', None, None, '7', '17000.0', '', '', None, '17000.0', None, None, '', '', 0, None, None, None, 0, 1786471412034, 'UZS_UZS', 17000.0, None, None, None, 0, None, 0)]
+IOS ZINOUTCOME has 1 rows with DO_TYPE=7
+  Sample: [(2519, 11, 3, 0, 0, 0, 0, 0, 0, 0, 0, None, 2, 0, 0, 0, 1780541848147, 802234648.132391, 288236.94, 22.53, 22.53, None, None, None, None, None, 'Difference', '7', None, 'FD80A9BC-8389-4363-9F94-D308D01275B0', '0', None, None, None, '-4', None, 'UZS_USD', None, None, None, None, None, None, None, None, None, '2026-06-04', None, None, 'C35CED4D-1D36-41EC-A639-501C252206AE', None, None, None)]
+

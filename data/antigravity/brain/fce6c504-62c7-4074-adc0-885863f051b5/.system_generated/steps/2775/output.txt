@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+('0', 'Qarzni oldim', '2025-04-04')
+('0', 'Ilyos dan qaytdi', '2025-04-21')
+('0', 'Togirlash', '2025-07-23')
+('0', 'Kamomat', '2025-07-27')
+('0', 'Kamomat', '2025-07-27')
+('0', 'Abdulaziz aka', '2025-07-29')
+('0', 'Telegram Premium', '2025-07-30')
+('0', '“MuhammadIlyos oshnam” dan', '2025-07-31')
+('0', 'Telegram Premium', '2025-08-01')
+('0', '“Abdulaziz aka | CoWorker” dan', '2025-08-01')
+

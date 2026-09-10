@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+Raw contact 6222:
+6222|3|Zohidillo aka | Turgunov
+
+Data rows for 6222:
+11|5|||
+7|Zohidillo aka | Turgunov|Zohidillo aka|Turgunov|
+3||1||
+12||||
+

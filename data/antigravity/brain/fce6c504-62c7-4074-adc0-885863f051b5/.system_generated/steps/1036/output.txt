@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+50321        21300  5704 1903776 498056                     0 R dex2oat32
+

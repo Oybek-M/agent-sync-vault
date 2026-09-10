@@ -1,0 +1,122 @@
+
+Encountered error in step execution: context canceled
+Output:
+<truncated 1 lines>
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

@@ -1,0 +1,54 @@
+
+Encountered error in step execution: context canceled
+Output:
+09-04 01:23:16.916  6154  6154 D KeyguardSecIndicationController: addIndicationTimeout() returned - unlocking
+09-04 01:23:16.916  6154  6154 D KeyguardSecIndicationController: addIndication() returned - unlocking
+09-04 01:23:16.916  6154  6154 D KeyguardSecIndicationController: addBatteryIndication() status = BatteryStatus{status=2,level=20,plugged=2,health=2,maxChargingWattage=23750000,remaining=19337000ultraFastCharger=0}
+09-04 01:23:16.916  6154  6154 I AODBatteryManager: updateBatteryData: ACTION_BATTERY_CHANGED
+09-04 01:23:16.917  6154  6154 I AODBatteryManager: saveBatteryData : AOD BatteryData [mBatteryLevel=20, mBatteryStatus=CHARGING, mBatteryPlugType=USB, mBatteryPlugged=true, mRemainingChargeTime=19337000, mBatteryChargingType=1, mBatteryChargerType=NORMAL, mBatteryOnline=USB, mBatterySwellingMode=NONE, mBatteryProtectMode=false]
+09-04 01:23:16.917  6154  6154 I ChargingInfoManager: updateChargingInfo: newState = AOD ChargingInfo [mState=BATTERY_AND_REMAIN_TIME, mIsCharging=true, mIsFullyCharged=false, mIsBatteryProtectMode=false], oldState = AOD ChargingInfo [mState=BATTERY_AND_REMAIN_TIME, mIsCharging=true, mIsFullyCharged=false, mIsBatteryProtectMode=false]
+09-04 01:23:16.921  6154  6154 D QS      : setQSExpansion 0.0 0.0
+09-04 01:23:16.922  6154  6154 D QS      : setQSExpansion 0.0 0.0
+09-04 01:23:16.923  6154  6154 V SecQSFragmentAnimatorBase: setQsExpansionPosition 0.0
+09-04 01:23:16.923  6154  6154 V QsExpandAnimator: setQsExpansionPosition 0.0 0
+09-04 01:23:16.923  6154  6154 D QS      : setQSExpansion 0.0 0.0
+09-04 01:23:16.924  1131  1131 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+09-04 01:23:16.927  1131  1131 I AndroidRuntime: Using default boot image
+09-04 01:23:16.927  1131  1131 I AndroidRuntime: Leaving lock profiling enabled
+09-04 01:23:16.928  1131  1131 D AndroidRuntime: addProductProperty: pBrand1 is not null
+09-04 01:23:16.928  1131  1131 D AndroidRuntime: addProductProperty: not brand or 7
+09-04 01:23:16.930  1131  1131 W app_process: ART APEX data files are untrusted.
+09-04 01:23:16.934  6154 31265 D IndicatorGardenInputProperty: updateRotation() prv:-1 >> new:0
+09-04 01:23:16.934  6154 31265 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 560 deviceDensity = 560 initialDisplaySizeFactor = 1440 currentDisplaySizeFactor = 1440 initialDisplayDensity = 560 proportionalDensity = 560 proportionalPixel = 98
+09-04 01:23:16.934  6154 31265 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 560 deviceDensity = 560 initialDisplaySizeFactor = 1440 currentDisplaySizeFactor = 1440 initialDisplayDensity = 560 proportionalDensity = 560 proportionalPixel = 32
+09-04 01:23:16.934  6154 31265 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 560 deviceDensity = 560 initialDisplaySizeFactor = 1440 currentDisplaySizeFactor = 1440 initialDisplayDensity = 560 proportionalDensity = 560 proportionalPixel = 31
+09-04 01:23:16.935  6154 31265 E IndicatorGardenAlgorithmBasicCutout: NOT MATCH !!!! resourceHeight:138, cutoutHeight:139 ([IndicatorGardenInputProperty]  Rotation(0-0,90-1,180-2,270-3)0, Density:3.5, ScreenWidthSize:1440, CoverSidePadding:0, mIndicatorGardenCenterOffset:15, mCameraCutoutCropSize:0, mGardenPaddingStart:28, mIndicatorCornerPadding:98, mCameraSidePadding:32, mCameraTopMargin:31, DpCutout:DisplayCutout{insets=Rect(0, 139 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(1013, 0 - 1440, 139), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1440 displayHeight=3040 density={3.5} cutoutSpec={M 0,0 H -122 V 39.71428571428571 H 0 V 0 Z @dp @right} rotation={0} scale={1.0}}}}) 
+09-04 01:23:16.935  6154 31265 E IndicatorGardenAlgorithmBasicCutout: NOT MATCH !!!! resourceHeight:138, cutoutHeight:139 ([IndicatorGardenInputProperty]  Rotation(0-0,90-1,180-2,270-3)0, Density:3.5, ScreenWidthSize:1440, CoverSidePadding:0, mIndicatorGardenCenterOffset:15, mCameraCutoutCropSize:0, mGardenPaddingStart:28, mIndicatorCornerPadding:98, mCameraSidePadding:32, mCameraTopMargin:31, DpCutout:DisplayCutout{insets=Rect(0, 139 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(1013, 0 - 1440, 139), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1440 displayHeight=3040 density={3.5} cutoutSpec={M 0,0 H -122 V 39.71428571428571 H 0 V 0 Z @dp @right} rotation={0} scale={1.0}}}}) 
+09-04 01:23:16.954  5451  7103 D NativeSemDvfsManager: acquire:: timeout = 2000 mIsAcquired = 1  mTagName : SurfaceFlinger 
+09-04 01:23:16.955  5391  5440 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 20811926  [5451 / 1000]    HINT : SF_GPU_MINLOCK    list : [TIMEOUT / 2000] 
+09-04 01:23:16.955  5451  7103 E NativeCustomFrequencyManager: [NativeCFMS] BpCustomFrequencyManager::acquire()
+09-04 01:23:17.019  1131  1131 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+09-04 01:23:17.019  1131  1131 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt68l.dat
+09-04 01:23:17.038  1131  1131 E SemDvfsManager_JNI: SemDvfsManager: registerfunction enter
+09-04 01:23:17.038  1131  1131 E SemAffinityControl: SemAffinityControl: registerfunction enter
+09-04 01:23:17.043  1131  1131 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-04 01:23:17.043  1131  1131 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+09-04 01:23:17.047  5773  7457 D ActivityTaskManager: startActivityAsUser: callingPid=1131, callingUid=0, caller=com.android.server.wm.ActivityTaskManagerService.startActivityAsUser:1742 com.android.server.am.ActivityManagerService.startActivityAsUserWithFeature:3543 com.android.server.am.ActivityManagerShellCommand.runStartActivity:596 com.android.server.am.ActivityManagerShellCommand.onCommand:201 com.android.modules.utils.BasicShellCommandHandler.exec:97 android.os.ShellCommand.exec:38 com.android.server.am.ActivityManagerService.onShellCommand:10429 
+09-04 01:23:17.048  5773  5823 I SemDvfsHyPerManager: acquire hyper - APP_LAUNCH/5773@34, type = -999
+09-04 01:23:17.048  5391  5440 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 16863562  [5773 / 34]    HINT : APP_LAUNCH    list : 
+09-04 01:23:17.049  5773  7457 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW flg=0x18000020 cmp=dcu.c.pwgbmtsqcty/.ui.surequest.SuRequestActivity (has extras)} from uid 0
+09-04 01:23:17.049  7372  7372 I SemDvfsHyPerManager: acquire hyper - APP_START_SHORT/7372@14, type = -999
+09-04 01:23:17.049  5391  5440 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 27280205  [7372 / 14]    HINT : APP_START    list : [TIMEOUT / 1500] 
+09-04 01:23:17.050  1131  1131 D hw-ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-04 01:23:17.050  1131  1131 D AndroidRuntime: Shutting down VM
+09-04 01:23:17.118  5773  5773 D SmartAlertController: SmartAlert - Found Missed Event
+09-04 01:23:17.119  6154  6154 D InterruptionStateProvider: No bubble up: not allowed to bubble: -1|com.android.systemui|2131428812|charging_state|10036
+09-04 01:23:17.119  9152  9152 I Edge.badge: updateBadge item=key=-1|com.android.systemui|2131428812|charging_state|10036, count=1
+09-04 01:23:17.120  6154  6154 D InterruptionStateProvider:  no Heads up : edgelighting enabled app. -1|com.android.systemui|2131428812|charging_state|10036
+09-04 01:23:17.120  6154  6260 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/-1/com.android.systemui
+09-04 01:23:17.132  6154  6154 D QS      : setQSExpansion 0.0 0.0
+09-04 01:23:17.132  6154  6154 D QS      : setQSExpansion 0.0 0.0
+09-04 01:23:17.149  6154  6154 D QS      : setQSExpansion 0.0 0.0
+09-04 01:23:17.149  6154  6154 D QS      : setQSExpansion 0.0 0.0
+09-04 01:23:17.566  5162  5162 D io_stats: !@   8,0 r 141353 7699480 w 57541 1186248 d 7830 285760 f 19511 31548 iot 69960 60174 th 102400 0 0 pt 0 inp 0 0 3456.781
+

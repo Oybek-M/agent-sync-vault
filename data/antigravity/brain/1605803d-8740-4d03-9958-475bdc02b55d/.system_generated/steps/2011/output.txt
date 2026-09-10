@@ -1,0 +1,8 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":87,"LineContent":"static QVector\u003cActionedMessage\u003e gPendingWrites;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1318,"LineContent":"    if (gPendingWrites.isEmpty()) return;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1333,"LineContent":"        for (const ActionedMessage \u0026msg : std::as_const(gPendingWrites)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1350,"LineContent":"    gPendingWrites.clear();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1459,"LineContent":"    gPendingWrites.append(msg);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2380,"LineContent":"    gPendingWrites.erase("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2381,"LineContent":"        std::remove_if(gPendingWrites.begin(), gPendingWrites.end(),"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2385,"LineContent":"        gPendingWrites.end());"}

@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+SM-G977B
+12
+G977NKSU6ZUL5
+

@@ -1,0 +1,4 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":9,"LineContent":"\tvoid showBox(object_ptr\u003cUi::BoxContent\u003e box);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":81,"LineContent":"void ShowCustomBox(object_ptr\u003cUi::BoxContent\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":216,"LineContent":"void CustomModWindow::showBox(object_ptr\u003cUi::BoxContent\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_common.cpp","LineNumber":53,"LineContent":"[[nodiscard]] object_ptr\u003cUi::BoxContent\u003e ChoosePeerBox("}

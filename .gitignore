@@ -1,0 +1,38 @@
+﻿# Credentials & Machine Identifiers (CRITICAL)
+*.credentials.json
+.credentials.json
+.claude.json
+installation_id
+*token*
+*secret*
+
+# Python & Virtual Environments
+venv/
+.venv/
+agent-sdk-venv/
+__pycache__/
+*.pyc
+*.pyd
+
+# Heavy Binaries & Temporary Dumps
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Agent Scratch & Temporary Logs
+scratch/
+*/scratch/*
+tasks/
+*/tasks/*
+*.log
+*.tmp
+crashes/
+telemetry/
+cache/
+
+# OS Specific
+Thumbs.db
+desktop.ini
+.DS_Store

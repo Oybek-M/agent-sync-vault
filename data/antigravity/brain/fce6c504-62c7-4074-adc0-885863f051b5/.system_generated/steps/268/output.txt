@@ -1,0 +1,23 @@
+The search for ""magiskd" signals OR sigaction site:github.com/topjohnwu/Magisk" returned the following summary:
+"magiskd" signals site:github.com/topjohnwu/Magisk
+
+The search results from the official Magisk GitHub repository highlight several key aspects regarding how `magiskd` interacts with system signals:
+
+*   **Signal Handling and Deadlocks:** Historical issues indicate that `magiskd` signal handlers have been a source of deadlocks[1]. Specifically, there have been conflicts where a signal interrupts a process (like `magisk_log`) that is already holding a lock, leading to a deadlock when the signal handler attempts to access the same resources[1].
+*   **Daemon Crashes:** `magiskd` frequently encounters fatal signals (such as `SIGABRT` or `SIGSEGV`) which are often logged in `magisk.log` or via `logcat`[2][3][4]. Common causes for these crashes include:
+    *   **FORTIFY errors:** E.g., `readdir: null DIR*`[2].
+    *   **Null Pointer Dereferences:** Issues such as `std::bad_function_call` being thrown when calling a `nullptr` as a `std::function`[4].
+    *   **Runtime Incompatibilities:** Crashes during initialization, particularly with specific Android versions or kernel configurations[3].
+*   **Signal Masking:** In some contexts, particularly for thread pools within the daemon, threads have been configured to block all signals to prevent interference with task execution[4].
+*   **Root Shells:** Updates have specifically addressed signal management in root shells, such as unblocking signals to ensure compatibility with shells like `bash`[5][6].
+*   **Process Termination by Init:** `magiskd` can be killed by the system `/init` process via signals (e.g., `SIGKILL` / signal 9) if the daemon is incorrectly placed within restricted control groups (cgroups) or if parent services are malfunctioning[7][8].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh3CUL2sCrgXftDj6MLMT02WL-vxbSYelq4lvU7-hROjKMT41dJLMI-gsmMhL7wwU3c7AoW8sCpeT08yjsqBRT5LZihzZMQDbk3W90VKGYWygEALhO7OgSx1E2SdeUWSxVplH6WQ==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsHQpA7EK86FMtVJwWAdJ-L1kMvVPUGN9bjmZr7b7mYVlOufhbiVbDfMytBUbHZ-GOxAJQ98Ks8CEfLrimoaoJdhQTx7eguyTuxEqm61wpgvjGY-XrIS-tY8NOpZyvUM6bfQwgIA==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhKPlyIj6Lmk0NSgYd8WVDNoyq53q98yru2ceKBZYaIVUnAULKvD8h62II4vKlRgtcjyHvjBppl6lR4IH_555IAggeotWqOSX-r9GPDd1LDW3Gn0NZ8WaqC3aINrGx7Z5Hg8Q7G4Y6D7vhZ9WnfVKlShM0KJU=)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE48So5QcjFAd0nHVAnZDAQpWEmYnunY9awy2LTyY4Lw3K1uOGhblfXH9a_3sY66jE2imMAczgttASTMVbuLRRIIt3N_9mUC0Pfx6Ewi_UKUP5D9fuxKtiJcD_Pt9-JCVvKOaVkrw==)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1f42FzIVpnSMjC9rotptBAIHwI4g0GzM6ROGH7m7DHoN-wACl8uHe07U7XCwQm-VKXhbxFHh0Mw1Yi4oqhqfSXdkDEgGjtD-kOA6XIXjr-0kZJE_UjdrRMmpONMEphFbwNR7awA==)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEj8oL5fvob99OMJNsAP1sOStajVbGxmcDwMTDgrVoF72mnTPBOHKxzWIO7Fz1ZJFteZ0-KI9cBCrizdkiU0AoSHZgfbbGgBIeI0tWbVbIHL63dQrfrXFUicU0EDFF_917WA4wQVX4ctMAfGl0lrLeQ4XJnbLA=)
+[7] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFST_jLAqbx1BTpTvgE1-Gt3WTc-F0ScGpz5sJRw91_fw3CJNP39q19cNJIpwsaDE34Gieno_aao68M8CHwXEkwEOMhfJyymWkV9Wd8z3ig2IRqoWR9ndeBSbB8b89lJCLIdT_L2A==)
+[8] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYKDRJ0SgxbCEHqAmYvoc2HBZn6Ir8IbJ1jqa4jrxk3iYx54J3AKusghg3yKQRaiUYJax-hxV4OkOgwXimPspYOISAvVd7V1Vj8C7o3KM0bP438Vz5YRg8NViRtFCeHRjvtPoPow==)

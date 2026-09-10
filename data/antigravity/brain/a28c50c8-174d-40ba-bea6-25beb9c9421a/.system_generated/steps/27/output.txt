@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+
+Name                                                                                 
+----                                                                                 
+C--Users-Oybek-Documents-Projects-programming-DC-SmartCity                           
+C--Users-Oybek-Documents-Projects-programming-IBOS-iBOS-CRM                          
+c--Users-Oybek-Documents-Projects-programming-IBOS-iBOS-CRM-iBOS-Front               
+C--Users-Oybek-Documents-Projects-programming-SmartCRM                               
+C--Users-Oybek-Documents-Projects-programming-StartUps-Shaharga-nazar-hokimga-project
+C--Users-Oybek-Documents-Projects-programming-StartUps-UFL                           
+C--Users-Oybek-Documents-Projects-programming-Telegram                               
+C--Users-Oybek-Documents-Projects-programming-Telegram-customsync-server             
+
+
+

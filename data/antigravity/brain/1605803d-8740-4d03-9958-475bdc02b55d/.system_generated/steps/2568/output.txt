@@ -1,0 +1,29 @@
+
+The command exited with code 0.
+Output:
+commit 84d2bcfc58bdf1d412269ece3afefc68be4b69fd
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 14:13:39 2026 +0500
+
+    Add synchronization tab to CustomMod window
+    
+    Multi-device sync has been implemented across the database, outbox, client,
+    and orchestrator layers, but the feature remained unreachable because
+    syncEnabled defaults to false and no interface existed to configure or
+    enroll a device.
+    
+    The new "Sinxronizatsiya" tab in the CustomMod window exposes settings for
+    toggling synchronization, entering and validating the server URL, and
+    setting the sync interval. It enables device enrollment with a clear
+    confirmation dialog explaining that cross-device passphrase wrapping is not
+    yet implemented and that this device will generate its own distinct master
+    key. The tab also displays live status from the orchestrator, provides a
+    manual trigger button, and surfaces diagnostic indicators such as the pull
+    cursor and corrupted/undecryptable record warnings.
+
+ Telegram/CMakeLists.txt                    |   1 +
+ Telegram/SourceFiles/custom_mod_window.cpp |  16 +-
+ Telegram/SourceFiles/custom_tab_common.h   |   3 +
+ Telegram/SourceFiles/custom_tab_sync.cpp   | 418 +++++++++++++++++++++++++++++
+ 4 files changed, 432 insertions(+), 6 deletions(-)
+

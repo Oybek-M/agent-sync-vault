@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+> Telegram\SourceFiles\custom_db.cpp:3216:void SaveActivityHistoryEntry(
+  Telegram\SourceFiles\custom_db.cpp:3217:        const PeerKey &key,
+  Telegram\SourceFiles\custom_db.cpp:3218:        const QString &field,
+
+
+

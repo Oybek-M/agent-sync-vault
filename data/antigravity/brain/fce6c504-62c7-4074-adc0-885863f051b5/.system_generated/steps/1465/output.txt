@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Raw contact insert output: 
+ERROR: Failed to parse raw_contact_id
+

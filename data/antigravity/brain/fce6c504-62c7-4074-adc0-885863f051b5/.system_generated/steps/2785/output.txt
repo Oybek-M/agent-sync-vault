@@ -1,0 +1,37 @@
+
+The command exited with code 0.
+Output:
+--- Party (ID 61) ---
+('Atraksion', 5)
+('BirthDay', 1)
+('Dam olish', 1)
+('Kater', 1)
+('Lola(piknik)', 1)
+('Osh', 1)
+('Qayiqqa', 1)
+('Rolik uchun', 1)
+('Sarflandi', 1)
+('Sim arqonli kanatka', 1)
+('Sinfdoshlar bn', 1)
+('Sumalak', 1)
+('Tugilgan kun uchun', 1)
+
+--- Social Life (ID 7) ---
+('Akamga', 1)
+('Atraksion', 1)
+('Aux', 1)
+('Bozorlik', 1)
+('CS', 1)
+('Contabo server', 1)
+('Kalish', 1)
+('Kiyim', 1)
+('Lightning to Aux', 1)
+('Naushnik', 1)
+('Sartaroshga', 1)
+('Sim karta', 2)
+('Sim kartaga', 13)
+('Sim kartaga pul', 7)
+('Teleminora ga', 1)
+('USB kabel', 1)
+('“MuhammadIlyos oshnam” ga', 1)
+

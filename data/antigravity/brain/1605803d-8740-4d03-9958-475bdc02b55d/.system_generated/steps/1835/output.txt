@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+
+  Telegram\SourceFiles\custom_db.h:198://         missing - yo'q va endi olib bo'lmaydi (reference eskirgan)
+> Telegram\SourceFiles\custom_db.h:199:struct MediaIndexEntry {
+  Telegram\SourceFiles\custom_db.h:200:    QString peerId;
+  Telegram\SourceFiles\custom_db.h:201:    long long msgId = 0;
+  Telegram\SourceFiles\custom_db.h:202:    QString kind;          // image | video | voice | file
+  Telegram\SourceFiles\custom_db.h:203:    QString fileName;
+  Telegram\SourceFiles\custom_db.h:204:    QString relPath;       // arxiv ildizidan nisbiy yo'l
+  Telegram\SourceFiles\custom_db.h:213:
+> Telegram\SourceFiles\custom_db.h:214:void UpsertMediaIndex(const PeerKey &key, const MediaIndexEntry &entry);
+  Telegram\SourceFiles\custom_db.h:215:void SetMediaIndexStatus(
+  Telegram\SourceFiles\custom_db.h:216:    const PeerKey &key,
+  Telegram\SourceFiles\custom_db.h:217:    long long msgId,
+  Telegram\SourceFiles\custom_db.h:218:    const QString &status,
+  Telegram\SourceFiles\custom_db.h:219:    const QString &reason);
+> Telegram\SourceFiles\custom_db.h:220:[[nodiscard]] bool HasPresentMediaIndexEntry(
+  Telegram\SourceFiles\custom_db.h:221:    const PeerKey &key,
+  Telegram\SourceFiles\custom_db.h:222:    long long msgId);
+  Telegram\SourceFiles\custom_db.h:223:
+  Telegram\SourceFiles\custom_db.h:224:// Eksport tanlash oynasi uchun: media'si BOR chatlar, hajmi bo'yicha
+  Telegram\SourceFiles\custom_db.h:225:// kamayish tartibida. Foydalanuvchi qaysi chatni eksportga qo'shishni
+
+
+

@@ -1,0 +1,25 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_client.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -3,6 +3,7 @@
+ #include "custom_sync_crypto.h"
+ #include "custom_sync_payload.h"
+ #include "custom_settings.h"
++#include "custom_db.h"
+ 
+ #include <QtNetwork/QNetworkAccessManager>
+ #include <QtNetwork/QNetworkRequest>
+@@ -10,8 +10,11 @@
+ #include <QtCore/QJsonObject>
+ #include <QtCore/QJsonArray>
+ #include <QtCore/QDateTime>
++#include <QtCore/QDebug>
++#include <sqlite3.h>
+ 
+ #include <optional>
++#include <algorithm>
+ 
+ namespace CustomSync {
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

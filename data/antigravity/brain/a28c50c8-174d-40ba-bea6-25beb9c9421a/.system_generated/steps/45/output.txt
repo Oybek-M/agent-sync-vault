@@ -1,0 +1,26 @@
+
+The command exited with code 0.
+Output:
+
+Directory       SizeMB
+---------       ------
+security        292.36
+projects        251.94
+plugins           7.97
+telemetry         1.05
+cache             0.44
+backups           0.38
+shell-snapshots   0.19
+tasks             0.01
+agents            0.01
+file-history      0.01
+ide                  0
+skills               0
+downloads            0
+debug                0
+scheduled-tasks      0
+sessions             0
+session-env          0
+
+
+

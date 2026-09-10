@@ -1,0 +1,104 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_client.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -500,6 +500,11 @@
+     }
+ }
+ 
++static QString colText(sqlite3_stmt *stmt, int col) {
++    const auto *text = reinterpret_cast<const char*>(sqlite3_column_text(stmt, col));
++    return text ? QString::fromUtf8(text) : QString();
++}
++
+ static bool HasEditedMessage(sqlite3 *db, const CustomDB::PeerKey &key, qint64 msgId) {
+     if (!db) return false;
+     sqlite3_stmt *stmt = nullptr;
+@@ -530,6 +530,86 @@
+     Outbox::SetState(QStringLiteral("corrupt_records"), list.join(QLatin1Char(',')));
+ }
+ 
++static void AddPendingTombstone(const QString &targetRecordId) {
++    if (targetRecordId.isEmpty()) return;
++    const auto current = Outbox::GetState(QStringLiteral("pending_tombstones"));
++    auto list = current.isEmpty() ? QStringList() : current.split(QLatin1Char(','));
++    if (!list.contains(targetRecordId)) {
++        list.append(targetRecordId);
++        while (list.size() > 50) {
++            list.removeFirst();
++        }
++        Outbox::SetState(QStringLiteral("pending_tombstones"), list.join(QLatin1Char(',')));
++    }
++}
++
++static bool CheckAndRemovePendingTombstone(const QString &recordId) {
++    if (recordId.isEmpty()) return false;
++    const auto current = Outbox::GetState(QStringLiteral("pending_tombstones"));
++    if (current.isEmpty()) return false;
++    auto list = current.split(QLatin1Char(','));
++    const int removed = list.removeAll(recordId);
++    if (removed > 0) {
++        Outbox::SetState(QStringLiteral("pending_tombstones"), list.join(QLatin1Char(',')));
++        return true;
++    }
++    return false;
++}
++
++static void ApplyTombstone(const Outbox::RecordMapEntry &target) {
++    const CustomDB::PeerKey key{
++        .accountId = target.accountId,
++        .peerId = target.peerId,
++    };
++
++    if (target.kind == QLatin1String(Kind::Deleted)) {
++        CustomDB::DeleteDeletedMessageForSync(key, target.msgId);
++        return;
++    }
++
++    if (target.kind == QLatin1String(Kind::Edited)) {
++        CustomDB::DeleteEditedMessageForSync(key, target.msgId);
++        return;
++    }
++
++    if (target.kind == QLatin1String(Kind::GhostRead)) {
++        CustomDB::ResetGhostRead(key);
++        return;
++    }
++
++    if (target.kind == QLatin1String(Kind::MediaIndex)) {
++        CustomDB::DeleteMediaIndexForSync(key, target.msgId);
++        return;
++    }
++
++    if (target.kind == QLatin1String(Kind::Activity)) {
++        auto *db = CustomDB::RawHandle();
++        if (!db) return;
++        sqlite3_stmt *stmt = nullptr;
++        // DIQQAT: spec §0.13 ga asosan account_id filtrisiz o'qiladi
++        if (sqlite3_prepare_v2(db,
++                "SELECT id, field FROM activity_history WHERE peer_id = ? AND observed_at = ?",
++                -1, &stmt, nullptr) == SQLITE_OK) {
++            bindText(stmt, 1, target.peerId);
++            sqlite3_bind_int64(stmt, 2, target.occurredAt);
++            qint64 matchedId = 0;
++            while (sqlite3_step(stmt) == SQLITE_ROW) {
++                const qint64 id = sqlite3_column_int64(stmt, 0);
++                const QString field = colText(stmt, 1);
++                if (CustomSync::DiscriminatorFor(field) == target.msgId) {
++                    matchedId = id;
++                    break;
++                }
++            }
++            sqlite3_finalize(stmt);
++            if (matchedId > 0) {
++                CustomDB::DeleteActivityEntryForSync(matchedId);
++            }
++        }
++        return;
++    }
++}
++
+ } // namespace
+ 
+ MergeResult MergeRecord(
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

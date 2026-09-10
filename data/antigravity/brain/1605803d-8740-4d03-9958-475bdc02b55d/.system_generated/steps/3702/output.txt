@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+[Oybek 9f9b7e6] feat: add retention policy model and pure evaluator with protective floor
+ 8 files changed, 1282 insertions(+), 1 deletion(-)
+ create mode 100644 src/CustomSync.Data/Entities/RetentionPolicyEntity.cs
+ create mode 100644 src/CustomSync.Data/Migrations/20260910070021_AddRetentionPolicies.Designer.cs
+ create mode 100644 src/CustomSync.Data/Migrations/20260910070021_AddRetentionPolicies.cs
+ create mode 100644 src/CustomSync.Services/Storage/RetentionPolicy.cs
+ create mode 100644 tests/CustomSync.Tests/RetentionPolicyTests.cs
+

@@ -1,0 +1,14 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":51,"LineContent":"static QHash\u003cPeerKey, QSet\u003clong long\u003e\u003e gDeletedCache;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":781,"LineContent":"    gDeletedCache.clear();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":874,"LineContent":"    gDeletedCache[key].unite(deletedIds);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":890,"LineContent":"    const auto it = gDeletedCache.constFind(key);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":891,"LineContent":"    return it != gDeletedCache.constEnd() \u0026\u0026 it-\u003econtains(msgId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1020,"LineContent":"        gDeletedCache[key].insert(msgId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2419,"LineContent":"        if (gDeletedCache.contains(key)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2420,"LineContent":"            gDeletedCache[key].remove(msgId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2470,"LineContent":"    // 2. In-memory keshlarni tozalash (gDeletedCache va gPeersWithDeleted)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2473,"LineContent":"        if (gDeletedCache.contains(key)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2474,"LineContent":"            gDeletedCache[key].remove(msgId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2475,"LineContent":"            if (gDeletedCache[key].isEmpty() \u0026\u0026 gLoadedPeers.contains(key)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3311,"LineContent":"        gDeletedCache.clear();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3330,"LineContent":"        gDeletedCache.clear();"}

@@ -1,0 +1,5 @@
+
+The command exited with code 1.
+Output:
+adb: error: failed to stat remote object '/data/adb/magisk.db': Permission denied
+

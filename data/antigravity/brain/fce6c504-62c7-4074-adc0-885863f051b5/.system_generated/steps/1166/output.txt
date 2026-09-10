@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+
+Name                                   Mode   Length
+----                                   ----   ------
+00008110-001208EC3E29801E              d-----       
+log.txt                                -a---- 359035
+Do not modify directories or files.txt -a---- 117   
+
+
+

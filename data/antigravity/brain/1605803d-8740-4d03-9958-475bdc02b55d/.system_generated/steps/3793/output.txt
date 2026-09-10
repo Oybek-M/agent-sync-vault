@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is up to date with 'origin/Oybek'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   src/CustomSync.Api/Program.cs
+	modified:   src/CustomSync.Api/appsettings.json
+	new file:   src/CustomSync.Services/Storage/Targets/IArchiveTarget.cs
+	new file:   src/CustomSync.Services/Storage/Targets/ManualDownloadTarget.cs
+	new file:   tests/CustomSync.Tests/ArchiveTargetTests.cs
+
+

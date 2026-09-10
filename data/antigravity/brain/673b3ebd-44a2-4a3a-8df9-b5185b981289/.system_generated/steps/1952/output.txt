@@ -1,0 +1,29 @@
+
+The command exited with code 0.
+Output:
+commit 9e4bdfb0e1370bf0ae34ee5e1a14646163bba2cf
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 18:04:31 2026 +0500
+
+    Wire multi-device key sharing and archive adoption into sync UI
+    
+    Enrolling devices previously created random unshared master keys,
+    preventing cross-device decryption and leading to duplicate state.
+    This integrates the passphrase-based key wrapping and adoption flow
+    into the sync tab so all client devices converge on a single master key.
+    
+    The wrap list is consulted immediately after enrollment completes.
+    If wraps exist on the server, the device prompts for the archive passphrase,
+    derives the master key off the main thread, and adopts it into the keystore
+    without generating new key material. If no wrap exists, the user creates an
+    archive by supplying a passphrase with confirmation, a 32-byte key is
+    generated in memory, wrapped, and posted to the server before being adopted
+    locally, preventing orphaned un-uploaded keys if the server rejects the wrap.
+    
+    Key derivation is dispatched to crl::async to avoid stalling the UI thread
+    during 600,000 PBKDF2 iterations, with controls disabled until derivation
+    and network operations conclude. The current key fingerprint is displayed
+    in status diagnostics so users can visually verify multi-device key alignment,
+    and preexisting conflicting local keys are surfaced with an explanation
+    without destructive overwrite actions.
+

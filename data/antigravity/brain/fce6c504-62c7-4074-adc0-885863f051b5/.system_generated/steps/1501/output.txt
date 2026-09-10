@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Intent launch output: Starting: Intent { act=android.intent.action.INSERT typ=vnd.android.cursor.dir/contact (has extras) }
+
+

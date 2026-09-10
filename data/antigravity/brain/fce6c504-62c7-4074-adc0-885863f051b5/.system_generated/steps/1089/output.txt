@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+SEM_VIBRATION_FORCE_TOUCH_INTENSITY=4
+auto_adjust_touch=1
+surface_palm_touch=1
+touch.stats={"min":0,"max":1}
+

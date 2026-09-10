@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Written successfully to C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs
+

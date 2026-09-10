@@ -1,0 +1,30 @@
+
+The command exited with code 0.
+Output:
+Connecting to encrypted backup...
+Total files in CameraRollDomain: 43462
+Photos.sqlite found: True
+Extracting Photos.sqlite from backup...
+WARN: decrypted 349106176 bytes of 'C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\Photos.sqlite', expected 380899328 bytes!
+Extracted Photos.sqlite: 332.93 MB
+
+=== DCIM MEDIA BREAKDOWN ===
+Total DCIM media files: 9877
+Total DCIM storage size: 71.62 GB (73342.0 MB)
+  .PNG      :  3673 files
+  .HEIC     :  2228 files
+  .JPG      :  1327 files
+  .AAE      :   963 files
+  .MOV      :   779 files
+  .DNG      :   449 files
+  .MP4      :   352 files
+  .JPEG     :    86 files
+  [NO EXT]  :    20 files
+
+=== PHOTOS.SQLITE DEEP AUDIT ===
+Asset table: ZASSET
+Hidden column: ZHIDDEN, Trash column: ZTRASHEDSTATE
+Total recorded photo/video assets: 8687
+Hidden assets (Yashirilgan rasmlar): 96
+Trash / Recently Deleted assets (O'chirilganlar savati): 50
+

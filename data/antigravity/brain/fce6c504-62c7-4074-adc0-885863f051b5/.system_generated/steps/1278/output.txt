@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+WARN: decrypted 14581760 bytes of 'C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\AddressBookImages.sqlitedb', expected 14524416 bytes!
+Decrypted AddressBookImages: True 14581760
+

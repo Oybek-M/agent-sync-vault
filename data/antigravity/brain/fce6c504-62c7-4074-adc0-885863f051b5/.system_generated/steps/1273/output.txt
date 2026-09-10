@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+Extracting AddressBook to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\AddressBook.sqlitedb
+WARN: decrypted 50827264 bytes of 'C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\AddressBook.sqlitedb', expected 90886144 bytes!
+SUCCESS: Decrypted AddressBook file size: 50827264 bytes
+SQLite Tables found: ['_SqliteDatabaseProperties', 'ABPersonSearchKey', 'ABGroupMembers', 'ABMultiValue', 'ABMultiValueLabel', 'ABMultiValueEntry', 'ABMultiValueEntryKey', 'ABPhoneLastFour', 'ABPersonMultiValueDeletes', 'ClientCursor', 'sqlite_sequence', 'ClientSequence', 'ClientCursorConsumed', 'LimitedAccess', 'sqlite_stat1']
+Total contacts in ABPerson: 1050
+

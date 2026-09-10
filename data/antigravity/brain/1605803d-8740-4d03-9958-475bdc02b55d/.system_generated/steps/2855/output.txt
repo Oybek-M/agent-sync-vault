@@ -1,0 +1,19 @@
+
+The command exited with code 1.
+Output:
+At line:45 char:47
++     for m in re.finditer(r'execSql\s*\(\s*\"([^\"]+)\"\s*\)', block):
++                                               ~
+Missing type name after '['.
+At line:87 char:50
++     print(f'  {new_t}: {counts_after[new_t]} (new, empty)')
++                                                  ~
+Missing argument in parameter list.
+At line:93 char:30
++ print('All assertions PASSED!')
++                              ~~
+The string is missing the terminator: '.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingTypename
+ 
+

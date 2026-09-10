@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+<truncated 10 lines>
+585: 'END:VCARD\n'
+586: 'BEGIN:VCARD\n'
+

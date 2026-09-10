@@ -1,0 +1,9 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3216,"LineContent":"void SaveActivityHistoryEntry("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":450,"LineContent":"\tCustomDB::SaveActivityHistoryEntry("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":637,"LineContent":"\t\t\tCustomDB::SaveActivityHistoryEntry("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":714,"LineContent":"\t\tCustomDB::SaveActivityHistoryEntry("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":543,"LineContent":"void SaveActivityHistoryEntry("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":587,"LineContent":"// SaveActivityHistoryEntry() soatiga bir marta chaqiradi; ishga tushishda"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":222,"LineContent":"\t\t\t\t\t\t\tCustomDB::SaveActivityHistoryEntry("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":233,"LineContent":"\t\t\t\t\t\t\tCustomDB::SaveActivityHistoryEntry("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2586,"LineContent":"\t\t\t\tCustomDB::SaveActivityHistoryEntry("}

@@ -1,0 +1,26 @@
+The search for ""Samsung" "Galaxy S10" "Zygisk" bootloop "Safe mode"" returned the following summary:
+To recover your Samsung Galaxy S10 from a bootloop caused by enabling Zygisk in Magisk, you can attempt the following steps to bypass the issue without immediately resorting to a factory reset.
+
+### 1. Boot into "Safe Mode" to Disable Modules
+Magisk is designed to automatically disable all installed modules (including Zygisk-related triggers) when the device enters Safe Mode.
+*   **Force Restart:** Hold the **Power** and **Volume Down** buttons simultaneously for 10–15 seconds until the screen turns off.
+*   **Trigger Safe Mode:** As soon as you see the first Samsung/Knox boot logo, immediately press and hold the **Volume Down** button. Keep holding it until the device finishes booting.
+*   **Verify:** If successful, you will see "Safe Mode" text in the bottom-left corner of your screen. 
+*   **Action:** Once in the OS, open the Magisk app. Go to the **Modules** tab and disable or remove the modules that might be conflicting with Zygisk, or disable Zygisk itself in the Magisk settings. Reboot the phone normally.
+
+### 2. Emergency ADB Command (If USB Debugging is Enabled)
+If you previously enabled USB Debugging, you can use a PC to force Magisk to remove all modules.
+*   Connect your phone to a PC.
+*   Open a terminal/command prompt and run:
+    `adb wait-for-device shell magisk --remove-modules`
+*   Reboot the device:
+    `adb reboot`
+
+### 3. Alternative Solutions if Safe Mode Fails
+If you cannot access Safe Mode or the bootloop persists:
+*   **Reflash Stock Boot Image:** If you have access to your original patched `boot.img` (or can extract the `boot.img` from your current stock firmware `AP` file), you can flash it via Odin in **Download Mode**. This often restores the device to a "stock" boot state while keeping your data, though you will lose root until you patch and re-flash the boot image.
+*   **Firmware Reflash (Using HOME_CSC):** If you must reflash the firmware, **use the `HOME_CSC` file instead of `CSC`** in Odin. This is critical as it preserves your internal storage and personal data while overwriting the problematic system files.
+
+### Important Warnings
+*   **Avoid Factory Reset if possible:** Many users report that the S10 bootloop issue is often triggered by specific Magisk modules or system modifications. A factory reset is a "nuclear option" that will wipe all your data and should only be used if all other recovery attempts fail.
+*   **Samsung-Specific Boot Issues:** Note that some recent, non-root-related bootloop issues have affected the S10 series. If the above Magisk-specific steps do not resolve the loop, the issue may be related to a system update rather than Zygisk, in which case you may need to consult professional repair services that can recover data without a wipe.

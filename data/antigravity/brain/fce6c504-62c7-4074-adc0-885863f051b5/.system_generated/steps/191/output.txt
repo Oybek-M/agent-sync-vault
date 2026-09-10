@@ -1,0 +1,26 @@
+The search for ""Run this command with root" "magisk"" returned the following summary:
+To run a command with root privileges using Magisk, you use the `su` (superuser) binary provided by Magisk.
+
+### How to use it:
+
+*   **To run a single command as root:**
+    Use the `-c` flag followed by your command in quotes:
+    ```bash
+    su -c "your_command_here"
+    ```
+    *Example:* `su -c "ls /data"`
+
+*   **To open an interactive root shell:**
+    Simply type `su` and press Enter:
+    ```bash
+    su
+    ```
+    After running this, your terminal prompt will typically change (e.g., from `$` to `#`), indicating you have root access.
+
+### Important Notes:
+*   **Granting Permissions:** When you first run `su` from an app (like a terminal emulator), a Magisk prompt will appear on your device screen asking you to grant or deny root access to that app. You must approve it for the command to execute successfully.
+*   **Mount Namespaces:** By default, root commands run in an isolated mount namespace. If you need the command to interact with global system mounts (such as certain system storage locations), use the `-M` or `--mount-master` flag:
+    ```bash
+    su -M -c "your_command_here"
+    ```
+*   **ADB Shell:** If you are trying to use root via `adb shell`, ensure you have already granted root access to your shell app (if applicable) or that your environment is properly configured. Note that `adb shell` itself does not have root privileges by default; you must use `su` after connecting to the shell.

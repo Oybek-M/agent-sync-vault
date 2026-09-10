@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+Contact in view_contacts:
+
+
+Phones in view_data_phones for contact 6710:
+
+

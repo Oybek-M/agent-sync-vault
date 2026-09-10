@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+At C:\Users\Oybek\agent-sync-vault\agent-sync.ps1:87 char:22
++ function Invoke-Push {
++                      ~
+Missing closing '}' in statement block or type definition.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingEndCurlyBrace
+ 
+

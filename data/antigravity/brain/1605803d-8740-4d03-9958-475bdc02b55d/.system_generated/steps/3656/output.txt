@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\SettingsService.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -55,7 +55,7 @@
+         // shart -- aks holda mijoz o'chirgan yozuvni server pull orqali
+         // qaytarib beradi, mijoz yana o'chiradi, cheksiz sikl yuzaga
+         // keladi. Retention hech qachon tombstone yaratmaydi -- u
+-        // lokal tozalash, global o'chirish emas.
++        New("retention.min_days",             "30", "int", "retention", "Retention siyosatlarining minimal muddati (kun). Klient 30 kun saqlaydi, server undan kam bo'lishiga yo'l qo'ymaydi"),
+         New("retention.deleted_days",         "0",  "int", "retention", "`deleted` yozuvlarini saqlash muddati (0 = cheksiz)"),
+         New("retention.edited_days",          "0",  "int", "retention", "`edited` yozuvlarini saqlash muddati (0 = cheksiz)"),
+         New("retention.activity_days",        "90", "int", "retention", "`activity` yozuvlarini saqlash muddati. Mijozda 30 kun -- server UZUNROQ saqlashi shart, aks holda cheksiz sikl yuzaga keladi"),
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

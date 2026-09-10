@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is up to date with 'origin/Oybek'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   src/CustomSync.Data/Entities/RetentionPolicyEntity.cs
+	new file:   src/CustomSync.Data/Migrations/20260910070021_AddRetentionPolicies.Designer.cs
+	new file:   src/CustomSync.Data/Migrations/20260910070021_AddRetentionPolicies.cs
+	modified:   src/CustomSync.Data/Migrations/SyncDbContextModelSnapshot.cs
+	modified:   src/CustomSync.Data/SyncDbContext.cs
+	modified:   src/CustomSync.Services/SettingsService.cs
+	new file:   src/CustomSync.Services/Storage/RetentionPolicy.cs
+	new file:   tests/CustomSync.Tests/RetentionPolicyTests.cs
+
+

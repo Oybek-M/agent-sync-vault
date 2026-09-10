@@ -1,0 +1,1 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":529,"LineContent":"struct ActivityHistoryEntry {"}

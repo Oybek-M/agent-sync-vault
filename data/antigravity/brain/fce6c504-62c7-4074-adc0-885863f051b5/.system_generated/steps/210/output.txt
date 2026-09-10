@@ -1,0 +1,33 @@
+The search for ""adb shell su" "safe mode" magisk OR "safe mode" "su" hangs" returned the following summary:
+When you run `adb shell su` and it hangs, it typically means the `su` binary is trying to request root permission from a Magisk app that cannot prompt you (because the UI is not fully loaded, you are in Safe Mode, or the system is in a bootloop).
+
+### Why It Hangs
+*   **Waiting for User Interaction:** The `su` command is likely waiting for you to tap "Grant" on a Magisk superuser prompt that you cannot see.
+*   **Safe Mode Limitations:** In true Android "Safe Mode," many third-party apps—including potentially the Magisk Manager/App or its background services—are disabled or restricted, preventing the `su` request from being authorized.
+*   **Deadlocked System:** If the system is bootlooping, the processes required to handle the `su` request might be crashing or unresponsive.
+
+### Recommended Troubleshooting Steps
+
+#### 1. Try the Direct Removal Command (If ADB is active)
+Instead of entering `su` first, try running the Magisk module removal command directly. This command is designed to work even if you cannot grant root manually.
+```bash
+adb wait-for-device shell magisk --remove-modules
+```
+*   **Note:** This will remove **all** Magisk modules. Your device should reboot automatically afterward.
+
+#### 2. Ensure "Magisk Safe Mode" is Active (Not just System Safe Mode)
+There is a difference between **System Safe Mode** (which disables all user apps) and **Magisk Safe Mode** (which only disables Magisk modules).
+*   **The Key Combo:** To trigger Magisk's built-in module disable mechanism, press and hold the **Volume Down** key **seconds before the boot animation appears**, and release it as soon as the boot animation starts. 
+*   If done correctly, Magisk will disable all modules, allowing the phone to boot into a normal state. You can then open the Magisk app to manage or delete the problematic module.
+
+#### 3. If You Are Stuck in a Loop
+If your device is bootlooping and you cannot get an ADB shell:
+*   **Flash Stock Boot Image:** Flash your original, unpatched `boot.img` via fastboot. This will remove root and likely allow the phone to boot normally.
+*   **Once Booted:** You can then re-patch your `boot.img` if needed, or use the stable system state to troubleshoot the problematic module.
+
+#### 4. Check for "Rooted Debugging" (Custom ROMs)
+If you are on a custom ROM (like `/e/OS` or certain dev builds), standard `adb shell su` might not work unless "Rooted Debugging" is specifically enabled in **Settings > Developer Options**. If this toggle is missing, you may not be able to use `su` via ADB at all.
+
+### Summary of What to Avoid
+*   **Do not** attempt to `stop` or `kill` system services like `zygote` while bootlooping, as this rarely fixes the underlying module issue and often leads to an `error: closed` state where ADB disconnects entirely.
+*   If `adb shell su` hangs, **Ctrl+C** the command and try `magisk --remove-modules` or focus on the key-combination method to disable modules during boot.

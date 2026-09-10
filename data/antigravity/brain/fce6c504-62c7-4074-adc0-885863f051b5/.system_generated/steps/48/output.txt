@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        a6bc3d dcu.c.pwgbmtsqcty/K.g filter 886ec32
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+      android.intent.action.VIEW:
+        ad2a9e7 dcu.c.pwgbmtsqcty/L.BD filter b20e994
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+
+Receiver Resolver Table:
+  Schemes:
+      package:
+

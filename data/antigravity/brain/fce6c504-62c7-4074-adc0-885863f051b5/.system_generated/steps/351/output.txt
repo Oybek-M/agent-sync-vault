@@ -1,0 +1,22 @@
+The search for "site:dl.twrp.me/beyondx/" returned the following summary:
+The device codename **"beyondx"** refers to the **Samsung Galaxy S10 5G** (Exynos variant)[1][2][3].
+
+You can find official TWRP resources for this device at the following location:
+
+*   **Official TWRP Downloads Page:** [https://dl.twrp.me/beyondx/](https://dl.twrp.me/beyondx/)[4][5]
+
+### Important Information & Compatibility
+*   **Device Models:** This codename specifically supports Exynos models such as the **SM-G977B** and **SM-G977N**[6][3].
+*   **Installation Note:** The Samsung Galaxy S10 5G uses a system-as-root, A-only partition configuration[2]. Installing TWRP on this device is complex because it involves specific requirements regarding Magisk (installation to the recovery partition) and Android Verified Boot (vbmeta)[7][2][8].
+*   **Recommendation:** Always refer to the official [TWRP support thread on XDA Developers](https://forum.xda-developers.com/) for your specific device to get the most accurate and safe installation instructions[7][2]. Flashing recovery images without following the correct procedure can lead to boot loops or a bricked device[7][9].
+
+Sources:
+[1] [twrp.me](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn_D6cBmwt6UA3dAbRrHJ2yYS7luQow6pIVay0qSvA0bMRsVK5VAlLuBb1LEakDTVxZCnLWiFp-BnzbyWfbn6AROowoCOaF8CG7VDNNNnUXknSDyBG)
+[2] [twrp.me](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdDzo3n_MXTZylWnE56NqsFUAOq1RBVezCHNu9lk7-gzCe523LwJgf96IQ3FkqNGLmI-b6iqzUe8Xs0r5WCY7TBwLSWZ8X0HFxRlyTyn1J7cvSd_5Cb2hrLwRqH9oq7_N4PGzi)
+[3] [lineageos.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcUdyLTjMFKAhvC58Kgo2eq77Ki5-QWdn8VD29cBfUlNNrLLmq1-ubeZMVUVTf73uNjrulIx2NF_FZASbZkvA9OZnt3pEN6MtwOK48bQPigH0YATCYOnXh20_aTtkdji5r)
+[4] [twrp.me](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG42NvJBuc7-2R33rkvd132sO-CNJxEFE0daAb56LaYQFYcrqzESqCKiwpnw2azaStItfyNBTmrNyB9VLTraceAPcyfaTOTCIP4jTS9Tii-pF4=)
+[5] [twrp.me](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG42NvJBuc7-2R33rkvd132sO-CNJxEFE0daAb56LaYQFYcrqzESqCKiwpnw2azaStItfyNBTmrNyB9VLTraceAPcyfaTOTCIP4jTS9Tii-pF4=)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-y2KFf7TZ41euNsL3vxPkkhMNXyLzJLbQAY7RRx3YzH9a4kXgTKPt6RHX2xcc05iH45SktKe_-EDsCto_ebyP6FUpr-ynFTIX7yUMn3LB5Rq6dAkZvNAtsfr8RmO6XaOUmW_fR7_zrlrlsZDMKa9RaDqxOQ==)
+[7] [twrp.me](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdDzo3n_MXTZylWnE56NqsFUAOq1RBVezCHNu9lk7-gzCe523LwJgf96IQ3FkqNGLmI-b6iqzUe8Xs0r5WCY7TBwLSWZ8X0HFxRlyTyn1J7cvSd_5Cb2hrLwRqH9oq7_N4PGzi)
+[8] [droidwin.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsHxxWmHzcdFNnWL_JphGk76tjxxJccRyPtzXeHOLU2-43rF_DPCmJAZr-ObFeyjGbUv31r3d0upE7pAxsdQ3iiiDmZm3i38iB1lnTwzq-S0jyjoP_HQUwuqajgcBUjqsFOYBVqJ_SJ9gREP8328AQKPSTU3ZgjyWnyfwJVYQ=)
+[9] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUWsqSou5ZVbG60tgqXfgJSPTYMb-HpvfGbiyldf8pe81blgNp3k463fc00oc4GrwsCTLR6wN3aPnc7LZpd8pm00981drqU_WeIk2d7u44ZuFkmNfzxP4vtxv750zOCHXzG9qqt3jxH4TdycQ4k_nxFtayg-9Oti-K5sH_uEa-jqNGxgvVMQZvtAnhv-xpBpjxdtA3vy8g)

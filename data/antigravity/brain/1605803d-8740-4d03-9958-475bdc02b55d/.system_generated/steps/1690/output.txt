@@ -1,0 +1,112 @@
+
+The command exited with code 0.
+Output:
+<truncated 4 lines>
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:103:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:104:| kind | msg_id | Payload |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:105:|---|---|---|
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:106:| `media_index` | xabar id (yoki manfiy) | 
+`{kind, file_name, rel_path, size, sha256, status, reason, layer, msg_date}` |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:107:| `tombstone` | 
+`SHA256(target_record_id)[0:8]` | `{target_record_id}` |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:108:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:109:**Manfiy `msg_id` konvensiyasi** 
+(tdesktop'da allaqachon ishlatiladi):
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:110:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:111:| Nima | msg_id |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:112:|---|---|
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:113:| Avatar | `-photo_id` |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:114:| Story | `-story_id` |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:115:| Skaner topgan noma'lum fayl | 
+`-qHash(rel_path)-1` |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:116:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:117:`record_id` formulasi manfiy son bilan 
+muammosiz ishlaydi (o'nlik
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:166:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:167:2026-08-24 da tdesktop'ga `PeerNameCache` 
+qo'shildi (registry'da
+> docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:168:peerId  nom). Bu 3.2 dagi 
+`peer_directory` kind bilan **bir xil
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:169:vazifa**.
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:170:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:171:**Qaror:** `PeerNameCache` - 
+`peer_directory` ning lokal
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:172:proyeksiyasi. Nom arxivlash paytida 
+yoziladi (hozirgidek), sync
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:173:paytida `peer_directory` yozuviga 
+aylanadi. Kelgan
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:174:`peer_directory` esa keshga yoziladi. 
+Barcha klientlar bir xil
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:175:ishlaydi.
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:176:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:177:### 0.11 Plan 06 - reliz boshqaruvi
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:178:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:179:Yozilishi kerak. 2026-08-24 dagi real 
+hodisa aniq talab beradi:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:180:bitta reliz uchun skript IKKI MARTA ishga 
+tushirildi, chunki har
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:181:yurishda boshqa mirror yiqildi (SSH 
+`Connection reset` / GitHub
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:182:clone uzilishi).
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:183:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:388:push qilganda shu maydonni to'ldirishi 
+shart.
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:389:
+> docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:390:### 0.14 Payload ochiq `account_id` va 
+`peer_id` ni olib yuradi (2026-09-05)
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:391:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:392:`pull` javobida yozuvning egasi faqat 
+`account_hash` va `peer_hash`
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:393:sifatida keladi. Bu HMAC'lar - 
+**teskarilab bo'lmaydi**. Mijoz esa
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:394:yozuvni lokal bazaga yozish uchun haqiqiy 
+`PeerKey{account_id, peer_id}`
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:395:ni bilishi shart.
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:396:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:397:Hash'dan lokal peer'ni topishning yagona 
+yo'li - mahalliy tanish
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:398:peer'lar ustidan teskari jadval qurish. Bu 
+aynan kerakli holatni
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:399:qamramaydi: **boshqa qurilma bilgan, bu 
+qurilma bilmagan peer**. Ya'ni
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:400:ko'p qurilmali sync'ning asosiy foydasi 
+yo'qoladi.
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:401:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:402:**Qaror:** har bir kind'ning payload'i 
+(shifrlanadigan JSON obyekti)
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:403:ikkita majburiy maydon bilan boshlanadi:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:404:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:405:```
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:569:| `tombstone` | 
+`SHA256(target_record_id)[0:8]` | `{target_record_id}` |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:570:
+> docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:571:Bu jadvalga qo'shimcha: **0.14** bo'yicha 
+HAR payload yana ikkita
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:572:majburiy maydon oladi - `account_id` va 
+`peer_id` (o'nlik satrlar).
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:573:Ularsiz qabul qiluvchi yozuvni qaysi lokal 
+chatga yozishni bilolmaydi.
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:574:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:575:### 3.3 Ikki xil semantika - 
+aralashtirmaslik kerak
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:576:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:577:Bu yerda ikkita **butunlay boshqa** 
+mexanizm bor va ular bir-birini
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:578:almashtirmaydi:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:579:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:580:**(a) Dedup - yozish paytida.** Bir xil 
+`record_id` ikki marta kelsa, bu
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:581:*bitta hodisaning ikki marta kuzatilishi* 
+degani. Faqat bittasi saqlanadi.
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:582:
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:583:**(b) LWW - o'qish paytida.** `setting` va 
+`peer_directory` uchun bir xil
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:584:kalitning turli vaqtdagi qiymatlari 
+**turli `record_id`** oladi (chunki
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:585:`occurred_at` har xil), shuning uchun 
+hammasi saqlanadi. Joriy qiymat
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:586:o'qish paytida tanlanadi: shu kalit uchun 
+**eng katta `occurred_at`**.
+
+
+

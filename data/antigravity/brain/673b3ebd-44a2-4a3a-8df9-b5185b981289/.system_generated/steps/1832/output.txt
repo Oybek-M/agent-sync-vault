@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+Before: total zero=14970, peer 1334067829 zero=445
+Changes: 445
+After: total zero=14525, peer 1334067829 zero=0
+Second assign changes: 0
+Ambiguous peers count after assign: 28
+All SQL verification assertions passed successfully!
+

@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+(62, 'fcf2177d-aa24-49f3-a9d8-390bb220c46f', 'Car', 1, '', None)
+(63, '2fd00e4a-62c9-48bc-a482-58adbab5191a', 'Premium apps', 1, '', None)
+(64, '913B5203-F2FF-4969-811C-63BBAF72DAE6', 'Premium app', 1, '', 0)
+(65, '93102687-0004-4FA1-AF8B-B90A7140412B', 'Debt', 1, '', 0)
+(66, 'C8692541-B5D5-48BE-A083-44166D918B5B', 'Transfer', 1, '', 0)
+(67, '187E154B-F41E-4D89-AAD7-CB401705140A', 'Transfer', 1, '', 0)
+

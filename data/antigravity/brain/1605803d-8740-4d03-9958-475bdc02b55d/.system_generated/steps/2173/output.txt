@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+ M Telegram/SourceFiles/custom_activity_history_box.cpp
+ M Telegram/SourceFiles/custom_db.cpp
+ M Telegram/SourceFiles/custom_db.h
+ M Telegram/SourceFiles/custom_sync_client.cpp
+ M Telegram/SourceFiles/custom_sync_outbox.cpp
+ M Telegram/SourceFiles/custom_sync_outbox.h
+ m cmake
+

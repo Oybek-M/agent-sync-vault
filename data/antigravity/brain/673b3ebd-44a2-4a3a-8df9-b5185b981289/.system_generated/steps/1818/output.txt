@@ -1,0 +1,1 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_settings.cpp","LineNumber":562,"LineContent":"QString ArchiveDbDir()      { return ArchiveRoot() + \"/db\"; }"}

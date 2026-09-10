@@ -1,0 +1,29 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-2934
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-2934.log
+Log output:
+<truncated 2 lines>
+'C:/TBuild/tdesktop/Telegram/CMakeLists.txt'
+  is newer than 'C:/TBuild/tdesktop/out/Telegram/CMakeFiles/generate.stamp.depend'
+  result='-1'
+Version: 7.1.1
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.19045.
+-- Using system ZLIB.
+-- Using Qt bundled PCRE2.
+-- Found lcms version 2.16, C:/TBuild/Libraries/win64/liblcms2/out/Release/src/liblcms2.a
+-- Using Qt bundled PNG.
+-- Using Qt bundled Harfbuzz.
+-- Using Qt bundled Freetype.
+-- Using system Jpeg.
+Resolved NuGet executable: C:/TBuild/ThirdParty/NuGet/nuget.exe
+Feeds used:
+  C:\Users\Oybek\.nuget\packages\
+  https://api.nuget.org/v3/index.json
+  C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\
+
+Package "Microsoft.Web.WebView2.1.0.1901.177" is already installed.
+-- QSB: found C:/TBuild/Libraries/win64/Qt-6.11.1/bin/qsb.exe, will compile C:/TBuild/tdesktop/Telegram/shaders/*.vert/*.frag/*.comp
+-- Models: will bake C:/TBuild/tdesktop/Telegram/Resources/art/**/*.obj -> .binobj
+-- Configuring done (6.8s)
+
+Last progress: 5s ago

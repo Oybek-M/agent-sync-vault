@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+            DO_TYPE, ZMONEY, txUidTrans, ZDATA, SMS_RDATE, IN_ZMONEY, ASSET_NIC, CATEGORY_NAME,
+            IS_DEL, UTIME, currencyUid, AMOUNT_ACCOUNT, lat, lng, gstd, isSynced, syncTime, syncVersion
+    and_initial_sum = sum(float(e['ZMONEY']) if e['DO_TYPE'] == '7' else -float(e['ZMONEY']) for e in entries)
+                DO_TYPE, ZMONEY, txUidTrans, ZDATA, SMS_RDATE, IN_ZMONEY, ASSET_NIC, CATEGORY_NAME,
+                IS_DEL, UTIME, currencyUid, AMOUNT_ACCOUNT, lat, lng, gstd, isSynced, syncTime, syncVersion
+            DO_TYPE, ZMONEY, txUidTrans, ZDATA, SMS_RDATE, IN_ZMONEY, ASSET_NIC, CATEGORY_NAME,
+            IS_DEL, UTIME, currencyUid, AMOUNT_ACCOUNT, lat, lng, gstd, isSynced, syncTime, syncVersion
+        r['DO_TYPE'], r['ZMONEY'], r['txUidTrans'], r['ZDATA'], r['SMS_RDATE'], r['IN_ZMONEY'], r['ASSET_NIC'], r['CATEGORY_NAME'],
+        r['IS_DEL'], r['UTIME'], r['currencyUid'], r['AMOUNT_ACCOUNT'], r['lat'], r['lng'], r['gstd']
+

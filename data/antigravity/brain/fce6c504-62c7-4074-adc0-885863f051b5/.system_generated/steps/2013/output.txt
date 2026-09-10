@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+Recent 10 raw_contacts added to db:
+7137|10|ilyosbek iqtisod
+7136|10|asilbek kvartira
+7135|10|abdurahim debate
+7134|10|sardor pupil
+7133|10|dilfuza opa axmadaliyeva mikro-makro iqtisod amaliy
+7132|10|ruslan aka kv
+7131|10|gʻuncha hot-dog tinchlik
+7130|10|akmal aka yunusobod-8 kv
+7129|10|kv shuhrat evos
+7128|10|иброхимжон
+
+Search across ALL raw_contacts for tirkashev or firdavs or macbook:
+
+

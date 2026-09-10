@@ -1,0 +1,1 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_common.cpp","LineNumber":6,"LineContent":"// oldindan e'lon bor), shuning uchun `showBox()` ni chaqirish uchun"}

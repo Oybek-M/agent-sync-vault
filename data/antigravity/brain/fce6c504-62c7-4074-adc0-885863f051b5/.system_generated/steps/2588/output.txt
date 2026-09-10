@@ -1,0 +1,22 @@
+
+The command exited with code 0.
+Output:
+('Accounts', 1, 2, 'Accounts', '1', 'UZS_USD')
+('Card', 2, 3, 'Card', '2', 'UZS_USD')
+('Card', 2, 13, 'UZUM - VISA', '2', 'UZS_UZS')
+('Card', 2, 14, 'Hamkor Bank - VISA', '2', 'UZS_USD')
+('Card', 2, 15, 'Hamkor Bank - UzCard', '2', 'UZS_UZS')
+('Card', 2, 16, 'Hamkor Bank - HUMO', '2', 'UZS_UZS')
+('Card', 2, 17, 'NBU - HUMO', '2', 'UZS_UZS')
+('Card', 2, 18, 'IpakYuli Bank - UzCard', '2', 'UZS_UZS')
+('Debit Card', 3, 12, 'UZUM - VISA ', '3', 'UZS_UZS')
+('Savings', 4, 6, 'Saving (UZS)', '4', 'UZS_UZS')
+('Savings', 4, 7, 'Tanga (UZS)', '4', 'UZS_UZS')
+('Savings', 4, 8, 'Savings (USD)', '4', 'UZS_USD')
+('Cash', 11, 1, 'Cash - Pocket', '11', 'UZS_UZS')
+('Cash', 11, 4, 'Cash - Wallet (UZS)', '11', 'UZS_UZS')
+('Cash', 11, 5, 'Cash - Wallet (USD)', '11', 'UZS_USD')
+('Cash', 11, 9, 'Cash - Pocket', '11', 'UZS_UZS')
+('Cash', 11, 10, 'Cash - Wallet (USD)', '11', 'UZS_USD')
+('Cash', 11, 11, 'Cash - Wallet (UZS)', '11', 'UZS_UZS')
+

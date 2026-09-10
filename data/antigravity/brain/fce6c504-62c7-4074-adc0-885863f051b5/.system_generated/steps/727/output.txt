@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+3
+534
+Applications Memory Usage (in Kilobytes):
+Uptime: 59492381 Realtime: 93208007
+
+
+Total RSS by process:
+    501,676K: com.google.android.gms (pid 20898)
+    492,882K: system (pid 5925)
+    447,094K: com.android.systemui (pid 6344)
+    409,100K: com.instagram.android (pid 32675)
+    352,308K: com.google.android.googlequicksearchbox:search (pid 26850)
+    330,972K: org.aka.messenger (pid 1938)
+    298,716K: com.facebook.katana (pid 1131)
+    294,880K: com.sec.android.app.launcher (pid 6995 / activities)
+    286,808K: com.google.android.googlequicksearchbox:googleapp (pid 24903)
+    269,456K: com.instagram.barcelona (pid 716)
+Failed to write while dumping service meminfo: Broken pipe
+

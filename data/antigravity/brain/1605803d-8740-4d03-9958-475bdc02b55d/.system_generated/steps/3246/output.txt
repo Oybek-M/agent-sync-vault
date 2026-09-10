@@ -1,0 +1,42 @@
+
+The command exited with code 0.
+Output:
+## Task 9: WebSocket (shartli)
+
+⚠️ **Bu task boshlanishidan oldin bog'liqlik tekshiriladi.**
+
+- [ ] **Step 1: Qt WebSockets mavjudligini tekshirish**
+
+```bash
+ls "$(qmake -query QT_INSTALL_LIBS)" | grep -i websocket
+```
+
+**Agar `Qt6WebSockets` mavjud bo'lsa** — Step 2 ga o'ting.
+
+**Agar mavjud bo'lmasa** — bu taskni **o'tkazib yuboring**. Tizim
+periodik pull bilan to'liq to'g'ri ishlaydi; WebSocket faqat kechikishni
+30 soniyadan bir necha soniyagacha kamaytiradi. Buning uchun RFC 6455
+freym qatlamini qo'lda yozish yoki Qt'ni qayta build qilish oqlanmaydi.
+Uni keyinroq, alohida vazifa sifatida ko'rib chiqamiz.
+
+- [ ] **Step 2: `QWebSocket` bilan ulanish**
+
+`custom_sync.cpp` ichida: `wss://<server>/ws/notify?access_token=<jwt>`,
+`textMessageReceived` signalida `{"type":"changes"}` kelsa darhol pull.
+Uzilsa eksponensial backoff (1s → 60s) bilan qayta ulanish.
+
+- [ ] **Step 3: Commit**
+
+```bash
+git add -A
+git commit -m "feat: add WebSocket change notifications to the desktop agent
+
+Guarded behind an availability check for Qt6WebSockets: the design treats
+push as an optimisation over polling, so a build without the module simply
+syncs on the 30-second timer instead of hand-rolling RFC 6455 framing."
+```
+
+---
+
+
+

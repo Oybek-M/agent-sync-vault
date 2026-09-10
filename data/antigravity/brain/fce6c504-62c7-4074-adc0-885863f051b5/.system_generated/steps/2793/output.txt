@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\money_android_perfect.sqlite: 1 file pushed, 0 skipped. 186.0 MB/s (1638400 bytes in 0.008s)
+total 1606
+drwx------  2 u0_a315 u0_a315    3488 2026-09-06 16:44 .
+drwx------ 17 u0_a315 u0_a315    3488 2026-08-11 17:51 ..
+-rw-rw----  1 u0_a315 u0_a315 1638400 2026-09-06 23:36 money_android.sqlite
+

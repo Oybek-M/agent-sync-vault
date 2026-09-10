@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+('Uy -> Asaka', 265)
+('Asaka -> Uy', 193)
+('YangiBozor -> Asaka', 183)
+('Asaka -> ADU', 122)
+('Asaka -> YangiBozor', 93)
+('ADU -> Digital City', 56)
+('Uy -> Kolsovoy', 54)
+('ADU -> Navruz Mall', 50)
+('YangiBozor -> ADU', 43)
+('ADU -> YangiBozor', 39)
+

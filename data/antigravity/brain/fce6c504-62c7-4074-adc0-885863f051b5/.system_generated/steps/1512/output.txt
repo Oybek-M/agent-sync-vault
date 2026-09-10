@@ -1,0 +1,75 @@
+
+The command exited with code 0.
+Output:
+<truncated 1 lines>
+   TEL;TYPE=CELL:+998 88-799-07-30
+   TEL;TYPE=CELL:+998 88-834-74-76
+   TEL;TYPE=CELL:+998 97-831-99-29
+   TEL;TYPE=CELL:+998978319929
+Found in VCF:
+   FN;CHARSET=UTF-8:Mubina | ATM
+Found in VCF:
+   FN;CHARSET=UTF-8:Mubina | DC
+Found in VCF:
+   FN;CHARSET=UTF-8:Mubina | iBOS
+   TEL;TYPE=CELL:+998 50-730-18-88
+
+--- 3. Search on Note 10+ ContactsProvider ---
+Found on Note 10+: 56 rows:
+   Row: 2673 raw_contact_id=741, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/name, data1=Mubina | DC
+   Row: 2674 raw_contact_id=741, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=6513454592
+   Row: 2675 raw_contact_id=741, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=6513454592
+   Row: 2676 raw_contact_id=741, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=6513454592
+   Row: 2677 raw_contact_id=742, display_name=Mubina | A, mimetype=vnd.android.cursor.item/name, data1=Mubina | A
+   Row: 2678 raw_contact_id=742, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=6803401872
+   Row: 2679 raw_contact_id=742, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=6803401872
+   Row: 2680 raw_contact_id=742, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=6803401872
+   Row: 6607 raw_contact_id=1820, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/name, data1=Mubina | DC
+   Row: 6608 raw_contact_id=1820, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=6513454592
+   Row: 6609 raw_contact_id=1820, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=6513454592
+   Row: 6610 raw_contact_id=1820, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=6513454592
+   Row: 6611 raw_contact_id=1821, display_name=Mubina | A, mimetype=vnd.android.cursor.item/name, data1=Mubina | A
+   Row: 6612 raw_contact_id=1821, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=6803401872
+   Row: 6613 raw_contact_id=1821, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=6803401872
+   Row: 6614 raw_contact_id=1821, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=6803401872
+   Row: 9274 raw_contact_id=3324, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/name, data1=Mubina | iBOS
+   Row: 9275 raw_contact_id=3324, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=7914239676
+   Row: 9276 raw_contact_id=3324, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=7914239676
+   Row: 9277 raw_contact_id=3324, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=7914239676
+   Row: 11273 raw_contact_id=3858, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/name, data1=Mubina | DC
+   Row: 11274 raw_contact_id=3858, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=6513454592
+   Row: 11275 raw_contact_id=3858, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=6513454592
+   Row: 11276 raw_contact_id=3858, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=6513454592
+   Row: 11277 raw_contact_id=3859, display_name=Mubina | A, mimetype=vnd.android.cursor.item/name, data1=Mubina | A
+   Row: 11278 raw_contact_id=3859, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=6803401872
+   Row: 11279 raw_contact_id=3859, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=6803401872
+   Row: 11280 raw_contact_id=3859, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=6803401872
+   Row: 11281 raw_contact_id=3861, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/name, data1=Mubina | iBOS
+   Row: 11282 raw_contact_id=3861, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=7914239676
+   Row: 11283 raw_contact_id=3861, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=7914239676
+   Row: 11284 raw_contact_id=3861, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=7914239676
+   Row: 13960 raw_contact_id=5092, display_name=Mubina | A, mimetype=vnd.android.cursor.item/name, data1=Mubina | A
+   Row: 13961 raw_contact_id=5092, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=7719677791
+   Row: 13962 raw_contact_id=5092, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=7719677791
+   Row: 13963 raw_contact_id=5092, display_name=Mubina | A, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=7719677791
+   Row: 16480 raw_contact_id=5681, display_name=Mubina | ATM, mimetype=vnd.android.cursor.item/group_membership, data1=5
+   Row: 16481 raw_contact_id=5681, display_name=Mubina | ATM, mimetype=vnd.android.cursor.item/name, data1=Mubina | ATM
+   Row: 16482 raw_contact_id=5681, display_name=Mubina | ATM, mimetype=vnd.android.cursor.item/organization, data1=ADU
+   Row: 16483 raw_contact_id=5681, display_name=Mubina | ATM, mimetype=vnd.android.cursor.item/nickname, data1=NULL
+   Row: 16484 raw_contact_id=5681, display_name=Mubina | ATM, mimetype=vnd.android.cursor.item/note, data1=NULL
+   Row: 16512 raw_contact_id=5687, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/group_membership, data1=5
+   Row: 16513 raw_contact_id=5687, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/name, data1=Mubina | DC
+   Row: 16514 raw_contact_id=5687, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/nickname, data1=NULL
+   Row: 16515 raw_contact_id=5687, display_name=Mubina | DC, mimetype=vnd.android.cursor.item/note, data1=NULL
+   Row: 16574 raw_contact_id=5699, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/group_membership, data1=5
+   Row: 16575 raw_contact_id=5699, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/name, data1=Mubina | iBOS
+   Row: 16576 raw_contact_id=5699, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/phone_v2, data1=+998 50-730-18-88
+   Row: 16577 raw_contact_id=5699, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/organization, data1=iBOS
+   Row: 16578 raw_contact_id=5699, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/nickname, data1=NULL
+   Row: 16579 raw_contact_id=5699, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/note, data1=NULL
+   Row: 19497 raw_contact_id=6406, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/name, data1=Mubina | iBOS
+   Row: 19498 raw_contact_id=6406, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/vnd.com.whatsapp.profile, data1=998507301888@s.whatsapp.net
+   Row: 19499 raw_contact_id=6406, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/vnd.com.whatsapp.voip.call, data1=998507301888@s.whatsapp.net
+   Row: 19500 raw_contact_id=6406, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/vnd.com.whatsapp.video.call, data1=998507301888@s.whatsapp.net
+   Row: 19501 raw_contact_id=6406, display_name=Mubina | iBOS, mimetype=vnd.android.cursor.item/phone_v2, data1=+998507301888
+

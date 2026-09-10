@@ -1,0 +1,44 @@
+
+The command exited with code 0.
+Output:
+--------- beginning of main
+09-04 01:55:25.019 16078 16078 E SemDvfsManager_JNI: SemDvfsManager: registerfunction enter
+09-04 01:55:25.019 16078 16078 E SemAffinityControl: SemAffinityControl: registerfunction enter
+09-04 01:55:25.024 16078 16078 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-04 01:55:25.025 16078 16078 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+--------- beginning of system
+09-04 01:55:25.028  5769  6742 D ActivityTaskManager: startActivityAsUser: callingPid=16078, callingUid=0, caller=com.android.server.wm.ActivityTaskManagerService.startActivityAsUser:1742 com.android.server.am.ActivityManagerService.startActivityAsUserWithFeature:3543 com.android.server.am.ActivityManagerShellCommand.runStartActivity:596 com.android.server.am.ActivityManagerShellCommand.onCommand:201 com.android.modules.utils.BasicShellCommandHandler.exec:97 android.os.ShellCommand.exec:38 com.android.server.am.ActivityManagerService.onShellCommand:10429 
+09-04 01:55:25.030  5769  5823 I SemDvfsHyPerManager: acquire hyper - APP_LAUNCH/5769@30, type = -999
+09-04 01:55:25.030  5399  5429 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 16817130  [5769 / 30]    HINT : APP_LAUNCH    list : 
+09-04 01:55:25.031  7381  7381 I SemDvfsHyPerManager: acquire hyper - APP_START_SHORT/7381@14, type = -999
+09-04 01:55:25.032  7381  7381 I D0      : limitCPUFreq:: freq = -1
+09-04 01:55:25.032  5399  5429 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 27346724  [7381 / 14]    HINT : APP_START    list : [TIMEOUT / 1500] 
+09-04 01:55:25.032  5769  6742 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW flg=0x18000020 pkg=dcu.c.pwgbmtsqcty (has extras)} from uid 0
+09-04 01:55:25.032  5399  5429 I HYPER-HAL: [RequestManager.cpp]releaseLocked(): Released ID : 27258038
+09-04 01:55:25.034 16078 16078 D hw-ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-04 01:55:25.034 16078 16078 D AndroidRuntime: Shutting down VM
+09-04 01:55:25.401  5769  5963 E SatsServiceData: Failed to connect daemon - java.io.IOException: Connection refused
+09-04 01:55:25.442  9793 12733 I zToolD  : modem status = 4, sleepCounter = 203
+09-04 01:55:25.583  9793  9793 I zToolD  : int ZRfsProcessor::readRfsPacket(int): read ret = -1, errno=2
+09-04 01:55:25.583  9793  9793 I zToolD  : processRfsOpenFileApi ret = -1
+09-04 01:55:25.583  9793  9793 I zToolD  : int ZRfsProcessor::processRfsOpenFileApi() start
+09-04 01:55:25.622  5384  5384 I android.hardware.health@2.1-service-samsung: updateLrpSysfs
+09-04 01:55:25.622  5384  5384 E android.hardware.health@2.1-service-samsung: Could not open /sys/class/power_supply/battery/lrp
+09-04 01:55:25.622  5769  6055 D BatteryService: Sending ACTION_BATTERY_CHANGED. scale:100, info:{.chargerAcOnline = false, .chargerUsbOnline = true, .chargerWirelessOnline = false, .maxChargingCurrent = 475000, .maxChargingVoltage = 50000000, .batteryStatus = CHARGING, .batteryHealth = GOOD, .batteryPresent = true, .batteryLevel = 24, .batteryVoltage = 3808, .batteryTemperature = 326, .batteryCurrent = 363, .batteryCycleCount = 0, .batteryFullCharge = 4400000, .batteryChargeCounter = 1078000, .batteryTechnology = Li-ion}
+09-04 01:55:25.623  5769  6055 D BatteryService: online:4, current avg:395, charge type:1, POGO powered:false, power sharing:false, high voltage charger:false, charger_type:0, capacity:280000, misc_event:0xf0000, current_event:0x8000, current_now:363
+09-04 01:55:25.623  5769  5978 D MotionRecognitionService:   onReceive : ACTION_BATTERY_CHANGED, Plugged: 2
+09-04 01:55:25.623  5769  5978 I MotionRecognitionService: [TA] In/out: true, curr state: 1
+09-04 01:55:25.623  5769  5978 I MotionRecognitionService: [TA] Before receiving the SAR request for Main. Return.
+09-04 01:55:25.624  6138  6138 D SemBigDataInfoController: Intent : android.intent.action.BATTERY_CHANGED
+09-04 01:55:25.624  5769  5769 D SemWifiApBroadcastReceiver: Received : android.intent.action.BATTERY_CHANGED
+09-04 01:55:25.624  5769  5769 D AdaptiveBrightnessLongtermModelBuilder: Received android.intent.action.BATTERY_CHANGED
+09-04 01:55:25.624  6166  6166 I AODBatteryManager: updateBatteryData: ACTION_BATTERY_CHANGED
+09-04 01:55:25.625  6166  6166 I AODBatteryManager: saveBatteryData : AOD BatteryData [mBatteryLevel=24, mBatteryStatus=CHARGING, mBatteryPlugType=USB, mBatteryPlugged=true, mRemainingChargeTime=20516000, mBatteryChargingType=1, mBatteryChargerType=NORMAL, mBatteryOnline=USB, mBatterySwellingMode=NONE, mBatteryProtectMode=false]
+09-04 01:55:25.626  6166  6166 I PowerUI : mBootCompleted = true |  mFullyConnected = true
+09-04 01:55:25.626  6166  6166 I PowerUI : BATTERY_HEALTH_CHECK extraHealth=2 mBatteryMiscEvent=983040
+09-04 01:55:25.626  6166  6166 D PowerUI : priorPlugType = 2 mPlugType = 2 priorBatteryStatus = 2 mBatteryStatus = 2
+09-04 01:55:25.626  6166  6166 I PowerUI : oldMisalign : false, curMisalign : false
+09-04 01:55:25.626  6166  6166 D PowerUI.Notification: showChargingNotice oldChargingType : 1 currentChargingType : 1 oldChargingTime : 20516000 mChargingTime : 20516000
+09-04 01:55:25.626  6166  6166 D PowerUI.Notification: There is no change about charging status, so return!
+09-04 01:55:25.626  6166  6166 D PowerUI : Battery swelling mode - priorBatterySwellingMode = 0 mBatterySwellingMode = 0 mBatteryStatus = 2
+

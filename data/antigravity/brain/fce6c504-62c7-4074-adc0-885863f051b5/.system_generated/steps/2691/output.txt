@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Hamkor Bank - VISA ending balance on iOS: 1.18
+

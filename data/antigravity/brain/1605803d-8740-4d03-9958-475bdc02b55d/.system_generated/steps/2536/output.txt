@@ -1,0 +1,4 @@
+{"File":"C:\\TBuild\\tdesktop\\out\\Telegram\\Telegram.vcxproj","LineNumber":143,"LineContent":"      \u003cGenerateDebugInformation\u003eDebugFastLink\u003c/GenerateDebugInformation\u003e"}
+{"File":"C:\\TBuild\\tdesktop\\out\\Telegram\\Telegram.vcxproj","LineNumber":211,"LineContent":"      \u003cGenerateDebugInformation\u003etrue\u003c/GenerateDebugInformation\u003e"}
+{"File":"C:\\TBuild\\tdesktop\\out\\Telegram\\Telegram.vcxproj","LineNumber":280,"LineContent":"      \u003cGenerateDebugInformation\u003etrue\u003c/GenerateDebugInformation\u003e"}
+{"File":"C:\\TBuild\\tdesktop\\out\\Telegram\\Telegram.vcxproj","LineNumber":349,"LineContent":"      \u003cGenerateDebugInformation\u003etrue\u003c/GenerateDebugInformation\u003e"}

@@ -1,0 +1,44 @@
+
+The command exited with code 0.
+Output:
+=== ANDROID STARTING BALANCES (2026-08-11) ===
+   ('Difference', '2026-08-11', 'Saving (UZS)', '3000000.0', '7', 'UZS_UZS')
+   ('Difference', '2026-08-11', 'Tanga (UZS)', '10100.0', '7', 'UZS_UZS')
+   ('Difference', '2026-08-11', 'Cash - Pocket', '17000.0', '7', 'UZS_UZS')
+   ('Difference', '2026-08-11', 'Cash - Pocket', '41000.0', '7', 'UZS_UZS')
+   ('Difference', '2026-08-11', 'Cash - Wallet (USD)', '4776729.847200001', '7', 'UZS_USD')
+   ('Difference', '2026-08-11', 'Cash - Wallet (UZS)', '1736000.0', '7', 'UZS_UZS')
+   ('Difference', '2026-08-12', 'Cash - Pocket', '17000.0', '1', 'UZS_UZS')
+   ('Difference', '2026-08-13', 'IpakYuli Bank - UzCard', '1050000.0', '7', 'UZS_UZS')
+   ('Difference', '2026-08-13', 'NBU - HUMO', '694479.0', '7', 'UZS_UZS')
+   ('Difference', '2026-08-13', 'Hamkor Bank - HUMO', '277362.42', '7', 'UZS_UZS')
+   ('Difference', '2026-08-13', 'Hamkor Bank - UzCard', '230095.51', '7', 'UZS_UZS')
+   ('Difference', '2026-08-13', 'Hamkor Bank - VISA', '17076.80920374', '7', 'UZS_USD')
+   ('Difference', '2026-08-13', 'UZUM - VISA', '1413.0', '7', 'UZS_UZS')
+   ('Difference', '2026-08-14', 'Hamkor Bank - VISA', '29973.979791179998', '7', 'UZS_USD')
+   ('Difference', '2026-08-17', 'Cash - Pocket', '5000.0', '7', 'UZS_UZS')
+   ('Difference', '2026-08-21', 'Cash - Pocket', '5000.0', '1', 'UZS_UZS')
+   ('Difference', '2026-08-24', 'Cash - Pocket', '2000.0', '0', 'UZS_UZS')
+   ('Difference', '2026-08-28', 'Hamkor Bank - HUMO', '29958.42', '8', 'UZS_UZS')
+   ('Difference', '2026-08-28', 'Cash - Pocket', '10000.0', '1', 'UZS_UZS')
+   ('Difference', '2026-08-29', 'Cash - Pocket', '2000.0', '7', 'UZS_UZS')
+   ('Difference', '2026-09-02', 'Hamkor Bank - VISA', '1791.27', '0', 'UZS_USD')
+   ('Difference', '2026-09-03', 'Cash - Pocket', '10000.0', '7', 'UZS_UZS')
+
+=== IOS ACCOUNTS LIST WITH METADATA ===
+  Cash (Wallet - UZS)       | UID: 1 | Curr: UZS_UZS | Tx Count: 1390 | Last Tx: 2026-08-10
+  Bank Accounts             | UID: 2 | Curr: UZS_UZS | Tx Count: 0 | Last Tx: None
+  Card                      | UID: 3 | Curr: UZS_UZS | Tx Count: 3 | Last Tx: 2025-04-04
+  UzCard (HB)               | UID: 079C430E-5830-461E-A079-13CE8DF1E42B | Curr: UZS_UZS | Tx Count: 160 | Last Tx: 2026-08-10
+  Humo (HB)                 | UID: A1B16599-168A-4CF2-B24D-E2CEFB8D9A78 | Curr: UZS_UZS | Tx Count: 289 | Last Tx: 2026-08-10
+  VISA (HB)                 | UID: FD80A9BC-8389-4363-9F94-D308D01275B0 | Curr: UZS_USD | Tx Count: 107 | Last Tx: 2026-08-10
+  Cash B-day (UZS)          | UID: 488F6987-6B0B-43DB-9457-941A259B44AB | Curr: UZS_UZS | Tx Count: 83 | Last Tx: 2026-07-29
+  Tanga                     | UID: D86BF2DD-9475-471C-8867-26567472CBE0 | Curr: UZS_UZS | Tx Count: 4 | Last Tx: 2026-05-16
+  ATTO (Virtual)            | UID: 14E5DB53-47A3-4B18-9F6F-17E9ED4F0702 | Curr: UZS_UZS | Tx Count: 1 | Last Tx: 2026-01-09
+  Humo (NBU)                | UID: 1D24817F-39CD-4B3A-A6E2-F30ED2BFCFAC | Curr: UZS_UZS | Tx Count: 48 | Last Tx: 2026-08-01
+  Cash (Pocket)             | UID: 6EF0DD5A-0D97-4261-BAB4-76E7C933C5B4 | Curr: UZS_UZS | Tx Count: 992 | Last Tx: 2026-08-10
+  VISA (UZUM)               | UID: BC41BD8D-95CA-464F-A295-0A8AFE26C39D | Curr: UZS_UZS | Tx Count: 7 | Last Tx: 2026-05-20
+  UzCard (Ipak yuli)        | UID: C29D3020-1723-42C9-8877-35C8ED317733 | Curr: UZS_UZS | Tx Count: 2 | Last Tx: 2026-08-10
+  Cash (Wallet - USD)       | UID: 84787323-FB8E-4382-A2B7-0CF4CEE108B1 | Curr: UZS_USD | Tx Count: 1 | Last Tx: 2026-08-10
+  Cash B-Day (USD)          | UID: BD26B48E-189E-4BE0-A5B9-59B9E64B0058 | Curr: UZS_USD | Tx Count: 0 | Last Tx: None
+

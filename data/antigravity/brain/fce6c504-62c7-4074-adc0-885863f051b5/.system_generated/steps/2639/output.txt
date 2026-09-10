@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+(130, 'UZS_USD', 63967.36, 5.0, None)
+(248, 'UZS_USD', 2096850.2, 163.9, None)
+(249, 'UZS_USD', 2007295.89, 156.9, None)
+(258, 'UZS_USD', 37356.94, 2.92, None)
+(281, 'UZS_USD', 89554.31, 7.0, None)
+(305, 'UZS_USD', 36333.46, 2.84, None)
+(307, 'UZS_USD', 1279.35, 0.1, None)
+(322, 'UZS_USD', 12025.86, 0.94, None)
+(342, 'UZS_USD', 25586.95, 2.0, None)
+(363, 'UZS_USD', 37356.94, 2.92, None)
+

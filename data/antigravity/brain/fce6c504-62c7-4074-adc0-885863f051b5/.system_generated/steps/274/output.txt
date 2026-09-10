@@ -1,0 +1,29 @@
+The search for ""Magisk" "su" prompt request response socket site:github.com/topjohnwu/Magisk" returned the following summary:
+Magisk manages superuser (root) requests through a client-server architecture centered around a background daemon, `magiskd`[1][2].
+
+### The Mechanism
+When an application or a user in a shell executes the `su` command, the following process occurs:
+
+1.  **Request Initiation:** The `su` binary (which is accessible to apps) is executed[1][3]. Crucially, this binary does **not** change the UID/GID itself[1][3].
+2.  **Socket Communication:** The `su` client connects to the `magiskd` daemon via a secure UNIX domain socket (e.g., `/data/adb/magisk/magisk64` or similar paths depending on the architecture)[4].
+3.  **Authentication & Authorization:**
+    *   The client passes the calling application's UID and PID to the daemon[4][5].
+    *   `magiskd` verifies this request against its internal database (typically stored in `/data/adb/magisk.db`) to check if the app has been previously granted or denied root access[6][4].
+4.  **User Prompt:** If the request is new or requires confirmation, `magiskd` interacts with the Magisk app (Magisk Manager) to display a user interface prompt, allowing the user to grant or deny the request[1][6].
+5.  **Execution:** Once authorized, `magiskd` (which runs as root) performs the necessary SELinux domain transitions (e.g., to `u:r:magisk:s0`) and forks a new process to provide the requesting app with an elevated root shell[7][4][2].
+
+### Troubleshooting "No Prompt" Issues
+If an app requests root but no prompt appears, it is often due to:
+*   **Automatic Rejection:** Check the Magisk app settings to ensure it is not configured to "Auto-deny" root requests[5].
+*   **Daemon Communication:** Verify that `magiskd` is running correctly. If logcat shows `su: request rejected` or `write failed with 32: Broken pipe`, it indicates the communication between the client and the daemon is failing or being blocked[5].
+*   **Hidden App Conflicts:** If the Magisk app was hidden, sometimes a conflict between the stub and the full app can prevent the prompt from displaying[8].
+
+Sources:
+[1] [stackexchange.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQO5e60eMXlWHrbE4PrDOqicbDwbLOYsYHkrKt2zIyRYNhqodGRN0HFgkqc6vV1YtZE-cg5MXj_nalmvxA_saFyePxqW64XU9338RnziIE9dZtmH0wvwg86gIEr4EFT3sJT0sJws6WZkGP6HFEXAQ-1t6-I9shCFuxy1IOgg==)
+[2] [stackexchange.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-oUKawe4UKeY16cNrKoK997aP-mX-yG70f8TEn-oGTy2NZEDWkocx3DDTH-NTBsBWRwauNPZfln794cCyXERLZBfLNItOo4CdFJHgQJRtPfRxZE575vmZgnCbtNJE1bT5G0OdDVPhT-QaE6MqxXCecyzKf608KjqSqBPijFEOL4aiU3BIJlnTx7eXgMCiU3S7u19lc-V5OfmsH-autaU-qhRDJA8g9PLUBTk=)
+[3] [stackexchange.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQO5e60eMXlWHrbE4PrDOqicbDwbLOYsYHkrKt2zIyRYNhqodGRN0HFgkqc6vV1YtZE-cg5MXj_nalmvxA_saFyePxqW64XU9338RnziIE9dZtmH0wvwg86gIEr4EFT3sJT0sJws6WZkGP6HFEXAQ-1t6-I9shCFuxy1IOgg==)
+[4] [magiskguide.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8P_DCZPQQrDMTWrUDsT_wPh4GTtc_a3WAojiKZfRv6WvoC4FEG81UtV2_0lACN9CbSaDuYRZLk5Rze4XzfMAw5Pre18n88cl7RkZ-OFV2Eg--_ZqIlOo=)
+[5] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOK1V74DlENKqiEbKul7oLSbLaBdwe0U63sqtYF_jmCRp9axClQDmEn52Z0swBgFVY7801bmeLgTW7aOdUr3t4E_0SG8GXtuwbg4I_GDwTo2HrEy5SSf53MPG3WdMFJL-HGfghmtEvdTvM8pDktZGtVk5wEClZRYkI23pXvaMNdms=)
+[6] [stackexchange.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv3xSAVP2onYfO0aboYfms5V0BagfuSI8FaUCSa6-P7tkf2BNPyLx35Qj8TgeiO3UMKlrnD3cvy4rm0Mr1ym-5bjtcswBG-vohthnAsJEJMHGils6aeTAZrNC8Oiwzlkg6zKPvMr4zu2HgREQIVvSGhKu9kRLa1uz1W17Eyb_hw32GhvNkbAZcAqy0MzupzJjSRsZ4r9c5KJBDjwhOiNxvFAjmRXIZVVcOSTQ=)
+[7] [quora.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLnPOUzh63urJ05TBna_NIIzaI7o6_UArzIpsPbkN-Ahn9TOzjUmyuxNOhkKQ3myXyM2COoRU9KuRc6avFRelmWT45E8bEumg1xstEoH2gEqe3i_oBeS6Q94f5JJwCaQtk7LFz8IGARZrYuXJ9_Hvbql6MrWSiykYTUyEgVrf6IIR6OoyuSNJ1Uz2dNvWTqFCtUv5LNw2LZ_0DTrtgds25gc8EIqLpY7yM)
+[8] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLSLHpByJ1YkObcoeeHISaxeHSY8tyGeh8oTGcVvg5fB-9HkS-OxhBpGBWvYZsFyaNy9n2koP-Go11FLpL7R2GSL3-CXUFc2JB3yYYdEL-Hn7_uHmJzqG8zyyU1Bjj_Qp3)

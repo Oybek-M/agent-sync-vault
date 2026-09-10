@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+107: static void MaybeBackupBeforeMigration();
+109: static QString dbFilePath() {
+187: static void MaybeBackupBeforeMigration() {
+188: const auto path = dbFilePath();
+250: MaybeBackupBeforeMigration();
+252: const QByteArray pathUtf8 = dbFilePath().toUtf8();
+2284: return QFileInfo(dbFilePath()).size();
+2676: QFile::copy(dbFilePath(), targetPath);
+2683: const QString currentDb = dbFilePath();
+2863: if (!QFile::copy(dbFilePath(), stageDir + "/actioned_messages.db")) {
+

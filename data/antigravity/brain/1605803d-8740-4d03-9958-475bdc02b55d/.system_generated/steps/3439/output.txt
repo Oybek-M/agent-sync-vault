@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'Telegram/CMakeLists.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync_client.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync_client.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tools/sync-selftest/main.cpp', LF will be replaced by CRLF the next time Git touches it
+

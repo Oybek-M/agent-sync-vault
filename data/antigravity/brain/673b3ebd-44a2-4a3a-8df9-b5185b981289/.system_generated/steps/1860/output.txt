@@ -1,0 +1,254 @@
+
+The command exited with code 0.
+Output:
+<truncated 1 lines>
++
++	if (sqlite3_prepare_v2(gDb, peerSql, -1, &peerStmt, nullptr) == SQLITE_OK) {
++		while (sqlite3_step(peerStmt) == SQLITE_ROW) {
++			AmbiguousLegacyPeer entry;
++			entry.peerId = colText(peerStmt, 0);
++			entry.legacyCount = sqlite3_column_int(peerStmt, 1);
++			if (!entry.peerId.isEmpty()) {
++				result.append(entry);
++			}
++		}
++		sqlite3_finalize(peerStmt);
++	}
++
++	// 2. Har bir peer uchun nomzod akkauntlarni va ularning yozuvlar sonini
++	// o'qiymiz. SELECT ochiq turgan holda boshqa operatsiya qilmaslik uchun
++	// avval barcha peer'lar o'qib olingan.
++	sqlite3_stmt *candStmt = nullptr;
++	const char *const candSql =
++		"SELECT account_id, COUNT(*) "
++		"FROM actioned_messages "
++		"WHERE peer_id = ? AND account_id <> 0 "
++		"GROUP BY account_id "
++		"ORDER BY COUNT(*) DESC, account_id ASC";
++
++	if (sqlite3_prepare_v2(gDb, candSql, -1, &candStmt, nullptr) == SQLITE_OK) {
++		for (auto &peer : result) {
++			bindText(candStmt, 1, peer.peerId);
++			while (sqlite3_step(candStmt) == SQLITE_ROW) {
++				const auto accId = sqlite3_column_int64(candStmt, 0);
++				const auto cnt = sqlite3_column_int(candStmt, 1);
++				peer.candidates.append(accId);
++				peer.candidateCounts.append(cnt);
++			}
++			sqlite3_reset(candStmt);
++			sqlite3_clear_bindings(candStmt);
++		}
++		sqlite3_finalize(candStmt);
++	}
++
++	return result;
++}
++
++int AssignLegacyRows(const QString &peerId, qint64 accountId) {
++	if (peerId.isEmpty() || accountId <= 0) {
++		return 0;
++	}
++	Init();
++	if (!gDb) return 0;
++
++	// UPDATE operatsiyasini alohida tranzaksiya ichida bajaramiz.
++	if (!execSql("BEGIN")) {
++		return 0;
++	}
++
++	int changed = 0;
++	sqlite3_stmt *stmt = nullptr;
++	// Qat'iy talablar:
++	// 1. Faqat shu peer_id: WHERE peer_id = ?
++	// 2. Faqat legacy qatorlar: AND account_id = 0 (noldan farqli qatorlarga aslo tegmaydi)
++	const char *const updateSql =
++		"UPDATE actioned_messages "
++		"SET account_id = ? "
++		"WHERE peer_id = ? AND account_id = 0";
++
++	if (sqlite3_prepare_v2(gDb, updateSql, -1, &stmt, nullptr) == SQLITE_OK) {
++		sqlite3_bind_int64(stmt, 1, accountId);
++		bindText(stmt, 2, peerId);
++		if (sqlite3_step(stmt) == SQLITE_DONE) {
++			changed = sqlite3_changes(gDb);
++		}
++		sqlite3_finalize(stmt);
++	}
++
++	execSql("COMMIT");
++
++	if (changed > 0) {
++		// Qatorlar yangi accountId ga o'tgach, in-memory keshlar (gDeletedCache,
++		// gEditedCache, gLoadedPeers, gPeersWithDeleted) eski holatni saqlamasligi
++		// uchun shu peer'ga tegishli barcha kesh yozuvlarini tozalaymiz.
++		QMutexLocker locker(&gCacheMutex);
++		for (auto it = gLoadedPeers.begin(); it != gLoadedPeers.end();) {
++			if (it->peerId == peerId) {
++				gDeletedCache.remove(*it);
++				gEditedCache.remove(*it);
++				gPeersWithDeleted.remove(*it);
++				it = gLoadedPeers.erase(it);
++			} else {
++				++it;
++			}
++		}
++		// accountId=0 bo'lgan sintetik yozuvlar ham tozalansin
++		const PeerKey zeroKey{ .accountId = 0, .peerId = peerId };
++		gDeletedCache.remove(zeroKey);
++		gEditedCache.remove(zeroKey);
++		gPeersWithDeleted.remove(zeroKey);
++		gLoadedPeers.remove(zeroKey);
++	}
++
++	return changed;
++}
++
+ Sha256Report BackfillMediaSha256(const QString &archiveRoot) {
+ 	Init();
+ 	auto report = Sha256Report();
+diff --git a/Telegram/SourceFiles/custom_db.h b/Telegram/SourceFiles/custom_db.h
+index 467d05d68c..e83f6a8677 100644
+--- a/Telegram/SourceFiles/custom_db.h
++++ b/Telegram/SourceFiles/custom_db.h
+@@ -243,6 +243,21 @@ struct MediaPeerSummary {
+ // archiveRoot — ~/customizationMainFolder. Nechta yozuv o'zgargani qaytadi.
+ int ReconcileMediaIndex(const QString &archiveRoot);
+ 
++// A21-C: legacy (account_id = 0) yozuvlari bir necha akkauntda uchraydigan
++// peer'lar. Egasini qoida bilan aniqlab bo'lmaydi -- foydalanuvchi tanlaydi.
++struct AmbiguousLegacyPeer {
++    QString peerId;
++    int legacyCount = 0;            // shu peer'dagi account_id = 0 qatorlar
++    QVector<qint64> candidates;     // noldan farqli account_id'lar
++    QVector<int> candidateCounts;   // har nomzodning qatorlari (candidates bilan bir tartibda)
++};
++
++[[nodiscard]] QVector<AmbiguousLegacyPeer> GetAmbiguousLegacyPeers();
++
++// Tanlangan peer'ning BARCHA account_id = 0 qatorlarini accountId ga
++// biriktiradi. Nechta qator o'zgargani qaytadi.
++int AssignLegacyRows(const QString &peerId, qint64 accountId);
++
+ // Bir martalik BACKFILL skaneri: media_index v7 da paydo bo'lgan, ya'ni
+ // undan OLDIN arxivlangan fayllar indeksda yo'q va shuning uchun
+ // eksportga tushmaydi. Bu funksiya medias/ daraxtini aylanib chiqib,
+diff --git a/Telegram/SourceFiles/custom_tab_storage.cpp b/Telegram/SourceFiles/custom_tab_storage.cpp
+index f83676c38b..b16f1d63c6 100644
+--- a/Telegram/SourceFiles/custom_tab_storage.cpp
++++ b/Telegram/SourceFiles/custom_tab_storage.cpp
+@@ -258,11 +258,113 @@ void fillStorageTab(
+ 						.arg(report.hashed)
+ 						.arg(QString::number(mb, 'f', 1))
+ 						.arg(report.missing)
+-						.arg(report.failed));
+ 			});
+ 		});
+ 	}
+ 
++	// 3b-bo'lim: Egasi noma'lum yozuvlar (Standart yopiq)
++	const auto s3b = AddCollapsibleSection(
++		content,
++		u"👤 Egasi noma'lum yozuvlar"_q,
++		false);
++	{
++		s3b->add(
++			object_ptr<Ui::FlatLabel>(
++				s3b,
++				rpl::single(u"Bu yozuvlar ko'p akkauntli tizimdan oldin saqlangan bo'lib, bir nechta akkauntingizda uchraydi. Birini tanlasangiz, yozuvlar boshqa akkauntlaringizdan yashiriladi."_q),
++				st::customModHintLabel),
++			st::boxRowPadding);
++
++		const auto ambiguousPeers = CustomDB::GetAmbiguousLegacyPeers();
++		if (ambiguousPeers.isEmpty()) {
++			s3b->add(
++				object_ptr<Ui::FlatLabel>(
++					s3b,
++					rpl::single(u"Egasi noma'lum noaniq yozuvlar mavjud emas."_q),
++					st::customModHintLabel),
++				st::boxRowPadding);
++		} else {
++			for (const auto &peer : ambiguousPeers) {
++				Ui::AddSkip(s3b, 8);
++				auto name = CustomSettings::GetPeerDisplayName(peer.peerId);
++				if (name.isEmpty()) {
++					auto ok = false;
++					const auto rawId = peer.peerId.toULongLong(&ok);
++					if (ok && rawId) {
++						if (const auto window = Core::App().activeWindow()) {
++							if (const auto c = window->sessionController()) {
++								const auto p = c->session().data().peerLoaded(PeerId(rawId));
++								if (p) {
++									name = p->name();
++									CustomSettings::RememberPeerName(peer.peerId, name);
++								}
++							}
++						}
++					}
++				}
++				if (name.isEmpty()) {
++					name = peer.peerId;
++				}
++
++				const auto title = QString(u"%1 (%2 ta yozuv)"_q)
++					.arg(name)
++					.arg(peer.legacyCount);
++
++				s3b->add(
++					object_ptr<Ui::FlatLabel>(
++						s3b,
++						rpl::single(title),
++						st::defaultSubsectionTitle),
++					st::defaultSubsectionTitlePadding);
++
++				for (int i = 0; i < peer.candidates.size(); ++i) {
++					const auto accId = peer.candidates[i];
++					const auto cnt = peer.candidateCounts[i];
++					const auto btnText = QString(u"→ %1 (%2 ta yozuv shu akkauntda)"_q)
++						.arg(accId)
++						.arg(cnt);
++
++					const auto btn = s3b->add(
++						object_ptr<Ui::SettingsButton>(
++							s3b,
++							rpl::single(btnText),
++							st::settingsButtonNoIcon));
++
++					const auto legacyCount = peer.legacyCount;
++					const auto peerId = peer.peerId;
++
++					btn->setClickedCallback([=] {
++						const auto window = Core::App().activeWindow();
++						if (!window) return;
++
++						const auto confirmText = QString(
++							u"\"%1\" chatidagi %2 ta eski yozuvni %3 akkauntiga biriktirmoqchimisiz?\n\n"
++							"Ogohlantirish: bu yozuvlar boshqa akkauntlaringizda ko'rinmay qoladi."_q)
++							.arg(name)
++							.arg(legacyCount)
++							.arg(accId);
++
++						window->show(Ui::MakeConfirmBox({
++							.text = confirmText,
++							.confirmed = [=](Fn<void()> close) {
++								close();
++								const auto moved = CustomDB::AssignLegacyRows(peerId, accId);
++								Ui::Toast::Show(QString(
++									u"%1 ta yozuv %2 akkauntiga biriktirildi."_q)
++									.arg(moved)
++									.arg(accId));
++								if (onArchiveChanged) {
++									onArchiveChanged();
++								}
++							},
++							.confirmText = u"Biriktirish"_q,
++						}));
++					});
++				}
++			}
++		}
++	}
++
+ 	// 4-bo'lim: Eksport va tiklash (Standart yopiq)
+ 	const auto s4 = AddCollapsibleSection(content, u"📤 Eksport va tiklash"_q, false);
+ 	{
+

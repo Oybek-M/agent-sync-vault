@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 5
+    cur.execute(" SELECT domain relativePath fileID FROM Files WHERE relativePath LIKE %AddressBook% OR relativePath LIKE %Contact% \)
+                ^
+SyntaxError: unterminated string literal (detected at line 5)
+

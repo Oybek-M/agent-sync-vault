@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+MAIN INCOME CATEGORIES:
+ID:  1 | UID: 1                                    | TX:  279 | NAME: '🤑 Allowance'
+ID:  2 | UID: 2                                    | TX:   32 | NAME: '💰 Salary'
+ID:  3 | UID: 3                                    | TX:    4 | NAME: '💵 Petty cash'
+ID:  4 | UID: 4                                    | TX:   19 | NAME: '🏅 Bonus'
+ID: 55 | UID: e57b3d64-0c96-44c7-b681-33bab36f10d6 | TX:   86 | NAME: 'Return'
+ID: 57 | UID: 2d25fb7d-46d6-484b-87f6-665cc38a0965 | TX:    2 | NAME: 'Sotish/Sotib olish'
+ID:  5 | UID: 5                                    | TX:   72 | NAME: 'Other'
+

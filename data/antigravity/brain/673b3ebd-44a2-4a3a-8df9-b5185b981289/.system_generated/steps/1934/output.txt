@@ -1,0 +1,29 @@
+
+The command exited with code 0.
+Output:
+commit e058842e88d8a0eac60975ffb003dc7e63fa4875
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 19:34:45 2026 +0500
+
+    fix(ui): size the custom window tabs to their labels
+    
+    The tab bar split its width evenly - width() / _names.size() - which
+    ignored how long each label is. With the eighth tab added, every tab got
+    about 85px: 'Arxiv' wasted roughly 45px of it while 'Sinxronizatsiya'
+    needed about 115px and was clipped. The space was there, just handed out
+    wrong.
+    
+    Widths are now proportional to the measured label width, with the
+    remainder given to the last tab so the bar reaches the edge, and elision
+    as a fallback when the window is genuinely too narrow. Measurement always
+    uses the semibold font even for inactive tabs, because otherwise
+    selecting a tab would change its width and shift its neighbours.
+    
+    mousePressEvent reads the same cached widths as paintEvent - computing
+    them separately would land clicks on the wrong tab.
+
+ Telegram/SourceFiles/custom_tab_common.cpp   | 115 ++++++++++++++++++++-------
+ Telegram/SourceFiles/custom_tab_common.h     |   6 ++
+ Telegram/SourceFiles/styles/custom_mod.style |   2 +
+ 3 files changed, 94 insertions(+), 29 deletions(-)
+

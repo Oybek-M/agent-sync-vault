@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+1569: ## Task 11: Regressiya tekshiruvi (qoida K5)
+1634: 7. **Sync o'chiq bo'lganda hech qanday regressiya yo'q** (Task 11).
+

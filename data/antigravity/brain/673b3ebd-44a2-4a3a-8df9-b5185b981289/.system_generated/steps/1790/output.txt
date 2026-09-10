@@ -1,0 +1,6 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_settings.cpp","LineNumber":1111,"LineContent":"QString GetPeerDisplayName(const QString \u0026peerId) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_settings.h","LineNumber":295,"LineContent":"[[nodiscard]] QString GetPeerDisplayName(const QString \u0026peerId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_settings.h","LineNumber":297,"LineContent":"// 2026-08-24: yengil nom keshi. GetPeerDisplayName() ilgari faqat"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_archive.cpp","LineNumber":87,"LineContent":"\t\t\t\tCustomSettings::GetPeerDisplayName(msg.peerId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_archive.cpp","LineNumber":185,"LineContent":"\t\t\t\t\tCustomSettings::GetPeerDisplayName(rec.peerId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_storage.cpp","LineNumber":352,"LineContent":"\t\t\t\tauto name = CustomSettings::GetPeerDisplayName(summary.peerId);"}

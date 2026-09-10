@@ -1,0 +1,42 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+ACTIVITY MANAGER SETTINGS (dumpsys activity settings) activity_manager_constants:
+ACTIVITY MANAGER ALLOWED ASSOCIATION STATE (dumpsys activity allowed-associations)
+ACTIVITY MANAGER PENDING INTENTS (dumpsys activity intents)
+ACTIVITY MANAGER BROADCAST STATE (dumpsys activity broadcasts)
+    Handler (com.android.server.am.ActivityManagerService$MainHandler) {3d01a09} @ 79119490
+      Looper (ActivityManager, tid 32) {380040e}
+        Message 0: { when=+42s850ms what=58 target=com.android.server.am.ActivityManagerService$MainHandler }
+        Message 1: { when=+2m1s772ms what=27 target=com.android.server.am.ActivityManagerService$MainHandler }
+        Message 2: { when=+18m54s901ms callback=com.android.server.appop.AppOpsService$1 target=com.android.server.am.ActivityManagerService$MainHandler }
+ACTIVITY MANAGER BROADCAST STATS STATE (dumpsys activity broadcast-stats)
+ACTIVITY MANAGER CONTENT PROVIDERS (dumpsys activity providers)
+ACTIVITY MANAGER URI PERMISSIONS (dumpsys activity permissions)
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+ACTIVITY MANAGER RECENT TASKS (dumpsys activity recents)
+ACTIVITY MANAGER LAST ANR (dumpsys activity lastanr)
+ACTIVITY MANAGER STARTER (dumpsys activity starter)
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+ACTIVITY MANAGER RUNNING PROCESSES (dumpsys activity processes)
+    android.app.ActivityManager$UidObserver: 0 / Max 8ms
+    android.app.ActivityManager$UidObserver: 0 / Max 11ms
+    android.app.ActivityManager$UidObserver: 0 / Max 6ms
+ACTIVITY MANAGER USERS (dumpsys activity users)
+ACTIVITY MANAGER LOCALE CHANGED HISTORY
+ACTIVITY MANAGER META DATA COLLECTOR
+ACTIVITY MANAGER MARs (dumpsys activity mars)
+ACTIVITY MANAGER MARs HISTORY (dumpsys activity mars history)
+[09/05 13:58:50.745] [UFZ] [activity com.realbyteapps.moneymanagerfree 10315 09/05 13:29:26.273]
+ACTIVITY MANAGER Freecess (dumpsys activity freecess)
+    time="2026-09-05 22:21:00" type=ACTIVITY_RESUMED package=com.samsung.android.app.contacts class=com.samsung.android.contacts.legacy.vcard.ImportVCardActivity instanceId=58639244 taskRootPackage=com.samsung.android.app.contacts taskRootClass=com.samsung.android.contacts.legacy.vcard.ImportVCardActivity flags=0x0 
+    time="2026-09-05 22:21:01" type=ACTIVITY_PAUSED package=com.samsung.android.app.contacts class=com.samsung.android.contacts.legacy.vcard.ImportVCardActivity instanceId=58639244 taskRootPackage=com.samsung.android.app.contacts taskRootClass=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity flags=0x0 
+    time="2026-09-05 22:21:01" type=ACTIVITY_RESUMED package=com.samsung.android.app.contacts class=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity instanceId=137023081 taskRootPackage=com.samsung.android.app.contacts taskRootClass=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity flags=0x0 
+    time="2026-09-05 22:21:01" type=ACTIVITY_PAUSED package=com.samsung.android.app.contacts class=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity instanceId=137023081 taskRootPackage=com.samsung.android.app.contacts taskRootClass=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity flags=0x0 
+    time="2026-09-05 22:21:01" type=ACTIVITY_STOPPED package=com.samsung.android.app.contacts class=com.samsung.android.contacts.legacy.vcard.ImportVCardActivity instanceId=58639244 taskRootPackage=com.samsung.android.app.contacts taskRootClass=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity flags=0x0 
+    time="2026-09-05 22:21:01" type=ACTIVITY_STOPPED package=com.samsung.android.app.contacts class=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity instanceId=137023081 taskRootPackage=com.samsung.android.app.contacts taskRootClass=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity flags=0x0 
+    Wake lock ActivityManager-Sleep: 842ms partial (34 times) max=610 actual=2716 realtime
+

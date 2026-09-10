@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+Total contacts with phones in Master VCF: 452
+Missing contacts with phones: 21
+ - Muhammadxon | ['+998 501119248'] | photo: False
+ - Shamsiddin | B | ['+998934035107'] | photo: False
+ - FreeLineUz | ['+998992368200'] | photo: False
+ - Xurshida | V | ['+998 94-470-81-77', '+998 94-934-22-32'] | photo: True
+ - Mubina | A | ['+998 88-799-07-30', '+998 88-834-74-76', '+998 97-831-99-29', '+998978319929'] | photo: True
+ - Ro�zixon | A | ['+998 93-217-89-80'] | photo: True
+ - Murodjon Aka | ['+998934207818'] | photo: False
+ - Laylo | A | Tolqinova | 3-akk | ['+998 94 560 00 14'] | photo: False
+ - Saidjaxon | Aka | ['+998 88-665-67-17', '+998 94-004-03-73'] | photo: False
+ - Bekmurod Aka | CHQBT | ['+998 94-104-68-68'] | photo: False
+ - Komila Opa | Biologiya | ['+998910641570'] | photo: False
+ - Ozodbek | a | ['+998 90 269 38 03'] | photo: False
+ - Rashida Opa | ['+998 93-244-82-94'] | photo: False
+ - Islombek Jiyan | ['+998334770818'] | photo: False
+ - Dilrabo Opa | Ustoz | ['+998 99-313-29-65'] | photo: False
+ - Mayramoy | V | ['+966544396152', '+998 93-278-77-59'] | photo: True
+ - Matnazarov Tajmirza Domla amaliyot | ['+998978336407'] | photo: False
+ - Rustam Aka Zamdekan | ['+998912907075'] | photo: False
+ - Suzanna Klaus | ['+447591029616'] | photo: False
+ - Ulug'bek Husainov | ['+998908615705'] | photo: False
+ - No Caller Id | ['unknown'] | photo: False
+

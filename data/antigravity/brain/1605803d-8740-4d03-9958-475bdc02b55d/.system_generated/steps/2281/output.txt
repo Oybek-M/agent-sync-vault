@@ -1,0 +1,6 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\main\\main_session.cpp","LineNumber":59,"LineContent":"#include \"custom_activity_history.h\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\main\\main_session.cpp","LineNumber":60,"LineContent":"#include \"custom_archive.h\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\main\\main_session.cpp","LineNumber":61,"LineContent":"#include \"custom_db.h\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\main\\main_session.cpp","LineNumber":62,"LineContent":"#include \"custom_media_quota.h\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\main\\main_session.cpp","LineNumber":63,"LineContent":"#include \"custom_settings.h\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\main\\main_session.cpp","LineNumber":189,"LineContent":"\t// skaneri esa fonda ketadi (custom_media_quota.cpp izohiga qarang)."}

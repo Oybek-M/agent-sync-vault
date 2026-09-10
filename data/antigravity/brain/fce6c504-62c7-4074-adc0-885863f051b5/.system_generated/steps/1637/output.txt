@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+Count raw_contacts: 4829
+Error: * daemon not running; starting now at tcp:5037
+* daemon started successfully
+

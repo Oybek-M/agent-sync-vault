@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+  mCurrentFocus=Window{fba9c6b u0 Bouncer}
+  mFocusedApp=ActivityRecord{805fb3c u0 dcu.c.pwgbmtsqcty/K.g t1289}
+

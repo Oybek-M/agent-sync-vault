@@ -1,0 +1,23 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_db.h. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -565,6 +565,17 @@
+ // yaxlitligini buzadi. O'chirilgan bo'lsa true qaytaradi.
+ [[nodiscard]] bool DeleteActivityEntry(qint64 id);
+ 
++// Task 7c: Sinxronizatsiya orqali kelgan tombstone uchun faollik yozuvini o'chiradi.
++// `source != 'observed'` to'sig'i bu yerda ATAYLAB YO'Q: bu amal foydalanuvchi
++// tomonidan boshqa qurilmada qilingan o'chirishni takrorlaydi.
++// O'chirilgan yozuv eng so'nggi holat keshida bo'lsa, kesh ham yangilanadi.
++[[nodiscard]] bool DeleteActivityEntryForSync(qint64 id);
++
++// Tombstone / sync delete va kesh tozalash yordamchilari (Task 7c)
++bool DeleteDeletedMessageForSync(const PeerKey &key, long long msgId);
++bool DeleteEditedMessageForSync(const PeerKey &key, long long msgId);
++bool DeleteMediaIndexForSync(const PeerKey &key, long long msgId);
++
+ // Shu peer/field uchun eng oxirgi yozilgan qiymatni qaytaradi.
+ // Qaytish qiymati: true — topildi (outValue to'ldirildi), false — hali
+ // hech qanday yozuv yo'q (birinchi kuzatish bo'ladi).
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

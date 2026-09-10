@@ -1,0 +1,48 @@
+
+The command exited with code 1.
+Output:
+At line:1 char:120
++ ... riveType, @{Name='SizeRemainingGB';Expression={[math]::Round(.SizeRem ...
++                                                                  ~
+Missing ')' in method call.
+At line:1 char:120
++ ... SizeRemainingGB';Expression={[math]::Round(.SizeRemaining/1GB, 2)}},  ...
++                                                ~~~~~~~~~~~~~~~~~~
+Unexpected token '.SizeRemaining/1GB' in expression or statement.
+At line:1 char:138
++ ... izeRemainingGB';Expression={[math]::Round(.SizeRemaining/1GB, 2)}}, @ ...
++                                                                 ~
+Missing argument in parameter list.
+At line:1 char:105
++ ... SystemLabel, DriveType, @{Name='SizeRemainingGB';Expression={[math]:: ...
++                                                                 ~
+Missing closing '}' in statement block or type definition.
+At line:1 char:141
++ ... eRemainingGB';Expression={[math]::Round(.SizeRemaining/1GB, 2)}}, @{N ...
++                                                                  ~
+The hash literal was incomplete.
+At line:1 char:141
++ ... RemainingGB';Expression={[math]::Round(.SizeRemaining/1GB, 2)}}, @{Na ...
++                                                                 ~
+Unexpected token ')' in expression or statement.
+At line:1 char:142
++ ... emainingGB';Expression={[math]::Round(.SizeRemaining/1GB, 2)}}, @{Nam ...
++                                                                 ~
+Unexpected token '}' in expression or statement.
+At line:1 char:143
++ ... mainingGB';Expression={[math]::Round(.SizeRemaining/1GB, 2)}}, @{Name ...
++                                                                 ~
+Unexpected token '}' in expression or statement.
+At line:1 char:188
++ ... maining/1GB, 2)}}, @{Name='SizeGB';Expression={[math]::Round(.Size/1G ...
++                                                                  ~
+Missing ')' in method call.
+At line:1 char:188
++ ... /1GB, 2)}}, @{Name='SizeGB';Expression={[math]::Round(.Size/1GB, 2)}}
++                                                           ~~~~~~~~~
+Unexpected token '.Size/1GB' in expression or statement.
+Not all parse errors were reported.  Correct the reported errors and try again.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingEndParenthesisInMethodCall
+ 
+

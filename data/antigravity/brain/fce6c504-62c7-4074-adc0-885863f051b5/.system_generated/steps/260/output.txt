@@ -1,0 +1,36 @@
+
+The command exited with code 0.
+Output:
+Classes count: 31
+Class: LC; extends Landroid/content/ContentProvider;
+Class: LE; extends Landroid/content/BroadcastReceiver;
+Class: LF; extends Ljava/lang/Object;
+Class: LG; extends Landroid/app/Application;
+Class: LH; extends Ljava/lang/Object;
+Class: LK; extends Ljava/io/FilterInputStream;
+Class: LO; extends Ljava/lang/ClassLoader;
+Class: LP; extends Ljava/lang/Object;
+Class: LT; extends Landroid/app/Activity;
+Class: LU; extends Ljava/lang/Object;
+Class: LW; extends Ljava/lang/Object;
+Class: LX; extends Landroid/content/BroadcastReceiver;
+Class: LZ; extends Ljava/lang/Object;
+Class: Lb; extends Ljava/lang/Object;
+Class: Lc; extends Ljava/lang/Object;
+Class: Lf; extends Landroid/app/AppComponentFactory;
+Class: Lg; extends Ljava/lang/Object;
+Class: Lh; extends Landroid/content/ContextWrapper;
+Class: Lk; extends Ljava/lang/Object;
+Class: Lp; extends Ldalvik/system/DexClassLoader;
+Class: Lr; extends Ljava/lang/Object;
+Class: Ls; extends Ljava/lang/Object;
+Class: Lt; extends Ljava/lang/Object;
+Class: Lu; extends Ljava/lang/Object;
+Class: Lw; extends Ljava/lang/Object;
+Class: Lx; extends Ljava/lang/Object;
+Class: LF/G; extends LG;
+Class: LN; extends Ljava/lang/Object;
+Class: Lm; extends Ls;
+Class: Ls/K; extends Lf;
+Class: Lv; extends Ljava/lang/Object;
+

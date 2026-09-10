@@ -1,0 +1,54 @@
+
+The command exited with code 0.
+Output:
+09-04 01:23:27.187  5451  5451 I SurfaceFlinger: SFWD update time=3466403461059
+09-04 01:23:27.590  5162  5162 D io_stats: !@   8,0 r 141372 7700612 w 57569 1186556 d 7833 285792 f 19517 31558 iot 69984 60186 th 102400 0 0 pt 0 inp 0 0 3466.803
+09-04 01:23:27.901  5773  6808 E Tethering: [api31.BpfCoordinatorShimImpl] ERROR Fail to fetch tethering stats from BPF map: : getNextMapKey failed: EBADF (Bad file descriptor)
+09-04 01:23:27.901  5773  6808 E Tethering: android.system.ErrnoException: getNextMapKey failed: EBADF (Bad file descriptor)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfMap.getNextMapKey(Native Method)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfMap.getNextRawKey(BpfMap.java:199)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfMap.getNextKeyInternal(BpfMap.java:177)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfMap.getFirstKey(BpfMap.java:206)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfMap.forEach(BpfMap.java:243)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at com.android.networkstack.tethering.apishim.api31.BpfCoordinatorShimImpl.tetherOffloadGetStats(BpfCoordinatorShimImpl.java:241)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfCoordinator.updateForwardedStats(BpfCoordinator.java:1844)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfCoordinator.lambda$new$0(BpfCoordinator.java:249)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfCoordinator.$r8$lambda$11zi2so53-tPlRpKnlSkWOpxReo(Unknown Source:0)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfCoordinator$$ExternalSyntheticLambda0.run(Unknown Source:2)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at android.os.Handler.handleCallback(Handler.java:938)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at android.os.Looper.loopOnce(Looper.java:226)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at android.os.Looper.loop(Looper.java:313)
+09-04 01:23:27.901  5773  6808 E Tethering: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+09-04 01:23:27.902  5773  6808 E Tethering: [BpfCoordinator] ERROR Problem fetching tethering stats
+09-04 01:23:29.319  5773  5961 E SatsServiceData: Failed to connect daemon - java.io.IOException: Connection refused
+09-04 01:23:31.871  1166  1166 I teecl   : NW> Starting log for teecl
+09-04 01:23:31.872  1166  1166 I SecureStorage: [SPID(00000000)      daemon_version_print:88] Secure Storage Daemon version 3.1.1, release, TEEgris.
+09-04 01:23:31.872  1166  1166 I SecureStorage: [SPID(00000000)                      main:96] Secure Storage Daemon is preparing to run
+09-04 01:23:31.916  1166  1166 I SecureStorage: [SPID(00000000)                ListenHidl:230] Secure Storage Daemon successfully connected to TA or driver
+09-04 01:23:31.916  1166  1166 I SecureStorage: [SPID(00000000)                ListenHidl:233] Secure Storage Daemon is initialized
+09-04 01:23:31.917  1166  1166 D hw-ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-04 01:23:31.920  5049  5049 I hwservicemanager: getTransport: Cannot find entry vendor.samsung.hardware.security.securestorage@3.0::ISehSecureStorage/default in either framework or device VINTF manifest.
+09-04 01:23:31.921  1166  1166 E HidlServiceManagement: Service vendor.samsung.hardware.security.securestorage@3.0::ISehSecureStorage/default must be in VINTF manifest in order to register/get.
+09-04 01:23:31.921  1166  1166 E SecureStorage: [SPID(00000000)       ss_hidl_service.cpp:490] Can't register SecureStorage service
+09-04 01:23:31.922  1166  1166 I SecureStorage: [SPID(00000000)                ListenHidl:260] Secure Storage Daemon stopped
+09-04 01:23:32.910  5773  6808 E Tethering: [api31.BpfCoordinatorShimImpl] ERROR Fail to fetch tethering stats from BPF map: : getNextMapKey failed: EBADF (Bad file descriptor)
+09-04 01:23:32.910  5773  6808 E Tethering: android.system.ErrnoException: getNextMapKey failed: EBADF (Bad file descriptor)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfMap.getNextMapKey(Native Method)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfMap.getNextRawKey(BpfMap.java:199)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfMap.getNextKeyInternal(BpfMap.java:177)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfMap.getFirstKey(BpfMap.java:206)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfMap.forEach(BpfMap.java:243)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at com.android.networkstack.tethering.apishim.api31.BpfCoordinatorShimImpl.tetherOffloadGetStats(BpfCoordinatorShimImpl.java:241)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfCoordinator.updateForwardedStats(BpfCoordinator.java:1844)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfCoordinator.lambda$new$0(BpfCoordinator.java:249)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfCoordinator.$r8$lambda$11zi2so53-tPlRpKnlSkWOpxReo(Unknown Source:0)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at com.android.networkstack.tethering.BpfCoordinator$$ExternalSyntheticLambda0.run(Unknown Source:2)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at android.os.Handler.handleCallback(Handler.java:938)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at android.os.Looper.loopOnce(Looper.java:226)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at android.os.Looper.loop(Looper.java:313)
+09-04 01:23:32.910  5773  6808 E Tethering: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+09-04 01:23:32.910  5773  6808 E Tethering: [BpfCoordinator] ERROR Problem fetching tethering stats
+09-04 01:23:34.321  5773  5961 E SatsServiceData: Failed to connect daemon - java.io.IOException: Connection refused
+

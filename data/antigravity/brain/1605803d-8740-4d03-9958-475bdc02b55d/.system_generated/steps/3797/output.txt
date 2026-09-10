@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+[Oybek 146e58d] feat: add archive target seam and manual download target with traversal guards
+ 5 files changed, 480 insertions(+), 2 deletions(-)
+ create mode 100644 src/CustomSync.Services/Storage/Targets/IArchiveTarget.cs
+ create mode 100644 src/CustomSync.Services/Storage/Targets/ManualDownloadTarget.cs
+ create mode 100644 tests/CustomSync.Tests/ArchiveTargetTests.cs
+

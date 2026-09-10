@@ -1,0 +1,11 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-3418
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-3418.log
+Log output:
+<truncated 16 lines>
+vior. [C:\TBuild\tdesktop\out\cmake\external\rlottie\external_rlottie_bundled.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (libcmark-gfm-extensions_static.dir\Release\) contains files shared from another project (libcmark-gfm-extensions_static.vcxproj).  This can lead to incorrect clean and rebuild behavior. [C:\TBuild\tdesktop\out\cmake\external\cmark_gfm\cmark-gfm-build\extensions\libcmark-gfm-extensions_static.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (libcmark-gfm_static.dir\Release\) contains files shared from another project (libcmark-gfm_static.vcxproj).  This can lead to incorrect clean and rebuild behavior. [C:\TBuild\tdesktop\out\cmake\external\cmark_gfm\cmark-gfm-build\src\libcmark-gfm_static.vcxproj]
+  custom_sync_client.cpp
+
+Last progress: 5s ago

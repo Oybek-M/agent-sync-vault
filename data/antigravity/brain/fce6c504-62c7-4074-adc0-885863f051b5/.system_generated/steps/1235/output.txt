@@ -1,0 +1,9 @@
+
+The command exited with code 1.
+Output:
+Traceback (most recent call last):
+  File "C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\find_contacts.py", line 10, in <module>
+    cur.execute("SELECT domain, relativePath, fileID FROM Files WHERE relativePath LIKE '%AddressBook%' OR relativePath LIKE '%Contact%'")
+    ^^^^^^^^^^^
+AttributeError: '_GeneratorContextManager' object has no attribute 'execute'
+

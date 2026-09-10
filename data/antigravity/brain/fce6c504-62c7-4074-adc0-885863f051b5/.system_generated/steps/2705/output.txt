@@ -1,0 +1,40 @@
+
+The command exited with code 0.
+Output:
+Inserted 3087 iPhone transactions.
+
+--- RECONCILIATION ADJUSTMENTS ---
+Matched [Cash - Pocket]: target=58000.00, ios_bal=58000.00, delta=+0.00 (NO adjustment needed!)
+Matched [IpakYuli Bank - UzCard]: target=1050000.00, ios_bal=1050000.00, delta=+0.00 (NO adjustment needed!)
+Adjusted [Hamkor Bank - UzCard]: target=230095.51, ios_bal=230092.51, delta=+3.00 (DO_TYPE=7, amt=3.00)
+Matched [Cash - Wallet (USD)]: target=400.00, ios_bal=400.00, delta=+0.00 (NO adjustment needed!)
+Adjusted [Hamkor Bank - HUMO]: target=277362.42, ios_bal=317255.82, delta=-39893.40 (DO_TYPE=8, amt=39893.40)
+Adjusted [Hamkor Bank - VISA]: target=1.43, ios_bal=1.18, delta=+0.25 (DO_TYPE=7, amt=0.25)
+Matched [UZUM - VISA]: target=1413.00, ios_bal=1413.00, delta=+0.00 (NO adjustment needed!)
+Matched [Saving (UZS)]: target=3000000.00, ios_bal=3000000.00, delta=+0.00 (NO adjustment needed!)
+Matched [Cash - Wallet (UZS)]: target=1736000.00, ios_bal=1736000.00, delta=+0.00 (NO adjustment needed!)
+Adjusted [Tanga (UZS)]: target=10100.00, ios_bal=9610.00, delta=+490.00 (DO_TYPE=7, amt=490.00)
+Matched [NBU - HUMO]: target=694479.00, ios_bal=694479.00, delta=+0.00 (NO adjustment needed!)
+
+=== FINAL VERIFIED BALANCES (IS_DEL = 0) ===
+[Accounts  ] Accounts                  | Curr: UZS_USD | Balance:            0.00
+[Card      ] Card                      | Curr: UZS_USD | Balance:            0.00
+[Card      ] UZUM - VISA               | Curr: UZS_UZS | Balance:         1413.00
+[Card      ] Hamkor Bank - VISA        | Curr: UZS_USD | Balance:            1.33
+[Card      ] Hamkor Bank - UzCard      | Curr: UZS_UZS | Balance:        26479.51
+[Card      ] Hamkor Bank - HUMO        | Curr: UZS_UZS | Balance:         3942.00
+[Card      ] NBU - HUMO                | Curr: UZS_UZS | Balance:      1691883.00
+[Card      ] IpakYuli Bank - UzCard    | Curr: UZS_UZS | Balance:      1400000.00
+[Card      ] ATTO (Virtual)            | Curr: UZS_UZS | Balance:         2000.00
+[Card      ] Card (Old iOS)            | Curr: UZS_UZS | Balance:      -668318.00
+[Debit Card] UZUM - VISA               | Curr: UZS_UZS | Balance:            0.00
+[Savings   ] Saving (UZS)              | Curr: UZS_UZS | Balance:      3000000.00
+[Savings   ] Tanga (UZS)               | Curr: UZS_UZS | Balance:        10100.00
+[Savings   ] Savings (USD)             | Curr: UZS_USD | Balance:            0.00
+[Cash      ] Cash - Pocket             | Curr: UZS_UZS | Balance:            0.00
+[Cash      ] Cash - Wallet (UZS)       | Curr: UZS_UZS | Balance:            0.00
+[Cash      ] Cash - Wallet (USD)       | Curr: UZS_USD | Balance:            0.00
+[Cash      ] Cash - Pocket             | Curr: UZS_UZS | Balance:        -3000.00
+[Cash      ] Cash - Wallet (USD)       | Curr: UZS_USD | Balance:          650.24
+[Cash      ] Cash - Wallet (UZS)       | Curr: UZS_UZS | Balance:       705000.00
+

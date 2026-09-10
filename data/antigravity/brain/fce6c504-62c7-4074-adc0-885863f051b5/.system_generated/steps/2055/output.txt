@@ -1,0 +1,50 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 9
+    cur.execute(" SELECT fileID relativePath file FROM Files WHERE domain=CameraRollDomain AND relativePath LIKE Media/DCIM/% AND flags=1 LIMIT 5
+                ^
+SyntaxError: unterminated string literal (detected at line 9)
+\)
+rows = cur.fetchall()
+t0 = time.time()
+total_bytes = 0
+for file_id, rel_path, file_bplist in rows:
+    file_plist = utils.FilePlist(file_bplist)
+    inner_key = b._keybag.unwrapKeyForClass(file_plist.protection_class, file_plist.encryption_key)
+    out_p = os.path.join(r'C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch', 
+os.path.basename(rel_path))
+    b._decrypt_file_to_disk(file_id=file_id, key=inner_key, file_plist=file_plist, output_filepath=out_p)
+    sz = os.path.getsize(out_p)
+    total_bytes += sz
+    os.remove(out_p)
+t1 = time.time()
+print(f'Decrypted 5 files ({total_bytes/(1024*1024):.2f} MB) in {t1-t0:.3f}s! Speed: 
+{(total_bytes/(1024*1024))/(t1-t0):.2f} MB/s')
+ : The term '\)
+rows = cur.fetchall()
+t0 = time.time()
+total_bytes = 0
+for file_id, rel_path, file_bplist in rows:
+    file_plist = utils.FilePlist(file_bplist)
+    inner_key = b._keybag.unwrapKeyForClass(file_plist.protection_class, file_plist.encryption_key)
+    out_p = os.path.join(r'C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch', 
+os.path.basename(rel_path))
+    b._decrypt_file_to_disk(file_id=file_id, key=inner_key, file_plist=file_plist, output_filepath=out_p)
+    sz = os.path.getsize(out_p)
+    total_bytes += sz
+    os.remove(out_p)
+t1 = time.time()
+print(f'Decrypted 5 files ({total_bytes/(1024*1024):.2f} MB) in {t1-t0:.3f}s! Speed: 
+{(total_bytes/(1024*1024))/(t1-t0):.2f} MB/s')
+' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the 
+name, or if a path was included, verify that the path is correct and try again.
+At line:9 char:149
++ ... lDomain' AND relativePath LIKE 'Media/DCIM/%' AND flags=1 LIMIT 5;\")
++                                                                       ~~~
+    + CategoryInfo          : ObjectNotFound: (\)
+rows = cur.f...0):.2f} MB/s')
+:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

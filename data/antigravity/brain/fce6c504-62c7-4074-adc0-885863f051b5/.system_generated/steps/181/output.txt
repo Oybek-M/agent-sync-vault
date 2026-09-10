@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+root          5338     1 12478840  5368                     0 S magiskd
+

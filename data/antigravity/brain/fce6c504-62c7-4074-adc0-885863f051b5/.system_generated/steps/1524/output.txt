@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+Row: 692 _id=741, display_name=Mubina | DC, account_type=org.telegram.messenger, account_name=1474449522
+Row: 693 _id=742, display_name=Mubina | A, account_type=org.telegram.messenger, account_name=1474449522
+Row: 1674 _id=1820, display_name=Mubina | DC, account_type=org.telegram.messenger, account_name=1474449522
+Row: 1675 _id=1821, display_name=Mubina | A, account_type=org.telegram.messenger, account_name=1474449522
+Row: 2311 _id=3324, display_name=Mubina | iBOS, account_type=org.telegram.messenger, account_name=1474449522
+Row: 2810 _id=3858, display_name=Mubina | DC, account_type=org.telegram.messenger, account_name=1474449522
+Row: 2811 _id=3859, display_name=Mubina | A, account_type=org.telegram.messenger, account_name=1474449522
+Row: 2812 _id=3861, display_name=Mubina | iBOS, account_type=org.telegram.messenger, account_name=1474449522
+Row: 3531 _id=5092, display_name=Mubina | A, account_type=org.telegram.messenger, account_name=1474449522
+Row: 4047 _id=5681, display_name=Mubina | ATM, account_type=com.google, account_name=oybekmuxtaraliyev@gmail.com
+Row: 4053 _id=5687, display_name=Mubina | DC, account_type=com.google, account_name=oybekmuxtaraliyev@gmail.com
+Row: 4065 _id=5699, display_name=Mubina | iBOS, account_type=com.google, account_name=oybekmuxtaraliyev@gmail.com
+Row: 4772 _id=6406, display_name=Mubina | iBOS, account_type=com.whatsapp, account_name=WhatsApp
+

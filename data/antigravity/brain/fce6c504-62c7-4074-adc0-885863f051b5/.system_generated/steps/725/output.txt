@@ -1,0 +1,12 @@
+
+The command exited with code 1.
+Output:
+Free : The term 'Free' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:4 char:39
++ dumpsys meminfo | grep -E \"Total RAM|Free RAM|Used RAM|Lost RAM\"
++                                       ~~~~
+    + CategoryInfo          : ObjectNotFound: (Free:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

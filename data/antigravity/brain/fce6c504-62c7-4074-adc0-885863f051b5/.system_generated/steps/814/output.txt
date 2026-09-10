@@ -1,0 +1,12 @@
+
+The command exited with code 1.
+Output:
+kids : The term 'kids' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:72
++ ... 47WH shell "su -c 'pm list packages | grep -i -E \"bixby|kids|ar.*emo ...
++                                                              ~~~~
+    + CategoryInfo          : ObjectNotFound: (kids:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

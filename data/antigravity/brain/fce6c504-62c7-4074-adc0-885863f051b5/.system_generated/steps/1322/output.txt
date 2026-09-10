@@ -1,0 +1,20 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-1320
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-1320.log
+Log output:
+<truncated 3642 lines>
+522, account_type=org.telegram.messenger
+      1 Row: 989 account_name=1474449522, account_type=org.telegram.messenger
+      1 Row: 99 account_name=primary.sim.account_name, account_type=vnd.sec.contact.sim
+      1 Row: 990 account_name=1474449522, account_type=org.telegram.messenger
+      1 Row: 991 account_name=1474449522, account_type=org.telegram.messenger
+      1 Row: 992 account_name=1474449522, account_type=org.telegram.messenger
+      1 Row: 993 account_name=1474449522, account_type=org.telegram.messenger
+      1 Row: 994 account_name=1474449522, account_type=org.telegram.messenger
+      1 Row: 995 account_name=1474449522, account_type=org.telegram.messenger
+      1 Row: 996 account_name=1474449522, account_type=org.telegram.messenger
+      1 Row: 997 account_name=1474449522, account_type=org.telegram.messenger
+      1 Row: 998 account_name=1474449522, account_type=org.telegram.messenger
+      1 Row: 999 account_name=1474449522, account_type=org.telegram.messenger
+
+Last progress: 3s ago

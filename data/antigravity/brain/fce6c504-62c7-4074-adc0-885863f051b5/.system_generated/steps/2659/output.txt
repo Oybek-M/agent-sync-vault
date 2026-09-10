@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+(45, '3', None, 653000.0, '1', 'Dori darmon', '2025-03-25')
+(50, '3', None, 15318.0, '1', 'MuhammadAli akaga', '2025-03-30')
+(59, '3', None, 468318.0, '0', 'Difference', '2025-04-04')
+

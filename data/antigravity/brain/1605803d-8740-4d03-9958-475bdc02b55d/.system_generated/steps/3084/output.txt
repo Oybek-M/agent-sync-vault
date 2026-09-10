@@ -1,0 +1,10 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_common.cpp","LineNumber":3,"LineContent":"// Eslatma: `gInstance` va `ShowCustomBox()` ATAYLAB shu yerda emas,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_common.cpp","LineNumber":7,"LineContent":"// to'liq tur kerak. Tab fayllari esa faqat `ShowCustomBox()` ni"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":162,"LineContent":"\t\tShowCustomBox(ChoosePeerBox("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":173,"LineContent":"\t\t\t\tShowCustomBox(Box([=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":276,"LineContent":"\t\tShowCustomBox(ChoosePeerBox("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":311,"LineContent":"\t\t\tShowCustomBox(CustomActivityHistory::MakeHistoryBox("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":331,"LineContent":"\t\tShowCustomBox(ChoosePeerBox("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":366,"LineContent":"\t\t\tShowCustomBox(CustomActivityHistory::MakeHistoryBox("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_chats.cpp","LineNumber":103,"LineContent":"\t\tShowCustomBox(ChoosePeerBox("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_chats.cpp","LineNumber":478,"LineContent":"\t\tShowCustomBox(ChoosePeerBox("}

@@ -1,0 +1,63 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+  CustomSync.Api -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\bin\Debug\net8.0\CustomSync.Api.dll
+  CustomSync.Tests -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll
+Test run for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:01.86]     CustomSync.Tests.StorageMetricsTests.Empty_database_reports_zero_without_dividing_by_zero [FAIL]
+[xUnit.net 00:00:01.91]     CustomSync.Tests.StorageMetricsTests.Zero_growth_with_capacity_reports_null_days_until_full [FAIL]
+[xUnit.net 00:00:02.06]     CustomSync.Tests.StorageMetricsTests.Server_younger_than_window_reflects_observed_days_not_fixed_seven [FAIL]
+[xUnit.net 00:00:02.06]     CustomSync.Tests.StorageMetricsTests.Disk_over_capacity_reports_zero_days_until_full [FAIL]
+[xUnit.net 00:00:02.09]     CustomSync.Tests.StorageMetricsTests.Media_inside_window_contributes_to_daily_growth [FAIL]
+  Failed CustomSync.Tests.StorageMetricsTests.Empty_database_reports_zero_without_dividing_by_zero [128 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.StatsService.SummaryAsync(Nullable`1 diskCapacityBytes, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs:line 68
+   at CustomSync.Tests.StorageMetricsTests.Empty_database_reports_zero_without_dividing_by_zero() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs:line 56
+   at CustomSync.Tests.StorageMetricsTests.Empty_database_reports_zero_without_dividing_by_zero() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs:line 64
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.StorageMetricsTests.Zero_growth_with_capacity_reports_null_days_until_full [43 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.StatsService.SummaryAsync(Nullable`1 diskCapacityBytes, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs:line 68
+   at CustomSync.Tests.StorageMetricsTests.Zero_growth_with_capacity_reports_null_days_until_full() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs:line 76
+   at CustomSync.Tests.StorageMetricsTests.Zero_growth_with_capacity_reports_null_days_until_full() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs:line 79
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.StorageMetricsTests.Server_younger_than_window_reflects_observed_days_not_fixed_seven [150 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.StatsService.SummaryAsync(Nullable`1 diskCapacityBytes, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs:line 68
+   at CustomSync.Tests.StorageMetricsTests.Server_younger_than_window_reflects_observed_days_not_fixed_seven() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs:line 97
+   at CustomSync.Tests.StorageMetricsTests.Server_younger_than_window_reflects_observed_days_not_fixed_seven() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs:line 102
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.StorageMetricsTests.Disk_over_capacity_reports_zero_days_until_full [4 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.StatsService.SummaryAsync(Nullable`1 diskCapacityBytes, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs:line 68
+   at CustomSync.Tests.StorageMetricsTests.Disk_over_capacity_reports_zero_days_until_full() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs:line 142
+   at CustomSync.Tests.StorageMetricsTests.Disk_over_capacity_reports_zero_days_until_full() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs:line 146
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.StorageMetricsTests.Media_inside_window_contributes_to_daily_growth [20 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.StatsService.SummaryAsync(Nullable`1 diskCapacityBytes, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs:line 68
+   at CustomSync.Tests.StorageMetricsTests.Media_inside_window_contributes_to_daily_growth() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs:line 120
+   at CustomSync.Tests.StorageMetricsTests.Media_inside_window_contributes_to_daily_growth() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\StorageMetricsTests.cs:line 126
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     5, Passed:     0, Skipped:     0, Total:     5, Duration: 217 ms - CustomSync.Tests.dll (net8.0)
+

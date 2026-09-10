@@ -1,0 +1,7 @@
+
+Encountered error in step execution: context canceled
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+/data/data/com.samsung.android.providers.contacts/databases/contacts2.db
+

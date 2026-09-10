@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\TBuild
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----           6/30/26   2:03 PM                .claude-dev-helper                                                   
+d-----            8/2/26   2:32 AM                DesktopPrivate                                                       
+d-----           5/16/26   8:43 PM                Libraries                                                            
+d-----            9/7/26  12:17 PM                st-build                                                             
+d-----            9/7/26  12:08 PM                tdesktop                                                             
+d-----           8/14/26  12:11 AM                ThirdParty                                                           
+d-----           8/25/26   2:46 PM                wstest                                                               
+-a----           8/25/26   2:36 PM            881 build_qtwebsockets.bat                                               
+
+
+

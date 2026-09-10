@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync_client.cpp', LF will be replaced by CRLF the next time Git touches it
+diff --git a/Telegram/SourceFiles/custom_sync_client.cpp b/Telegram/SourceFiles/custom_sync_client.cpp
+index d75dcaf545..2d77acc30a 100644
+--- a/Telegram/SourceFiles/custom_sync_client.cpp
++++ b/Telegram/SourceFiles/custom_sync_client.cpp
+@@ -233,14 +233,6 @@ void Client::enroll(
+                 ? dt.toSecsSinceEpoch()
+                 : (QDateTime::currentSecsSinceEpoch() + 3600);
+ 
+-            // Master key: faqat birinchi marta (mavjud bo'lmasa) yaratiladi!
+-            // Mavjud bo'lsa hech qachon almashtirilmaydi (tarix undecryptable bo'lib qolmasligi uchun).
+-            // OGOHLANTIRISH / XAVF: Ikkinchi qurilma bugun boshqa master key yaratadi (gap)!
+-            if (!Outbox::EnsureMasterKeyCreated()) {
+-                if (done) done(false, QStringLiteral("master_key_creation_failed"));
+-                return;
+-            }
+-
+             if (done) done(true, QString());
+         } else {
+             if (done) done(false, resp.error.isEmpty() ? QStringLiteral("enroll_failed") : resp.error);
+

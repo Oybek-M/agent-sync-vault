@@ -1,0 +1,39 @@
+
+The command exited with code 0.
+Output:
+
+   Id ProcessName
+   -- -----------
+ 6316 Antigravity
+ 8720 Antigravity
+12168 Antigravity
+13556 Antigravity
+18732 Antigravity
+19520 Antigravity
+ 2820 claude     
+ 3544 claude     
+ 6644 claude     
+ 8696 claude     
+ 9532 claude     
+14320 claude     
+17680 claude     
+18760 claude     
+19916 claude     
+23300 claude     
+23724 claude     
+24040 claude     
+24180 claude     
+24288 claude     
+24660 claude     
+24784 claude     
+25384 claude     
+25476 claude     
+25564 claude     
+25592 claude     
+26196 claude     
+26252 claude     
+26308 claude     
+28012 claude     
+
+
+

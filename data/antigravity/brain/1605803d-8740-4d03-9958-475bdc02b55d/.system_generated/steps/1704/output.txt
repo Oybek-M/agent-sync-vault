@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:561:|---|---|---|
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:562:| `deleted` | xabar id | `{text, 
+sender_id, is_out, is_media}` |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:563:| `edited` | xabar id | `{old_text, 
+new_text, is_out}` |
+> docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:564:| `activity` | 0 | `{field, old_value, 
+has_old_value, new_value}` |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:565:| `ghost_read` | o'qilgan max id | `{}` 
+(metadata yetarli) |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:566:| `setting` | 0 | `{key, value}` |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:567:| `peer_directory` | 0 | `{entries: 
+[{peer_hash, name, username, type}]}` |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:568:| `media_index` | xabar id (manfiy 
+bo'lishi mumkin) | 0.4 ga qarang |
+  docs\superpowers\specs\2026-07-29-multi-device-sync-backend-design.md:569:| `tombstone` | 
+`SHA256(target_record_id)[0:8]` | `{target_record_id}` |
+
+
+

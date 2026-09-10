@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+Thread Id [ 17380 ] Time[ 00:52:34 ] val[ 0000 ]   start backup service err
+Thread Id [ 17380 ] Time[ 00:52:36 ] val[ 0001 ]   backup encrypt
+Thread Id [ 17380 ] Time[ 00:52:37 ] val[ 0000 ]   backup request
+

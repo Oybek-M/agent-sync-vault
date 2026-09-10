@@ -1,0 +1,9 @@
+
+The command exited with code 1.
+Output:
+<string>:4: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+Traceback (most recent call last):
+  File "<string>", line 5, in <module>
+    res
+NameError: name 'res' is not defined
+

@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Android INOUTCOME IS_DEL: [(0, 228)]
+

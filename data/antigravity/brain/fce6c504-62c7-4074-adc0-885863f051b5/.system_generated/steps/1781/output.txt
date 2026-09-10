@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 4
+    cmd = ['adb', '-s', 'R3CM90447WH', 'shell', f" su -c \\\/data/user/0/com.zalexdev.stryker/files/sqlite3
+                                                ^
+SyntaxError: unterminated f-string literal (detected at line 4)
+

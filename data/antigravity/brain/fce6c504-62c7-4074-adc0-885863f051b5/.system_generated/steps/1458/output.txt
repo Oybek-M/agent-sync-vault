@@ -1,0 +1,15 @@
+
+The command exited with code 1.
+Output:
+sed : The term 'sed' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:2 char:161
++ ... muxtaraliyev@gmail.com --bind account_type:s:com.google | sed 's/.*\\ ...
++                                                               ~~~
+    + CategoryInfo          : ObjectNotFound: (sed:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+/system/bin/sh: no closing quote
+

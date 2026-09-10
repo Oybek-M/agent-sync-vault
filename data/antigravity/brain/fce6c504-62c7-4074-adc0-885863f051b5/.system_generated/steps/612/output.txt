@@ -1,0 +1,74 @@
+
+The command exited with code 1.
+Output:
+<truncated 69 lines>
+Monitor               MyASUS_Splendid                                DISPLAY\SDC4154\1&8713BCA&0&UID0                  
+USB                   USB Composite Device                           USB\VID_0E8D&PID_201D\1152825443002308            
+WPD                   Xiaomi 13 Lite                                 USB\VID_2717&PID_FF48&MI_00\7&23818949&0&0000     
+HIDClass              HID-compliant consumer control device          HID\VID_001F&PID_0B21&MI_03\A&2DD9BA29&0&0000     
+HIDClass              HID-compliant system controller                HID\VID_1EA7&PID_0066&MI_01&COL04\A&2657DFD0&0&...
+USBDevice             Infinix NOTE 40 Pro                            USB\VID_0E8D&PID_201C\1152825443002308            
+USBDevice             Xiaomi 13 Lite                                 USB\VID_18D1&PID_4EE7\5C36D413                    
+WPD                   Infinix NOTE 40 Pro                            USB\VID_0E8D&PID_2008\1152825443002308            
+HIDClass              USB Input Device                               USB\VID_1EA7&PID_0066&MI_01\7&171737D5&5&0001     
+WPD                   Infinix NOTE 40 Pro                            USB\VID_0E8D&PID_201D&MI_00\7&102A6FAB&0&0000     
+Modem                 SAMSUNG Mobile USB Modem #3                    USB\VID_04E8&PID_685D&MODEM\7&6BCC2F5&0&0000      
+USB                   USB Composite Device                           USB\VID_1B3F&PID_2008\6&5280D8E&0&2               
+USB                   SAMSUNG Mobile USB CDC Composite Device        USB\VID_04E8&PID_685D\6&5280D8E&0&1               
+AudioEndpoint         � (4- USB Audio Device)                 SWD\MMDEVAPI\{0.0.0.00000000}.{FE47C929-CA1E-43...
+USB                   SAMSUNG Mobile USB Connectivity Device V2      USB\VID_04E8&PID_6860&CONN2\7&14D20AEC&1&0003     
+HIDClass              USB Input Device                               USB\VID_1B3F&PID_2008&MI_03\7&FF5CD36&0&0003      
+USB                   USB Composite Device                           USB\VID_0E8D&PID_2004\1152825443002308            
+USB                   SAMSUNG Mobile USB Composite Device            USB\VID_04E8&PID_6864\R3CM90447WH                 
+AudioEndpoint         � (5- USB Audio Device)                 SWD\MMDEVAPI\{0.0.0.00000000}.{0DFBB87A-7185-4F...
+HIDClass              HID-compliant vendor-defined device            HID\VID_1EA7&PID_0066&MI_01&COL05\8&3F98E5E&0&0004
+Modem                 SAMSUNG Mobile USB Modem                       USB\VID_04E8&PID_6860&MODEM\7&14D20AEC&1&0001     
+USB                   Generic USB Hub                                USB\VID_214B&PID_7250\6&5280D8E&0&1               
+HIDClass              HID-compliant consumer control device          HID\VID_1B3F&PID_2008&MI_03\8&29F534B6&0&0000     
+MEDIA                 USB PnP Sound Device                           USB\VID_0D8C&PID_013A&MI_00\7&11B4FB5B&0&0000     
+MEDIA                 USB Audio Device                               USB\VID_1B3F&PID_2008&MI_00\7&FF5CD36&0&0000      
+HIDClass              USB Input Device                               USB\VID_1C4F&PID_0002&MI_01\7&1772B7E6&0&0001     
+HIDClass              HID-compliant system controller                HID\VID_1EA7&PID_0066&MI_01&COL04\8&3F98E5E&0&0003
+WPD                   Umrbek                                         SWD\WPDBUSENUM\{71386554-ED4E-11F0-B546-90E8688...
+DiskDrive             PHD 3.0 Silicon-Power USB Device               USBSTOR\DISK&VEN_PHD_3.0&PROD_SILICON-POWER&REV...
+Keyboard              HID Keyboard Device                            HID\VID_1EA7&PID_0066&MI_00\A&1327C392&0&0000     
+HIDClass              HID-compliant consumer control device          HID\VID_1EA7&PID_0066&MI_01&COL03\8&3F98E5E&0&0002
+Net                   SAMSUNG Mobile USB Remote NDIS Network Device  USB\VID_04E8&PID_6864&RNDIS\7&34400CB8&0&0000     
+MEDIA                 USB PnP Sound Device                           USB\VID_0D8C&PID_013A&MI_00\7&246EAC00&0&0000     
+USBDevice             ADB Interface                                  USB\VID_2717&PID_FF48&MI_01\7&23818949&0&0001     
+Mouse                 HID-compliant mouse                            HID\VID_1EA7&PID_0066&MI_01&COL02\8&3F98E5E&0&0001
+System                Microsoft RemoteFX Synth3D VSP Driver          ROOT\SYNTH3DVSP\0000                              
+HIDClass              HID-compliant vendor-defined device            HID\VID_1EA7&PID_0066&MI_01&COL05\A&2657DFD0&0&...
+HIDClass              HID-compliant vendor-defined device            HID\VID_1EA7&PID_0066&MI_01&COL01\8&3F98E5E&0&0000
+Net                   Remote NDIS based Internet Sharing Device #2   USB\VID_04E8&PID_6864&RNDIS\7&1CB68C39&0&0000     
+USB                   USB Composite Device                           USB\VID_001F&PID_0B21\20210726905926              
+AudioEndpoint         �譨� (CS202)                               SWD\MMDEVAPI\{0.0.0.00000000}.{504C69BC-E1E4-4D...
+USBDevice             ADB Interface                                  USB\VID_0E8D&PID_201D&MI_01\7&102A6FAB&0&0001     
+USB                   No Printer Attached                            USBPRINT\UNKNOWNPRINTER\7&2ADDCD50&0&USB002       
+USB                   SAMSUNG Mobile USB Composite Device            USB\VID_04E8&PID_6860\R3CM705YCCH                 
+USBDevice             SM-G977B                                       USB\VID_18D1&PID_D001\R3CM705YCCH                 
+HIDClass              USB Input Device                               USB\VID_1EA7&PID_0066&MI_00\8&2B7D6653&0&0000     
+AndroidUsbDeviceClass SAMSUNG Android ADB Interface                  USB\VID_04E8&PID_6860&ADB\7&2301C815&0&0001       
+AndroidUsbDeviceClass SAMSUNG Android ADB Interface                  USB\VID_04E8&PID_6860&ADB\7&2301C815&0&0004       
+WPD                   Galaxy S10 5G                                  USB\VID_04E8&PID_6860&MS_COMP_MTP&SAMSUNG_ANDRO...
+USB                   USB Printing Support                           USB\VID_0483&PID_070B\6&5280D8E&0&1               
+USB                   USB Printing Support                           USB\VID_0483&PID_070B\6&5280D8E&0&4               
+HIDClass              HID-compliant consumer control device          HID\VID_0D8C&PID_013A&MI_03\8&180D73F4&0&0000     
+USB                   USB Composite Device                           USB\VID_1EA7&PID_0066\8&14934391&0&1              
+HIDClass              USB Input Device                               USB\VID_0D8C&PID_013A&MI_03\7&104B54A&0&0003      
+Volume                Volume                                         STORAGE\VOLUME\{71386554-ED4E-11F0-B546-90E8688...
+AudioEndpoint         1 - newline (AMD High Definition Audio Device) SWD\MMDEVAPI\{0.0.0.00000000}.{545C6A3C-9EF4-46...
+MEDIA                 Microsoft Streaming Clock Proxy                SW\{97EBAACC-95BD-11D0-A3EA-00A0C9223196}\{5317...
+USB                   USB Composite Device                           USB\VID_1EA7&PID_0066\6&5280D8E&0&3               
+USB                   USB Composite Device                           USB\VID_1EA7&PID_0066\6&5280D8E&0&4               
+HIDClass              USB Input Device                               USB\VID_1EA7&PID_0066&MI_01\7&45D8730&2&0001      
+HIDClass              HID-compliant consumer control device          HID\VID_0D8C&PID_013A&MI_03\8&27F31194&0&0000     
+MEDIA                 USB PnP Sound Device                           USB\VID_0D8C&PID_013A&MI_00\7&104B54A&0&0000      
+USBDevice             Apple Mobile Device USB Composite Device       USB\VID_05AC&PID_12A8\00008110001208EC3E29801E    
+HIDClass              USB Input Device                               USB\VID_1EA7&PID_0066&MI_00\7&45D8730&2&0000      
+HIDClass              HID-compliant vendor-defined device            HID\VID_1EA7&PID_0066&MI_01&COL01\A&2657DFD0&0&...
+Keyboard              HID Keyboard Device                            HID\VID_1EA7&PID_0066&MI_00\9&2E5441A5&0&0000     
+HIDClass              USB Input Device                               USB\VID_1EA7&PID_0066&MI_01\9&90167B2&0&0001      
+
+
+

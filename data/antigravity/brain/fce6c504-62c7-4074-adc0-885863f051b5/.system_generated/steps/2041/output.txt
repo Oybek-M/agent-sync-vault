@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 456.01         20.81 FileSystem    C:\                                 ...4-adc0-885863f051b5\scratch
+
+
+

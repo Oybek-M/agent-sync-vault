@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+List of devices attached
+R3CM705YCCH	unauthorized
+
+adb.exe: device unauthorized.
+This adb server's $ADB_VENDOR_KEYS is not set
+Try 'adb kill-server' if that seems wrong.
+Otherwise check for a confirmation dialog on your device.
+

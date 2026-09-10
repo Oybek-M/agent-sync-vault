@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+File size: 57487360 bytes (54.82 MB)
+Member: recovery.img, size: 57481216
+

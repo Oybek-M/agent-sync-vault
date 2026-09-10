@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+
+--- AGENT-SYNC HOLATI ---
+Filial (Branch): master
+Remote URL:     Ulanmagan (Lokal)
+Antigravity saqlangan suhbatlar: 0 ta
+Claude saqlangan loyihalar:     0 ta
+Oxirgi saqlash:  Hali birinchi commit saqlanmagan
+-------------------------
+
+

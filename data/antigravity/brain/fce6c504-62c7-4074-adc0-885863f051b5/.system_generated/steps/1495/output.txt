@@ -1,0 +1,25 @@
+
+The command exited with code 0.
+Output:
+Open contacts databases:
+  id.app.contacts  4080    u0_a110  mem       REG             259,18     32768     263701 /data/data/com.samsung.android.app.contacts/databases/recent_search.db-shm
+  id.app.contacts  4080    u0_a110    6u      REG             259,18      4096     211129 /data/data/com.samsung.android.app.contacts/databases/recent_search.db
+  id.app.contacts  4080    u0_a110   96u      REG             259,18     32992     211855 /data/data/com.samsung.android.app.contacts/databases/recent_search.db-wal
+  id.app.contacts  4080    u0_a110   97u      REG             259,18     32768     263701 /data/data/com.samsung.android.app.contacts/databases/recent_search.db-shm
+  id.app.contacts  4080    u0_a110  115u      REG             259,18      4096     211129 /data/data/com.samsung.android.app.contacts/databases/recent_search.db
+  id.app.contacts  4080    u0_a110  123u      REG             259,18     32992     211855 /data/data/com.samsung.android.app.contacts/databases/recent_search.db-wal
+  d.process.acore  4124   u150_a42  mem       REG             259,18     32768      81943 /data/user/150/com.samsung.android.providers.contacts/databases/profile_sa.db-shm
+  d.process.acore  4124   u150_a42  mem       REG             259,18     32768      81830 /data/user/150/com.samsung.android.providers.contacts/databases/profile.db-shm
+  d.process.acore  4124   u150_a42  mem       REG             259,18     32768      81774 /data/user/150/com.samsung.android.providers.contacts/databases/contacts2.db-shm
+  d.process.acore  4124   u150_a42  mem       REG             259,18     32768      81758 /data/user_de/150/com.samsung.android.providers.contacts/databases/calllog_shadow.db-shm
+  d.process.acore  4124   u150_a42  mem       REG             259,18     32768      81729 /data/user/150/com.samsung.android.providers.contacts/databases/calllog.db-shm
+  d.process.acore  4124   u150_a42   71u      REG             259,18      4096      81726 /data/user/150/com.samsung.android.providers.contacts/databases/calllog.db
+  d.process.acore  4124   u150_a42   72u      REG             259,18    107152      81728 /data/user/150/com.samsung.android.providers.contacts/databases/calllog.db-wal
+  d.process.acore  4124   u150_a42   73u      REG             259,18     32768      81729 /data/user/150/com.samsung.android.providers.contacts/databases/calllog.db-shm
+  d.process.acore  4124   u150_a42   74u      REG             259,18      4096      81726 /data/user/150/com.samsung.android.providers.contacts/databases/calllog.db
+  d.process.acore  4124   u150_a42   75u      REG             259,18    107152      81728 /data/user/150/com.samsung.android.providers.contacts/databases/calllog.db-wal
+  d.process.acore  4124   u150_a42   78u      REG             259,18      4096      81755 /data/user_de/150/com.samsung.android.providers.contacts/databases/calllog_shadow.db
+  d.process.acore  4124   u150_a42   79u      REG             259,18    107152      81757 /data/user_de/150/com.samsung.android.providers.contacts/databases/calllog_shadow.db-wal
+  d.process.acore  4124   u150_a42   80u      REG             259,18     32768      81758 /data/user_de/150/com.samsung.android.providers.contacts/databases/calllog_shadow.db-shm
+  d.process.acore  4124   u150_a42   81u      REG             259,18      4096      81755 /data/user_de/150/com.samsung.android.providers.contacts/databases/calllog_shadow.db
+

@@ -1,0 +1,26 @@
+
+The command exited with code 0.
+Output:
+Updated Premium apps txs: 56
+Updated duplicate Debt txs: 1
+Deleted categories: 6
+
+=== NEW MAIN EXPENSE CATEGORIES ===
+ID:  6 | TX:  609 | NAME: '🍜 Food'
+ID:  7 | TX:   36 | NAME: '👬🏻 Social Life'
+ID:  8 | TX:    0 | NAME: '🐶 Pets'
+ID:  9 | TX: 1321 | NAME: '🚖 Transport'
+ID: 10 | TX:    0 | NAME: '🖼 Culture'
+ID: 11 | TX:   23 | NAME: '🪑 Household'
+ID: 12 | TX:    9 | NAME: '🧥 Apparel'
+ID: 13 | TX:   19 | NAME: '💄 Beauty'
+ID: 14 | TX:   22 | NAME: '🧘🏼 Health'
+ID: 15 | TX:   47 | NAME: '📙 Education'
+ID: 16 | TX:   63 | NAME: '🎁 Gift'
+ID: 56 | TX:    7 | NAME: 'Electronics'
+ID: 58 | TX:   11 | NAME: 'Government'
+ID: 59 | TX:   98 | NAME: 'Debt'
+ID: 17 | TX:  101 | NAME: 'Other'
+ID: 61 | TX:   17 | NAME: 'Party'
+ID: 63 | TX:   57 | NAME: 'Premium apps'
+

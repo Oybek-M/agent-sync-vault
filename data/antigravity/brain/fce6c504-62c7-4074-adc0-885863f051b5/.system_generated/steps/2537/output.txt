@@ -1,0 +1,25 @@
+
+The command exited with code 1.
+Output:
+* : The term '*' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:3 char:171
++ ... neymanagerfree/database/money_android.sqlite \"SELECT count(*), min(W ...
++                                                                 ~
+    + CategoryInfo          : ObjectNotFound: (*:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+\'], capture_output=True, text=True)
+print('Device Live DB Query:', res.stdout.strip())
+ : The term '\'], capture_output=True, text=True)
+print('Device Live DB Query:', res.stdout.strip())
+' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the 
+name, or if a path was included, verify that the path is correct and try again.
+At line:3 char:213
++ ... ATE), max(WDATE) FROM INOUTCOME;\"'], capture_output=True, text=True)
++                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (\'], capture_ou...tdout.strip())
+:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

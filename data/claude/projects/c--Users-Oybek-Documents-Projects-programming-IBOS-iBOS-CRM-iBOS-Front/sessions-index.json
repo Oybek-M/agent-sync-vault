@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "sessionId": "d7eb281f-856f-4c4f-9ccf-92b082c5f6b2",
+      "fullPath": "C:\\Users\\Oybek\\.claude\\projects\\C--Users-Oybek-Documents-Projects-programming-IBOS-iBOS-CRM-iBOS-Front\\d7eb281f-856f-4c4f-9ccf-92b082c5f6b2.jsonl",
+      "fileMtime": 1770116915378,
+      "firstPrompt": "No prompt",
+      "summary": "Credit balance is too low",
+      "messageCount": 2,
+      "created": "2026-02-03T10:56:37.671Z",
+      "modified": "2026-02-03T10:56:37.821Z",
+      "gitBranch": "main",
+      "projectPath": "c:\\Users\\Oybek\\Documents\\Projects programming\\IBOS\\iBOS_CRM\\iBOS_Front",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "0090f890-533f-42cf-8336-5d10d9bd2123",
+      "fullPath": "C:\\Users\\Oybek\\.claude\\projects\\C--Users-Oybek-Documents-Projects-programming-IBOS-iBOS-CRM-iBOS-Front\\0090f890-533f-42cf-8336-5d10d9bd2123.jsonl",
+      "fileMtime": 1770116961605,
+      "firstPrompt": "config",
+      "summary": "Credit balance is too low",
+      "messageCount": 4,
+      "created": "2026-02-03T11:08:34.357Z",
+      "modified": "2026-02-03T11:08:49.755Z",
+      "gitBranch": "main",
+      "projectPath": "C:\\Users\\Oybek\\Documents\\Projects programming\\IBOS\\iBOS_CRM\\iBOS_Front",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "df863904-743f-4828-a5eb-f298aa5b64dd",
+      "fullPath": "C:\\Users\\Oybek\\.claude\\projects\\C--Users-Oybek-Documents-Projects-programming-IBOS-iBOS-CRM-iBOS-Front\\df863904-743f-4828-a5eb-f298aa5b64dd.jsonl",
+      "fileMtime": 1770117051895,
+      "firstPrompt": "can you manage files in this folder",
+      "summary": "Credit balance is too low",
+      "messageCount": 2,
+      "created": "2026-02-03T11:09:20.721Z",
+      "modified": "2026-02-03T11:09:21.724Z",
+      "gitBranch": "main",
+      "projectPath": "C:\\Users\\Oybek\\Documents\\Projects programming\\IBOS\\iBOS_CRM\\iBOS_Front",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "55dc6918-7b5a-4c4b-9945-2cca5a4dab60",
+      "fullPath": "C:\\Users\\Oybek\\.claude\\projects\\C--Users-Oybek-Documents-Projects-programming-IBOS-iBOS-CRM-iBOS-Front\\55dc6918-7b5a-4c4b-9945-2cca5a4dab60.jsonl",
+      "fileMtime": 1770117163072,
+      "firstPrompt": "–version",
+      "summary": "Credit balance is too low",
+      "messageCount": 2,
+      "created": "2026-02-03T11:10:49.982Z",
+      "modified": "2026-02-03T11:10:52.542Z",
+      "gitBranch": "main",
+      "projectPath": "C:\\Users\\Oybek\\Documents\\Projects programming\\IBOS\\iBOS_CRM\\iBOS_Front",
+      "isSidechain": false
+    },
+    {
+      "sessionId": "09156091-e9a5-48d8-a299-a5b018db8bbe",
+      "fullPath": "C:\\Users\\Oybek\\.claude\\projects\\C--Users-Oybek-Documents-Projects-programming-IBOS-iBOS-CRM-iBOS-Front\\09156091-e9a5-48d8-a299-a5b018db8bbe.jsonl",
+      "fileMtime": 1770117284206,
+      "firstPrompt": "can you manage files in thi folder",
+      "summary": "File Management Query - Insufficient Credits",
+      "messageCount": 2,
+      "created": "2026-02-03T11:12:42.304Z",
+      "modified": "2026-02-03T11:12:43.421Z",
+      "gitBranch": "main",
+      "projectPath": "C:\\Users\\Oybek\\Documents\\Projects programming\\IBOS\\iBOS_CRM\\iBOS_Front",
+      "isSidechain": false
+    }
+  ],
+  "originalPath": "C:\\Users\\Oybek\\Documents\\Projects programming\\IBOS\\iBOS_CRM\\iBOS_Front"
+}

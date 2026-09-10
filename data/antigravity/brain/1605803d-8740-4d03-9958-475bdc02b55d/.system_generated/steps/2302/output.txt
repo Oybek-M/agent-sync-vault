@@ -1,0 +1,18 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-2300
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-2300.log
+Log output:
+<truncated 22 lines>
+  (compiling source file '../tdesktop/Telegram/SourceFiles/custom_sync.cpp')
+  
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_settings.h(41,46): error C3688: invalid literal suffix '_q'; literal operator or literal operator template 'operator ""_q' not found [C:\TBuild\st-build\sync_selftest.vcxproj]
+  (compiling source file '../tdesktop/Telegram/SourceFiles/custom_sync.cpp')
+  
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_settings.h(43,41): error C3688: invalid literal suffix '_q'; literal operator or literal operator template 'operator ""_q' not found [C:\TBuild\st-build\sync_selftest.vcxproj]
+  (compiling source file '../tdesktop/Telegram/SourceFiles/custom_sync.cpp')
+  
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_settings.h(45,45): error C3688: invalid literal suffix '_q'; literal operator or literal operator template 'operator ""_q' not found [C:\TBuild\st-build\sync_selftest.vcxproj]
+  (compiling source file '../tdesktop/Telegram/SourceFiles/custom_sync.cpp')
+  
+
+Last progress: 3s ago

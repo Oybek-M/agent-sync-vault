@@ -1,0 +1,43 @@
+
+The command exited with code 0.
+Output:
+-- Building for: Visual Studio 18 2026
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.19045.
+-- The CXX compiler identification is MSVC 19.51.36256.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- Found ZLIB: C:\TBuild\Libraries\win64\zlib\Release\libzs.lib (found version "1.3.2.1")
+-- Found WrapSystemZLIB: TRUE (found version "1.3.2.1")
+-- Using system ZLIB.
+-- Found WrapZLIB: TRUE (found version "1.3.2.1")
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Using Qt bundled PCRE2.
+-- Found WrapPCRE2: TRUE (found version "6.11.1")
+-- Found OpenSSL: C:/TBuild/Libraries/win64/openssl3/lib/libcrypto.lib (found version "3.2.1")
+-- Configuring done (7.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/TBuild/st-build
+MSBuild version 18.9.1+a81b43525 for .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/TBuild/tdesktop/tools/sync-selftest/CMakeLists.txt
+  main.cpp
+  custom_sync_record.cpp
+  custom_sync_crypto.cpp
+  custom_sync_keystore.cpp
+  Generating Code...
+  sync_selftest.vcxproj -> C:\TBuild\st-build\Release\sync_selftest.exe
+  Building Custom Rule C:/TBuild/tdesktop/tools/sync-selftest/CMakeLists.txt
+

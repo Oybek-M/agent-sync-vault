@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+Total cards in master VCF: 1147
+Cards with TEL: 452
+Cards WITHOUT TEL (email only or name only): 695
+

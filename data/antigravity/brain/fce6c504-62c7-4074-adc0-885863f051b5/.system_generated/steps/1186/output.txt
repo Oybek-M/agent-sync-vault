@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+IsEncrypted: True
+BackupKeyBag: Yes
+Keys: ['IsEncrypted', 'Version', 'Containers', 'Date', 'SystemDomainsVersion', 'ManifestKey', 'WasPasscodeSet', 'Lockdown', 'Applications', 'BackupKeyBag']
+

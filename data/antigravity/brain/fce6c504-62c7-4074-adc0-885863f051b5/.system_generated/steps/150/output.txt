@@ -1,0 +1,32 @@
+The search for ""magisk" grant root adb without prompt shell" returned the following summary:
+To grant root access to the ADB shell without a prompt in Magisk, you must set the permission policy for the shell UID (2000) to "Allow" within the Magisk database.
+
+### Method: Manually Updating the Magisk Policy Database
+Magisk stores its root permission settings in an SQLite database located on the device. By inserting an entry for the Android shell (`com.android.shell`, UID 2000), you can bypass the interactive prompt.
+
+**Steps:**
+1.  **Connect via ADB:** Ensure your device is connected and recognized by `adb shell`.
+2.  **Access the Magisk Database:** Use the `sqlite3` tool (if available on your device) or pull the database, modify it, and push it back. The database is typically located at `/data/adb/magisk.db`.
+3.  **Execute the SQL Command:** You need to insert a policy for UID 2000. Use the following command structure:
+
+    ```bash
+    # Enter the shell and elevate to su (this will require the initial manual prompt)
+    adb shell
+    su
+    
+    # Access the magisk database
+    sqlite3 /data/adb/magisk.db "INSERT INTO policies (uid, package_name, policy, until, logging, notification) VALUES(2000, 'com.android.shell', 2, 0, 1, 1)"
+    ```
+
+    *   **Explanation of values:** 
+        *   `2000`: The UID for the Android shell.
+        *   `'com.android.shell'`: The package name associated with ADB.
+        *   `2`: Represents the "Allow" policy in Magisk.
+        *   `0, 1, 1`: Settings for expiration (0=none), logging, and notifications.
+
+4.  **Verify:** After executing this, subsequent `su` requests within an `adb shell` session should be granted automatically without a GUI prompt.
+
+### Important Considerations
+*   **Initial Prompt:** You must have root access (via `su`) at least once to perform the database modification. If you are in a situation where you cannot grant root (e.g., a locked bootloop or broken UI), you may not be able to perform this change without specialized tools (like a custom boot image or EDL mode access).
+*   **Updates:** Magisk may change its database structure or location in future versions. If the command fails, verify the table structure first using `sqlite3 /data/adb/magisk.db .tables`.
+*   **Security:** Granting permanent, silent root access to the ADB shell is a security risk. Ensure that your workstation is secure and that you understand the implications of having an always-rooted shell.

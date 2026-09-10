@@ -1,0 +1,34 @@
+The search for ""Samsung" "Zygisk" bootloop "One UI 4" fix without TWRP" returned the following summary:
+To fix a bootloop caused by Zygisk or Magisk modules on your Samsung device without TWRP, you can try the following methods.
+
+### Method 1: Using Safe Mode (Easiest)
+On many Samsung devices, booting into **Safe Mode** will automatically disable all Magisk modules, allowing the phone to start normally.
+1.  Turn off your device.
+2.  Turn it back on, and when the Samsung logo appears, press and hold the **Volume Down** button until the device fully boots.
+3.  If successful, you will see "Safe Mode" in the corner of your screen.
+4.  Once in the OS, open the **Magisk app** and remove the problematic module or disable Zygisk.
+5.  Reboot your phone normally to exit Safe Mode.
+
+### Method 2: Using ADB (Requires PC)
+If you cannot enter Safe Mode, you can use ADB commands to force Magisk to remove all modules.
+1.  Ensure you have **ADB and Fastboot** drivers installed on your PC.
+2.  Boot your device into **Download Mode** (typically by holding both Volume buttons and plugging it into the PC).
+3.  If you have your original **patched boot.img** file (the one used to root your device), you can use it to temporarily boot the device. Open a command prompt/terminal on your PC and type:
+    *   `fastboot boot <name_of_your_patched_boot_image.img>`
+4.  Once the device boots up, open a terminal/command prompt on your PC and type:
+    *   `adb wait-for-device shell magisk --remove-modules`
+5.  Your device should automatically reboot with all modules disabled.
+
+### Method 3: Recovery Mode Cache Wipe
+Sometimes, clearing the cache via the stock recovery can resolve boot issues if the system is hanging on a configuration file.
+1.  Boot your device into **Recovery Mode** (usually by holding Power + Volume Up while the device is off/restarting).
+2.  Use the volume keys to navigate to **"Wipe cache partition"** and select it with the Power button.
+3.  Confirm the action, then select **"Reboot system now"**.
+
+### Method 4: Reflashing Stock Firmware
+If none of the above work, the system partition or boot image may be too corrupted to fix without a full reset.
+1.  Download the **official stock firmware** for your specific Samsung model (use tools like SamFirm or Frija).
+2.  Use **Odin** on your PC to flash the stock firmware. 
+    *   **Warning:** To avoid data loss, you can sometimes use the `HOME_CSC` file instead of the `CSC` file in Odin, but this is not guaranteed to fix deep system conflicts and may require a full factory reset (`CSC` file) if the bootloop persists.
+
+**Important Note:** Zygisk itself should generally not cause a bootloop on its own in modern Magisk versions. If enabling Zygisk consistently causes a bootloop, it is often due to an incompatible module (like an outdated Xposed or system-modifying module) that is triggering a conflict. Always ensure your modules are updated and compatible with your version of One UI.

@@ -1,0 +1,37 @@
+
+The command exited with code 0.
+Output:
+Inserted 3087 iPhone transactions.
+Reconciled asset 223a82bd-4a40-4125-a90c-d8b6c800900f: target=58000.00, ios_bal=125000.00, delta=-67000.00 (DO_TYPE=1, amt=67000.00)
+Asset 294e971d-fd98-4478-b11b-badb62fddbf5 matched perfectly (delta = 0.0000)
+Reconciled asset 32e1ad47-7267-4dc3-941d-dd957d51e36e: target=230095.51, ios_bal=230092.51, delta=3.00 (DO_TYPE=0, amt=3.00)
+Asset 4c0f20a6-5a58-4688-98e5-bb489af9ed70 matched perfectly (delta = 0.0000)
+Reconciled asset 52ff6585-512e-4e33-a5f2-f18d26e39adf: target=277362.42, ios_bal=317255.82, delta=-39893.40 (DO_TYPE=1, amt=39893.40)
+Reconciled asset 7a26b46d-6a2c-40cf-b21e-c27eca9d0778: target=1.43, ios_bal=165.48, delta=-164.05 (DO_TYPE=1, amt=164.05)
+Asset 8084d288-6256-4022-9add-06cc572cf878 matched perfectly (delta = 0.0000)
+Reconciled asset 9d9ad568-80a7-4da4-aafb-3f25678ed7f0: target=3000000.00, ios_bal=2985000.00, delta=15000.00 (DO_TYPE=0, amt=15000.00)
+Reconciled asset d8ba0378-4055-4ec5-855c-777dbf03e192: target=1736000.00, ios_bal=5042460.96, delta=-3306460.96 (DO_TYPE=1, amt=3306460.96)
+Reconciled asset eeec9cdb-b9fa-400b-8ece-6ef5e0e59457: target=10100.00, ios_bal=9610.00, delta=490.00 (DO_TYPE=0, amt=490.00)
+Asset f1b8b2ce-9856-43fd-b4f4-050fa2a17680 matched perfectly (delta = 0.0000)
+
+=== FINAL TEST MERGED BALANCES ===
+[Accounts  ] Accounts                  | Curr: UZS_USD | Balance:            0.00
+[Card      ] Card                      | Curr: UZS_USD | Balance:      -200000.00
+[Card      ] UZUM - VISA               | Curr: UZS_UZS | Balance:         1413.00
+[Card      ] Hamkor Bank - VISA        | Curr: UZS_USD | Balance:            1.33
+[Card      ] Hamkor Bank - UzCard      | Curr: UZS_UZS | Balance:        26479.51
+[Card      ] Hamkor Bank - HUMO        | Curr: UZS_UZS | Balance:         3942.00
+[Card      ] NBU - HUMO                | Curr: UZS_UZS | Balance:      1691883.00
+[Card      ] IpakYuli Bank - UzCard    | Curr: UZS_UZS | Balance:      1400000.00
+[Card      ] ATTO (Virtual)            | Curr: UZS_UZS | Balance:         2000.00
+[Debit Card] UZUM - VISA               | Curr: UZS_UZS | Balance:            0.00
+[Savings   ] Saving (UZS)              | Curr: UZS_UZS | Balance:      3000000.00
+[Savings   ] Tanga (UZS)               | Curr: UZS_UZS | Balance:        10100.00
+[Savings   ] Savings (USD)             | Curr: UZS_USD | Balance:            0.00
+[Cash      ] Cash - Pocket             | Curr: UZS_UZS | Balance:            0.00
+[Cash      ] Cash - Wallet (UZS)       | Curr: UZS_UZS | Balance:            0.00
+[Cash      ] Cash - Wallet (USD)       | Curr: UZS_USD | Balance:            0.00
+[Cash      ] Cash - Pocket             | Curr: UZS_UZS | Balance:        -3000.00
+[Cash      ] Cash - Wallet (USD)       | Curr: UZS_USD | Balance:          650.24
+[Cash      ] Cash - Wallet (UZS)       | Curr: UZS_UZS | Balance:       705000.00
+

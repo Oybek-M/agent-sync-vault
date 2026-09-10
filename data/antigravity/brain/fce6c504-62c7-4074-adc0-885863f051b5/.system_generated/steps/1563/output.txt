@@ -1,0 +1,36 @@
+
+The command exited with code 0.
+Output:
+
+.system_generated\logs\transcript.jsonl:1387:{"step_index":1391,"source":"USER_EXPLICIT","type":"USER_INPUT","status":"
+DONE","created_at":"2026-09-05T17:38:29Z","content":"<USER_REQUEST>\ntelefonimdagi 3 ta .vcf file larni o'zing 
+generate qilding, lekin nega men xotira jixatdan o'rtachasini ishlatishim kerak ?\n\"contacts_iphone_all.vcf\" => 
+13.60 MB\n\"contacts_master_for_google.vcf\" => 12.88 MB\n\"contacts_iphone_new_only.vcf\" => 116 KB\nsen aytgan file 
+esa o'rtasidagi shundaymi ?\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 
+2026-09-05T22:38:29+05:00.\n</ADDITIONAL_METADATA>"}
+.system_generated\logs\transcript.jsonl:1389:{"step_index":1393,"source":"USER_EXPLICIT","type":"USER_INPUT","status":"
+DONE","created_at":"2026-09-05T17:41:59Z","content":"<USER_REQUEST>\nlekin shu holaatda ham atiga 464 ta contact 
+ko'rinmoqda holos.\nscreenShot da tg orqali olingan contact bor hattoki shu ham ko'rinmayapti bu oldingi iphone imda 
+bor edi lekin anniq.\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 
+2026-09-05T22:41:59+05:00.\n\nThe user has uploaded 1 image(s):\n- C:/Users/Oybek/.gemini/antigravity/brain/fce6c504-62
+c7-4074-adc0-885863f051b5/.user_uploaded/media_1788630094464.png\nYou can embed this image in an artifact if you need 
+the USER to review it.\n</ADDITIONAL_METADATA>"}
+.system_generated\logs\transcript.jsonl:1401:{"step_index":1405,"source":"USER_EXPLICIT","type":"USER_INPUT","status":"
+DONE","created_at":"2026-09-05T17:43:19Z","content":"<USER_REQUEST>\nimport ni to'g'ri qilganligimni ham tekshirib 
+qo'y, sen aytganingdek qildim lekin importni\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 
+2026-09-05T22:43:19+05:00.\n</ADDITIONAL_METADATA>"}
+.system_generated\logs\transcript.jsonl:1468:{"step_index":1472,"source":"USER_EXPLICIT","type":"USER_INPUT","status":"
+DONE","created_at":"2026-09-05T17:59:46Z","content":"<USER_REQUEST>\nha 2-yo'lni qil, o'zing uni google hisobimga 
+qo'shib qo'y keyin u barcha device larimda chiqib turadigan bo'ladi\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe 
+current local time is: 2026-09-05T22:59:46+05:00.\n</ADDITIONAL_METADATA>"}
+.system_generated\logs\transcript.jsonl:1504:{"step_index":1508,"source":"USER_EXPLICIT","type":"USER_INPUT","status":"
+DONE","created_at":"2026-09-05T18:03:59Z","content":"<USER_REQUEST>\nhamda ushbu yuborilgan 2 ta contact ham iphone da 
+bor edi va hozir note10 da ko'rinmayapti bu ham undan oldingisiga o'xshagan muammo sababli bo'lishi mumkinmi ? buni 
+tekshir va kerak bo'lsa buni ham to'girlab ber\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 
+2026-09-05T23:03:59+05:00.\n\nThe user has uploaded 2 image(s):\n- C:/Users/Oybek/.gemini/antigravity/brain/fce6c504-62
+c7-4074-adc0-885863f051b5/.user_uploaded/media_1788631390706.jpg\n- C:/Users/Oybek/.gemini/antigravity/brain/fce6c504-6
+2c7-4074-adc0-885863f051b5/.user_uploaded/media_1788631390709.jpg\nYou can embed these images in an artifact if you 
+need the USER to review them.\n</ADDITIONAL_METADATA>"}
+
+
+

@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+1
+unknown
+  mCurrentFocus=Window{fc6daed u0 com.samsung.android.mtp/com.samsung.android.mtp.MtpPopupActivity}
+  mFocusedApp=ActivityRecord{9fd63ff u0 com.samsung.android.mtp/.MtpPopupActivity t1288}
+

@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Distinct filenames vs Total in Photos.sqlite: [(8446, 8687)]
+

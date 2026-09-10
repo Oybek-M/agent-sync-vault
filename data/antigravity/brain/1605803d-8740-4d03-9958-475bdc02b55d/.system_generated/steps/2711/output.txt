@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+MSBuild version 18.9.1+a81b43525 for .NET Framework
+
+  custom_sync_keyshare.cpp
+  sync_selftest.vcxproj -> C:\TBuild\st-build\Release\sync_selftest.exe
+

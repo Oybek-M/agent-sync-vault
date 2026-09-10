@@ -1,0 +1,7 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync.cpp","LineNumber":157,"LineContent":"        client-\u003epullAndMerge([this, client, sent, failed]("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync.cpp","LineNumber":161,"LineContent":"            // pullAndMerge javobidan hasMore ni olishning iloji yo'q"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync.cpp","LineNumber":162,"LineContent":"            // chunki pullAndMerge uni Q_UNUSED qiladi."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync.cpp","LineNumber":164,"LineContent":"            // Keyingi taskda pullAndMerge imzosi kengaytirilishi mumkin."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync.h","LineNumber":41,"LineContent":"// Barcha tarmoq ishi Client::pushPending/pullAndMerge orqali —"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync_client.cpp","LineNumber":785,"LineContent":"void Client::pullAndMerge(Fn\u003cvoid(int merged, int rejected, QString error)\u003e done) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync_client.h","LineNumber":125,"LineContent":"    void pullAndMerge(Fn\u003cvoid(int merged, int rejected, QString error)\u003e done);"}

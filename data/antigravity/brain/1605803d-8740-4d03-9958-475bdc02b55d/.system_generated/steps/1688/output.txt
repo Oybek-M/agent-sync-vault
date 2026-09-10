@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+  Telegram\SourceFiles\custom_db.cpp:38:static sqlite3 *gDb = nullptr;
+  Telegram\SourceFiles\custom_db.cpp:39:
+> Telegram\SourceFiles\custom_db.cpp:40:sqlite3 *RawHandle() {
+  Telegram\SourceFiles\custom_db.cpp:41:    Init();
+  Telegram\SourceFiles\custom_db.cpp:42:    return gDb;
+  Telegram\SourceFiles\custom_db.cpp:43:}
+  Telegram\SourceFiles\custom_db.cpp:44:
+  Telegram\SourceFiles\custom_db.cpp:45:// In-memory caches for O(1) lookups, populated lazily per-peer (see
+
+
+

@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+pthread_cond_broadcast
+syscall
+calloc
+   --daemon                  manually start magisk daemon
+   --[init trigger]          start service for init trigger
+Magisk 558710bb-alpha-2(23016) daemon started
+** late_start service mode running
+__system_property_read_callback
+content://%s.provider
+com.android.commands.content.Content
+call
+start
+/system/framework/content.jar
+zygiskd startup error
+callback failed
+callback error
+%s failed to broadcast
+Pure virtual function called!
+Must use __system_property_read_callback() to read
+

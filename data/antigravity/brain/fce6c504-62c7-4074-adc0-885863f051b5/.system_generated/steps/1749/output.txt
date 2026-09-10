@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+Data rows for recent raw_contacts:
+6464|11|5|||
+6465|11|5|||
+6467|11|5|||
+

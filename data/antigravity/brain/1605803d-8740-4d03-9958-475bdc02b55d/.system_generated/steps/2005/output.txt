@@ -1,0 +1,10 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":51,"LineContent":"static QHash\u003cPeerKey, QSet\u003clong long\u003e\u003e gDeletedCache;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":734,"LineContent":"    gDeletedCache.clear();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":827,"LineContent":"    gDeletedCache[key].unite(deletedIds);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":843,"LineContent":"    const auto it = gDeletedCache.constFind(key);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":844,"LineContent":"    return it != gDeletedCache.constEnd() \u0026\u0026 it-\u003econtains(msgId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":973,"LineContent":"        gDeletedCache[key].insert(msgId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2372,"LineContent":"        if (gDeletedCache.contains(key)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2373,"LineContent":"            gDeletedCache[key].remove(msgId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3170,"LineContent":"        gDeletedCache.clear();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3189,"LineContent":"        gDeletedCache.clear();"}

@@ -1,0 +1,21 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2336
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2336.log
+Log output:
+<truncated 45 lines>
+money.sqlite (flags=1)
+   Library/WebKit/WebsiteData/EnhancedSecurity/EnhancedSecuritySites.db (flags=1)
+   Library/WebKit/WebsiteData/Default/7s3vjfXMvj5NaYgEMDn4FksoRSWag9vj072ctvCIJK8/7s3vjfXMvj5NaYgEMDn4FksoRSWag9vj072ctvCIJK8/LocalStorage/localstorage.sqlite3 (flags=1)
+   Library/WebKit/WebsiteData/ResourceLoadStatistics/observations.db (flags=1)
+   Documents/temp/tempCloudDB.sqlite (flags=1)
+Domain SysSharedContainerDomain-systemgroup.com.apple.accessorysetupkit:
+   com.apple.DeviceAccess/DAMessageStore.db (flags=1)
+Domain SysSharedContainerDomain-systemgroup.com.apple.bluetooth:
+   Library/Database/com.apple.MobileBluetooth.ledevices.other.db (flags=1)
+   Library/Database/com.apple.MobileBluetooth.ledevices.paired.db (flags=1)
+Domain SysSharedContainerDomain-systemgroup.com.apple.media.shared.books:
+   Documents/BLDatabaseManager/BLDatabaseManager.sqlite (flags=1)
+Domain SysSharedContainerDomain-systemgroup.com.apple.mobiletimerd:
+   Library/local.sqlite (flags=1)
+
+Last progress: 9s ago

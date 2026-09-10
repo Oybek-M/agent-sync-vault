@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+ADD at 0xb350 with imm12=0x42b
+

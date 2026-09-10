@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+fifo at: 9431 b'en\x00localtime_r\x00lseek\x00lstat\x00malloc\x00mkdir\x00mkdirat\x00mkfifo\x00mknod\x00mmap\x00mprotect\x00mremap\x00munmap\x00openat\x00opta'
+fifo at: 160811 b'ontent.jar\x00/dev/socket/\x00u:object_r:magisk_file:s0\x00fifo\x00request\x00get_pty_num failed with %d: %s\n\x00Root '
+

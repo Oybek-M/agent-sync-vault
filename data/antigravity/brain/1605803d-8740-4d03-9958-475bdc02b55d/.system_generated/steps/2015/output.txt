@@ -1,0 +1,8 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":68,"LineContent":"static QHash\u003cQString, QHash\u003cQString, CachedLatest\u003e\u003e gActivityLatestCache;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":737,"LineContent":"    gActivityLatestCache.clear();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3199,"LineContent":"// Loads one peer's latest-value-per-field into gActivityLatestCache on"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3269,"LineContent":"        auto \u0026slot = gActivityLatestCache[key.peerId][field];"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3371,"LineContent":"            auto \u0026target = gActivityLatestCache[it.key()];"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3490,"LineContent":"            gActivityLatestCache.clear();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3512,"LineContent":"    const auto peerIt = gActivityLatestCache.constFind(peerId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3513,"LineContent":"    if (peerIt == gActivityLatestCache.constEnd()) return false;"}

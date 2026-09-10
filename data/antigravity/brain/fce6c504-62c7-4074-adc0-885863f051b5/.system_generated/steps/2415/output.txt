@@ -1,0 +1,34 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2413
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2413.log
+Log output:
+<truncated 3566 lines>
+fSharedPrefs.xml
+Mediation_Shared_Preferences.xml
+MoneyManagerApp.xml
+WebViewChromiumPrefs.xml
+__GOOGLE_FUNDING_CHOICE_SDK_INTERNAL__.xml
+admob.xml
+cloud.pref.xml
+com.applovin.sdk.1.xml
+com.applovin.sdk.preferences.hLhqHLQ_JWTHpz6Fvwz3Ue3yEqGIty-o_PmIL78pP7ik5d0Daq5DTUmAwAqFOqFiKpRZ1VRU7HT1EGV5Zo9dTl.xml
+com.applovin.sdk.shared.xml
+com.facebook.ads.AD_REPORTING_CONFIG.xml
+com.facebook.ads.FEATURE_CONFIG.xml
+com.facebook.ads.LOCAL_COUNTERS.xml
+com.facebook.ads.idfa.xml
+com.facebook.ads.internal.btextras.xml
+com.facebook.ads.internal.ua.xml
+com.google.android.gms.analytics.prefs.xml
+com.google.android.gms.measurement.prefs.xml
+com.google.firebase.crashlytics.xml
+com.kakao.adfit.preference.xml
+com.realbyte.money.pref.xml
+com.realbyteapps.moneymanagerfree_preferences.xml
+frc_1:543819956260:android:a0ab95880a47a503_firebase_settings.xml
+frc_1:543819956260:android:a0ab95880a47a503_fireperf_settings.xml
+paid_storage_sp.xml
+pcvmspf.xml
+supersonic_shared_preferen.xml
+
+Last progress: 2s ago

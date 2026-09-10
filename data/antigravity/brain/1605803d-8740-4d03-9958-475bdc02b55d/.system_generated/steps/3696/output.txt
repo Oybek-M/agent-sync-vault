@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'src/CustomSync.Data/SyncDbContext.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Services/SettingsService.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Data/Entities/RetentionPolicyEntity.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Services/Storage/RetentionPolicy.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/CustomSync.Tests/RetentionPolicyTests.cs', LF will be replaced by CRLF the next time Git touches it
+

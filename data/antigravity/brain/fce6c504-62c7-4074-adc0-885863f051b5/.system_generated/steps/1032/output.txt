@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+Dexopt state:
+  [ru.yandex.music]
+    path: /data/app/~~OaTQiYyJzzBk4ZEdd-i2lA==/ru.yandex.music-zFD1abJdsQ2zWVWtarQ__g==/base.apk
+      arm64: [status=verify] [reason=vdex]
+
+
+

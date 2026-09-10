@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+-rw------- u:object_r:adb_data_file:s0      /data/adb/magisk.db
+

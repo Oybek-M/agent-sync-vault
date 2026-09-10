@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+68: constexpr int kCurrentSchemaVersion = 16;
+72: // E19: Run any pending schema migrations up to kCurrentSchemaVersion.
+

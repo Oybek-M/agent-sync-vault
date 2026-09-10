@@ -1,0 +1,22 @@
+
+The command exited with code 0.
+Output:
+Phones found on Note 10+:
+  Row: 32 display_name=Mubina | iBOS, data1=+998 50-730-18-88
+  Row: 209 display_name=Mubina | iBOS, data1=+998507301888
+  Row: 229 display_name=Sayyora kennaya, data1=+998883468188
+  Row: 232 display_name=Muhammad Ilyos | Oshnam, data1=+998886799929
+  Row: 307 display_name=Muhammad Muso 9v, data1=+998914834984
+  Row: 535 display_name=УЛУГБЕККРАНЧ�, data1=+998979928073
+  Row: 536 display_name=Сардлогистика, data1=+998979945394
+  Row: 537 display_name=Xurshid Aka Qurama, data1=+998979949986
+  Row: 538 display_name=Кушниуста, data1=+998979950184
+  Row: 539 display_name=Abdurahmon Aka, data1=+998979961001
+  Row: 540 display_name=МАХАМАЖОНКАРА, data1=+998979975957
+  Row: 541 display_name=АВАЗАКАКРАНЧ�, data1=+998979981336
+  Row: 542 display_name=ШАВКАТТАК�, data1=+998979990405
+  Row: 543 display_name=Ahror Aka | ZamDekan yordamchi, data1=+998979990694
+  Row: 544 display_name=Laylo | A | Rayimjonova | 2-akk, data1=+998979991780
+  Row: 545 display_name=Sinf Rahbarim 9v. 1, data1=+998979992905
+  Row: 546 display_name=Oybek Kvartira, data1=+998979999688
+

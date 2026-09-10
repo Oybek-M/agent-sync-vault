@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\test_perfect_merge.py. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -304,8 +304,6 @@
+ """)
+ 
+ print("\n=== FINAL TEST MERGED BALANCES ===")
+-for r in cur.fetchall():
+-    pass
+ for r in cur_merged.fetchall():
+     if r['calculated_balance'] is not None:
+         print(f"[{r['ACC_GROUP_NAME']:10}] {r['NIC_NAME']:25} | Curr: {r['currencyUid']:7} | Balance: {r['calculated_balance']:15.2f}")
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

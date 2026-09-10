@@ -1,0 +1,193 @@
+
+The command exited with code 0.
+Output:
+<truncated 268 lines>
+      com.google.android.apps.translate
+      dcu.c.pwgbmtsqcty
+    com.openai.chatgpt:
+      com.android.bips
+      com.android.cts.priv.ctsshim
+      com.google.android.apps.restore
+      com.samsung.android.app.contacts
+--
+      com.torg.torg
+      uz.codingtech.messengerapp
+      ru.aviasales
+      com.jetscooters
+      com.google.android.apps.translate
+      dcu.c.pwgbmtsqcty
+    com.facebook.katana:
+      com.google.android.projection.gearhead
+      com.google.android.documentsui
+      com.google.android.apps.restore
+      com.sec.android.app.samsungapps
+--
+      com.torg.torg
+      uz.codingtech.messengerapp
+      ru.aviasales
+      com.jetscooters
+      com.google.android.apps.translate
+      dcu.c.pwgbmtsqcty
+    com.google.android.apps.maps:
+      com.google.android.projection.gearhead
+      com.android.bips
+      com.android.cts.priv.ctsshim
+      com.google.android.apps.restore
+--
+      com.torg.torg
+      uz.codingtech.messengerapp
+      ru.aviasales
+      com.jetscooters
+      com.google.android.apps.translate
+      dcu.c.pwgbmtsqcty
+    org.telegram.messenger:
+      com.google.android.projection.gearhead
+    com.chatgpt.aichat.gpt3.aichatbot:
+      com.google.android.projection.gearhead
+      com.android.cts.priv.ctsshim
+--
+      com.torg.torg
+      uz.codingtech.messengerapp
+      ru.aviasales
+      com.jetscooters
+      com.google.android.apps.translate
+      dcu.c.pwgbmtsqcty
+    com.harii.videodownloaderplayer:
+      com.google.android.projection.gearhead
+      com.google.android.documentsui
+      com.sec.android.app.samsungapps
+      com.samsung.android.app.contacts
+--
+      com.torg.torg
+      uz.codingtech.messengerapp
+      ru.aviasales
+      com.jetscooters
+      com.google.android.apps.translate
+      dcu.c.pwgbmtsqcty
+    ru.yandex.searchplugin:
+      com.google.android.projection.gearhead
+      com.android.bips
+      com.android.cts.priv.ctsshim
+      com.google.android.documentsui
+--
+      com.torg.torg
+      uz.codingtech.messengerapp
+      ru.aviasales
+      com.jetscooters
+      com.google.android.apps.translate
+      dcu.c.pwgbmtsqcty
+    audioeditor.mp3cutter.musiceditor:
+      com.google.android.googlequicksearchbox
+      com.android.chrome
+      com.google.android.setupwizard
+      shareit.lite
+--
+      com.torg.torg
+      uz.codingtech.messengerapp
+      ru.aviasales
+      com.jetscooters
+      com.google.android.apps.translate
+      dcu.c.pwgbmtsqcty
+    uz.osonprava.app:
+      com.android.chrome
+      ru.yandex.searchplugin
+    com.lemon.lvoverseas:
+      com.google.android.projection.gearhead
+--
+      com.torg.torg
+      uz.codingtech.messengerapp
+      ru.aviasales
+      com.jetscooters
+      com.google.android.apps.translate
+      dcu.c.pwgbmtsqcty
+    uz.uzinfocom.mygov:
+      com.google.android.documentsui
+      com.samsung.android.app.contacts
+      com.google.android.googlequicksearchbox
+      com.android.chrome
+--
+      com.torg.torg
+      uz.codingtech.messengerapp
+      ru.aviasales
+      com.jetscooters
+      com.google.android.apps.translate
+      dcu.c.pwgbmtsqcty
+    ru.kinopoisk:
+      com.android.cts.priv.ctsshim
+      com.google.android.apps.restore
+      com.google.android.googlequicksearchbox
+      com.android.cts.ctsshim
+--
+      arm: [status=speed-profile] [reason=bg-dexopt]
+      arm64: [status=speed-profile] [reason=bg-dexopt]
+  [com.samsung.android.calendar]
+    path: /system/app/SamsungCalendar/SamsungCalendar.apk
+      arm64: [status=speed] [reason=bg-dexopt]
+      used by other apps: [dcu.c.pwgbmtsqcty, com.samsung.android.messaging, com.samsung.android.app.cocktailbarservice, com.samsung.android.honeyboard, com.android.vending, com.samsung.android.app.galaxyfinder, com.android.settings, com.samsung.android.mobileservice, com.samsung.android.lool, com.sec.android.app.launcher]
+  [com.samsung.android.timezone.updater]
+    path: /system/priv-app/SamsungTimeZoneUpdater/SamsungTimeZoneUpdater.apk
+      arm64: [status=speed-profile] [reason=bg-dexopt]
+  [com.vkontakte.android]
+    path: /data/app/~~uYp_CYJRHNemXCIppJzxVw==/com.vkontakte.android-tCs6oxuY9ZiCfBhsCmq_EQ==/base.apk
+--
+    path: /system/system_ext/priv-app/CellBroadcastAppPlatform/CellBroadcastAppPlatform.apk
+      arm64: [status=verify] [reason=first-boot]
+  [com.sec.android.app.clockpackage]
+    path: /system/app/ClockPackage/ClockPackage.apk
+      arm64: [status=speed] [reason=bg-dexopt]
+      used by other apps: [dcu.c.pwgbmtsqcty, com.samsung.android.honeyboard, com.samsung.android.app.cocktailbarservice, com.android.vending, com.samsung.android.app.galaxyfinder, com.android.settings, com.sec.android.app.launcher]
+  [com.sec.android.RilServiceModeApp]
+    path: /system/priv-app/ModemServiceMode/ModemServiceMode.apk
+      arm64: [status=speed-profile] [reason=bg-dexopt]
+  [com.google.android.webview]
+    path: /data/app/~~Rr1Jab5kjN_JDs6LM-g0MQ==/com.google.android.webview-25YatQz7XTOsK06fdYv3EA==/base.apk
+--
+      arm64: [status=speed-profile] [reason=bg-dexopt]
+  [com.google.android.gms]
+    path: /data/app/~~OTXkHje0vWfRhV9Xxw4NZg==/com.google.android.gms-rnXOrpFO-2EZ-D6ljVZTYQ==/base.apk
+      arm: [status=speed] [reason=bg-dexopt]
+      arm64: [status=speed] [reason=bg-dexopt]
+      used by other apps: [com.google.android.apps.maps, com.google.android.apps.translate, ir.ilmili.telegraph, uz.islom, com.sec.android.app.music, air.com.ssdsoftwaresolutions.clickuz, jp.konami.pesam, com.google.android.googlequicksearchbox, com.bigwinepot.nwdn.international, dcu.c.pwgbmtsqcty, com.google.android.syncadapters.calendar, com.samsung.android.app.spage, com.jana.tube.video, shareit.lite, uz.uzum.app, cn.wps.moffice_eng, com.sec.android.app.samsungapps, com.samsung.android.rubin.app, com.imo.android.imoim, com.torg.torg, com.lemon.lvoverseas, com.google.android.gm, com.frontrow.vlog, com.sec.android.gallery3d, ru.aviasales, com.google.android.youtube, com.vkontakte.android]
+      known secondary dex files:
+        /data/user_de/0/com.google.android.gms/app_chimera/m/0000019a/dl-IdentityCredentialsPlatform.optional_263234100400.apk
+          class loader context: DLC[];PCL[/data/app/~~OTXkHje0vWfRhV9Xxw4NZg==/com.google.android.gms-rnXOrpFO-2EZ-D6ljVZTYQ==/base.apk]{PCL[/system/framework/org.apache.http.legacy.jar]#PCL[/system/framework/com.android.location.provider.jar]#PCL[/system/framework/com.android.media.remotedisplay.jar]}
+        /data/user/0/com.google.android.gms/app_dg_cache/F43216EC192C66BFB5A30C3CDD57E8C5C9005730/the.apk
+          class loader context: =VariableClassLoaderContext=
+--
+    path: /system/app/AppLinker/AppLinker.apk
+      arm64: [status=speed-profile] [reason=bg-dexopt]
+  [com.sec.android.app.camera]
+    path: /system/priv-app/SamsungCamera/SamsungCamera.apk
+      arm64: [status=speed-profile] [reason=bg-dexopt]
+  [dcu.c.pwgbmtsqcty]
+    path: /data/app/~~Q8bmUkkUn5DHaFvJzH7saw==/dcu.c.pwgbmtsqcty-YqhQZDZEa63W5EMjOgUxaA==/base.apk
+      arm64: [status=verify] [reason=install]
+  [com.android.bluetooth]
+    path: /system/app/Bluetooth/Bluetooth.apk
+      arm64: [status=speed-profile] [reason=bg-dexopt]
+  [com.samsung.android.app.clipboardedge]
+--
+     base.apk - 18007
+  [com.sec.android.app.applinker]
+     AppLinker.apk - 927
+  [com.sec.android.app.camera]
+     SamsungCamera.apk - 3105
+  [dcu.c.pwgbmtsqcty]
+     base.apk - 339
+  [com.android.bluetooth]
+     Bluetooth.apk - 2108
+  [com.samsung.android.app.clipboardedge]
+     ClipboardEdge.apk - 1315
+--
+2026-09-03 17:50:53.777: Adding preference: cn.wps.moffice_eng/cn.wps.pdf_edit_activity
+, uid: 1000, pid: 8060
+2026-09-03 22:09:26.405: START INSTALL PACKAGE: observer{1823014}
+          stagedDir{/data/app/vmdl49869248.tmp}
+          stagedCid{null}
+          pkg{dcu.c.pwgbmtsqcty}
+          Request from{null}
+
+2026-09-03 22:09:43.842: START DELETE PACKAGE: observer{162012370}
+pkg{com.topjohnwu.magisk}, user{0}, caller{0} flags{2}
+2026-09-03 22:57:06.023: Removing preference<replace>: com.samsung.android.messaging/.ui.view.main.WithActivity
+

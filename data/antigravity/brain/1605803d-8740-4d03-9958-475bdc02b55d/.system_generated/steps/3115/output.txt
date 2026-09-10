@@ -1,0 +1,179 @@
+
+The command exited with code 0.
+Output:
+<truncated 162 lines>
++
++On `Client`, add three calls in the existing async shape:
++
++    void listKeyWraps(Fn<void(bool ok, QVector<Wrap> wraps, QString error)>);
++    void getKeyWrap(const QString &wrapId, Fn<void(bool ok, Wrap wrap, QString error)>);
++    void createKeyWrap(const Wrap &wrap, Fn<void(bool ok, QString wrapId, QString error)>);
++
++plus free `Parse...` functions next to the existing ones, so the
++parsing is testable without a network.
++
++------------------------------------------------------------
++🔴 3. NEVER GENERATE A KEY WHEN A WRAP EXISTS
++------------------------------------------------------------
++
++This is the rule the whole task exists to enforce.
++
++Add to `Outbox`:
++
++    // Serverdan ochilgan master kalitni O'RNATADI. Lokal kalit allaqachon
++    // bo'lsa -- FALSE qaytaradi va hech narsani o'zgartirmaydi.
++    [[nodiscard]] bool AdoptMasterKey(const QByteArray &masterKey);
++
++`AdoptMasterKey` must refuse to overwrite an existing
++`master_key_protected`. Overwriting it would make every record this
++device already pushed permanently undecryptable — there is no undo, and
++the user would not find out until much later.
++
++`EnsureMasterKeyCreated()` already refuses to overwrite; leave that
++behaviour exactly as it is. Do NOT make it consult the server — 12b
++decides the order (list wraps first, generate only if the list is
++empty), and putting a network call inside it would break K5 and the
++selftest at once.
++
++⚠️ Note in your report, do not fix: two devices enrolling at the same
++moment could both see an empty wrap list and both generate a key. For a
++single-user setup this is unlikely, and the real defence is 12b's UI
++order, not a lock here.
++
++------------------------------------------------------------
++🔴 4. PBKDF2 DOES NOT RUN ON THE UI THREAD
++------------------------------------------------------------
++
++600 000 iterations is seconds of solid CPU. Called from a button
++handler it freezes the message pump and Windows paints "Not
++Responding".
++
++Earlier tasks said this was hypothetical. **It is real now** — you are
++writing the first code that actually calls `Pbkdf2`.
++
++So `WrapMasterKey` and `UnwrapMasterKey` must be plain synchronous
++functions with no Qt event-loop dependency, and their contract must say
++in a comment that callers run them off the main thread via `crl::async`
++and post the result back with `crl::on_main`. 12b does the wiring;
++`ExportFullBackupAsync` is the pattern in this codebase.
++
++Do not add threading inside these functions. A pure synchronous
++function is what makes them testable in the selftest.
++
++------------------------------------------------------------
++5. FINGERPRINT — CHEAP AND WORTH IT
++------------------------------------------------------------
++
++`Crypto::KeyFingerprint` already exists. Expose the current key's
++fingerprint through `Outbox` so 12b can print it on every device. Two
++devices showing the same short string is the only way a user can
++actually confirm the sharing worked; without it they are trusting a
++green checkmark.
++
++------------------------------------------------------------
++HOW TO VERIFY
++------------------------------------------------------------
++
++Add `custom_sync_keyshare.cpp` to `tools/sync-selftest/CMakeLists.txt`
++and a section to `main.cpp` in the established style — a count guard
++and a per-family result line. Required cases:
++
++  1. Round trip: wrap a known 32-byte key, unwrap it, bytes match.
++  2. Wrong passphrase -> empty optional. Not a crash, not garbage.
++  3. Tampered `wrappedKey` (flip one byte) -> empty optional.
++  4. Tampered `salt` -> empty optional.
++  5. Two wraps of the same key with the same passphrase have
++     **different** salt and nonce, and both unwrap to the same key.
++     This is the one that catches a hardcoded or reused salt.
++  6. `iterations` is read from the wrap, not assumed: build a wrap with
++     a deliberately different iteration count and confirm unwrapping
++     honours it.
++  7. Parsing: feed `ParseKeyWrapResponse` a literal snake_case JSON
++     body with base64 fields and assert every field, including that
++     base64 — not hex — was decoded.
++
++Case 5 and case 7 are the ones that matter. A reused salt silently
++destroys the security property, and a hex/base64 mix-up is the single
++most likely way this task fails in the field.
++
++Then break your implementation deliberately — for example make the
++salt a fixed constant — and confirm the suite FAILS before restoring
++it. Say which break you used and which case caught it.
++
++**Syntax check.** `/Zs` at `/W4 /WX` on every .cpp you changed, using
++the absolute include paths in the selftest README.
++
++Note case 1–6 will take a few seconds each: 600 000 PBKDF2 iterations
++are not free. That is expected; do not lower the count to speed the
++test up.
++
++============================================================
++DEFINITION OF DONE
++============================================================
++
++  - `custom_sync_keyshare.h/.cpp` created, registered in
++    `Telegram/CMakeLists.txt` and in the selftest CMakeLists
++  - No dependency on `custom_db`, `Client` or Qt beyond QtCore
++  - Three `Client` calls plus free parser functions
++  - snake_case request/response, base64 byte fields
++  - 403 from POST surfaced as a distinct, readable error
++  - `Outbox::AdoptMasterKey` added and refuses to overwrite
++  - `EnsureMasterKeyCreated` behaviour unchanged; no network inside it
++  - Key fingerprint exposed
++  - `iterations` read from the wrap, never assumed
++  - 7 selftest cases with a count guard; you watched a break fail
++  - `/Zs` clean at `/W4 /WX`; selftest exit 0
++  - One commit, K7 style; no scratch files committed
++
++============================================================
++FINAL REPORT — seven short points
++============================================================
++
++  1. The selftest line for the keyshare family, and exit code.
++  2. Which break you used and which case caught it.
++  3. `git show --stat HEAD` (stat block only) and the commit subject.
++  4. Confirm salt and nonce are fresh per wrap, and say where they come
++     from.
++  5. What `AdoptMasterKey` does when a local key already exists.
++  6. `/Zs` result per file.
++  7. Anything ambiguous you had to guess at.
++
++OUT OF SCOPE
++  - No UI (12b): no passphrase prompt, no enrolment flow change.
++  - Do not call these from `enroll` or the orchestrator yet.
++  - No recovery codes, no email escrow (spec §4.4.1) — leave the
++    2 000 000 path unbuilt but do not hardcode 600 000 on unwrap.
++  - Do not touch the server repository.
++  - Do not enable sync or change any default.
+diff --git a/docs/sync-protocol/STATUS.md b/docs/sync-protocol/STATUS.md
+index bfbadb6a0a..edc5ec939b 100644
+--- a/docs/sync-protocol/STATUS.md
++++ b/docs/sync-protocol/STATUS.md
+@@ -123,9 +123,24 @@ yo'qotish — tiklab bo'lmaydi.
+      `hasMore=false` bo'lmaguncha tiklanmaydi, ya'ni har intervalda
+      bitta paket.
+ 
+-## Plan 02 qolgan tartib (2026-09-07 da kelishildi)
++## Qolgan tartib (2026-09-07 da kelishildi)
+ 
+-**10 (UI) -> 11 (regressiya) -> 9 (WebSocket).**
++**12 (kalit ulashish) -> 11 (regressiya) -> ghost-read -> 9 (WebSocket)
++-> plan 05 (capture xizmati) -> Android.**
++
++🔴 **Task 12 -- BLOCKER, 1-o'rin.** Har qurilma hozir TASODIFIY master
++kalit yaratadi, ya'ni ikki qurilma bir-birining yozuvini ocha olmaydi
++va dedup ishlamaydi. Loyihaning asosiy maqsadi (bitta akkaunt, 4 ta
++sessiya: tdesktop + Android + iOS + capture xizmati) usiz ishlamaydi.
++
++Server tomoni **TAYYOR** -- `KeyEndpoints.cs` da `/api/v1/keys/wraps`
++GET/POST/DELETE ishlaydi. Ish faqat klientda. POST `admin` rolini
++talab qiladi: 1-qurilma `--admin` kodi bilan enroll bo'lib o'ramni
++yaratadi, qolganlari oddiy kod bilan faqat o'qiydi.
++
++- **12a** -- kripto + transport + selftest (UI yo'q)
++- **12b** -- UI oqimi: parol so'rash, o'ram bor/yo'qligiga qarab
++  tarmoqlanish, barmoq izini ko'rsatish. PBKDF2 `crl::async` da.
+ 
+ Sabab: 30 soniyalik polling allaqachon ishlaydi, WebSocket faqat
+ kechikishni kamaytiradi. UI esa blokerdek: foydalanuvchi hozir sync'ni
+

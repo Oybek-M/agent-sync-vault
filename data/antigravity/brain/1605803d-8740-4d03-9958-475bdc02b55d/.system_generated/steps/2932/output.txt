@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+C:/TBuild/tdesktop/out\Release\Telegram.exe mtime: 1788772081.5797303
+C:/TBuild/tdesktop/out\Release\release-staging\Telegram.exe mtime: 1787599650.8105078
+

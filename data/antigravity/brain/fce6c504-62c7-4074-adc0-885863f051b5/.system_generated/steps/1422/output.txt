@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+Found 15 Telegram database/contact files:
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/EILbHoFeJM4auMiuGdxZemBDBkxPbrXZCgAIyH5XG-Y/EILbHoFeJM4auMiuGdxZemBDBkxPbrXZCgAIyH5XG-Y/LocalStorage/localstorage.sqlite3 | bd993997b2e72db5230611dcdba0c8040b35e418
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/Y8h87inozvZJGR47eDKKtfV0XPSbb2b31IYSHYVXBaI/Y8h87inozvZJGR47eDKKtfV0XPSbb2b31IYSHYVXBaI/LocalStorage/localstorage.sqlite3 | 4ca930c384994d1cce8bab6bd407179d7f9ccba6
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteDataStore/15f165b6-61a3-4bd8-af4a-ac548c3fdabd/ResourceLoadStatistics/observations.db | c7187690dad700b2f579847a72452f1d941a3e16
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/6AtWKIvuJjNlRaFE8rYYVm2lSfPDnCJ9-2FWCECiZ7U/6AtWKIvuJjNlRaFE8rYYVm2lSfPDnCJ9-2FWCECiZ7U/LocalStorage/localstorage.sqlite3 | 64f76844bb9852525aa03077442d37d91ecc5ca1
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/ctG5iEk7fgWPuTSUk9sr1LnoF_HlNUBDvhqbS2X3Pug/ctG5iEk7fgWPuTSUk9sr1LnoF_HlNUBDvhqbS2X3Pug/LocalStorage/localstorage.sqlite3 | 06778a8cef8e9d2e453e80ed7ef94a6f5d16ac67
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/ctmRuMyfm0Bm36yL9tcpHcOnPVsRriJ4wh-qppprhSk/ctmRuMyfm0Bm36yL9tcpHcOnPVsRriJ4wh-qppprhSk/LocalStorage/localstorage.sqlite3 | 7f5bc0fa2c9b8363ad1f0ac9526ed23c827021c3
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/k9627OTNJj1C-hpzC1_0ajoqWXudwh0dTJOhn-QXVWc/k9627OTNJj1C-hpzC1_0ajoqWXudwh0dTJOhn-QXVWc/LocalStorage/localstorage.sqlite3 | a3685cbcb89ecacf5deea7f5edf7b06444218ccd
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/-VZ4UT10coC8uD9ysoy6uWlJjoV7p5GbUkLtR3_oMaU/-VZ4UT10coC8uD9ysoy6uWlJjoV7p5GbUkLtR3_oMaU/LocalStorage/localstorage.sqlite3 | 1d8de44ec09824ed8941d0751d68293bb3d52dc2
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/VC4dL0tEwLXZ7uA6vN1ae-JIeVLmBwYLfrSnGtIt4Bw/VC4dL0tEwLXZ7uA6vN1ae-JIeVLmBwYLfrSnGtIt4Bw/LocalStorage/localstorage.sqlite3 | cbfb28c6e7c0243660592efacc4107774c789f4b
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/EnhancedSecurity/EnhancedSecuritySites.db | 357288aa6e9c597603004677620743310f613ec7
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/tUIZqWLNMLyB3NAL9Sw1EQvHEZv5osFUJ76Yh1Yfyaw/tUIZqWLNMLyB3NAL9Sw1EQvHEZv5osFUJ76Yh1Yfyaw/LocalStorage/localstorage.sqlite3 | 4b5999380304f02b7e67dba192c805c9cfb8a7da
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/ResourceLoadStatistics/observations.db | a91dcf79d69990d056877ff3fa39a98c0af3c2a1
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteDataStore/15f165b6-61a3-4bd8-af4a-ac548c3fdabd/AlternativeServices/AlternativeService.sqlite | b4842c12d73ffc48c7003a0c34e0345f51f14b95
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/Lh6BPKpVl0GvSuCUgF3I8jEFxr3qkOqEbSnk5KyXFPg/Lh6BPKpVl0GvSuCUgF3I8jEFxr3qkOqEbSnk5KyXFPg/LocalStorage/localstorage.sqlite3 | 84a476d3063a241284f7e63e35e231ee89be41df
+  AppDomain-ph.telegra.Telegraph | Library/WebKit/WebsiteData/Default/Zilg3fQsUxN18x4OgcPwAzIiRYnuUST09YfSG6NlOO0/Zilg3fQsUxN18x4OgcPwAzIiRYnuUST09YfSG6NlOO0/LocalStorage/localstorage.sqlite3 | 129b7f6c02f99258dc13c520ebdc51a157a6e962
+

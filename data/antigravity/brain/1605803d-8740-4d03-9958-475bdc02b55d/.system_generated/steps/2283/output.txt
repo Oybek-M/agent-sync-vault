@@ -1,0 +1,13 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\main\main_session.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -61,6 +61,7 @@
+ #include "custom_db.h"
+ #include "custom_media_quota.h"
+ #include "custom_settings.h"
++#include "custom_sync.h"
+ #include "lang/lang_keys.h"
+ #include "core/application.h"
+ #include "ui/text/text_utilities.h"
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

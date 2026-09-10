@@ -1,0 +1,41 @@
+
+The command exited with code 0.
+Output:
+
+  Telegram\SourceFiles\custom_db.cpp:469:    // ko'rsatish matnini yozib qo'yardi. Sabab custom_archive.cpp da
+> Telegram\SourceFiles\custom_db.cpp:470:    // tuzatildi (isDeletedLocally() tekshiruvi), bu yerda esa mavjud
+  Telegram\SourceFiles\custom_db.cpp:471:    // buzilgan yozuvlar olib tashlanadi.
+  Telegram\SourceFiles\custom_db.cpp:472:    //
+  Telegram\SourceFiles\custom_db.cpp:473:    // DIQQAT: faqat MARKER BILAN BOSHLANADIGAN yozuvlar o'chiriladi.
+  Telegram\SourceFiles\custom_db.cpp:474:    // Matn ICHIDA o'sha so'z uchragan haqiqiy xabarlar tegilmaydi.
+  Telegram\SourceFiles\custom_db.cpp:475:    //
+  Telegram\SourceFiles\custom_db.cpp:476:    // Bu v3 -> v4 da bir marta qilingan edi (TAHRIRLANDI/O'CHIRILDI) -
+  Telegram\SourceFiles\custom_db.cpp:477:    // demak nuqson qaytalangan.
+  Telegram\SourceFiles\custom_db.cpp:478:    if (version < 9) {
+  Telegram\SourceFiles\custom_db.cpp:479:        // char(8212) = U+2014 em-dash. ATAYLAB shunday: C++ manba
+  Telegram\SourceFiles\custom_db.cpp:480:        // faylida UTF-8 baytlarini narrow literal ichiga yozish
+  Telegram\SourceFiles\custom_db.cpp:481:        // 2026-08-24 da mojibake xatosiga olib kelgan edi. SQLite'ning
+  Telegram\SourceFiles\custom_db.cpp:482:        // o'z funksiyasi bu xavfni butunlay yo'q qiladi.
+  Telegram\SourceFiles\custom_db.cpp:483:        execSql("DELETE FROM actioned_messages "
+  Telegram\SourceFiles\custom_db.cpp:484:                "WHERE original_text LIKE char(8212)||char(8212)||'%'");
+  Telegram\SourceFiles\custom_db.cpp:485:        execSql("DELETE FROM text_cache "
+  Telegram\SourceFiles\custom_db.cpp:839:
+> Telegram\SourceFiles\custom_db.cpp:840:bool IsDeletedLocally(const PeerKey &key, long long msgId) {
+  Telegram\SourceFiles\custom_db.cpp:841:    EnsurePeerCacheLoaded(key);
+  Telegram\SourceFiles\custom_db.cpp:842:    QMutexLocker locker(&gCacheMutex);
+  Telegram\SourceFiles\custom_db.cpp:843:    const auto it = gDeletedCache.constFind(key);
+  Telegram\SourceFiles\custom_db.cpp:844:    return it != gDeletedCache.constEnd() && it->contains(msgId);
+  Telegram\SourceFiles\custom_db.cpp:845:}
+  Telegram\SourceFiles\custom_db.cpp:846:
+  Telegram\SourceFiles\custom_db.cpp:847:QString GetOriginalTextBeforeEdit(const PeerKey &key, long long msgId) {
+  Telegram\SourceFiles\custom_db.cpp:848:    EnsurePeerCacheLoaded(key);
+  Telegram\SourceFiles\custom_db.cpp:849:    QMutexLocker locker(&gCacheMutex);
+  Telegram\SourceFiles\custom_db.cpp:850:    const auto it = gEditedCache.constFind(key);
+  Telegram\SourceFiles\custom_db.cpp:851:    if (it == gEditedCache.constEnd()) return {};
+  Telegram\SourceFiles\custom_db.cpp:852:    return it->value(msgId);
+  Telegram\SourceFiles\custom_db.cpp:853:}
+  Telegram\SourceFiles\custom_db.cpp:854:
+  Telegram\SourceFiles\custom_db.cpp:855:// ---------------------------------------------------------------------------
+
+
+

@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\TBuild\tdesktop\out\Telegram\Release
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----            9/7/26   1:39 PM          12885 Telegram.exp                                                         
+-a----           8/14/26   1:16 PM          21936 Telegram.lib                                                         
+
+
+

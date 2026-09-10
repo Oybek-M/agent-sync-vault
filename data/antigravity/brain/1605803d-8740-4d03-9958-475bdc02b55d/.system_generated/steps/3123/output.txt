@@ -1,0 +1,5 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\lib_ui\\ui\\layers\\box_content.h","LineNumber":80,"LineContent":"\tvirtual void addButton(object_ptr\u003cAbstractButton\u003e button) = 0;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\lib_ui\\ui\\layers\\box_content.h","LineNumber":165,"LineContent":"\tQPointer\u003cAbstractButton\u003e addButton(object_ptr\u003cAbstractButton\u003e button);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\lib_ui\\ui\\layers\\box_content.h","LineNumber":166,"LineContent":"\tQPointer\u003cRoundButton\u003e addButton("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\lib_ui\\ui\\layers\\box_content.h","LineNumber":169,"LineContent":"\tQPointer\u003cRoundButton\u003e addButton("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\lib_ui\\ui\\layers\\box_content.h","LineNumber":172,"LineContent":"\tQPointer\u003cRoundButton\u003e addButton("}

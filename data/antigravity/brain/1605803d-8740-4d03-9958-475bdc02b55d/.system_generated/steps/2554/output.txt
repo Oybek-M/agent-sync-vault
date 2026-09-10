@@ -1,0 +1,40 @@
+
+The command exited with code 0.
+Output:
+
+Name                            LastWriteTime      
+----                            -------------      
+custom_activity_history.obj     9/7/26 01:22:47 PM 
+custom_activity_history_box.obj 9/7/26 01:22:45 PM 
+custom_archive.obj              9/7/26 01:22:30 PM 
+custom_branding.obj             8/24/26 10:57:39 PM
+custom_db.obj                   9/7/26 01:22:40 PM 
+custom_emoji_toast_icon.obj     8/24/26 11:09:27 PM
+custom_media_quota.obj          9/7/26 01:22:29 PM 
+custom_mod_window.obj           9/7/26 01:22:52 PM 
+custom_peer_key.obj             9/7/26 01:22:35 PM 
+custom_settings.obj             9/7/26 01:22:43 PM 
+custom_sync.obj                 9/7/26 01:22:40 PM 
+custom_sync_client.obj          9/7/26 01:22:42 PM 
+custom_sync_crypto.obj          9/3/26 02:53:25 PM 
+custom_sync_keystore.obj        9/3/26 02:53:26 PM 
+custom_sync_outbox.obj          9/7/26 01:22:38 PM 
+custom_sync_payload.obj         9/7/26 01:22:40 PM 
+custom_sync_record.obj          9/5/26 03:33:29 PM 
+custom_tab_activity.obj         9/7/26 01:22:56 PM 
+custom_tab_appearance.obj       9/7/26 01:22:56 PM 
+custom_tab_archive.obj          9/7/26 01:22:57 PM 
+custom_tab_chats.obj            9/7/26 01:23:02 PM 
+custom_tab_common.obj           9/7/26 01:23:08 PM 
+custom_tab_privacy.obj          9/7/26 01:23:12 PM 
+custom_tab_storage.obj          9/7/26 01:23:15 PM 
+custom_tab_sync.obj             9/7/26 01:23:19 PM 
+custom_tab_system.obj           9/7/26 01:23:17 PM 
+custom_upstream_checker.obj     9/5/26 03:33:35 PM 
+data_custom_emoji.obj           8/24/26 10:50:51 PM
+history_view_custom_emoji.obj   8/24/26 10:54:50 PM
+suggestion_custom_promo.obj     8/24/26 10:53:12 PM
+test_custom_emoji.obj           8/24/26 11:09:10 PM
+
+
+

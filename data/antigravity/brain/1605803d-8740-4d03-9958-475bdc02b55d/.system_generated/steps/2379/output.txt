@@ -1,0 +1,15 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-2377
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-2377.log
+Log output:
+<truncated 149 lines>
+.1/include\QtCore/qsharedpointer_impl.h(1069): note: while compiling class template partial specialization 'CustomSync::QTypeInfo<CustomSync::QWeakPointer<T>>'
+C:/TBuild/Libraries/win64/Qt-6.11.1/include\QtCore/qsharedpointer_impl.h(1069): error C2039: 'qIsComplex': is not a member of 'CustomSync::QtPrivate'
+C:/TBuild/Libraries/win64/Qt-6.11.1/include\QtCore/qsharedpointer_impl.h(808): note: see declaration of 'CustomSync::QtPrivate'
+C:/TBuild/Libraries/win64/Qt-6.11.1/include\QtCore/qsharedpointer_impl.h(1069): error C2059: syntax error: ','
+C:/TBuild/Libraries/win64/Qt-6.11.1/include\QtCore/qsharedpointer_impl.h(1069): error C2039: 'qIsRelocatable': is not a member of 'CustomSync::QtPrivate'
+C:/TBuild/Libraries/win64/Qt-6.11.1/include\QtCore/qsharedpointer_impl.h(808): note: see declaration of 'CustomSync::QtPrivate'
+C:/TBuild/Libraries/win64/Qt-6.11.1/include\QtCore/qsharedpointer_impl.h(1069): fatal error C1003: error count exceeds 100; stopping compilation
+probe_check.cpp
+
+Last progress: 2s ago

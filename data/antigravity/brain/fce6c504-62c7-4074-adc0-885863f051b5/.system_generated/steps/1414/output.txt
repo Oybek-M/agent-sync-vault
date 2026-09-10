@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 5
+    cur.execute('SELECT DISTINCT domain FROM Files WHERE domain LIKE " %telegram%\
+                ^
+SyntaxError: unterminated string literal (detected at line 5)
+

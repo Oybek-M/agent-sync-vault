@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+(1, '2026-08-11', 'Saving (UZS)', '3000000.0', 'Difference', '')
+(2, '2026-08-11', 'Tanga (UZS)', '10100.0', 'Difference', '')
+(3, '2026-08-11', 'Cash - Pocket', '17000.0', 'Difference', '')
+(4, '2026-08-11', 'Cash - Pocket', '41000.0', 'Difference', "Cho'ntakda yuradigan pullarim")
+(5, '2026-08-11', 'Cash - Wallet (USD)', '4776729.847200001', 'Difference', '')
+(6, '2026-08-11', 'Cash - Wallet (UZS)', '1736000.0', 'Difference', '')
+(42, '2026-08-13', 'IpakYuli Bank - UzCard', '1050000.0', 'Difference', '')
+(43, '2026-08-13', 'NBU - HUMO', '694479.0', 'Difference', '')
+(44, '2026-08-13', 'Hamkor Bank - HUMO', '277362.42', 'Difference', '')
+(45, '2026-08-13', 'Hamkor Bank - UzCard', '230095.51', 'Difference', '')
+(46, '2026-08-13', 'Hamkor Bank - VISA', '17076.80920374', 'Difference', '')
+(47, '2026-08-13', 'UZUM - VISA', '1413.0', 'Difference', '')
+(60, '2026-08-14', 'Hamkor Bank - VISA', '29973.979791179998', 'Difference', '')
+(78, '2026-08-17', 'Cash - Pocket', '5000.0', 'Difference', "Cho'ntakda yuradigan pullarim")
+(176, '2026-08-29', 'Cash - Pocket', '2000.0', 'Difference', "Cho'ntakda yuradigan pullarim")
+(200, '2026-09-03', 'Cash - Pocket', '10000.0', 'Difference', "Cho'ntakda yuradigan pullarim")
+

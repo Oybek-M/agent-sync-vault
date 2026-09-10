@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'Telegram/CMakeLists.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_mod_window.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_tab_common.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_tab_sync.cpp', LF will be replaced by CRLF the next time Git touches it
+

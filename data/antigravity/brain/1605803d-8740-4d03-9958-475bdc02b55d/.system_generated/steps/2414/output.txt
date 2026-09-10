@@ -1,0 +1,215 @@
+
+The command exited with code 0.
+Output:
+<truncated 1 lines>
+ 
+     // Serverdan yozuvlarni tortib olib (pull), ularni lokal bazaga kiritadi (merge)
+-    void pullAndMerge(Fn<void(int merged, int rejected, QString error)> done);
++    void pullAndMerge(Fn<void(int merged, int rejected, bool hasMore, QString error)> done);
+ 
+ private:
+     void ensureAccessToken(Fn<void(bool success)> done);
+diff --git a/Telegram/SourceFiles/main/main_session.cpp b/Telegram/SourceFiles/main/main_session.cpp
+index c9efecd8d3..498f7ff598 100644
+--- a/Telegram/SourceFiles/main/main_session.cpp
++++ b/Telegram/SourceFiles/main/main_session.cpp
+@@ -61,6 +61,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ #include "custom_db.h"
+ #include "custom_media_quota.h"
+ #include "custom_settings.h"
++#include "custom_sync.h"
+ #include "lang/lang_keys.h"
+ #include "core/application.h"
+ #include "ui/text/text_utilities.h"
+@@ -188,6 +189,10 @@ Session::Session(
+ 	// Media kvotasi: boshlang'ich qiymatni indeksdan darhol oladi, papka
+ 	// skaneri esa fonda ketadi (custom_media_quota.cpp izohiga qarang).
+ 	CustomMediaQuota::Init();
++	// Sync orkestrator: Start() idempotent — statik gOrchestrator tekshiruvi
++	// tufayli nechta Session yaratilishidan qat'i nazar faqat BITTA nusxa
++	// ishlaydi. SyncEnabled() false bo'lsa timer qurilmaydi (K5).
++	CustomSync::Start();
+ 	// A13/K1b: arxivdan tiklanadigan chatlarni chat ro'yxatiga qaytarish.
+ 	// Konstruktorda EMAS, balki chat ro'yxati serverdan yuklangach —
+ 	// aks holda History'larning folderKnown() false bo'lib, keraksiz
+diff --git a/tools/sync-selftest/CMakeLists.txt b/tools/sync-selftest/CMakeLists.txt
+index f90585a5e8..cfeecbd378 100644
+--- a/tools/sync-selftest/CMakeLists.txt
++++ b/tools/sync-selftest/CMakeLists.txt
+@@ -15,10 +15,13 @@ add_executable(sync_selftest
+     ../../Telegram/SourceFiles/custom_sync_record.cpp
+     ../../Telegram/SourceFiles/custom_sync_crypto.cpp
+     ../../Telegram/SourceFiles/custom_sync_keystore.cpp
++    ../../Telegram/SourceFiles/custom_sync.cpp
+ )
+ 
+ target_include_directories(sync_selftest PRIVATE
+     ../../Telegram/SourceFiles)
+ 
++target_compile_definitions(sync_selftest PRIVATE SYNC_SELFTEST)
++
+ target_link_libraries(sync_selftest PRIVATE
+     Qt6::Core OpenSSL::Crypto crypt32 ws2_32)
+diff --git a/tools/sync-selftest/main.cpp b/tools/sync-selftest/main.cpp
+index 09936b1c79..251c30bef3 100644
+--- a/tools/sync-selftest/main.cpp
++++ b/tools/sync-selftest/main.cpp
+@@ -14,6 +14,7 @@
+ #include "custom_sync_record.h"
+ #include "custom_sync_crypto.h"
+ #include "custom_sync_keystore.h"
++#include "custom_sync.h"
+ 
+ namespace {
+ 
+@@ -488,6 +489,149 @@ int main(int argc, char *argv[]) {
+         .arg(masterRecordIdPassed)
+         .arg(masterRecordIdChecked);
+ 
++    qInfo().noquote() << "\nScheduler NextAction mantiqi tekshirilmoqda:";
++    int schedulerChecked = 0;
++    const int schedulerFailuresBefore = gFailures;
++
++    // 1. disabled -> never runs
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = false;
++        s.inFlight = false;
++        s.consecutiveFailures = 0;
++        s.hasMore = false;
++        s.catchUpCycles = 0;
++        s.intervalSeconds = 30;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/disabled/runNow", d.runNow ? "true" : "false", "false");
++        check("scheduler/disabled/delay", QString::number(d.delaySeconds), "0");
++    }
++
++    // 2. inFlight -> never runs, whatever else is true
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = true;
++        s.inFlight = true;
++        s.consecutiveFailures = 0;
++        s.hasMore = true;
++        s.catchUpCycles = 1;
++        s.intervalSeconds = 30;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/inFlight/runNow", d.runNow ? "true" : "false", "false");
++        check("scheduler/inFlight/delay", QString::number(d.delaySeconds), "0");
++    }
++
++    // 3. clean state -> runs after intervalSeconds
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = true;
++        s.inFlight = false;
++        s.consecutiveFailures = 0;
++        s.hasMore = false;
++        s.catchUpCycles = 0;
++        s.intervalSeconds = 30;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/clean/runNow", d.runNow ? "true" : "false", "false");
++        check("scheduler/clean/delay", QString::number(d.delaySeconds), "30");
++    }
++
++    // 4. hasMore and under the cap -> runs immediately
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = true;
++        s.inFlight = false;
++        s.consecutiveFailures = 0;
++        s.hasMore = true;
++        s.catchUpCycles = 2;
++        s.intervalSeconds = 30;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/hasMore_under_cap/runNow", d.runNow ? "true" : "false", "true");
++        check("scheduler/hasMore_under_cap/delay", QString::number(d.delaySeconds), "0");
++    }
++
++    // 5. hasMore and at the cap -> falls back to intervalSeconds
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = true;
++        s.inFlight = false;
++        s.consecutiveFailures = 0;
++        s.hasMore = true;
++        s.catchUpCycles = 5;
++        s.intervalSeconds = 30;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/hasMore_at_cap/runNow", d.runNow ? "true" : "false", "false");
++        check("scheduler/hasMore_at_cap/delay", QString::number(d.delaySeconds), "30");
++    }
++
++    // 6. failures 1,2,3 -> the delay doubles
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = true;
++        s.inFlight = false;
++        s.hasMore = false;
++        s.catchUpCycles = 0;
++        s.intervalSeconds = 30;
++
++        s.consecutiveFailures = 1;
++        const auto d1 = CustomSync::NextAction(s);
++        s.consecutiveFailures = 2;
++        const auto d2 = CustomSync::NextAction(s);
++        s.consecutiveFailures = 3;
++        const auto d3 = CustomSync::NextAction(s);
++
++        check("scheduler/failures_1_2_3/d1", QString::number(d1.delaySeconds), "30");
++        check("scheduler/failures_1_2_3/d2", QString::number(d2.delaySeconds), "60");
++        check("scheduler/failures_1_2_3/d3", QString::number(d3.delaySeconds), "120");
++    }
++
++    // 7. failures large -> capped at 300 seconds
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = true;
++        s.inFlight = false;
++        s.hasMore = false;
++        s.catchUpCycles = 0;
++        s.intervalSeconds = 30;
++        s.consecutiveFailures = 20;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/failures_large/runNow", d.runNow ? "true" : "false", "false");
++        check("scheduler/failures_large/delay", QString::number(d.delaySeconds), "300");
++    }
++
++    // 8. failure count reset -> back to intervalSeconds
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = true;
++        s.inFlight = false;
++        s.hasMore = false;
++        s.catchUpCycles = 0;
++        s.intervalSeconds = 30;
++        s.consecutiveFailures = 0;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/failure_reset/runNow", d.runNow ? "true" : "false", "false");
++        check("scheduler/failure_reset/delay", QString::number(d.delaySeconds), "30");
++    }
++
++    constexpr int kExpectedSchedulerCases = 8;
++    if (schedulerChecked != kExpectedSchedulerCases) {
++        qWarning().noquote() << QStringLiteral("XATO: %1 ta scheduler holati kutilgan edi, lekin %2 ta tekshirildi!")
++            .arg(kExpectedSchedulerCases)
++            .arg(schedulerChecked);
++        return 1;
++    }
++    const int schedulerPassed = schedulerChecked - (gFailures - schedulerFailuresBefore);
++    qInfo().noquote() << QStringLiteral("scheduler natijasi: %1/%2 holat muvaffaqiyatli o'tdi.")
++        .arg(schedulerPassed)
++        .arg(schedulerChecked);
++
+     if (gFailures == 0) {
+         qInfo().noquote() << "\nBarcha vektorlar va tekshiruvlar mos keldi.";
+         return 0;
+

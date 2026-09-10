@@ -1,0 +1,10 @@
+
+The command exited with code 1.
+Output:
+total 0
+lrwx------ 1 shell shell 64 2026-09-04 01:23 0 -> socket:[175118]
+lrwx------ 1 shell shell 64 2026-09-04 01:23 1 -> socket:[175118]
+lrwx------ 1 shell shell 64 2026-09-04 01:23 2 -> socket:[175120]
+lrwx------ 1 shell shell 64 2026-09-04 01:00 3 -> socket:[169757]
+cat: /proc/30456/wchan: No such file or directory
+

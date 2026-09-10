@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+928: CustomSync::Outbox::Enqueue(CustomSync::Kind::GhostRead, key.accountId, key.peerId, msgId, QDateTime::currentSecsSinceEpoch());
+1078: CustomSync::Outbox::Enqueue(CustomSync::Kind::Deleted, key.accountId, key.peerId, msgId, msgDate > 0 ? qint64(msgDate) : QDateTime::currentSecsSinceEpoch());
+1360: CustomSync::Outbox::Enqueue(CustomSync::Kind::Edited, msg.accountId, msg.peerId, msg.msgId, msg.msgDate > 0 ? qint64(msg.msgDate) : msg.timestamp.toSecsSinceEpoch());
+1606: CustomSync::Outbox::Enqueue(CustomSync::Kind::MediaIndex, key.accountId, entry.peerId, entry.msgId, entry.msgDate > 0 ? qint64(entry.msgDate) : (entry.archivedAt > 0 ? qint64(entry.archivedAt) : QDateTime::currentSecsSinceEpoch()));
+3541: CustomSync::Outbox::Enqueue(CustomSync::Kind::Activity, key.accountId, key.peerId, CustomSync::DiscriminatorFor(field), observedAt);
+

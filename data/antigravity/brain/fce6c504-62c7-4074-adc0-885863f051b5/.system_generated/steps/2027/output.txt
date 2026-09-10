@@ -1,0 +1,22 @@
+
+The command exited with code 0.
+Output:
+Connecting to encrypted backup...
+Total files in CameraRollDomain: 43462
+Photos.sqlite found: True
+Extracting Photos.sqlite from backup...
+Error extracting Photos.sqlite: EncryptedBackup.extract_file() got an unexpected keyword argument 'domain'
+
+=== DCIM MEDIA BREAKDOWN ===
+Total DCIM media files: 9877
+Total DCIM storage size: 71.62 GB (73342.0 MB)
+  .PNG      :  3673 files
+  .HEIC     :  2228 files
+  .JPG      :  1327 files
+  .AAE      :   963 files
+  .MOV      :   779 files
+  .DNG      :   449 files
+  .MP4      :   352 files
+  .JPEG     :    86 files
+  [NO EXT]  :    20 files
+

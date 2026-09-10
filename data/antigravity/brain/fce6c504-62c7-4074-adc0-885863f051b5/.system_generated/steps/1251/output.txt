@@ -1,0 +1,18 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-1249
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-1249.log
+Log output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+Row: 0 _id=5, display_name=Asadbek jigar
+Row: 1 _id=7, display_name=Yashnar
+Row: 2 _id=14, display_name=Asadbek Jigarim 2
+Row: 3 _id=24, display_name=Muhammad Shukur
+Row: 4 _id=27, display_name=Akmal Aka(gazzel)
+Row: 5 _id=38, display_name=Xurshida quva
+Row: 6 _id=40, display_name=Xurshida
+Row: 7 _id=48, display_name=Usmonjon Aka
+Row: 8 _id=50, display_name=Mardonbek Mehnatobod
+Row: 9 _id=52, display_name=Muqaddam Xola Q
+
+Last progress: 21s ago

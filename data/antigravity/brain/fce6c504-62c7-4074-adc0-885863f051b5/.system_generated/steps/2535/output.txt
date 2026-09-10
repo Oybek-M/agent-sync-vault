@@ -1,0 +1,20 @@
+
+The command exited with code 1.
+Output:
+* : The term '*' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:132
++ ... neymanagerfree/database/money_android.sqlite \"SELECT count(*), min(W ...
++                                                                 ~
+    + CategoryInfo          : ObjectNotFound: (*:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+\' : The term '\'' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:174
++ ... .sqlite \"SELECT count(*), min(WDATE), max(WDATE) FROM INOUTCOME;\"'"
++                                                                      ~~~~
+    + CategoryInfo          : ObjectNotFound: (\':String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

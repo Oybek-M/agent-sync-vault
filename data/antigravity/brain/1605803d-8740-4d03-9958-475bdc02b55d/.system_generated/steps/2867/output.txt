@@ -1,0 +1,48 @@
+
+The command exited with code 0.
+Output:
+Copied actioned_messages.db: 62713856 bytes
+Copied actioned_messages.db-wal: 226632 bytes
+Copied actioned_messages.db-shm: 32768 bytes
+Before migration: PRAGMA user_version = 0, schema_version row = 16
+Existing tables before migration: ['schema_version', 'actioned_messages', 'activity_history', 'text_cache', 'media_index', 'ghost_reads', 'sync_outbox', 'sync_state', 'sync_record_map']
+  schema_version: 1
+  actioned_messages: 42490
+  activity_history: 160611
+  text_cache: 14757
+  media_index: 3087
+  ghost_reads: 0
+  sync_outbox: 0
+  sync_state: 0
+  sync_record_map: 0
+
+--- Extracted v14 SQL Statements ---
+  v14.1: CREATE TABLE IF NOT EXISTS sync_outbox (record_id TEXT PRIMARY KEY, kind TEXT NOT NULL, account_id INTEGER NOT NULL DEFAULT 0, peer_id TEXT NOT NULL, msg_id INTEGER NOT NULL DEFAULT 0, occurred_at INTEGER NOT NULL, observed_at INTEGER NOT NULL, target_record_id TEXT, attempts INTEGER NOT NULL DEFAULT 0, last_error TEXT, next_retry_at INTEGER NOT NULL DEFAULT 0)
+  v14.2: CREATE INDEX IF NOT EXISTS idx_outbox_retry ON sync_outbox(next_retry_at)
+  v14.3: CREATE TABLE IF NOT EXISTS sync_state (key TEXT PRIMARY KEY, value TEXT NOT NULL)
+
+--- Extracted v15 SQL Statements ---
+  v15.1: CREATE TABLE IF NOT EXISTS sync_record_map (record_id TEXT PRIMARY KEY, kind TEXT NOT NULL, account_id INTEGER NOT NULL DEFAULT 0, peer_id TEXT NOT NULL, msg_id INTEGER NOT NULL DEFAULT 0, occurred_at INTEGER NOT NULL DEFAULT 0)
+  v15.2: CREATE INDEX IF NOT EXISTS idx_sync_record_map_lookup ON sync_record_map(kind, account_id, peer_id, occurred_at)
+
+Applying v14 and v15 statements to copy...
+After migration: schema_version = 15
+
+--- Row Counts After Migration ---
+  schema_version: 1 (matches before: 1)
+  actioned_messages: 42490 (matches before: 42490)
+  activity_history: 160611 (matches before: 160611)
+  text_cache: 14757 (matches before: 14757)
+  media_index: 3087 (matches before: 3087)
+  ghost_reads: 0 (matches before: 0)
+  sync_outbox: 0 (matches before: 0)
+  sync_state: 0 (matches before: 0)
+  sync_record_map: 0 (matches before: 0)
+  sync_outbox: 0 (confirmed present and empty)
+  sync_state: 0 (confirmed present and empty)
+  sync_record_map: 0 (confirmed present and empty)
+
+PRAGMA integrity_check: [('ok',)]
+
+SUCCESS: All migration assertions and integrity check passed!
+

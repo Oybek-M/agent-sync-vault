@@ -1,0 +1,23 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -9,7 +9,16 @@
+ public sealed record StorageStat(
+     long RecordCount, long RecordBytes, long MediaCount, long MediaBytes);
+ 
+-public class StatsService(SyncDbContext db)
++public sealed record StorageSummary(
++    long RecordCount,
++    long RecordBytes,
++    long MediaCount,
++    long MediaBytes,
++    long TotalBytes,
++    long DailyGrowthBytes,
++    int? DaysUntilFull);
++
++public class StatsService(SyncDbContext db, SettingsService? settings = null)
+ {
+     /// <summary>
+     /// peer_hash deterministik HMAC bo'lgani uchun guruhlash serverda
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

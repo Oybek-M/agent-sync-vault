@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+instrumentation:com.lemon.lvoverseas/com.bytedance.common.component.CommonInstrumentation (target=com.lemon.lvoverseas)
+instrumentation:com.samsung.android.app.dressroom/androidx.test.runner.AndroidJUnitRunner (target=com.samsung.android.app.dressroom)
+instrumentation:shareit.lite/android.app.Instrumentation (target=shareit.lite)
+

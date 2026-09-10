@@ -1,0 +1,28 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\worker_media_migration.py. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -187,12 +187,11 @@
+     
+     # Push each subfolder's staged files to phone in single ADB streaming calls
+     for sub, file_list in staged_by_sub.items():
+-        local_sub_dir = os.path.join(STAGING_DIR, sub)
+         remote_target = f"{PHONE_BASE_DIR}/{sub}/"
+-        
+-        # Fast bulk push
+-        ok = adb_push(f"{local_sub_dir}/.", remote_target)
+-        if ok:
++        local_paths = [lpath for lpath, _ in file_list]
++        cmd = ["adb", "-s", DEVICE_SERIAL, "push"] + local_paths + [remote_target]
++        res = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace')
++        if res.returncode == 0:
+             for lpath, fsize in file_list:
+                 files_transferred += 1
+                 bytes_transferred += fsize
+@@ -199,4 +199,4 @@
+-            # Fallback to individual push if directory push fails
++            print(f"Batch push fallback: {res.stderr}")
+             for lpath, fsize in file_list:
+                 fname = os.path.basename(lpath)
+                 rpath = f"{remote_target}{fname}"
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

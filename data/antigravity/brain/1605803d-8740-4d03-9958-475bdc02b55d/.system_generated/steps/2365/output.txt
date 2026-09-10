@@ -1,0 +1,19 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -14,10 +14,9 @@
+     }
+ 
+     // 2. Sikl hozir ishlayapti — ustma-ust tushishning oldini olish
+-    // DELIBERATE BREAK:
+-    // if (s.inFlight) {
+-    //     return { false, 0 };
+-    // }
++    if (s.inFlight) {
++        return { false, 0 };
++    }
+ 
+     // 3. Ketma-ket xatolar bo'lsa — eksponensial backoff (2^shift, max 300s)
+     if (s.consecutiveFailures > 0) {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

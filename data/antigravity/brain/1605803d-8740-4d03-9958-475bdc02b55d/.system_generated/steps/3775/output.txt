@@ -1,0 +1,61 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\Targets\ManualDownloadTarget.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -81,15 +81,26 @@
+     public async Task<ArchiveUploadResult> UploadAsync(
+         string archiveName, Stream content, CancellationToken ct = default)
+     {
+-        // DELIBERATE BREAK: Raw string comparison instead of resolved full path
+-        var rawCombined = Path.Combine(stagingRoot, archiveName);
+-        if (!rawCombined.StartsWith(stagingRoot))
+-        {
+-            return new ArchiveUploadResult(false, null, null, "Raw traversal detected");
+-        }
+-
+-        var fullStagingRoot = Path.GetFullPath(stagingRoot).TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
+-        var destinationPath = Path.GetFullPath(rawCombined);
++        // 1. Path traversal va nom validatsiyasi
++        if (string.IsNullOrWhiteSpace(archiveName) ||
++            archiveName.Contains("..") ||
++            Path.IsPathRooted(archiveName) ||
++            archiveName.IndexOfAny([Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar, '/', '\\']) >= 0 ||
++            Path.GetFileName(archiveName) != archiveName)
++        {
++            return new ArchiveUploadResult(
++                false, null, null, $"Yaroqsiz arxiv nomi: '{archiveName}'. Nomda yo'l ajratgichlar yoki '..' bo'lishi mumkin emas.");
++        }
++
++        var fullStagingRoot = Path.GetFullPath(stagingRoot).TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
++        var rootWithSep = fullStagingRoot + Path.DirectorySeparatorChar;
++        var destinationPath = Path.GetFullPath(Path.Combine(fullStagingRoot, archiveName));
++
++        if (!destinationPath.StartsWith(rootWithSep, StringComparison.OrdinalIgnoreCase))
++        {
++            return new ArchiveUploadResult(
++                false, null, null, $"Yaroqsiz arxiv yo'li: '{archiveName}'. Staging katalogidan tashqariga chiqish taqiqlangan.");
++        }
+ 
+         Directory.CreateDirectory(fullStagingRoot);
+ 
+@@ -119,6 +119,8 @@
+         }
+         catch (Exception ex)
+         {
++            // DELIBERATE BREAK: commenting out temp file cleanup
++            /*
+             try
+             {
+                 if (File.Exists(tempPath))
+@@ -131,8 +131,8 @@
+             }
+             catch
+             {
+-                // Ikkilamchi tozalash xatosi e'tiborsiz qoldiriladi
+-            }
++            }
++            */
+ 
+             return new ArchiveUploadResult(false, null, null, ex.Message);
+         }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

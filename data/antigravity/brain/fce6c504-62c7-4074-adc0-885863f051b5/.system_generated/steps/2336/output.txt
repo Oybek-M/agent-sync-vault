@@ -1,0 +1,62 @@
+
+The command exited with code 0.
+Output:
+Found domains in backup:
+  AppDomain-com.realbyteapps.MoneyManager2
+  AppDomainGroup-group.com.realbyteapps.MoneyManager2.Money-Manager
+  AppDomainGroup-systemgroup.com.apple.accessorysetupkit
+  AppDomainPlugin-com.realbyteapps.MoneyManager2.MessagesIntents
+  AppDomainPlugin-com.realbyteapps.MoneyManager2.Share
+  AppDomainPlugin-com.realbyteapps.MoneyManager2.WidgetEntry
+  SysSharedContainerDomain-systemgroup.com.apple.AssetCacheServices.diskCache
+  SysSharedContainerDomain-systemgroup.com.apple.DeviceActivity
+  SysSharedContainerDomain-systemgroup.com.apple.ReportMemoryException
+  SysSharedContainerDomain-systemgroup.com.apple.VideoSubscriberAccount
+  SysSharedContainerDomain-systemgroup.com.apple.WiFiAssist
+  SysSharedContainerDomain-systemgroup.com.apple.accessorysetupkit
+  SysSharedContainerDomain-systemgroup.com.apple.bluetooth
+  SysSharedContainerDomain-systemgroup.com.apple.configurationprofiles
+  SysSharedContainerDomain-systemgroup.com.apple.geod
+  SysSharedContainerDomain-systemgroup.com.apple.icloud.findmydevice.managed
+  SysSharedContainerDomain-systemgroup.com.apple.icloud.searchpartyd.sharedsettings
+  SysSharedContainerDomain-systemgroup.com.apple.icloudMCCKit
+  SysSharedContainerDomain-systemgroup.com.apple.lsd
+  SysSharedContainerDomain-systemgroup.com.apple.lsd.iconscache
+  SysSharedContainerDomain-systemgroup.com.apple.lskdrl
+  SysSharedContainerDomain-systemgroup.com.apple.media.books.managed
+  SysSharedContainerDomain-systemgroup.com.apple.media.shared.books
+  SysSharedContainerDomain-systemgroup.com.apple.mobile.installationhelperlogs
+  SysSharedContainerDomain-systemgroup.com.apple.mobilegestaltcache
+  SysSharedContainerDomain-systemgroup.com.apple.mobilestorageproxy
+  SysSharedContainerDomain-systemgroup.com.apple.mobiletimerd
+  SysSharedContainerDomain-systemgroup.com.apple.nearbyd.datastore
+  SysSharedContainerDomain-systemgroup.com.apple.nsurlstoragedresources
+  SysSharedContainerDomain-systemgroup.com.apple.osanalytics
+
+Checking files matching sqlite or db for these domains...
+Domain AppDomain-com.realbyteapps.MoneyManager2:
+   Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/money.sqlite (flags=1)
+   Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/temp/20251205_5_19_543659_2_1cd1c9ee-c5f6-4213-b281-3e2f472709b0.sqlite.gz (flags=1)
+   Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/temp/20250825_3_19_543659_2_1cd1c9ee-c5f6-4213-b281-3e2f472709b0.sqlite.gz (flags=1)
+   Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/temp/20260313_7_19_543659_2_1cd1c9ee-c5f6-4213-b281-3e2f472709b0.sqlite.gz (flags=1)
+   Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/temp/20251107_4_19_543659_2_1cd1c9ee-c5f6-4213-b281-3e2f472709b0.sqlite.gz (flags=1)
+   Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/temp/20251112_4_19_543659_2_1cd1c9ee-c5f6-4213-b281-3e2f472709b0.sqlite.gz (flags=1)
+   Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/temp/20250813_3_19_543659_2_1cd1c9ee-c5f6-4213-b281-3e2f472709b0.sqlite.gz (flags=1)
+   Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/temp/20241206_2_19_543659_2_1cd1c9ee-c5f6-4213-b281-3e2f472709b0.sqlite.gz (flags=1)
+   Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/temp/20260307_6_19_543659_2_1cd1c9ee-c5f6-4213-b281-3e2f472709b0.sqlite.gz (flags=1)
+   Library/Application Support/mmCloud/1cd1c9ee-c5f6-4213-b281-3e2f472709b0/temp/20241115_2_19_543659_2_1cd1c9ee-c5f6-4213-b281-3e2f472709b0.sqlite.gz (flags=1)
+   Documents/money.sqlite (flags=1)
+   Library/WebKit/WebsiteData/EnhancedSecurity/EnhancedSecuritySites.db (flags=1)
+   Library/WebKit/WebsiteData/Default/7s3vjfXMvj5NaYgEMDn4FksoRSWag9vj072ctvCIJK8/7s3vjfXMvj5NaYgEMDn4FksoRSWag9vj072ctvCIJK8/LocalStorage/localstorage.sqlite3 (flags=1)
+   Library/WebKit/WebsiteData/ResourceLoadStatistics/observations.db (flags=1)
+   Documents/temp/tempCloudDB.sqlite (flags=1)
+Domain SysSharedContainerDomain-systemgroup.com.apple.accessorysetupkit:
+   com.apple.DeviceAccess/DAMessageStore.db (flags=1)
+Domain SysSharedContainerDomain-systemgroup.com.apple.bluetooth:
+   Library/Database/com.apple.MobileBluetooth.ledevices.other.db (flags=1)
+   Library/Database/com.apple.MobileBluetooth.ledevices.paired.db (flags=1)
+Domain SysSharedContainerDomain-systemgroup.com.apple.media.shared.books:
+   Documents/BLDatabaseManager/BLDatabaseManager.sqlite (flags=1)
+Domain SysSharedContainerDomain-systemgroup.com.apple.mobiletimerd:
+   Library/local.sqlite (flags=1)
+

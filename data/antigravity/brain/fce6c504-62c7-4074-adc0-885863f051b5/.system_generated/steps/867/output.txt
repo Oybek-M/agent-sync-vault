@@ -1,0 +1,12 @@
+
+The command exited with code 1.
+Output:
+gram : The term 'gram' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:79
++ ... ell "su -c 'pm list packages -3 | grep -i -E \"messenger|gram|tele|no ...
++                                                              ~~~~
+    + CategoryInfo          : ObjectNotFound: (gram:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

@@ -1,0 +1,58 @@
+
+The command exited with code 0.
+Output:
+=== TABLE COMPARISON ===
+Common tables: ['ZCATEGORY', 'ZETC']
+iOS only tables: ['ZASSET', 'ZASSETGROUP', 'ZBUDGET', 'ZBUDGETAMOUNT', 'ZCODEDATA', 'ZCODELINK', 'ZCURRENCY', 'ZFAVTRANSACTION', 'ZINOUTCOME', 'ZMEMO', 'ZMESSAGEMACRO', 'ZMESSAGEMACRO2', 'ZPHOTO', 'ZPROPERTY', 'ZREPEATTRANSACTION', 'ZSMSRAWREAD', 'ZTAG', 'ZTXTAG', 'Z_METADATA', 'Z_MODELCACHE', 'Z_PRIMARYKEY']
+Android only tables: ['ASSETGROUP', 'ASSETS', 'BUDGET', 'BUDGET_AMOUNT', 'CODE_DATA', 'CODE_LINK', 'CURRENCY', 'FAVTRANSACTION', 'INOUTCOME', 'MEMO', 'MESSAGEMACRO2', 'PHOTO', 'REPEATTRANSACTION', 'SMS_RAW_READ', 'TAG', 'TX_TAG', 'android_metadata', 'sqlite_sequence']
+
+=== ROW COUNTS ===
+  ASSETGROUP                | iOS: -      | Android: 11    
+  ASSETS                    | iOS: -      | Android: 18    
+  BUDGET                    | iOS: -      | Android: 0     
+  BUDGET_AMOUNT             | iOS: -      | Android: 0     
+  CODE_DATA                 | iOS: -      | Android: 0     
+  CODE_LINK                 | iOS: -      | Android: 0     
+  CURRENCY                  | iOS: -      | Android: 2     
+  FAVTRANSACTION            | iOS: -      | Android: 0     
+  INOUTCOME                 | iOS: -      | Android: 228   
+  MEMO                      | iOS: -      | Android: 0     
+  MESSAGEMACRO2             | iOS: -      | Android: 0     
+  PHOTO                     | iOS: -      | Android: 0     
+  REPEATTRANSACTION         | iOS: -      | Android: 0     
+  SMS_RAW_READ              | iOS: -      | Android: 0     
+  TAG                       | iOS: -      | Android: 2     
+  TX_TAG                    | iOS: -      | Android: 0     
+  ZASSET                    | iOS: 15     | Android: -     
+  ZASSETGROUP               | iOS: 11     | Android: -     
+  ZBUDGET                   | iOS: 0      | Android: -     
+  ZBUDGETAMOUNT             | iOS: 0      | Android: -     
+  ZCATEGORY                 | iOS: 62     | Android: 63    
+  ZCODEDATA                 | iOS: 0      | Android: -     
+  ZCODELINK                 | iOS: 0      | Android: -     
+  ZCURRENCY                 | iOS: 2      | Android: -     
+  ZETC                      | iOS: 32     | Android: 21    
+  ZFAVTRANSACTION           | iOS: 0      | Android: -     
+  ZINOUTCOME                | iOS: 3087   | Android: -     
+  ZMEMO                     | iOS: 0      | Android: -     
+  ZMESSAGEMACRO             | iOS: 0      | Android: -     
+  ZMESSAGEMACRO2            | iOS: 366    | Android: -     
+  ZPHOTO                    | iOS: 0      | Android: -     
+  ZPROPERTY                 | iOS: 0      | Android: -     
+  ZREPEATTRANSACTION        | iOS: 0      | Android: -     
+  ZSMSRAWREAD               | iOS: 0      | Android: -     
+  ZTAG                      | iOS: 2      | Android: -     
+  ZTXTAG                    | iOS: 0      | Android: -     
+  Z_METADATA                | iOS: 1      | Android: -     
+  Z_MODELCACHE              | iOS: 1      | Android: -     
+  Z_PRIMARYKEY              | iOS: 20     | Android: -     
+  android_metadata          | iOS: -      | Android: 1     
+  sqlite_sequence           | iOS: -      | Android: 6     
+
+=== SAMPLE TRANSACTIONS ON ANDROID ===
+   (1, '3d738c4a-9426-4486-95bb-3848bc4d6fd1', '9d9ad568-80a7-4da4-aafb-3f25678ed7f0', '0', '-4', '', 'Difference', '1786471165765', '2026-08-11', None, None, '7', '3000000.0', '', '', None, '3000000.0', None, None, '', '', 0, None, None, None, 0, 1786471165766, 'UZS_UZS', 3000000.0, None, None, None, 0, None, 0)
+   (2, '0922da09-de45-46ba-baec-bd8d758f8b3c', 'eeec9cdb-b9fa-400b-8ece-6ef5e0e59457', '0', '-4', '', 'Difference', '1786471315716', '2026-08-11', None, None, '7', '10100.0', '', '', None, '10100.0', None, None, '', '', 0, None, None, None, 0, 1786471315717, 'UZS_UZS', 10100.0, None, None, None, 0, None, 0)
+   (3, '6d115ebc-21e8-4553-aa2c-f9af6e91d03c', '223a82bd-4a40-4125-a90c-d8b6c800900f', '0', '-4', '', 'Difference', '1786471412033', '2026-08-11', None, None, '7', '17000.0', '', '', None, '17000.0', None, None, '', '', 0, None, None, None, 0, 1786471412034, 'UZS_UZS', 17000.0, None, None, None, 0, None, 0)
+   (4, '30dbe2ae-ea21-4ee0-b56c-32c13b8c449a', '223a82bd-4a40-4125-a90c-d8b6c800900f', '0', '-4', '', 'Difference', '1786471791030', '2026-08-11', None, None, '7', '41000.0', '', "Cho'ntakda yuradigan pullarim", None, '41000.0', None, None, '', '', 0, None, None, None, 0, 1786471791030, 'UZS_UZS', 41000.0, None, None, None, 0, None, 0)
+   (5, '2e67bf34-5879-4f79-900a-5a4d41b60a0c', '4c0f20a6-5a58-4688-98e5-bb489af9ed70', '0', '-4', '', 'Difference', '1786471821312', '2026-08-11', None, None, '7', '4776729.847200001', '', '', None, '400.0', None, None, '', '', 0, None, None, None, 0, 1786471821313, 'UZS_USD', 400.0, None, None, None, 0, None, 0)
+

@@ -1,0 +1,28 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\walkthrough.md. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -33,7 +33,21 @@
+ * **Jami tranzaksiyalar:** **3,307 ta** (iPhone'dagi 3,087 ta + Note 10+'dagi barcha 216 ta yangi yozuvlar + balans rekonsilyatsiyasi)
+ * **Sana oralig'i:** **2024-11-12 dan 2026-09-06 gacha** (To'liq 2 yillik uzluksiz tarix)
+ * **SMS Bank Makroslari:** **366 ta** (Hamkorbank, NBU, Uzum, Ipak Yo'li va b.)
+-* **Kategoriyalar:** Barcha iPhone va Android kategoriyalari to'liq birlashtirildi.
++* **Kategoriyalar:** Barcha dublikat va o'xshash kategoriyalar birlashtirildi (17 ta toza asosiy xarajat kategoriyasi qoldi).
++
++---
++
++### Kategoriyalarni Tozalash va Birlashtirish (Deduplication):
++1. **Premium app + Online payment $\rightarrow$ Premium apps:**
++   * iPhone'dagi `Premium app` (55 ta tranzaksiya) va Note 10+'dagi `Online payment` (1 ta Contabo tranzaksiyasi) Note 10+'dagi yagona **`Premium apps`** kategoriyasiga birlashtirildi (jami 57 ta tranzaksiya). Dublikatlar o'chirildi.
++2. **Dublikat Debt (Qarz):**
++   * Xarajatlar ro'yxatida paydo bo'lib qolgan 2-`Debt` kategoriyasi (aslida iPhone'dagi 1 ta "qarz qaytishi" daromadi edi) Daromadlar bo'limidagi **`Return`** kategoriyasiga o'tkazildi. Xarajatlarda faqat bitta haqiqiy **`Debt`** qoldi.
++3. **Dublikat Transfer:**
++   * Xarajatlar ro'yxatida keraksiz turgan 2 ta `Transfer` kategoriyasi to'liq olib tashlandi (Money Manager'da o'tkazmalar ichki DO_TYPE orqali boshqariladi).
++4. **Car $\rightarrow$ 🚖 Transport:**
++   * Alohida turgan `Car` (1 ta "Moyka" tranzaksiyasi) asosiy **`🚖 Transport`** kategoriyasiga birlashtirildi.
++5. **Noto'g'ri tushgan Culture tranzaksiyalari:**
++   * iOS'dagi `Electronics` UID'si Android'dagi `Culture` bilan to'qnashgani sababli tushib qolgan tranzaksiyalar to'g'ri o'z o'rniga — **`Electronics`** (Tok, Steklo, Telefonga, USB kabel) hamda **`Apparel`** (Kiyim, Oyoq kiyim) ga qaytarildi.
+ 
+ ---
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

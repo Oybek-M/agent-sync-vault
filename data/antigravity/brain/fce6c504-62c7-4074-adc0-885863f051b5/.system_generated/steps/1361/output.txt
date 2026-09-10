@@ -1,0 +1,32 @@
+
+The command exited with code 0.
+Output:
+Tables in AddressBook: ['_SqliteDatabaseProperties', 'ABPersonSearchKey', 'ABGroupMembers', 'ABMultiValue', 'ABMultiValueLabel', 'ABMultiValueEntry', 'ABMultiValueEntryKey', 'ABPhoneLastFour', 'ABPersonMultiValueDeletes', 'ClientCursor', 'sqlite_sequence', 'ClientSequence', 'ClientCursorConsumed', 'LimitedAccess', 'sqlite_stat1', 'ABPersonFullTextSearch_content', 'ABPersonFullTextSearch_segments', 'ABPersonFullTextSearch_segdir', 'ABPersonFullTextSearch_docsize', 'ABPersonFullTextSearch_stat', 'ABPersonSmartDialerFullTextSearch_content', 'ABPersonSmartDialerFullTextSearch_segments', 'ABPersonSmartDialerFullTextSearch_segdir', 'ABPersonSmartDialerFullTextSearch_docsize', 'ABPersonSmartDialerFullTextSearch_stat', 'ABStore', 'ABAccount', 'ABGroup', 'ABGroupChanges', 'ABPerson', 'ABPersonChanges', 'ABPersonLink', 'FirstSortSectionCount', 'LastSortSectionCount', 'FirstSortSectionCountTotal', 'LastSortSectionCountTotal', 'ABPersonFullTextSearch', 'ABPersonSmartDialerFullTextSearch']
+
+ABStore schema: ['ROWID', 'Name', 'ExternalIdentifier', 'Type', 'ConstraintsPath', 'ExternalModificationTag', 'ExternalSyncTag', 'StoreInternalIdentifier', 'AccountID', 'Enabled', 'SyncData', 'MeIdentifier', 'Capabilities', 'guid', 'LastSyncDate', 'ProviderIdentifier', 'ProviderMetadata']
+
+ABStore rows:
+  (0, None, None, 0, None, None, None, 'local', -1, 0, None, -1, 0, 'D20B327D-D58C-4140-84E5-3A8F58B68EA0', None, None, None)
+  (1, 'Card', '/20612419580/carddavhome/card/', 4, None, None, 'HwoQEgwAACLTAS6BKgACAAAYAxgAIhUIqo2BitjWnP5+ENjkj/O8zeKCoQEoAA==', None, 1, 1, b'bplist00\xd5\x01\x02\x03\x04\x05\x06\x07\x08\t\x19^max-image-size_\x10\x0fNeedInitialSyncWme-card\\BulkRequests_\x10\x11max-resource-size\x12\x00\x03\x80\x00\x08_\x10F/20612419580/carddavhome/card/8EB8FC96-D505-49DC-8B17-054F4C7AF226.vcf\xd2\n\x0b\x0c\x17TcrudVsimple\xd5\r\x0e\x0f\x10\x11\x12\x13\x14\x14\x14Xmax-size]max-resourcesVupdateVinsertVdelete\x12\x00\xa0\x00\x00\x10\x19\t\t\t\xd3\x0e\x10\r\x13\x14\x12\t\x12\x00\x08\x98\x00\x00\x08\x00\x13\x00"\x004\x00<\x00I\x00]\x00b\x00c\x00\xac\x00\xb1\x00\xb6\x00\xbd\x00\xc8\x00\xd1\x00\xdf\x00\xe6\x00\xed\x00\xf4\x00\xf9\x00\xfb\x00\xfc\x00\xfd\x00\xfe\x01\x05\x01\x06\x00\x00\x00\x00\x00\x00\x02\x01\x00\x00\x00\x00\x00\x00\x00\x1a\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x01\x0b', 5176, 0, '966C80E0-431F-46B6-81C1-9E6BD9056726', '751978748.292914', None, None)
+  (2, 'Address Book', '/carddav/v1/principals/oybekmuxtaraliyev%40gmail.com/lists/default/', 4, None, '"5bec68667208dda7.63"', 'https://www.googleapis.com/carddav/v1/synctoken/080210011882C8D881E1969603220C0887CBCFD30610B09DCFB101', None, 2, 1, b'bplist00\xd2\x01\x02\x03\x04^max-image-size_\x10\x11max-resource-size\x12\x00\x06\x00\x00\x12\x00\x10\x00\x00\x08\r\x1c05\x00\x00\x00\x00\x00\x00\x01\x01\x00\x00\x00\x00\x00\x00\x00\x05\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00:', -1, 0, '16809D32-BF2C-42F0-81B4-88F3BEF90FE7', '752592031.010305', None, None)
+  (3, 'Address Book', '/carddav/v1/principals/muxtaraliyevoybek%40gmail.com/lists/default/', 4, None, '"23ad7c904aa665e3.0"', 'https://www.googleapis.com/carddav/v1/synctoken/0802100118A5D9E2FEE0969603220C08E1CAE3D30610D0CCF2E901', None, 3, 1, b'bplist00\xd2\x01\x02\x03\x04^max-image-size_\x10\x11max-resource-size\x12\x00\x06\x00\x00\x12\x00\x10\x00\x00\x08\r\x1c05\x00\x00\x00\x00\x00\x00\x01\x01\x00\x00\x00\x00\x00\x00\x00\x05\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00:', -1, 0, '34D7FBF2-2A15-4D39-B2F9-1FC2C89C6540', '752592084.542805', None, None)
+  (15, 'iPhone (contacts)', '24', 1, '/System/Library/PrivateFrameworks/ExchangeSync.framework/Frameworks/DAEAS.framework/EASContactsConstraints.plist', '1809082511', None, None, 4, 1, None, -1, 0, 'BBE8778C-F531-4189-B2CA-9B39CB845753', None, None, None)
+  (16, 'Contacts', '5', 1, '/System/Library/PrivateFrameworks/ExchangeSync.framework/Frameworks/DAEAS.framework/EASContactsConstraints.plist', '166590829', None, None, 4, 1, None, -1, 0, 'C05BD7B6-B81D-434A-81AE-785E1B188E7A', None, None, None)
+  (17, 'Redmi 9T (contacts synced by Link to Windows)', '6', 1, '/System/Library/PrivateFrameworks/ExchangeSync.framework/Frameworks/DAEAS.framework/EASContactsConstraints.plist', '623820978', None, None, 4, 1, None, -1, 0, 'DA833AC4-CD84-4371-BB5C-1FA339DC3C53', None, None, None)
+  (18, 'Redmi 9T (contacts synced by Microsoft Mobile Services)', '7', 1, '/System/Library/PrivateFrameworks/ExchangeSync.framework/Frameworks/DAEAS.framework/EASContactsConstraints.plist', '1718911025', None, None, 4, 1, None, -1, 0, '2F9E9326-E47A-4F18-A07C-96683B4FA3EE', None, None, None)
+
+ABPerson by StoreID:
+  StoreID 1: 200 ta kontakt
+  StoreID 2: 63 ta kontakt
+  StoreID 16: 3 ta kontakt
+  StoreID 17: 439 ta kontakt
+  StoreID 18: 345 ta kontakt
+
+ABAccount schema: ['ROWID', 'AccountIdentifier', 'Flags', 'DefaultSourceID', 'guid']
+  ABAccount: (1, '782F4AD2-F966-430C-BF5C-79635E10CF4A', 0, 0, 'C7836E85-9BA8-4BFD-8027-5A5BC70706AB:ABAccount')
+  ABAccount: (2, 'E20A7AC5-01C5-43D9-B40F-5EE62D5483C6', 0, 0, 'E41B21AA-C2CB-4234-AC76-484EBC761A38:ABAccount')
+  ABAccount: (3, 'E77C9B77-9D03-474D-AF3F-54A21DE4F35E', 0, 0, '0215AF70-1011-4FE8-B2BB-4A44C87302F7:ABAccount')
+  ABAccount: (4, '2818F0E2-BD89-47CB-931C-EE43A62D9FD7', 0, 16, '4AE638D6-FDB7-4E52-8BB1-B703E7243B51:ABAccount')
+
+ExternalIdentifier sample: [('/20612419580/carddavhome/card/001A1D01-D836-443C-871F-22E95076BDA8.vcf', 1), ('/20612419580/carddavhome/card/0157993E-6810-4D3C-AB99-0DBF2E562631.vcf', 1), ('/20612419580/carddavhome/card/02F4FB6A-3F0C-4CA5-889F-DA350D05E7EB.vcf', 1), ('/20612419580/carddavhome/card/038337D4-EA23-4A04-89BE-6ADEB93EEA32.vcf', 1), ('/20612419580/carddavhome/card/08111B72-72C4-4912-8652-D262F0142903.vcf', 1), ('/20612419580/carddavhome/card/0BBE389A-AA1F-4007-AB83-64DF01B321D7.vcf', 1), ('/20612419580/carddavhome/card/0C9B1900-CDAC-41F3-BBF0-5768E52FCCEE.vcf', 1), ('/20612419580/carddavhome/card/0DB716F4-2EE5-4370-836D-12F4E02F275F.vcf', 1), ('/20612419580/carddavhome/card/0FF59CA4-AF6E-4542-94F0-06F5976DEF02.vcf', 1), ('/20612419580/carddavhome/card/100C057E-D8EE-40D9-89F1-A34014BD9E51.vcf', 1)]
+

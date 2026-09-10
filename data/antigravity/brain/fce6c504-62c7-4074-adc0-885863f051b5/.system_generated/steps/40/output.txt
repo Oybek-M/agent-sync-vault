@@ -1,0 +1,64 @@
+
+The command exited with code 0.
+Output:
+root          2218     2       0      0                     0 S [sugov:0]
+root          2220     2       0      0                     0 S [sugov:4]
+root          2222     2       0      0                     0 S [sugov:6]
+root          2817     2       0      0                     0 S [decon_doze_susp]
+system        5241     1 12397344 11460                     0 S tzdaemon
+system        5244     1 12483676  1760                     0 S tzts_daemon
+system        5252     1 12434728  4548                     0 S android.system.suspend@1.0-service
+system        5255     1 12413548  4808                     0 S vendor.samsung.hardware.security.engmode@1.0-service
+system        5256     1   18876   1640                     0 S vendor.samsung.hardware.security.hdcp.wifidisplay-service
+root          5339     1 12641872  6012                     0 S magiskd
+system        5381     1 12374224  4932                     0 S android.hardware.health@2.1-service-samsung
+system        5391     1 12483332  6720                     0 S vendor.samsung.hardware.hyper-service
+system        5394     1 12432168  4236                     0 S vendor.samsung.hardware.light-service
+system        5396     1 12533280  5484                     0 S android.hardware.power.samsung-service
+cameraserver  5397     1  145264  25804                     0 S vendor.samsung.hardware.camera.provider@4.0-service
+system        5398     1 12469904  4184                     0 S vendor.samsung.hardware.hqm@1.0-service
+system        5399     1 12440492  4368                     0 S vendor.samsung.hardware.miscpower@2.0-service
+system        5403     1 12472500  5356                     0 S vendor.samsung.hardware.security.drk@2.0-service
+system        5405     1 12418292  4232                     0 S vendor.samsung.hardware.sysinput@1.2-service
+system        5406     1 12553360  5736                     0 S vendor.samsung.hardware.thermal@1.0-service
+system        5409     1 12416640  4396                     0 S vendor.samsung.hardware.vibrator@2.2-service
+wifi          5411     1 12494132  5380                     0 S vendor.samsung.hardware.wifi@2.0-service
+system        5417     1 12426012  5456                     0 S vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service
+cameraserver  5418     1 12415980  4132                     0 S vendor.samsung_slsi.hardware.MultiFrameProcessing20@1.0-service
+system        5424     1 12964196 29788                     0 S vendor.samsung_slsi.hardware.eden_runtime@1.0-service
+system        5438     1 12393968  4824                     0 S vendor.samsung_slsi.hardware.epic@1.0-service
+cameraserver  5442     1   26324   1580                     0 S vendor.samsung_slsi.hardware.iva@1.0-service
+system        5451     1 15246096 107412                    0 S surfaceflinger
+system        5607     1 12444708  4976                     0 S vendor.samsung.hardware.gnss@2.0-service
+system        5622     1 12462404 11780                     0 S vendor.samsung.hardware.biometrics.fingerprint@3.0-service
+system        6459  5358 16373184 70696                     0 S com.samsung.android.peripheral.framework
+system        6506  5358 16444040 80296                     0 S com.samsung.android.cmfa.framework
+system        7342  5358 16355040 70296                     0 S com.samsung.sec.android.teegris.tui_service
+system        7436  5358 16322520 65012                     0 S com.samsung.cmfa.AuthTouch
+u0_a108       7491  5358 17485316 134736                    0 S com.samsung.android.smartsuggestions
+u0_a188       8183  5358 18659024 243756                    0 S com.samsung.android.app.spage
+u0_a82        8537  5358 16600616 91140                     0 S com.samsung.android.server.wifi.mobilewips
+system        8860  5358 16594772 95120                     0 S com.samsung.android.bio.face.service
+u0_a163       8930  5358 18734344 313940                    0 S com.samsung.android.honeyboard
+u0_a47        9152  5358 17489624 168820                    0 S com.samsung.android.app.cocktailbarservice
+vendor_cmhservice 11154 5358 17107868 94256                 0 S com.samsung.cmh:CMH
+vendor_bcmgr 12521  5358 16391740 91840                     0 S com.samsung.android.beaconmanager
+u0_a101      15105  5358 17542672 125748                    0 S com.samsung.android.scs
+u0_a102      15505  5358 17310192 102472                    0 S com.samsung.android.mobileservice
+vendor_networkdiagnostic 20893 5358 16855428 107852 +        0 S com.samsung.android.networkdiagnostic
+u0_a101      22177  5358 17124976 118536                    0 S com.samsung.android.scs:text
+system       23364  5358 16619992 111960                    0 S com.samsung.android.forest
+u0_a108      26245  5358 17071128 134192                    0 S com.samsung.android.smartsuggestions:core
+system       26706  5358 16356688 101924                    0 S com.samsung.android.dqagent
+u0_a113      28835  5358 17454472 171900                    0 S com.samsung.android.messaging
+u0_a36       29249  5358 16549200 129528                    0 S com.samsung.android.app.routines
+u0_a105      29585  5358 17007588 119920                    0 S com.samsung.android.dialer
+shell        30456 28442 12469408  2476                     0 S su
+shell        30553 28442 12373152  2320                     0 S su
+u0_a54       31119  5358 16700660 120208                    0 S com.samsung.android.dynamiclock
+system       31127  5358 17239196 163740                    0 S com.samsung.android.biometrics.app.setting
+system       31210  5358 17119676 116404                    0 S com.samsung.android.vtcamerasettings
+shell        32020 28442 12401824  2320                     0 S su
+shell        32155 28442 12412064  2396                     0 S su
+shell        32191 28442 12397728  2324                     0 S su
+

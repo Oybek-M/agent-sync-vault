@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+total 9
+drwxr-xr-x 3 root root 3488 2026-08-12 14:25 .
+drwx------ 6 root root 3488 2026-08-11 12:22 ..
+drwxr-xr-x 3 root root 3488 2026-08-12 15:25 hosts
+

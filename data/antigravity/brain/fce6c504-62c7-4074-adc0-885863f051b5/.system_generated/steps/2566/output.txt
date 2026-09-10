@@ -1,0 +1,50 @@
+
+The command exited with code 0.
+Output:
+=== ASSETS IN ORIGINAL NOTE 10+ DB ===
+(1, '11', 'Cash - Pocket', '11', 'UZS_UZS')
+(2, '1', 'Accounts', '1', 'UZS_USD')
+(3, '2', 'Card', '2', 'UZS_USD')
+(4, '12ae82c4-7dda-4aeb-bab6-bdcfc20df963', 'Cash - Wallet (UZS)', '11', 'UZS_UZS')
+(5, '46a9f13b-d2b2-438c-aa3a-486708f9fb8b', 'Cash - Wallet (USD)', '11', 'UZS_USD')
+(6, '9d9ad568-80a7-4da4-aafb-3f25678ed7f0', 'Saving (UZS)', '4', 'UZS_UZS')
+(7, 'eeec9cdb-b9fa-400b-8ece-6ef5e0e59457', 'Tanga (UZS)', '4', 'UZS_UZS')
+(8, 'c35de9fd-a280-4083-b72e-d7489db552c6', 'Savings (USD)', '4', 'UZS_USD')
+(9, '223a82bd-4a40-4125-a90c-d8b6c800900f', 'Cash - Pocket', '11', 'UZS_UZS')
+(10, '4c0f20a6-5a58-4688-98e5-bb489af9ed70', 'Cash - Wallet (USD)', '11', 'UZS_USD')
+(11, 'd8ba0378-4055-4ec5-855c-777dbf03e192', 'Cash - Wallet (UZS)', '11', 'UZS_UZS')
+(12, 'd22e88e9-3432-4439-87ed-753c3a36d191', 'UZUM - VISA ', '3', 'UZS_UZS')
+(13, '8084d288-6256-4022-9add-06cc572cf878', 'UZUM - VISA', '2', 'UZS_UZS')
+(14, '7a26b46d-6a2c-40cf-b21e-c27eca9d0778', 'Hamkor Bank - VISA', '2', 'UZS_USD')
+(15, '32e1ad47-7267-4dc3-941d-dd957d51e36e', 'Hamkor Bank - UzCard', '2', 'UZS_UZS')
+(16, '52ff6585-512e-4e33-a5f2-f18d26e39adf', 'Hamkor Bank - HUMO', '2', 'UZS_UZS')
+(17, 'f1b8b2ce-9856-43fd-b4f4-050fa2a17680', 'NBU - HUMO', '2', 'UZS_UZS')
+(18, '294e971d-fd98-4478-b11b-badb62fddbf5', 'IpakYuli Bank - UzCard', '2', 'UZS_UZS')
+
+=== ALL DISTINCT DO_TYPE IN ORIGINAL NOTE 10+ DB ===
+('0', 35, 'By dad,Sotdim,Taxi uchun,Oylik maosh,By das,DC dan,"Muhammad Ilyos | Oshnam"dan,Qaytardi,Difference,Bu dad')
+('1', 140, 'Uy -> Asaka,Asaka -> Xolis,Obed,Taxi,Service,ID Card Copy,YangiBozor -> Asaka,Asaka -> Uy,Tg premium,Suv,"Muhammad Ilyos | Oshnam"ga,Difference,Xolis -> DC,Contabo Server,"Azizbek aka | DC" ga,Kompyuterga service,"Akam"ga,Asaka -> Doktor,CS,Asaka -> Mumtoz,Mumtoz -> DC,Tugʻilgan kun sovgʻasi,Tugʻilgan kun sovgʻasi eltuvchisiga,Mumtoz -> Asaka,Ovqat,Sim karta,Ice-Cream,Qarzimni qaytardim,Shirinlik,Sartarosh,Gul,To mom,Osh,Moyka,Claude Ai Pro Plan,Mayda-chuyda,Asaka -> Vokzal,Uyga')
+('3', 18, 'Ozimga,Ozim,By person,,Saqlashga,Oʻzimga,Xavfsizlik')
+('4', 18, 'Ozimga,Ozim,By person,,Saqlashga,Oʻzimga,Xavfsizlik')
+('7', 16, 'Difference')
+('8', 1, 'Difference')
+
+=== ALL TRANSACTIONS WITH DO_TYPE 7 OR 8 IN ORIGINAL DB ===
+(1, '2026-08-11', '7', '3000000.0', 'Difference', '', '9d9ad568-80a7-4da4-aafb-3f25678ed7f0')
+(2, '2026-08-11', '7', '10100.0', 'Difference', '', 'eeec9cdb-b9fa-400b-8ece-6ef5e0e59457')
+(3, '2026-08-11', '7', '17000.0', 'Difference', '', '223a82bd-4a40-4125-a90c-d8b6c800900f')
+(4, '2026-08-11', '7', '41000.0', 'Difference', "Cho'ntakda yuradigan pullarim", '223a82bd-4a40-4125-a90c-d8b6c800900f')
+(5, '2026-08-11', '7', '4776729.847200001', 'Difference', '', '4c0f20a6-5a58-4688-98e5-bb489af9ed70')
+(6, '2026-08-11', '7', '1736000.0', 'Difference', '', 'd8ba0378-4055-4ec5-855c-777dbf03e192')
+(42, '2026-08-13', '7', '1050000.0', 'Difference', '', '294e971d-fd98-4478-b11b-badb62fddbf5')
+(43, '2026-08-13', '7', '694479.0', 'Difference', '', 'f1b8b2ce-9856-43fd-b4f4-050fa2a17680')
+(44, '2026-08-13', '7', '277362.42', 'Difference', '', '52ff6585-512e-4e33-a5f2-f18d26e39adf')
+(45, '2026-08-13', '7', '230095.51', 'Difference', '', '32e1ad47-7267-4dc3-941d-dd957d51e36e')
+(46, '2026-08-13', '7', '17076.80920374', 'Difference', '', '7a26b46d-6a2c-40cf-b21e-c27eca9d0778')
+(47, '2026-08-13', '7', '1413.0', 'Difference', '', '8084d288-6256-4022-9add-06cc572cf878')
+(60, '2026-08-14', '7', '29973.979791179998', 'Difference', '', '7a26b46d-6a2c-40cf-b21e-c27eca9d0778')
+(78, '2026-08-17', '7', '5000.0', 'Difference', "Cho'ntakda yuradigan pullarim", '223a82bd-4a40-4125-a90c-d8b6c800900f')
+(176, '2026-08-29', '7', '2000.0', 'Difference', "Cho'ntakda yuradigan pullarim", '223a82bd-4a40-4125-a90c-d8b6c800900f')
+(200, '2026-09-03', '7', '10000.0', 'Difference', "Cho'ntakda yuradigan pullarim", '223a82bd-4a40-4125-a90c-d8b6c800900f')
+(160, '2026-08-28', '8', '29958.42', 'Difference', '', '52ff6585-512e-4e33-a5f2-f18d26e39adf')
+

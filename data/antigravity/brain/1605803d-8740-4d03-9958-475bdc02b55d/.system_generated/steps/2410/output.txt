@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+HEAD detached at d762a38
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   options_win.cmake
+
+no changes added to commit (use "git add" and/or "git commit -a")
+

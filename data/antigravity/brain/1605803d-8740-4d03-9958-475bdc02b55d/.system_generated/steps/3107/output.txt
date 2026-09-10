@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+635fb5c09b docs: make key sharing the top priority and add the 12a prompt
+3ffbb94fdb Removed SPMediaKeyTap solution for macOS media keys.
+46f2154eab Updated README.md Corrected style different typos (reverted from commit 12aeef86ea9dfdbc5a3e24ee50d687bbde993089)
+

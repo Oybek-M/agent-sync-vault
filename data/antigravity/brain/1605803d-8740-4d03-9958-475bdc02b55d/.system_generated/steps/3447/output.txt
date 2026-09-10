@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+commit 148cc7b719773c200020d2246b1bb1b5bb094210
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Tue Sep 8 12:16:57 2026 +0500
+
+    feat: add WebSocket change notifications to the desktop agent
+    
+    Guarded behind an availability check for Qt6WebSockets: the design treats
+    push as an optimisation over polling, so a build without the module simply
+    syncs on the 30-second timer instead of hand-rolling RFC 6455 framing.
+    
+    Notifications cut sync latency from up to 30 seconds down to ~1 second
+    when another device pushes changes. Mid-cycle notifications are tracked
+    via pendingNotify and decided by the pure NextAction scheduler policy
+    reusing the catch-up budget, avoiding starvation of the GUI thread while
+    preventing tight reconnect loops on auth failures.
+
+ Telegram/CMakeLists.txt                     |   6 +
+ Telegram/SourceFiles/custom_sync.cpp        |  41 +++++-
+ Telegram/SourceFiles/custom_sync.h          |   5 +
+ Telegram/SourceFiles/custom_sync_client.cpp | 214 +++++++++++++++++++++++++++-
+ Telegram/SourceFiles/custom_sync_client.h   |  29 ++++
+ tools/sync-selftest/main.cpp                |  66 ++++++++-
+ 6 files changed, 355 insertions(+), 6 deletions(-)
+

@@ -1,0 +1,12 @@
+
+The command exited with code 1.
+Output:
+At line:1 char:76
++ ... H shell "for d in Photos Hidden Trash Other; do echo -n \"$d: \"; fin ...
++                                                               ~~~
+Variable reference is not valid. ':' was not followed by a valid variable name character. Consider using ${} to 
+delimit the name.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : InvalidVariableReferenceWithDrive
+ 
+

@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+
+Count    : 1022
+Average  : 
+Sum      : 24227072801
+Maximum  : 
+Minimum  : 
+Property : Length
+
+
+
+

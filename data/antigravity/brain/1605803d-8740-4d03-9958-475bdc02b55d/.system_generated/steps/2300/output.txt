@@ -1,0 +1,37 @@
+
+The command exited with code 1.
+Output:
+CMake is re-running because C:/TBuild/st-build/CMakeFiles/generate.stamp is out-of-date.
+  the file 'C:/TBuild/tdesktop/tools/sync-selftest/CMakeLists.txt'
+  is newer than 'C:/TBuild/st-build/CMakeFiles/generate.stamp.depend'
+  result='-1'
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.19045.
+-- Using system ZLIB.
+-- Using Qt bundled PCRE2.
+-- Configuring done (1.1s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/TBuild/st-build
+MSBuild version 18.9.1+a81b43525 for .NET Framework
+
+  main.cpp
+  custom_sync.cpp
+  Generating Code...
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_settings.h(34,32): error C3688: invalid literal suffix '_q'; literal operator or literal operator template 'operator ""_q' not found [C:\TBuild\st-build\sync_selftest.vcxproj]
+  (compiling source file '../tdesktop/Telegram/SourceFiles/custom_sync.cpp')
+  
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_settings.h(35,34): error C3688: invalid literal suffix '_q'; literal operator or literal operator template 'operator ""_q' not found [C:\TBuild\st-build\sync_selftest.vcxproj]
+  (compiling source file '../tdesktop/Telegram/SourceFiles/custom_sync.cpp')
+  
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_settings.h(39,42): error C3688: invalid literal suffix '_q'; literal operator or literal operator template 'operator ""_q' not found [C:\TBuild\st-build\sync_selftest.vcxproj]
+  (compiling source file '../tdesktop/Telegram/SourceFiles/custom_sync.cpp')
+  
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_settings.h(41,46): error C3688: invalid literal suffix '_q'; literal operator or literal operator template 'operator ""_q' not found [C:\TBuild\st-build\sync_selftest.vcxproj]
+  (compiling source file '../tdesktop/Telegram/SourceFiles/custom_sync.cpp')
+  
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_settings.h(43,41): error C3688: invalid literal suffix '_q'; literal operator or literal operator template 'operator ""_q' not found [C:\TBuild\st-build\sync_selftest.vcxproj]
+  (compiling source file '../tdesktop/Telegram/SourceFiles/custom_sync.cpp')
+  
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_settings.h(45,45): error C3688: invalid literal suffix '_q'; literal operator or literal operator template 'operator ""_q' not found [C:\TBuild\st-build\sync_selftest.vcxproj]
+  (compiling source file '../tdesktop/Telegram/SourceFiles/custom_sync.cpp')
+  
+

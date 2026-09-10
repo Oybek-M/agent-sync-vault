@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+--------- beginning of main
+09-04 01:50:54.340  5343  5343 I Magisk  : Magisk 558710bb-alpha-2(23016) daemon started
+09-04 01:50:54.341  5343  5343 I Magisk  : * Device API level: 31
+09-04 01:50:54.351  5343  5345 I Magisk  : ** post-fs-data mode running
+09-04 01:50:54.351  5343  5345 I Magisk  : * Mounting mirrors
+09-04 01:50:54.351  5343  5345 I Magisk  : mount: /dev/Pqj/.magisk/mirror/product
+09-04 01:50:54.352  5343  5345 I Magisk  : mount: /dev/Pqj/.magisk/mirror/vendor
+09-04 01:50:54.352  5343  5345 I Magisk  : link: /dev/Pqj/.magisk/mirror/cache
+09-04 01:50:54.352  5343  5345 I Magisk  : mount: /dev/Pqj/.magisk/mirror/data
+09-04 01:50:54.352  5343  5345 I Magisk  : link: /dev/Pqj/.magisk/mirror/system
+09-04 01:50:54.352  5343  5345 I Magisk  : mount: /dev/Pqj/.magisk/mirror/system_root
+09-04 01:50:54.353  5343  5345 I Magisk  : link: /dev/Pqj/.magisk/mirror/system_ext
+09-04 01:50:54.354  5343  5345 I Magisk  : * Initializing Magisk environment
+09-04 01:50:57.816  5343  5345 I Magisk  : * Loading modules
+09-04 01:50:58.923  5343  5345 I Magisk  : ** late_start service mode running
+09-04 01:51:13.776  5343  5345 I Magisk  : ** boot_complete triggered
+

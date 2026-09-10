@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+['decrypted', 'extract_file', 'extract_file_as_bytes', 'extract_files', 'manifest_db_cursor', 'save_manifest_file', 'test_decryption']
+

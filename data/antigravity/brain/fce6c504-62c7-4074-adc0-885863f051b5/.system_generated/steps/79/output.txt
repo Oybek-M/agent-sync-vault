@@ -1,0 +1,6 @@
+
+The command exited with code 1.
+Output:
+read (1 != 0) failed with 2: No such file or directory
+read failed with 104: Connection reset by peer
+

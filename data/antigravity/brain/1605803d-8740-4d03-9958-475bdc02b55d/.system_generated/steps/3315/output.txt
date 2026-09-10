@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+MSBuild version 18.9.1+a81b43525 for .NET Framework
+
+  custom_sync.cpp
+  main.cpp
+  Generating Code...
+  sync_selftest.vcxproj -> C:\TBuild\tdesktop\out\selftest\RelWithDebInfo\sync_selftest.exe
+

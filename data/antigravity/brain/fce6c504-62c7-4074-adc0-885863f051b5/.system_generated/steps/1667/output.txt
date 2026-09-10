@@ -1,0 +1,40 @@
+
+The command exited with code 0.
+Output:
+Photo RID 32: original 131113 bytes -> compressed 47163 bytes
+Error compressing image: cannot identify image file <_io.BytesIO object at 0x0000025BC755A340>
+Photo RID 1903: original 15873 bytes -> compressed 15873 bytes
+Photo RID 1904: original 7417911 bytes -> compressed 56463 bytes
+Error compressing image: cannot identify image file <_io.BytesIO object at 0x0000025BC755A340>
+Photo RID 1896: original 15647 bytes -> compressed 15647 bytes
+Photo RID 1905: original 126287 bytes -> compressed 21644 bytes
+Photo RID 1875: original 880581 bytes -> compressed 59733 bytes
+Photo RID 1940: original 74953 bytes -> compressed 18327 bytes
+Photo RID 2330: original 15585 bytes -> compressed 9731 bytes
+Error compressing image: cannot identify image file <_io.BytesIO object at 0x0000025BC9A81580>
+Photo RID 4162: original 13709 bytes -> compressed 13709 bytes
+Photo RID 4208: original 22162 bytes -> compressed 21811 bytes
+Error compressing image: cannot identify image file <_io.BytesIO object at 0x0000025BC9A80F40>
+Photo RID 4511: original 16105 bytes -> compressed 16105 bytes
+Error compressing image: cannot identify image file <_io.BytesIO object at 0x0000025BC9A80F40>
+Photo RID 4720: original 15544 bytes -> compressed 15544 bytes
+Error compressing image: cannot identify image file <_io.BytesIO object at 0x0000025BC9A80F40>
+Photo RID 4755: original 14453 bytes -> compressed 14453 bytes
+Photo RID 4757: original 18387 bytes -> compressed 18174 bytes
+Error compressing image: cannot identify image file <_io.BytesIO object at 0x0000025BC9A81580>
+Photo RID 4808: original 818851 bytes -> compressed 818851 bytes
+Photo RID 4811: original 7706 bytes -> compressed 7394 bytes
+Photo RID 4901: original 22162 bytes -> compressed 21811 bytes
+Photo RID 4912: original 7706 bytes -> compressed 7394 bytes
+Error compressing image: cannot identify image file <_io.BytesIO object at 0x0000025BC9A818A0>
+Photo RID 5147: original 15544 bytes -> compressed 15544 bytes
+Error compressing image: cannot identify image file <_io.BytesIO object at 0x0000025BC9A818A0>
+Photo RID 5176: original 478743 bytes -> compressed 478743 bytes
+Error compressing image: cannot identify image file <_io.BytesIO object at 0x0000025BC9A818A0>
+Photo RID 5204: original 10331 bytes -> compressed 10331 bytes
+Photo RID 4725: original 438520 bytes -> compressed 28501 bytes
+Total target records from iOS: 67
+
+SUCCESS! Generated 53 clean cards in C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\contacts_fix_and_complete.vcf
+File size: 1664.4 KB (previously was 13 MB!)
+

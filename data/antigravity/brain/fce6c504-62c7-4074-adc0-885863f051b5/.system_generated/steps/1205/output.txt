@@ -1,0 +1,50 @@
+The search for ""iphone-backup-decrypt" python usage contacts" returned the following summary:
+To decrypt an iPhone backup and extract contacts using Python, you can utilize libraries such as `iphone_backup_decrypt` or `iOSbackup`. These tools allow you to access the data contained within encrypted iTunes/Finder backups, provided you have the backup password[1][2][3].
+
+### Overview of the Process
+1.  **Locate your backup:** Encrypted backups are typically stored in the following directory[4]:
+    *   **Windows:** `%AppData%\Apple Computer\MobileSync\Backup`[1][5]
+    *   **macOS:** `~/Library/Application Support/MobileSync/Backup`[4]
+2.  **Decrypt the backup:** Use a Python library to unlock the backup using your established password[1][3].
+3.  **Extract the specific file:** Contacts are stored in a SQLite database file, often referred to as the "Address Book" database[6][4].
+
+---
+
+### Using `iphone_backup_decrypt`
+This is a popular library for handling iOS 13+ backups[1][3].
+
+*   **Installation:**
+    ```bash
+    pip install iphone_backup_decrypt
+    ```
+*   **Basic Usage (Conceptual):**
+    After installing, you initialize the `EncryptedBackup` class with your backup path and password[1][3]. You then search for the contact database file[1].
+    ```python
+    from iphone_backup_decrypt import EncryptedBackup
+
+    backup = EncryptedBackup(backup_path="path/to/your/backup", passphrase="your_password")
+    # You can then use the backup object to extract files
+    # The address book is typically found via the Manifest.db
+    ```
+
+### Extracting Contacts
+Once you have decrypted the backup, you need to find and parse the contacts database[4].
+*   **The File:** The address book is usually a file with a name like `31bb7ba8914766d4ba40d6dfb6113c8b614be442` (a hash-based name)[6][4].
+*   **Finding the file:** You can query the `Manifest.db` (a SQLite database inside your backup folder) to find the exact path of the address book by searching for files with "Address" or "Contacts" in their `relativePath`[1][4].
+*   **Parsing:** Once extracted, the file is a standard SQLite database. You can use Python's built-in `sqlite3` library to query the tables `ABPerson` (for names) and `ABMultiValue` (for phone numbers/emails)[6][4].
+
+### Important Considerations
+*   **Password:** You **must** know the password you set for the encrypted backup[1][2]. Without it, the data cannot be decrypted[2].
+*   **Dependencies:** These libraries often require `pycryptodome` for the cryptographic operations[1][7].
+*   **Alternative:** If you prefer not to write scripts from scratch, some users use the `iOSbackup` library, which provides high-level methods to list and extract device data[2][5].
+
+*Disclaimer: Ensure you are working on your own backups. Accessing data from devices without authorization may have legal and ethical implications.*
+
+Sources:
+[1] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrXG2bwWrh1ZM66SFx7OAqzkRDENm99zN-uog5YOlGAR6ZU-tDvwdJZqqV4M3atR9rdg9rrKbcm0fZaPjPckziNmDdQ9kxZNetN0h_FkUbm3O4WE7HC5wA8jobPebGR_RuoG8QPw==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3PCt0vQywdqWJg_Pdn7gk4JV7HqbyOcnUjTd6TaM5sODT4eSp7O2u1GW4BC2mx1nLAsvCVc7L1v6phNtp25ogZmt6BHKTaoEUrGVpvLsgr__MpsSyVnMBRcPjCQ==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn3dzS0nLDJmEyRHJhSRFT6vg-NvMNIJzLRTYBBnNgpFNRBk6aXtDFGESEFbFn8voPvw34e1NaR4A2mxE6-Qrb6EHO2e8E7ma7mmf91N7Flkcibwts7bWeWyKysA6XrDY2DyYTHsKuhPI=)
+[4] [imfeld.dev](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBcRP2vjrDJ72Cczd4keoEG2RqE-czdyzbHjhRgq6MscaYcspLBbzQYAespsrengqmiUPauxkKYGrK2gKBcFEgTNuiHg8GGgd_HJMRN0DN8QOqbAViAKK9gyK9sJL5MBsHul5dzY8uS5kH6rBLcGI_zXSNNIg=)
+[5] [microsoft.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC3eCNGFa2IqLMzwLwGwdFFCsWaz24IeFQosCH-pmaxhkLEZ5IkDTZHYLnWKDr4bGzK1LeR_krfaSMJJGFAMYg8uIr4k4zsHZlHfADcMlSpbIiVKISSWhYBoxcqwuVwWDWOQauYxqG8HGBrE2FlRYRe2A2t8fcI4OAQb9EL2V5WkJO91vARYaB4hNErNvBdCgqWvRsZbr2y9vucEzeNPvddYgcSiaPF6g7FeUXrDNAbTWWftZQKWJIZsEywgxqyq5VOW3BGsWg)
+[6] [imfeld.dev](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBcRP2vjrDJ72Cczd4keoEG2RqE-czdyzbHjhRgq6MscaYcspLBbzQYAespsrengqmiUPauxkKYGrK2gKBcFEgTNuiHg8GGgd_HJMRN0DN8QOqbAViAKK9gyK9sJL5MBsHul5dzY8uS5kH6rBLcGI_zXSNNIg=)
+[7] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3PCt0vQywdqWJg_Pdn7gk4JV7HqbyOcnUjTd6TaM5sODT4eSp7O2u1GW4BC2mx1nLAsvCVc7L1v6phNtp25ogZmt6BHKTaoEUrGVpvLsgr__MpsSyVnMBRcPjCQ==)

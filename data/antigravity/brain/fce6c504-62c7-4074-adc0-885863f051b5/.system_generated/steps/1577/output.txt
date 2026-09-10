@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 5
+    cur.execute(" SELECT ROWID First Last FROM ABPerson WHERE First LIKE %zixon% OR Last LIKE %zixon% \)
+                ^
+SyntaxError: unterminated string literal (detected at line 5)
+

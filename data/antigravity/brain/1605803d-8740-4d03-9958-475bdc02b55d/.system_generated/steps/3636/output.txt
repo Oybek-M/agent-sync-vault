@@ -1,0 +1,71 @@
+
+The command exited with code 1.
+Output:
+<truncated 20 lines>
+  Failed CustomSync.Tests.RetentionPolicyTests.Test2_Never_delete_wins_over_higher_priority_archive_then_delete [113 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.RetentionEvaluator.Evaluate(RetentionCandidate candidate, IReadOnlyList`1 policies, IReadOnlyDictionary`2 settingsDays, Int32 minDays, DateTime now) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\RetentionPolicy.cs:line 38
+   at CustomSync.Tests.RetentionPolicyTests.Test2_Never_delete_wins_over_higher_priority_archive_then_delete() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\RetentionPolicyTests.cs:line 71
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.RetentionPolicyTests.Test3_Highest_priority_wins_among_ordinary_matching_policies [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.RetentionEvaluator.Evaluate(RetentionCandidate candidate, IReadOnlyList`1 policies, IReadOnlyDictionary`2 settingsDays, Int32 minDays, DateTime now) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\RetentionPolicy.cs:line 38
+   at CustomSync.Tests.RetentionPolicyTests.Test3_Highest_priority_wins_among_ordinary_matching_policies() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\RetentionPolicyTests.cs:line 115
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.RetentionPolicyTests.Test8_Unknown_action_string_does_not_delete [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.RetentionEvaluator.Evaluate(RetentionCandidate candidate, IReadOnlyList`1 policies, IReadOnlyDictionary`2 settingsDays, Int32 minDays, DateTime now) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\RetentionPolicy.cs:line 38
+   at CustomSync.Tests.RetentionPolicyTests.Test8_Unknown_action_string_does_not_delete() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\RetentionPolicyTests.cs:line 283
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.RetentionPolicyTests.Test6_Implicit_settings_policy_applies_when_no_stored_policy_and_loses_to_stored_policy [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.RetentionEvaluator.Evaluate(RetentionCandidate candidate, IReadOnlyList`1 policies, IReadOnlyDictionary`2 settingsDays, Int32 minDays, DateTime now) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\RetentionPolicy.cs:line 38
+   at CustomSync.Tests.RetentionPolicyTests.Test6_Implicit_settings_policy_applies_when_no_stored_policy_and_loses_to_stored_policy() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\RetentionPolicyTests.cs:line 201
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.RetentionPolicyTests.Test5_Policy_with_OlderThanDays_below_floor_is_refused_and_does_not_clamp [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.RetentionEvaluator.Evaluate(RetentionCandidate candidate, IReadOnlyList`1 policies, IReadOnlyDictionary`2 settingsDays, Int32 minDays, DateTime now) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\RetentionPolicy.cs:line 38
+   at CustomSync.Tests.RetentionPolicyTests.Test5_Policy_with_OlderThanDays_below_floor_is_refused_and_does_not_clamp() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\RetentionPolicyTests.cs:line 179
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.RetentionPolicyTests.Test1_No_policies_all_settings_zero_nothing_is_deleted [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.RetentionEvaluator.Evaluate(RetentionCandidate candidate, IReadOnlyList`1 policies, IReadOnlyDictionary`2 settingsDays, Int32 minDays, DateTime now) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\RetentionPolicy.cs:line 38
+   at CustomSync.Tests.RetentionPolicyTests.Test1_No_policies_all_settings_zero_nothing_is_deleted() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\RetentionPolicyTests.cs:line 27
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.RetentionPolicyTests.Test4_Record_younger_than_OlderThanDays_is_not_selected [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.RetentionEvaluator.Evaluate(RetentionCandidate candidate, IReadOnlyList`1 policies, IReadOnlyDictionary`2 settingsDays, Int32 minDays, DateTime now) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\RetentionPolicy.cs:line 38
+   at CustomSync.Tests.RetentionPolicyTests.Test4_Record_younger_than_OlderThanDays_is_not_selected() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\RetentionPolicyTests.cs:line 147
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.RetentionPolicyTests.Test7_Enabled_false_never_matches [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.RetentionEvaluator.Evaluate(RetentionCandidate candidate, IReadOnlyList`1 policies, IReadOnlyDictionary`2 settingsDays, Int32 minDays, DateTime now) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\RetentionPolicy.cs:line 38
+   at CustomSync.Tests.RetentionPolicyTests.Test7_Enabled_false_never_matches() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\RetentionPolicyTests.cs:line 254
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Failed!  - Failed:     8, Passed:     0, Skipped:     0, Total:     8, Duration: 5 ms - CustomSync.Tests.dll (net8.0)
+

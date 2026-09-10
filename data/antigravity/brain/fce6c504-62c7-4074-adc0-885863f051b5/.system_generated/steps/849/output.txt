@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+Applications Memory Usage (in Kilobytes):
+Uptime: 60646355 Realtime: 94361980
+
+
+Total RSS by process:
+    650,190K: system (pid 5925)
+    525,928K: com.google.android.gms (pid 7644)
+    445,022K: com.android.systemui (pid 6344)
+    408,144K: com.instagram.android (pid 32675)
+    350,688K: org.aka.messenger (pid 1938)
+    308,480K: com.sec.android.app.launcher (pid 6995 / activities)
+    274,856K: com.blinkmap (pid 8016)
+    267,040K: com.google.android.gms (pid 20557)
+    241,364K: uz.codingtech.messengerapp (pid 4282)
+    236,832K: com.android.vending (pid 5757)
+Failed to write while dumping service meminfo: Broken pipe
+

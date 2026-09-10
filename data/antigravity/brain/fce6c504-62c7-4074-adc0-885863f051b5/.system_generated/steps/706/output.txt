@@ -1,0 +1,31 @@
+The search for "iPhone 17 Pro Max leaks rumors specs RAM battery vapor chamber camera" returned the following summary:
+The iPhone 17 Pro Max has been released as of September 2025[1]. Below are the key specifications and features regarding its performance, cooling, battery, and camera systems.
+
+### **Performance & Cooling**
+*   **A19 Pro Chip:** The device is powered by the A19 Pro chip[2][1].
+*   **Vapor Chamber:** A major hardware upgrade for the iPhone 17 Pro series is the inclusion of **vapor chamber cooling technology**[2][3]. This system is designed to dissipate heat more effectively, allowing for more sustained high performance during demanding tasks without thermal throttling[3][4].
+*   **RAM:** The device is equipped with **12 GB of LPDDR5X RAM**[1].
+
+### **Camera System**
+The iPhone 17 Pro Max features a triple-lens "Pro Fusion" camera system[5][2]:
+*   **Main Camera:** 48MP Fusion Main lens[5][1].
+*   **Ultra Wide:** 48MP Fusion Ultra Wide lens[5][1].
+*   **Telephoto:** 48MP Fusion Telephoto lens, capable of up to **8× optical zoom**[2][1].
+*   **Video:** The system supports advanced features including 8K video recording and dual recording[6].
+
+### **Battery & Charging**
+*   **Battery Capacity:** The iPhone 17 Pro Max houses a battery with a capacity of **4,823 mAh** (when using a physical SIM) or up to **5,088 mAh** (with eSIM)[1].
+*   **Battery Life:** It is reported to have the longest battery life of any iPhone model to date[2].
+*   **Charging:** It supports fast charging via USB-C, capable of reaching a 50% charge in approximately 20 minutes with a 40W or higher adapter[1].
+
+### **Design & Build**
+*   **Chassis:** The device features a unibody aluminum chassis[2].
+*   **Durability:** It includes a half-aluminum/half-Ceramic Shield back and an improved anti-reflective, scratch-resistant display[2][6].
+
+Sources:
+[1] [wikipedia.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV_IZuOL9ajGoUgOZODgvWNtoqZF2P5x9n-MEl8Ja75EaWq3Y_CIxHjshKdlAcT6M71oIf7TqCyC--26og7NZqK2wqB5SrlyvlBTP5OMG_k153aqkeuCMlA4pli0m1zCM4)
+[2] [macrumors.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGv8e3YtwgPmId7Sty0FwkPhDQ35NookmCaxhqUmMSrYSGbj5p4BqqdU9o8eXJig44NuEPGJfxiNXJm7PQIIUa1YdsqJKbQ2O5gUbJmUweLDWufDdVogG5V0o38Ko6ppUIFO4p-l3c=)
+[3] [phonearena.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDKXel7UU9VBwx22sEZ9MECqNwmCTK3M7f8Flok_PIT4kov_VqK_AOPriD2a19i9oV3uXvfVefFPhyQ6QwgeuO76pdzByTgeMtz29yZxgxlqAwAIKpET9KGoQ8Pw6B1OFYu2e1yeFHYeFMgA6eJsXZLsoDrsg_3CNnB0vzDys=)
+[4] [91mobiles.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNoue83eHvf6o6bGIpMKL3JL8Sr25KShStfJXSU5xFO60XHvdWsRpeuuwHXWBjzm4CMxgSJtOV99LqivHNHABGKKuOX7xsNMxf0r_WZaHuDZYolpumVPgCKbTSpWJZ8murX-EyT7S6SBeGfCa7z66Tj5xSET0k)
+[5] [apple.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkYXD0Wylabo1cPnXb6ZNctDyTeOgA0pTbQS9QgeW8TiKS3Ocw0VnNr2EuqqVJ48dXMNolvwmVqD4O8-paSzsNm-oT_yxXE-2iw4ZZ14rsx-vqYLf4_yfLQJUmVKYGRizyYrk=)
+[6] [vietnamnet.vn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsFw4QozlsguixYlIM4qc9f6a-51airUdFrcCME9fLxvYM-h7-yImk25O4wOyPbCqnuCGwcneXv75Q6s3tS1AGExmVHobyDhpfZQnEN-u8OAEZX9B4bLRYThsZ5CyTReBycRo65Y7gJMC-AN3xcBd5RRNRKa25_zKs2jlV-Jv79-A0mpiicofLGV9wI6A8vyE74eloJyF52Ql5)

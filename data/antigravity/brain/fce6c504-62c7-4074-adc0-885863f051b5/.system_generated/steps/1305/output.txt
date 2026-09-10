@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Labels: [(1, '_$!<Mobile>!$_'), (2, 'MOBILE'), (3, '_$!<Home>!$_'), (4, '_$!<Work>!$_'), (5, '_$!<School>!$_'), (6, '_$!<Other>!$_'), (7, '_$!<Manager>!$_'), (8, '_$!<Assistant>!$_'), (9, '_$!<Spouse>!$_'), (10, 'Telegram'), (11, '_$!<Father>!$_'), (12, '_$!<Mother>!$_'), (13, '_$!<Brother>!$_'), (14, ''), (15, 'GitHub'), (16, 'LinkedIn'), (17, 'Duolingo'), (18, 'Instagram'), (19, '_$!<HomePage>!$_'), (20, 'iPhone'), (21, 'personal'), (22, 'phone'), (23, '_$!<Friend>!$_'), (24, 'Novagram')]
+

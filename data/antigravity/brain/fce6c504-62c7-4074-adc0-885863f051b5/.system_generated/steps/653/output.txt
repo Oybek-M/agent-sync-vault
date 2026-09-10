@@ -1,0 +1,67 @@
+
+The command exited with code 0.
+Output:
+
+.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\logs\transcript.jsonl:649:{"step_index
+":651,"source":"USER_EXPLICIT","type":"USER_INPUT","status":"DONE","created_at":"2026-09-04T10:19:43Z","content":"<USER
+_REQUEST>\nMen bilan suxbatda gaplashgan hamma malumotlaring esingda bolsa agar men iphone 13 pro dan to'liq backup 
+olganim haqida bilsang kerak, buni eslay olasanmi ?\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time 
+is: 2026-09-04T15:19:43+05:00.\n</ADDITIONAL_METADATA>"}
+.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\logs\transcript.jsonl:650:{"step_index
+":652,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-09-04T10:19:43Z","thinking":"**Reca
+lling User's iPhone Backup**\n\nThe user's query indicates they're checking if the previous sessions' data is 
+accessible. The system needs to check the stored conversation transcripts for the iPhone 13 Pro full backup 
+information. The search will cover local file storage to find the specific 
+data.\n\n\n","tool_calls":[{"name":"run_command","args":{"CommandLine":"\"Get-ChildItem -Path 
+\\\"C:\\\\Users\\\\Oybek\\\\.gemini\\\\antigravity\\\\brain\\\" -Filter \\\"*.jsonl\\\" -Recurse | Select-String 
+-Pattern \\\"iPhone 13 Pro\\\" -CaseSensitive:$false | Select-Object -First 
+10\"","Cwd":"\"C:\\\\Users\\\\Oybek\"","WaitMsBeforeAsync":"5000","toolAction":"\"Searching conversation transcripts 
+for iPhone 13 Pro backup\"","toolSummary":"\"Search transcripts for iPhone 13 Pro\""}}]}
+.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\logs\transcript_full.jsonl:649:{"step_
+index":651,"source":"USER_EXPLICIT","type":"USER_INPUT","status":"DONE","created_at":"2026-09-04T10:19:43Z","content":"
+<USER_REQUEST>\nMen bilan suxbatda gaplashgan hamma malumotlaring esingda bolsa agar men iphone 13 pro dan to'liq 
+backup olganim haqida bilsang kerak, buni eslay olasanmi ?\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local 
+time is: 2026-09-04T15:19:43+05:00.\n</ADDITIONAL_METADATA>"}
+.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\logs\transcript_full.jsonl:650:{"step_
+index":652,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-09-04T10:19:43Z","thinking":"*
+*Recalling User's iPhone Backup**\n\nThe user's query indicates they're checking if the previous sessions' data is 
+accessible. The system needs to check the stored conversation transcripts for the iPhone 13 Pro full backup 
+information. The search will cover local file storage to find the specific 
+data.\n\n\n","tool_calls":[{"name":"run_command","args":{"CommandLine":"Get-ChildItem -Path 
+\"C:\\Users\\Oybek\\.gemini\\antigravity\\brain\" -Filter \"*.jsonl\" -Recurse | Select-String -Pattern \"iPhone 13 
+Pro\" -CaseSensitive:$false | Select-Object -First 
+10","Cwd":"C:\\Users\\Oybek","WaitMsBeforeAsync":5000,"toolAction":"Searching conversation transcripts for iPhone 13 
+Pro backup","toolSummary":"Search transcripts for iPhone 13 Pro"}}]}
+.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\logs\chunks\transcript\00000005.jsonl:
+106:{"step_index":651,"source":"USER_EXPLICIT","type":"USER_INPUT","status":"DONE","created_at":"2026-09-04T10:19:43Z",
+"content":"<USER_REQUEST>\nMen bilan suxbatda gaplashgan hamma malumotlaring esingda bolsa agar men iphone 13 pro dan 
+to'liq backup olganim haqida bilsang kerak, buni eslay olasanmi ?\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current 
+local time is: 2026-09-04T15:19:43+05:00.\n</ADDITIONAL_METADATA>"}
+.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\logs\chunks\transcript\00000005.jsonl:
+107:{"step_index":652,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-09-04T10:19:43Z","t
+hinking":"**Recalling User's iPhone Backup**\n\nThe user's query indicates they're checking if the previous sessions' 
+data is accessible. The system needs to check the stored conversation transcripts for the iPhone 13 Pro full backup 
+information. The search will cover local file storage to find the specific 
+data.\n\n\n","tool_calls":[{"name":"run_command","args":{"CommandLine":"\"Get-ChildItem -Path 
+\\\"C:\\\\Users\\\\Oybek\\\\.gemini\\\\antigravity\\\\brain\\\" -Filter \\\"*.jsonl\\\" -Recurse | Select-String 
+-Pattern \\\"iPhone 13 Pro\\\" -CaseSensitive:$false | Select-Object -First 
+10\"","Cwd":"\"C:\\\\Users\\\\Oybek\"","WaitMsBeforeAsync":"5000","toolAction":"\"Searching conversation transcripts 
+for iPhone 13 Pro backup\"","toolSummary":"\"Search transcripts for iPhone 13 Pro\""}}]}
+.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\logs\chunks\transcript_full\00000006.j
+sonl:51:{"step_index":651,"source":"USER_EXPLICIT","type":"USER_INPUT","status":"DONE","created_at":"2026-09-04T10:19:4
+3Z","content":"<USER_REQUEST>\nMen bilan suxbatda gaplashgan hamma malumotlaring esingda bolsa agar men iphone 13 pro 
+dan to'liq backup olganim haqida bilsang kerak, buni eslay olasanmi ?\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe 
+current local time is: 2026-09-04T15:19:43+05:00.\n</ADDITIONAL_METADATA>"}
+.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\logs\chunks\transcript_full\00000006.j
+sonl:52:{"step_index":652,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-09-04T10:19:43Z
+","thinking":"**Recalling User's iPhone Backup**\n\nThe user's query indicates they're checking if the previous 
+sessions' data is accessible. The system needs to check the stored conversation transcripts for the iPhone 13 Pro full 
+backup information. The search will cover local file storage to find the specific 
+data.\n\n\n","tool_calls":[{"name":"run_command","args":{"CommandLine":"Get-ChildItem -Path 
+\"C:\\Users\\Oybek\\.gemini\\antigravity\\brain\" -Filter \"*.jsonl\" -Recurse | Select-String -Pattern \"iPhone 13 
+Pro\" -CaseSensitive:$false | Select-Object -First 
+10","Cwd":"C:\\Users\\Oybek","WaitMsBeforeAsync":5000,"toolAction":"Searching conversation transcripts for iPhone 13 
+Pro backup","toolSummary":"Search transcripts for iPhone 13 Pro"}}]}
+
+
+

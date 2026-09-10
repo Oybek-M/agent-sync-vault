@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+Oybek-M/tdesktop	Telegram Desktop messaging app	public, fork	2026-09-10T18:16:30Z
+Oybek-M/customsync-server	End-to-end encrypted multi-device sync backend for the CustomMod Telegram client ecosystem. .NET 8 + PostgreSQL; the server stores opaque blobs and never holds the master key.	public	2026-09-10T12:29:07Z
+Oybek-M/tdesktop-releases		private	2026-08-24T19:42:38Z
+Oybek-M/test-platform	Kompyuter savodxonligi (va keyingi kurslar) uchun onlayn imtihon/test platformasi — FastAPI + Vue 3, TOTP-himoyalangan	public	2026-08-10T09:58:44Z
+Oybek-M/lib_ui	GUI controls library.	public, fork	2026-08-07T14:23:04Z
+

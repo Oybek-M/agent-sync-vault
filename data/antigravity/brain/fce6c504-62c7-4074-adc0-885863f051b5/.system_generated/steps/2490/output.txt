@@ -1,0 +1,37 @@
+
+The command exited with code 0.
+Output:
+Copied original Android database as base for merged database.
+Inserted legacy 'ATTO (Virtual)' asset into Android ASSETS.
+Inserted missing category into ZCATEGORY: Premium app (UID: 913B5203-F2FF-4969-811C-63BBAF72DAE6)
+Inserted missing category into ZCATEGORY: Debt (UID: 93102687-0004-4FA1-AF8B-B90A7140412B)
+Inserted missing category into ZCATEGORY: Transfer (UID: C8692541-B5D5-48BE-A083-44166D918B5B)
+Inserted missing category into ZCATEGORY: Transfer (UID: 187E154B-F41E-4D89-AAD7-CB401705140A)
+Mapped 62 categories.
+Current Android transactions: 228
+iOS Ending Balances calculated for mapped assets.
+Identified 12 initial setup Difference transactions on Android to reconcile.
+Read 3087 transactions from iPhone.
+Inserted 3087 iPhone transactions.
+Adjusted initial Difference for 9d9ad568-80a7-4da4-aafb-3f25678ed7f0: 15000.00 (DO_TYPE=7)
+Adjusted initial Difference for eeec9cdb-b9fa-400b-8ece-6ef5e0e59457: 490.00 (DO_TYPE=7)
+Adjusted initial Difference for 223a82bd-4a40-4125-a90c-d8b6c800900f: 108000.00 (DO_TYPE=8)
+Adjusted initial Difference for 223a82bd-4a40-4125-a90c-d8b6c800900f: 84000.00 (DO_TYPE=8)
+Adjusted initial Difference for 4c0f20a6-5a58-4688-98e5-bb489af9ed70: 340659.30 (DO_TYPE=8)
+Adjusted initial Difference for d8ba0378-4055-4ec5-855c-777dbf03e192: 3306460.96 (DO_TYPE=8)
+Skipping redundant setup Difference for 294e971d-fd98-4478-b11b-badb62fddbf5 (Delta = 0.00)
+Skipping redundant setup Difference for f1b8b2ce-9856-43fd-b4f4-050fa2a17680 (Delta = 0.00)
+Adjusted initial Difference for 52ff6585-512e-4e33-a5f2-f18d26e39adf: 39893.40 (DO_TYPE=8)
+Adjusted initial Difference for 32e1ad47-7267-4dc3-941d-dd957d51e36e: 3.00 (DO_TYPE=7)
+Adjusted initial Difference for 7a26b46d-6a2c-40cf-b21e-c27eca9d0778: 2374117.12 (DO_TYPE=8)
+Skipping redundant setup Difference for 8084d288-6256-4022-9add-06cc572cf878 (Delta = 0.00)
+Inserted Android transactions. Total transactions in merged DB: 3312
+Inserted 366 SMS bank parsing rules into MESSAGEMACRO2.
+Merged DB integrity check: [<sqlite3.Row object at 0x000001E9B01061D0>]
+Merged INOUTCOME summary: <sqlite3.Row object at 0x000001E9B01061A0>
+Merged MESSAGEMACRO2 count: 366
+Merged ASSETS count: 19
+Merged ZCATEGORY count: 67
+
+Merge successfully completed! File saved to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\money_android_merged.sqlite
+

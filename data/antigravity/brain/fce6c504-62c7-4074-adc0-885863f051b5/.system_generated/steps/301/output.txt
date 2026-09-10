@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Found at: 160420
+b'lay version code and exit\n  -mm, -M,\n  --mount-master                force run in the global mount namespace\n\x00login\x00preserve-environment\x00mount-master\x00from.uid\x00to.uid\x00pid\x00/system/bin/sh\x00command\x00notify\x00content://%s.provider\x00/system/bin\x00com.android.commands.content.Content\x00call\x00--uri\x00--user\x00--method\x00com.android.commands.am.Am\x00start\x00-p\x00-a\x00android.intent.action.VIEW\x00-f\x000x18000020\x00--es\x00action\x00-n\x00%s/.ui.surequest.SuRequestActivity\x00--ei\x00--ez\x00false\x00true\x00CLASSPATH\x00/system/framework/am.jar\x00%s:i:%d\x00%s:b:%s\x00'
+

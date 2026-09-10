@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+=== Google raw_contacts count ===
+
+
+=== Search for Mubina & Zohidillo in raw_contacts ===
+
+
+=== Search for their phone numbers in data table ===
+
+

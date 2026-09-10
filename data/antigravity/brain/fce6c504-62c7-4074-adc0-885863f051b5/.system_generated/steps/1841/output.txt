@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+Mubina raw_contacts: 741|7|Mubina | DC
+742|7|Mubina | A
+1820|7|Mubina | DC
+1821|7|Mubina | A
+3324|7|Mubina | iBOS
+3858|7|Mubina | DC
+3859|7|Mubina | A
+3861|7|Mubina | iBOS
+5092|7|Mubina | A
+5681|3|Mubina | ATM
+5687|3|Mubina | DC
+5699|3|Mubina | iBOS
+6406|25|Mubina | iBOS
+6475|3|Mubina | A
+6502|3|Mubina | ATM
+6503|3|Mubina | DC
+6516|25|Mubina | A
+6522|25|Mubina | ATM
+Mubina phone in data: 
+

@@ -1,0 +1,31 @@
+The search for ""Blackmagic Camera" android minsdk requirements supported devices" returned the following summary:
+The **Blackmagic Camera** app for Android generally requires **Android 13 or higher** to run[1][2].
+
+### Supported Devices
+While the app can be installed on many Android devices, Blackmagic Design lists specific models that are officially supported for the best performance. Compatibility is highly dependent on your device's specific camera hardware, processor, and software implementation[3].
+
+Officially recognized devices include:
+
+*   **Samsung Galaxy:** S21, S22, S23, S24, S25, S25 Ultra, and Galaxy Z Fold models[4][5][6].
+*   **Google Pixel:** 6, 7, 8, and 9 series (excluding Fold models)[5][6].
+*   **OnePlus:** 11 and 12 series[5][6].
+*   **Xiaomi:** 13 and 14 series[5][6].
+*   **Sony Xperia:** Series 1, 5, and Pro-I models[5][6].
+*   **Tablets:** Selected Android tablets, such as the Xiaomi Pad 6 and Samsung Tab S9, are also supported[7].
+
+### Important Considerations
+*   **Device-Dependent Features:** Even on supported devices, some advanced features (like specific log profiles or high-resolution recording options) may vary based on your phone's specific hardware capabilities[1][8][9].
+*   **Unsupported Devices:** Users with devices outside the official list may still be able to install the app (e.g., via sideloading), but performance is not guaranteed, and certain features may be unavailable or unstable[10].
+*   **System Requirements:** Because the app performs intensive image processing, it requires significant processing power, memory, and storage performance[3]. Using the app on older Android versions (Android 13 or below) or unsupported hardware may result in compatibility issues[10].
+
+Sources:
+[1] [apkmirror.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNvZkwXbN7Sw3rWym9U6sVyKwpOjD9OHOzPJWLlfTRkCcA5gY2v5yQdWneZkB9pykakgtWBAeH9BgfpignJ32jV63RFbH9mDBlfiWJJbC5BdHYgBiG-PaWFoC6bc0Qm7YQlGcMJrFefXcx-pZx6aLq09f7zDp3wW535GoyoVGJXzhcXX1qZ0EfVOxNJtksjuixqK2nQCXlcaj7W89V7Axeu30Kz9GqrjxJ81grQVEO7ADXWkcal-988z01jItkUqO4J6U5fmY00efr6yleOGGOwwOGOA==)
+[2] [uptodown.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2njjQnNwlIfsZzY3s0jqF6-N8i1Ph8-_aE_vfQY-yV5xF6fWuDsHHVWrahyzqq2DoRaWMxTXbyQ6nLu8hEZNF9CYerSWMiZWWKHXy9W8JMpj7rfPOtXOBcCVkV8zyjI6d_cb5Axam)
+[3] [magicblackcamera.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnKYpqcA5O2EIeXrPb-l9QizgrNQv1ZGUD_TWILwW_ynoD0FRyn0JKXCOR3ZjRqsCuNNdusoFHNfqzNb-_-gQriJQNsg_YqoLdfrs1m7kWxAQ8ifN6k4KceUOH8bsBV1QirJf1WFXBe5W6jtVzqGg060TvsUTRsRekP77yN5fhL2BiAITjpD0=)
+[4] [blackmagicdesign.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx_fQ3IIwT-qSKqKUZNYkcniZwYSTQyLVy8BHlgrkAdJSRbJAQT59_DOGSCSrQkyte8j637ykjBFduAX5P1DUfamBv-rwzDy6Eh7tFuqiJ0pKDd1YYs7ktxVp3FRMvxbBjCZi0TS_xZpBz_1G59YHKJcqQbBwCUALRrWU5WFtyH1AhzA==)
+[5] [blackmagicdesign.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGds9v_AU2H99NxVgeUdCv2Qt8PVEzbUtxYZAnr7N-IaV8P1W1F_iMQHPAmmpR9PmoG-c58RiIZVmStlcWBqJlKmOeS0z0Kj_wg2IWwKfEXF8ZnI51HmS-omVu7SQgWNKdQiZxpGpAKNdir-oA4SGasHw5-)
+[6] [blackmagicdesign.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOte2iS-33-7Z3uIy9sa7qpfa6i_ZgycV-eLznc3IBEZ2Oej-5E0lWwpuVAQruwUREmMXsZ7SE2SKOlfLgoLYOIReWUFl0j7pc6zalptdJOlY1eodINANBkcTX8vnwEdZSX7wz4mn9z9fO7I4vryFSAu-ueQ==)
+[7] [blackmagicdesign.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx6FClqX6tdBI74ikpBNMbkZ68tXwrJv8nsUwRmX2wx-W8lup_78hVWeYoc3XLeLD7iomYeTl2WW2Zj2OhM9R_HRvbe0ju7JK2uFQ7BR8rJxsN_jnhsMEr0sqUaXsHBWLDbUANjNrWD2pi_pqw7hDb)
+[8] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3t9CJWrzI_Is4P3ggM_9TGfmUtRcwvIxnsGO_ahZX0XbhFu5pMLmPg4EFWJFRM4J-gT6LYpT6R4ZAsfLiTX-eL_PpM8Aj-KhYiKt8r0cPDovYUfAa4IWaNjNDOiQy9PKUj9AP3Fy06d1x46GwsJszqpaZ7lwJNYV-LlbROYTwTcHXoe4GxflwhIyMJ8nKrFXxnAAJ)
+[9] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF80SmlT0_ZOGVc7BdCr78VYia2lYae9XJHrt7mUeq6GcC_MZ4u9Cf9Mbf1DECTkep6nbPh18XAKb2BwAryiT5qdgpDiJZA063dRwdcjkvw4Zn4XaeSRXbCh8z4ss3B_J9TpMuTqV2C8sk-TGHD-IB8d3N2VpbPkCyZRz2yOxGeHVOLQQLvW3xxbnQO4SrUZlAlABlLHzRlwDGNZ3yyuw==)
+[10] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG7GUODIS0sthil8N-ph5YCFkvjJKfhtpDPtW0eG25934TgInLOPz_OPBelDo6kmb-J75IYS2GIYI5Ik8-UHpfT2-tLv_31IYCE7Ig4sbltrSwa2SQfIXn3FyzI0_F1It2)

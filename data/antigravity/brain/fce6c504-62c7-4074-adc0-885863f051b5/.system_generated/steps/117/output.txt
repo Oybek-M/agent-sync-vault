@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+total 16
+drwxrwx--x 2 shell shell 4096 2026-09-03 22:09 .
+drwxr-x--x 6 root  root  4096 2025-08-18 10:57 ..
+

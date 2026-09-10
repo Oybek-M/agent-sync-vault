@@ -1,0 +1,2 @@
+Created file file:///C:/TBuild/tdesktop/Telegram/SourceFiles/custom_sync_keyshare.cpp with requested content.
+If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.

@@ -1,0 +1,43 @@
+
+The command exited with code 0.
+Output:
+Android Note 10+ Original Main Expense Categories:
+ID:  6 | UID: 6                                    | NAME: '🍜 Food'
+ID:  7 | UID: 7                                    | NAME: '👬🏻 Social Life'
+ID:  8 | UID: 8                                    | NAME: '🐶 Pets'
+ID:  9 | UID: 9                                    | NAME: '🚖 Transport'
+ID: 10 | UID: 10                                   | NAME: '🖼 Culture'
+ID: 11 | UID: 11                                   | NAME: '🪑 Household'
+ID: 12 | UID: 12                                   | NAME: '🧥 Apparel'
+ID: 13 | UID: 13                                   | NAME: '💄 Beauty'
+ID: 14 | UID: 14                                   | NAME: '🧘🏼 Health'
+ID: 15 | UID: 15                                   | NAME: '📙 Education'
+ID: 16 | UID: 16                                   | NAME: '🎁 Gift'
+ID: 17 | UID: 17                                   | NAME: 'Other'
+ID: 56 | UID: dbd428d8-0444-4b78-b68f-d39bc103cd8e | NAME: 'Electronics'
+ID: 58 | UID: eac3f56e-215b-46c8-a5c1-ef38b8d08437 | NAME: 'Government'
+ID: 59 | UID: fe31a7dd-d61a-4663-b214-151365b88bb2 | NAME: 'Debt'
+ID: 60 | UID: 0d0f418d-e544-41ca-8091-c9fb2d8a07a8 | NAME: 'Online payment'
+ID: 61 | UID: 36b3acca-ec55-41fb-80ed-4aa542bea99a | NAME: 'Party'
+ID: 62 | UID: fcf2177d-aa24-49f3-a9d8-390bb220c46f | NAME: 'Car'
+ID: 63 | UID: 2fd00e4a-62c9-48bc-a482-58adbab5191a | NAME: 'Premium apps'
+
+iOS Original Main Expense Categories:
+PK:  6 | UID: 15                                   | NAME: 'Education'
+PK:  8 | UID: 8                                    | NAME: 'Pets'
+PK: 11 | UID: 14                                   | NAME: 'Health'
+PK: 15 | UID: 7                                    | NAME: 'Social Life'
+PK: 18 | UID: 9                                    | NAME: 'Transport'
+PK: 24 | UID: 12                                   | NAME: 'Apparel'
+PK: 26 | UID: 10                                   | NAME: 'Electronics'
+PK: 31 | UID: 13                                   | NAME: 'Beauty'
+PK: 33 | UID: 17                                   | NAME: 'Other'
+PK: 41 | UID: 11                                   | NAME: 'Household'
+PK: 45 | UID: 6                                    | NAME: 'Food'
+PK: 51 | UID: 16                                   | NAME: 'Gift'
+PK: 55 | UID: C7C1FD1C-E06C-404F-829C-D1AF1F1AA426 | NAME: 'Party'
+PK: 56 | UID: 0C5D06A3-0E31-4E1F-B6EF-B6E7F832A6F1 | NAME: 'Debt'
+PK: 58 | UID: 913B5203-F2FF-4969-811C-63BBAF72DAE6 | NAME: 'Premium app'
+PK: 60 | UID: C8692541-B5D5-48BE-A083-44166D918B5B | NAME: 'Transfer'
+PK: 62 | UID: 76B0AF8C-C5FD-4984-BC1E-CFC6B4B2C731 | NAME: 'Government'
+

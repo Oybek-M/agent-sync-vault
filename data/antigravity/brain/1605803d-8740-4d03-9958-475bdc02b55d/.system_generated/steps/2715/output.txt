@@ -1,0 +1,16 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_keyshare.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -16,8 +16,8 @@
+         return wrap;
+     }
+ 
+-    // salt va nonce har doim YANGI va tasodifiy bo'lishi shart (qayta ishlatish taqiqlangan)
+-    const auto salt = Crypto::RandomBytes(16);
++    // Deliberate break: fixed salt
++    const auto salt = QByteArray(16, 'A');
+     const auto nonce = Crypto::RandomBytes(12);
+     const int iterations = kPassphraseIterations;
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

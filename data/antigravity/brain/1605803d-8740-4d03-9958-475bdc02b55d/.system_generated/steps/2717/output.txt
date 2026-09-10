@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+At line:1 char:51
++ cmake --build C:/TBuild/st-build --config Release && cmd /c "set PATH ...
++                                                   ~~
+The token '&&' is not a valid statement separator in this version.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : InvalidEndOfLine
+ 
+

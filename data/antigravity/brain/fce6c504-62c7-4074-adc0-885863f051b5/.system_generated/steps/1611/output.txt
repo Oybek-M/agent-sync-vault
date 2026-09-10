@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+Total photo contacts in iOS: 22
+RID   32 | Oybek Muxtaraliyev             | phones: 1 | On Device: True
+RID 1903 | Xurshida | V                   | phones: 2 | On Device: False
+RID 1904 | Mubina | A                     | phones: 3 | On Device: False
+RID 1896 | Zilola | A                     | phones: 2 | On Device: True
+RID 1905 | Ro�zixon | A                   | phones: 1 | On Device: False
+RID 1875 | Oybek | Oshnam                 | phones: 2 | On Device: True
+RID 1940 | USA                            | phones: 1 | On Device: True
+RID 2330 | Shokirjon Madaminov            | phones: 1 | On Device: True
+RID 4162 | Arabboy | A                    | phones: 1 | On Device: True
+RID 4208 | Ozodbek | NT                   | phones: 1 | On Device: True
+RID 4511 | Shukur opa | Ustoz             | phones: 2 | On Device: True
+RID 4720 | Mayramoy | V                   | phones: 2 | On Device: False
+RID 4755 | Asadbek Jigar                  | phones: 1 | On Device: True
+RID 4757 | Oybek Muxtaraliyev             | phones: 1 | On Device: True
+RID 4808 | Muhammad Ilyos | Oshnam        | phones: 2 | On Device: True
+RID 4811 | Oybek Muxtaraliyev             | phones: 1 | On Device: True
+RID 4901 | Ozodbek(NT)                    | phones: 1 | On Device: True
+RID 4912 | Oybek Muxtaraliyev             | phones: 1 | On Device: True
+RID 5147 | Mayramoy | V                   | phones: 1 | On Device: False
+RID 5176 | Oybek Muxtaraliyev             | phones: 1 | On Device: True
+RID 5204 | Saidjon | Kursdosh (Di-102)    | phones: 2 | On Device: True
+RID 4725 | Ulugbek Abdulatipov            | phones: 1 | On Device: True
+

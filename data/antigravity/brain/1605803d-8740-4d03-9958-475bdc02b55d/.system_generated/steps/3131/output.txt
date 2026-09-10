@@ -1,0 +1,21 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\window\\window_unlock_passcode_box.cpp","LineNumber":47,"LineContent":"\t\tnot_null\u003cUi::PasswordInput*\u003e field,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\passport\\passport_panel_password.h","LineNumber":49,"LineContent":"\tobject_ptr\u003cUi::PasswordInput\u003e _password;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\intro\\intro_password_check.h","LineNumber":75,"LineContent":"\tobject_ptr\u003cUi::PasswordInput\u003e _pwdField;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\passport\\passport_panel_password.cpp","LineNumber":53,"LineContent":"\tconnect(_password, \u0026Ui::PasswordInput::submitted, this, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\passport\\passport_panel_password.cpp","LineNumber":56,"LineContent":"\tconnect(_password, \u0026Ui::PasswordInput::changed, this, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\intro\\intro_password_check.cpp","LineNumber":49,"LineContent":"\tconnect(_pwdField, \u0026Ui::PasswordInput::changed, [=] { hideError(); });"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\window\\window_lock_widgets.h","LineNumber":99,"LineContent":"\tobject_ptr\u003cUi::PasswordInput\u003e _passcode;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\webauthn\\webauthn_common.cpp","LineNumber":175,"LineContent":"\t\tconst auto field = Ui::CreateChild\u003cUi::PasswordInput\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\settings\\sections\\settings_local_passcode.cpp","LineNumber":170,"LineContent":"\t\t? (Ui::PasswordInput*)(nullptr)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\settings\\cloud_password\\settings_cloud_password_input.cpp","LineNumber":105,"LineContent":"\t\tnot_null\u003cUi::PasswordInput*\u003e input) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\settings\\cloud_password\\settings_cloud_password_input.cpp","LineNumber":259,"LineContent":"\t\t? (Ui::PasswordInput*)(nullptr)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\settings\\cloud_password\\settings_cloud_password_common.h","LineNumber":60,"LineContent":"[[nodiscard]] not_null\u003cUi::PasswordInput*\u003e AddPasswordField("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\settings\\cloud_password\\settings_cloud_password_common.h","LineNumber":73,"LineContent":"\tUi::PasswordInput *input,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\settings\\cloud_password\\settings_cloud_password_common.cpp","LineNumber":153,"LineContent":"not_null\u003cUi::PasswordInput*\u003e AddPasswordField("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\settings\\cloud_password\\settings_cloud_password_common.cpp","LineNumber":160,"LineContent":"\tconst auto field = Ui::CreateChild\u003cUi::PasswordInput\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\settings\\cloud_password\\settings_cloud_password_common.cpp","LineNumber":209,"LineContent":"\t\tUi::PasswordInput *input,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.h","LineNumber":176,"LineContent":"\tobject_ptr\u003cUi::PasswordInput\u003e _oldPasscode;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.h","LineNumber":177,"LineContent":"\tobject_ptr\u003cUi::PasswordInput\u003e _newPasscode;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.h","LineNumber":178,"LineContent":"\tobject_ptr\u003cUi::PasswordInput\u003e _reenterPasscode;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.cpp","LineNumber":719,"LineContent":"\tQPointer\u003cUi::PasswordInput\u003e _password;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.cpp","LineNumber":1695,"LineContent":"\t_password = Ui::CreateChild\u003cUi::PasswordInput\u003e("}

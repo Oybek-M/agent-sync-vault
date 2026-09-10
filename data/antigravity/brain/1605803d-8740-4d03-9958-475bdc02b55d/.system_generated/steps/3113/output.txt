@@ -1,0 +1,3 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync_client.h","LineNumber":93,"LineContent":"    void enroll("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync_client.cpp","LineNumber":201,"LineContent":"void Client::enroll("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_sync.cpp","LineNumber":395,"LineContent":"\t\t\t\tclient-\u003eenroll(url, code, deviceName, [=](bool success, QString error) {"}

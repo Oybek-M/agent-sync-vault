@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+sqlite\' : The module 'sqlite' could not be loaded. For more information, run 'Import-Module sqlite'.
+At line:1 char:75
++ ... 7WH shell "su -c 'lsof -p 4080 2>/dev/null | grep -iE \"db|sqlite\"'"
++                                                                ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (sqlite\':String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CouldNotAutoLoadModule
+ 
+

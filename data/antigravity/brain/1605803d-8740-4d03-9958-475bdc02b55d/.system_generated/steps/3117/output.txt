@@ -1,0 +1,1 @@
+{"File":"C:\\TBuild\\tdesktop\\docs\\superpowers\\plans\\02-task12b-prompt.md","LineNumber":191,"LineContent":"  3. Grep your own diff and confirm: no `EnsureMasterKeyCreated`, no"}

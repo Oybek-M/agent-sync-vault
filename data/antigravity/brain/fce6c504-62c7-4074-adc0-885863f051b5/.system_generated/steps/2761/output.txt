@@ -1,0 +1,28 @@
+
+The command exited with code 0.
+Output:
+MAIN EXPENSE CATEGORIES:
+ID:  6 | UID: 6                                    | TX:  609 | NAME: '🍜 Food'
+ID:  7 | UID: 7                                    | TX:   36 | NAME: '👬🏻 Social Life'
+ID:  8 | UID: 8                                    | TX:    0 | NAME: '🐶 Pets'
+ID:  9 | UID: 9                                    | TX: 1320 | NAME: '🚖 Transport'
+ID: 10 | UID: 10                                   | TX:    6 | NAME: '🖼 Culture'
+ID: 11 | UID: 11                                   | TX:   23 | NAME: '🪑 Household'
+ID: 12 | UID: 12                                   | TX:    7 | NAME: '🧥 Apparel'
+ID: 13 | UID: 13                                   | TX:   19 | NAME: '💄 Beauty'
+ID: 14 | UID: 14                                   | TX:   22 | NAME: '🧘🏼 Health'
+ID: 15 | UID: 15                                   | TX:   47 | NAME: '📙 Education'
+ID: 16 | UID: 16                                   | TX:   63 | NAME: '🎁 Gift'
+ID: 56 | UID: dbd428d8-0444-4b78-b68f-d39bc103cd8e | TX:    3 | NAME: 'Electronics'
+ID: 58 | UID: eac3f56e-215b-46c8-a5c1-ef38b8d08437 | TX:   11 | NAME: 'Government'
+ID: 59 | UID: fe31a7dd-d61a-4663-b214-151365b88bb2 | TX:   98 | NAME: 'Debt'
+ID: 60 | UID: 0d0f418d-e544-41ca-8091-c9fb2d8a07a8 | TX:    1 | NAME: 'Online payment'
+ID: 17 | UID: 17                                   | TX:  101 | NAME: 'Other'
+ID: 61 | UID: 36b3acca-ec55-41fb-80ed-4aa542bea99a | TX:   17 | NAME: 'Party'
+ID: 62 | UID: fcf2177d-aa24-49f3-a9d8-390bb220c46f | TX:    1 | NAME: 'Car'
+ID: 63 | UID: 2fd00e4a-62c9-48bc-a482-58adbab5191a | TX:    1 | NAME: 'Premium apps'
+ID: 64 | UID: 913B5203-F2FF-4969-811C-63BBAF72DAE6 | TX:   55 | NAME: 'Premium app'
+ID: 65 | UID: 93102687-0004-4FA1-AF8B-B90A7140412B | TX:    1 | NAME: 'Debt'
+ID: 66 | UID: C8692541-B5D5-48BE-A083-44166D918B5B | TX:    0 | NAME: 'Transfer'
+ID: 67 | UID: 187E154B-F41E-4D89-AAD7-CB401705140A | TX:    2 | NAME: 'Transfer'
+

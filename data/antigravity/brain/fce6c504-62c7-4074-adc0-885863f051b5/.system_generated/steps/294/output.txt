@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Symbol section: .dynsym, offset 2504, size 6120
+

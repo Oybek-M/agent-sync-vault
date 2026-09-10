@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+558710bb-alpha-2:MAGISKSU
+23016
+

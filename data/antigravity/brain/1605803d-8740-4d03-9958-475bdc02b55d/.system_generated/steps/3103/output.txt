@@ -1,0 +1,34 @@
+
+The command exited with code 0.
+Output:
+commit 63decb3f37298b06691bed433e8cd5f7412e03a9
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Thu Sep 3 16:53:35 2026 +0500
+
+    feat(sync): add sync HTTP client, settings, and outbox activation
+    
+    Activating client-side synchronization requires tying event capture,
+    local persistence, and HTTP transport into a cohesive lifecycle. Outbox
+    queueing can only safely compute reproducible record IDs once an OS-protected
+    master encryption key is enrolled and user synchronization is explicitly enabled,
+    preventing premature state corruption from blank identifiers.
+    
+    The client manages asynchronous enrollment, proactive access token rotation,
+    payload batching with adaptive chunk sizing, and authenticated media transfers.
+    Existing master keys are strictly retained across re-enrollments to preserve
+    historical payload decipherability until multi-device passphrase-wrapping
+    is introduced.
+
+diff --git a/Telegram/SourceFiles/custom_sync_client.cpp b/Telegram/SourceFiles/custom_sync_client.cpp
+--- /dev/null
++++ b/Telegram/SourceFiles/custom_sync_client.cpp
+@@ -0,0 +229,8 @@
++            // Master key: faqat birinchi marta (mavjud bo'lmasa) yaratiladi!
++            // Mavjud bo'lsa hech qachon almashtirilmaydi (tarix undecryptable bo'lib qolmasligi uchun).
++            // OGOHLANTIRISH / XAVF: Ikkinchi qurilma bugun boshqa master key yaratadi (gap)!
++            if (!Outbox::EnsureMasterKeyCreated()) {
++                if (done) done(false, QStringLiteral("master_key_creation_failed"));
++                return;
++            }
++
+

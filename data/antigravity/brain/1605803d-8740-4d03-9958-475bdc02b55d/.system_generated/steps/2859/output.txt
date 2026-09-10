@@ -1,0 +1,41 @@
+
+The command exited with code 0.
+Output:
+Copied actioned_messages.db: 62713856 bytes
+Copied actioned_messages.db-wal: 189552 bytes
+Copied actioned_messages.db-shm: 32768 bytes
+Before migration: user_version = 0, schema_version = 16
+Tables before: ['schema_version', 'actioned_messages', 'activity_history', 'text_cache', 'media_index', 'ghost_reads', 'sync_outbox', 'sync_state', 'sync_record_map']
+  schema_version: 1
+  actioned_messages: 42488
+  activity_history: 160611
+  text_cache: 14757
+  media_index: 3087
+  ghost_reads: 0
+  sync_outbox: 0
+  sync_state: 0
+  sync_record_map: 0
+
+Extracted v14 SQLs:
+
+Extracted v15 SQLs:
+
+After migration: schema_version = 15
+
+Row counts after migration:
+  schema_version: 1 (matches before: 1)
+  actioned_messages: 42488 (matches before: 42488)
+  activity_history: 160611 (matches before: 160611)
+  text_cache: 14757 (matches before: 14757)
+  media_index: 3087 (matches before: 3087)
+  ghost_reads: 0 (matches before: 0)
+  sync_outbox: 0 (matches before: 0)
+  sync_state: 0 (matches before: 0)
+  sync_record_map: 0 (matches before: 0)
+  sync_outbox: 0 (new table, confirmed empty)
+  sync_state: 0 (new table, confirmed empty)
+  sync_record_map: 0 (new table, confirmed empty)
+
+PRAGMA integrity_check result: [('ok',)]
+All assertions PASSED!
+

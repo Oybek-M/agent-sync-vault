@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+        Used        Free
+        ----        ----
+482699128832 29288022016
+
+
+

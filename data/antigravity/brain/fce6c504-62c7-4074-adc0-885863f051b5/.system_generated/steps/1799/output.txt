@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+Raw contact 6509:
+6509|3|6710|Zohidillo aka Turgunov|0
+Aggregated contact in contacts table (ID: 6710):
+
+All data for 6509:
+25739|6509|11|5|
+25810|6509|7|Zohidillo aka | Turgunov|Zohidillo aka
+25811|6509|5|+998 33 230 07 01|2
+25812|6509|4|DC|
+25813|6509|12|TeamLead in DC|
+25814|6509|3||1
+
+Raw contacts count:
+1
+

@@ -1,0 +1,13 @@
+- [x] Step 1: DeviceEntity.cs va EnrollmentCodeEntity.cs ga yangi maydonlarni qo'shish
+- [x] Step 2: DeviceRevocationCache.cs faylini yaratish
+- [x] Step 3: AuthorizationTests.cs integratsion test faylini yozish (TDD yiqiladigan testlar bosqichi)
+- [x] Step 4: Testlarni run qilib yiqilishini ko'rish (K6)
+- [x] Step 5: Yangi EF Core migratsiyasini yaratish
+- [x] Step 6: SettingsService.cs dagi default jwt lifetime qiymatini 15 ga o'zgartirish
+- [x] Step 7: DeviceService.cs xizmatini yangilash
+- [x] Step 8: JwtIssuer.cs xizmatini yangilash
+- [x] Step 9: Program.cs faylini yangilash va sozlash
+- [x] Step 10: DeviceEndpoints.cs va SettingsEndpoints.cs API endpointlarini yangilash
+- [x] Step 11: Testlarni qayta ishga tushirish (33 test muvaffaqiyatli o'tishi)
+- [x] Step 12: `dotnet build` da 0 warning va 0 error ekanligini tekshirish
+- [/] Step 13: K7 uslubida commit qilish

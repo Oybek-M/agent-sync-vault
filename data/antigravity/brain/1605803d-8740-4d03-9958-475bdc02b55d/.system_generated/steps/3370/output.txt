@@ -1,0 +1,23 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -75,6 +75,9 @@
+     void onCycleFinished(int pushed, int pushFailed,
+                          int merged, int rejected,
+                          bool hasMore, const QString &error);
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++    void onChangesAvailable(qint64 seq);
++#endif
+ 
+     QTimer *_timer = nullptr;
+     // BITTA uzoq yashovchi klient. Har siklda yangisini yaratish xato edi:
+@@ -85,6 +85,7 @@
+     Client *_client = nullptr;
+     bool _inFlight = false;
+     bool _hasMore = false;
++    bool _pendingNotify = false;
+     int _catchUpCycles = 0;
+     int _consecutiveFailures = 0;
+     qint64 _lastSuccessAt = 0;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

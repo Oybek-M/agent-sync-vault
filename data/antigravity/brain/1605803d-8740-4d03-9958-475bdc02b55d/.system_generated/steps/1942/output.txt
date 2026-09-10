@@ -1,0 +1,39 @@
+
+The command exited with code 0.
+Output:
+
+  Telegram\SourceFiles\custom_db.cpp:3567:}
+  Telegram\SourceFiles\custom_db.cpp:3568:
+> Telegram\SourceFiles\custom_db.cpp:3569:bool DeleteActivityEntry(qint64 id) {
+  Telegram\SourceFiles\custom_db.cpp:3570:    Init();
+  Telegram\SourceFiles\custom_db.cpp:3571:    if (!gDb || id <= 0) return false;
+  Telegram\SourceFiles\custom_db.cpp:3572:
+  Telegram\SourceFiles\custom_db.cpp:3573:    sqlite3_stmt *stmt = nullptr;
+  Telegram\SourceFiles\custom_db.cpp:3574:    bool deleted = false;
+  Telegram\SourceFiles\custom_db.cpp:3575:    if (sqlite3_prepare_v2(gDb,
+  Telegram\SourceFiles\custom_db.cpp:3576:            "DELETE FROM activity_history WHERE id = ? AND source != 
+'observed'",
+  Telegram\SourceFiles\custom_db.cpp:3577:            -1, &stmt, nullptr) == SQLITE_OK) {
+  Telegram\SourceFiles\custom_db.cpp:3578:        sqlite3_bind_int64(stmt, 1, id);
+  Telegram\SourceFiles\custom_db.cpp:3579:        if (sqlite3_step(stmt) == SQLITE_DONE) {
+  Telegram\SourceFiles\custom_db.cpp:3580:            deleted = (sqlite3_changes(gDb) > 0);
+  Telegram\SourceFiles\custom_db.cpp:3581:        }
+  Telegram\SourceFiles\custom_db.cpp:3582:        sqlite3_finalize(stmt);
+  Telegram\SourceFiles\custom_db.cpp:3583:    }
+  Telegram\SourceFiles\custom_db.cpp:3584:    return deleted;
+  Telegram\SourceFiles\custom_db.cpp:3585:}
+  Telegram\SourceFiles\custom_db.cpp:3586:
+  Telegram\SourceFiles\custom_db.cpp:3587:// 
+---------------------------------------------------------------------------
+  Telegram\SourceFiles\custom_db.cpp:3588:// Media file saving
+  Telegram\SourceFiles\custom_db.cpp:3589:// 
+---------------------------------------------------------------------------
+  Telegram\SourceFiles\custom_db.cpp:3590:
+  Telegram\SourceFiles\custom_db.cpp:3591:QString SaveMediaFile(const QString &sourcePath, const QString &type) {
+  Telegram\SourceFiles\custom_db.cpp:3592:    if (sourcePath.isEmpty() || !QFile::exists(sourcePath)) return "";
+  Telegram\SourceFiles\custom_db.cpp:3593:
+  Telegram\SourceFiles\custom_db.cpp:3594:    // E21: Media path sanitization - reject names that escape the target 
+dir.
+
+
+

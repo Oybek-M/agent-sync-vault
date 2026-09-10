@@ -1,0 +1,71 @@
+
+The command exited with code 0.
+Output:
+notify
+content://%s.provider
+/system/bin
+com.android.commands.content.Content
+call
+--uri
+--user
+--method
+com.android.commands.am.Am
+start
+-p
+-a
+android.intent.action.VIEW
+-f
+0x18000020
+--es
+action
+-n
+%s/.ui.surequest.SuRequestActivity
+--ei
+--ez
+false
+true
+CLASSPATH
+/system/framework/am.jar
+%s:i:%d
+%s:b:%s
+%s:s:%s
+--extra
+Error
+/system/framework/content.jar
+/dev/socket/
+u:object_r:magisk_file:s0
+fifo
+request
+get_pty_num failed with %d: %s
+Root access is disabled!
+Root access limited to ADB only!
+Root access is disabled for ADB!
+su: request rejected (%u)
+/.magisk/pts
+/dev/pts
+/dev/ptmx
+-c
+/proc/%d/cwd
+/proc/%d/environ
+HOME
+USER
+LOGNAME
+SHELL
+seteuid (root) failed with %d: %s
+setresgid (%u) failed with %d: %s
+setresuid (%u) failed with %d: %s
+Cannot execute %s: %s
+exec failed with %d: %s
+MAGISK_INJ_2
+%p
+ZYGISK_PTR
+/.magisk/zygisk/zygisk.
+.2.so
+/data/system/packages.xml
+zygiskd startup error
+/proc/%d/exe
+passthrough
+/.magisk/zygisk/zygisk.app_process64.1.so
+LD_PRELOAD
+MAGISK
+

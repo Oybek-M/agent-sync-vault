@@ -1,0 +1,22 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-1190
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-1190.log
+Log output:
+<truncated 2066 lines>
+am. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.DisplayName : The term '.DisplayName' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:259
++ ... * -ErrorAction SilentlyContinue | Where-Object { .DisplayName -match  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.DisplayName:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+Last progress: 0s ago

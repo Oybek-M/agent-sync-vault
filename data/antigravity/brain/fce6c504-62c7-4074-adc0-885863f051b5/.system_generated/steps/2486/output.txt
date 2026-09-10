@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 5
+    cur.execute('SELECT DO_TYPE, ZCONTENT, ZMONEY FROM INOUTCOME WHERE ZCONTENT=" Difference\
+                ^
+SyntaxError: unterminated string literal (detected at line 5)
+

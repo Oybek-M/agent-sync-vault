@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+Integrity check: [('ok',)]
+Transactions: [(3312, '2024-11-12', '2026-09-06')]
+SMS macros: 366
+Accounts: 19
+Categories: 67
+

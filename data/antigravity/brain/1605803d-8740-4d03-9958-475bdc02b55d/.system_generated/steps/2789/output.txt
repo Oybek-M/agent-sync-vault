@@ -1,0 +1,26 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is ahead of 'origin/Oybek' by 22 commits.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   Telegram/CMakeLists.txt
+	modified:   Telegram/SourceFiles/custom_sync_client.cpp
+	modified:   Telegram/SourceFiles/custom_sync_client.h
+	new file:   Telegram/SourceFiles/custom_sync_keyshare.cpp
+	new file:   Telegram/SourceFiles/custom_sync_keyshare.h
+	modified:   Telegram/SourceFiles/custom_sync_outbox.cpp
+	modified:   Telegram/SourceFiles/custom_sync_outbox.h
+	modified:   tools/sync-selftest/CMakeLists.txt
+	modified:   tools/sync-selftest/main.cpp
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+  (commit or discard the untracked or modified content in submodules)
+	modified:   cmake (modified content)
+
+

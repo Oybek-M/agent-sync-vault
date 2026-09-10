@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+dcu.c.pwgbmtsqcty/K.g
+

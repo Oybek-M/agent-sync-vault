@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+['Z_PK', 'Z_ENT', 'Z_OPT', 'ZORDER', 'ZSTATUS', 'ZAID', 'ZDOTYPE', 'ZISDEL', 'ZISSYNCED', 'ZSYNCCHECK', 'ZSYNCVERSION', 'ZUTIME', 'ZSYNCTIME', 'ZNAME', 'ZPUID', 'ZUID', 'ZZDATA', 'ZZDATA2']
+

@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\generate_perfect_merged_db.py. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -165,7 +165,7 @@
+         new_aid, r['ZUID'], and_auid, r['ZCARDDIVIDEMONTH'] or '0', and_cuid, and_to_auid, r['ZCONTENT'] or '', zdate_ms, wdate_str, r['ZWTIME'], r['ZPAID'],
+         do_type, zmoney_str, r['ZTXUIDTRANS'] or '', r['ZMEMO'] or '', r['ZSMSRDATE'] or '', in_zmoney_str, r['ZASSET_NIC'], r['ZCATEGORY_NAME'],
+         r['ZCARDDIVIDEUID'] or '', r['ZCARDDIVIDEMONTHSTR'] or '', r['ZMARK'] or 0, r['ZTXUIDFEE'], r['ZSMSORIGINE'], r['ZSMSPARSECONTENTS'],
+-        is_del, r['UTIME'] or int(zdate_ms), acurr, account_amount, r['ZLAT'], r['ZLNG'], r['ZGSTD']
++        is_del, r['ZUTIME'] or int(zdate_ms), acurr, account_amount, r['ZLAT'], r['ZLNG'], r['ZGSTD']
+     ))
+     new_aid += 1
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

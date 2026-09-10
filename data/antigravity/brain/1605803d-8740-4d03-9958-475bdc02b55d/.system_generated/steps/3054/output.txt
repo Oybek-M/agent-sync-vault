@@ -1,0 +1,14 @@
+Found 13 results
+out/selftest
+out/selftest/RelWithDebInfo/sync_selftest.exe
+out/selftest/RelWithDebInfo/sync_selftest.pdb
+out/selftest/sync_selftest.dir
+out/selftest/sync_selftest.dir/RelWithDebInfo/sync_selftest.exe.recipe
+out/selftest/sync_selftest.dir/RelWithDebInfo/sync_selftest.ilk
+out/selftest/sync_selftest.dir/RelWithDebInfo/sync_selftest.tlog
+out/selftest/sync_selftest.dir/RelWithDebInfo/sync_selftest.tlog/sync_selftest.lastbuildstate
+out/selftest/sync_selftest.dir/RelWithDebInfo/sync_selftest_MD.tlog
+out/selftest/sync_selftest.slnx
+out/selftest/sync_selftest.vcxproj
+out/selftest/sync_selftest.vcxproj.filters
+tools/sync-selftest

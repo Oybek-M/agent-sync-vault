@@ -1,0 +1,94 @@
+
+The command exited with code 0.
+Output:
+<USER_REQUEST>
+Execute the task described below. It is an implementation job in an
+existing C++/Qt repository — not a document to review, summarise or
+score. The only output that counts is committed source code.
+
+REPOSITORY
+  C:\TBuild\tdesktop
+  Branch: Oybek. Never push to a remote named "upstream".
+
+HOW TO REPORT
+  Work quietly. Do not narrate steps. Do not paste build logs.
+  The final report must be SHORT — the seven points at the bottom.
+
+STEP 0 — BEFORE YOU WRITE ANYTHING
+  1. Read `custom_sync.h` and `custom_sync.cpp` in full: `NextAction`,
+     `Orchestrator::arm`, `runCycle`, `onCycleFinished`, the watchdog
+     at line 138, and the long-lived `_client` member.
+  2. Read `custom_sync_client.h` — the comment about which thread
+     `QNetworkAccessManager` lives on, and the private `_accessToken`
+     and `_refreshing` members.
+  3. Read `Client::enroll` and the refresh path in
+     `custom_sync_client.cpp`: where the access token comes from and
+     when it is replaced.
+  4. Read `Telegram/CMakeLists.txt` — how sources and libraries are
+     added.
+  5. Read `tools/sync-selftest/README.md`, including the section on
+     compiling a single file without a full build.
+  6. This prompt overrides the plan wherever they disagree.
+
+NON-NEGOTIABLE RULES
+  K1  No configuration literals in code.
+  K5  Sync off => ZERO behaviour change.
+  K6  TDD: write the policy test first, watch it fail, then implement.
+  K7  ONE commit. Imperative subject, WHY in the body, no
+      "Key changes:" list, no Co-Authored-By trailer.
+  Language: code comments in Uzbek, identifiers in English.
+  Do NOT run tdesktop. Do NOT run any server.
+  Do NOT modify anything under `docs/sync-protocol/`.
+  Do NOT touch the user's real database.
+  Do NOT touch the customsync-server repository.
+
+🔴 **Do NOT run `cmake --build` on the Telegram target.** A full build
+takes ~34 minutes (~8 incremental) and ~15 GB of RAM, and the machine
+runs other heavy applications. The user runs it.
+
+You CAN and MUST compile your own files — see VERIFICATION. A one-file
+compile takes about a minute and is explicitly allowed.
+
+🔴 **Do NOT touch the `cmake` submodule.** It carries a deliberate
+local `/MP6` change, and a submodule edit does not travel with a push.
+This matters here: `cmake/external/qt/CMakeLists.txt` is the obvious
+place to add a Qt module and it is exactly the file you must not edit.
+Section 1 says where the linkage goes instead.
+
+============================================================
+YOUR TASK — PLAN 02, TASK 9 (WEBSOCKET NOTIFICATIONS)
+============================================================
+
+Sync already works on a 30-second timer. This task cuts the latency to
+about a second by letting the server say "there are changes, pull now".
+
+It is an **optimisation over polling, never a replacement.** Every line
+you write must keep that true.
+
+------------------------------------------------------------
+1. THE MODULE IS BUILT — THE LINKAGE IS NOT
+------------------------------------------------------------
+
+The plan's Step 1 asks you to check whether Qt WebSockets exists. It
+does; that check is already done:
+
+    C:/TBuild/Libraries/win64/Qt-6.11.1/lib/Qt6WebSockets.lib
+    C:/TBuild/Libraries/win64/Qt-6.11.1/lib/cmake/Qt6WebSockets/
+
+So do NOT skip the task. But nothing in tdesktop links it yet, and the
+build is a static, non-packaged Qt (`DESKTOP_APP_USE_PACKAGED=OFF`),
+so the module will not appear on its own.
+
+Add the linkage in `Telegram/CMakeLists.txt`, NOT in the submodule:
+
+    find_package(Qt6 COMPONENTS WebSockets QUIET)
+    if (TARGET Qt6::WebSockets)
+        target_link_libraries(Telegram PRIVATE Qt6::WebSockets)
+        target_compile_definitions(Telegram PRIVATE CUSTOM_SYNC_HAS_WEBSOCKETS)
+    endif()
+
+Guard every WebSocket include and every use with
+`#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS`. A build on a machine without the
+module must still compile and must still sync on the timer. Say in your
+report that you verified the file compiles with the macro **
+

@@ -1,0 +1,5 @@
+
+The command exited with code 1.
+Output:
+Error: C:/TBuild/tdesktop/build/selftest is not a directory
+

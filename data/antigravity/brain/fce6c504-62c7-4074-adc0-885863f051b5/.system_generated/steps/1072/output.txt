@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+active_unlock_provider=null
+active_unlock_target=null
+fingerprint_effect=-1
+fmm_unlock_recovery=0
+auto_brightness_transition_time=0
+automatic_unlock=1
+hdr_effect=0
+hdr_effect_intensity=1
+k2hd_effect=0
+reduce_animations=0
+remove_animations=0
+sound_alive_effect=0
+sound_effects_enabled=0
+spen_unlock=0
+tube_amp_effect=0
+

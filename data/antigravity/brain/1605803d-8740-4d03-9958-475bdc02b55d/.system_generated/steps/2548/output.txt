@@ -1,0 +1,58 @@
+
+The command exited with code 0.
+Output:
+<truncated 24 lines>
+  external_rlottie_bundled.vcxproj -> C:\TBuild\tdesktop\out\cmake\external\rlottie\Release\external_rlottie_bundled.lib
+  lib_lottie.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_lottie\lib_lottie.dir\Release\lib_lottie.lib
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (external_qr_code_generator_bundled.dir\Release\) contains files shared from another project (external_qr_code_generator_bundled.vcxproj).  This can lead to incorrect clean and rebuild behavior. [C:\TBuild\tdesktop\out\cmake\external\qr_code_generator\external_qr_code_generator_bundled.vcxproj]
+  external_qr_code_generator_bundled.vcxproj -> C:\TBuild\tdesktop\out\cmake\external\qr_code_generator\Release\external_qr_code_generator_bundled.lib
+  lib_qr.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_qr\lib_qr.dir\Release\lib_qr.lib
+  lib_storage.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_storage\lib_storage.dir\Release\lib_storage.lib
+  lib_stripe.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_stripe.dir\Release\lib_stripe.lib
+  lib_tl.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_tl\lib_tl.dir\Release\lib_tl.lib
+  lib_webrtc.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_webrtc\lib_webrtc.dir\Release\lib_webrtc.lib
+  1>
+  td_scheme.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_scheme.dir\Release\td_scheme.lib
+  td_export.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_export.dir\Release\td_export.lib
+  codegen_lang.vcxproj -> C:\TBuild\tdesktop\out\Telegram\codegen\codegen\lang\Release\codegen_lang.exe
+  1>
+  td_lang.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_lang.dir\Release\td_lang.lib
+  1>
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (external_cld3_bundled.dir\Release\) contains files shared from another project (external_cld3_bundled.vcxproj).  This can lead to incorrect clean and rebuild behavior. [C:\TBuild\tdesktop\out\cmake\external\cld3\external_cld3_bundled.vcxproj]
+  external_cld3_bundled.vcxproj -> C:\TBuild\tdesktop\out\cmake\external\cld3\Release\external_cld3_bundled.lib
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (external_hunspell_bundled.dir\Release\) contains files shared from another project (external_hunspell_bundled.vcxproj).  This can lead to incorrect clean and rebuild behavior. [C:\TBuild\tdesktop\out\cmake\external\hunspell\external_hunspell_bundled.vcxproj]
+  external_hunspell_bundled.vcxproj -> C:\TBuild\tdesktop\out\cmake\external\hunspell\Release\external_hunspell_bundled.lib
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (external_kcoreaddons_bundled.dir\Release\) contains files shared from another project (external_kcoreaddons_bundled.vcxproj).  This can lead to incorrect clean and rebuild behavior. [C:\TBuild\tdesktop\out\cmake\external\kcoreaddons\external_kcoreaddons_bundled.vcxproj]
+  external_kcoreaddons_bundled.vcxproj -> C:\TBuild\tdesktop\out\cmake\external\kcoreaddons\Release\external_kcoreaddons_bundled.lib
+  lib_prisma.vcxproj -> C:\TBuild\tdesktop\out\Telegram\Release\lib_prisma.lib
+  lib_spellcheck.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_spellcheck\Release\lib_spellcheck.lib
+  lib_tgcalls.vcxproj -> C:\TBuild\tdesktop\out\Telegram\Release\lib_tgcalls.lib
+  lib_webview.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_webview\Release\lib_webview.lib
+  td_ui.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_ui.dir\Release\td_ui.lib
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (external_microtex_bundled.dir\Release\) contains files shared from another project (external_microtex_bundled.vcxproj).  This can lead to incorrect clean and rebuild behavior. [C:\TBuild\tdesktop\out\cmake\external\microtex\external_microtex_bundled.vcxproj]
+  external_microtex_bundled.vcxproj -> C:\TBuild\tdesktop\out\cmake\external\microtex\Release\external_microtex_bundled.lib
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (libcmark-gfm-extensions_static.dir\Release\) contains files shared from another project (libcmark-gfm-extensions_static.vcxproj).  This can lead to incorrect clean and rebuild behavior. [C:\TBuild\tdesktop\out\cmake\external\cmark_gfm\cmark-gfm-build\extensions\libcmark-gfm-extensions_static.vcxproj]
+  libcmark-gfm-extensions_static.vcxproj -> C:\TBuild\tdesktop\out\cmake\external\cmark_gfm\cmark-gfm-build\extensions\Release\cmark-gfm-extensions_static.lib
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (libcmark-gfm_static.dir\Release\) contains files shared from another project (libcmark-gfm_static.vcxproj).  This can lead to incorrect clean and rebuild behavior. [C:\TBuild\tdesktop\out\cmake\external\cmark_gfm\cmark-gfm-build\src\libcmark-gfm_static.vcxproj]
+  libcmark-gfm_static.vcxproj -> C:\TBuild\tdesktop\out\cmake\external\cmark_gfm\cmark-gfm-build\src\Release\cmark-gfm_static.lib
+  td_iv.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_iv.dir\Release\td_iv.lib
+  td_mtproto.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_mtproto.dir\Release\td_mtproto.lib
+  td_tde2e.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_tde2e.dir\Release\td_tde2e.lib
+  td_webauthn.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_webauthn.dir\Release\td_webauthn.lib
+  Packer.vcxproj -> C:\TBuild\tdesktop\out\Release\Packer.exe
+  1>
+  1>
+  1>
+  Updater.vcxproj -> C:\TBuild\tdesktop\out\Release\Updater.exe
+  lib_fido2.vcxproj -> C:\TBuild\tdesktop\out\Telegram\Release\lib_fido2.lib
+  1>Automatic MOC for target Telegram
+QWebpPlugin_init.cpp.obj : warning LNK4099: PDB 'vc140.pdb' was not found with 'QWebpPlugin_init.cpp.obj' or at 'C:\TBuild\tdesktop\out\Release\vc140.pdb'; linking object as if no debug info [C:\TBuild\tdesktop\out\Telegram\Telegram.vcxproj]
+QJpegPlugin_init.cpp.obj : warning LNK4099: PDB 'vc140.pdb' was not found with 'QJpegPlugin_init.cpp.obj' or at 'C:\TBuild\tdesktop\out\Release\vc140.pdb'; linking object as if no debug info [C:\TBuild\tdesktop\out\Telegram\Telegram.vcxproj]
+QGifPlugin_init.cpp.obj : warning LNK4099: PDB 'vc140.pdb' was not found with 'QGifPlugin_init.cpp.obj' or at 'C:\TBuild\tdesktop\out\Release\vc140.pdb'; linking object as if no debug info [C:\TBuild\tdesktop\out\Telegram\Telegram.vcxproj]
+QWindowsIntegrationPlugin_init.cpp.obj : warning LNK4099: PDB 'vc140.pdb' was not found with 'QWindowsIntegrationPlugin_init.cpp.obj' or at 'C:\TBuild\tdesktop\out\Release\vc140.pdb'; linking object as if no debug info [C:\TBuild\tdesktop\out\Telegram\Telegram.vcxproj]
+QSchannelBackendPlugin_init.cpp.obj : warning LNK4099: PDB 'vc140.pdb' was not found with 'QSchannelBackendPlugin_init.cpp.obj' or at 'C:\TBuild\tdesktop\out\Release\vc140.pdb'; linking object as if no debug info [C:\TBuild\tdesktop\out\Telegram\Telegram.vcxproj]
+QNLMNIPlugin_init.cpp.obj : warning LNK4099: PDB 'vc140.pdb' was not found with 'QNLMNIPlugin_init.cpp.obj' or at 'C:\TBuild\tdesktop\out\Release\vc140.pdb'; linking object as if no debug info [C:\TBuild\tdesktop\out\Telegram\Telegram.vcxproj]
+     Creating library C:/TBuild/tdesktop/out/Telegram/Release/Telegram.lib and object C:/TBuild/tdesktop/out/Telegram/Release/Telegram.exp
+  Telegram.vcxproj -> C:\TBuild\tdesktop\out\Release\Telegram.exe
+  lib_base_crash_report_writer.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_base\Release\lib_base_crash_report_writer.lib
+

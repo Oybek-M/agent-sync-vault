@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+=== MODIFIED SETTINGS ===
+('zygisk', 0)
+('denylist', 0)
+
+=== MODIFIED POLICIES ===
+(2000, 'com.android.shell', 2, 0, 1, 1)
+
+Successfully updated magisk_fixed.db!
+

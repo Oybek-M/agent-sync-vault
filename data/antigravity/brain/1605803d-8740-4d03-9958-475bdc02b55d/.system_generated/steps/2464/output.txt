@@ -1,0 +1,2 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\ui\\boxes\\confirm_box.h","LineNumber":51,"LineContent":"[[nodiscard]] object_ptr\u003cGenericBox\u003e MakeConfirmBox(ConfirmBoxArgs \u0026\u0026args);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\ui\\boxes\\confirm_box.h","LineNumber":56,"LineContent":"\treturn MakeConfirmBox(std::move(args));"}

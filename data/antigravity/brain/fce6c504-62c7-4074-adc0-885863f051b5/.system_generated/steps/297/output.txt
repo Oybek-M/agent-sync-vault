@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+lrwxrwxrwx 1 root root 8 2026-09-04 01:50 /system/bin/su -> ./magisk
+

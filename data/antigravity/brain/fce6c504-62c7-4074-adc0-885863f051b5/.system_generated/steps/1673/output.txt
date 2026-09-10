@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+Collecting pillow-heif
+  Downloading pillow_heif-1.6.0-cp314-cp314-win_amd64.whl.metadata (9.8 kB)
+Requirement already satisfied: pillow>=11.1.0 in c:\users\oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\venv\lib\site-packages (from pillow-heif) (12.3.0)
+Downloading pillow_heif-1.6.0-cp314-cp314-win_amd64.whl (6.8 MB)
+   ---------------------------------------- 6.8/6.8 MB 9.9 MB/s  0:00:00
+Installing collected packages: pillow-heif
+Successfully installed pillow-heif-1.6.0
+
+[notice] A new release of pip is available: 25.3 -> 26.2.1
+[notice] To update, run: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\venv\Scripts\python.exe -m pip install --upgrade pip
+

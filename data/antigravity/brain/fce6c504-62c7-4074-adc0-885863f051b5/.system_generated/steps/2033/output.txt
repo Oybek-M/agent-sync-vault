@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\analyze_photos_backup.py. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -27,7 +27,7 @@
+ if not os.path.exists(local_photos_db) or os.path.getsize(local_photos_db) == 0:
+     print("Extracting Photos.sqlite from backup...")
+     try:
+-        b.extract_file(relative_path="Media/PhotoData/Photos.sqlite", domain="CameraRollDomain", output_filename=local_photos_db)
++        b.extract_file(relative_path="Media/PhotoData/Photos.sqlite", domain_like="CameraRollDomain", output_filename=local_photos_db)
+         print(f"Extracted Photos.sqlite: {os.path.getsize(local_photos_db)/(1024*1024):.2f} MB")
+     except Exception as e:
+         print(f"Error extracting Photos.sqlite: {e}")
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

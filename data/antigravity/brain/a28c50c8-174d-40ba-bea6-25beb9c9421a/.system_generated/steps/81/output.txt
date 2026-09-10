@@ -1,0 +1,48 @@
+
+The command exited with code 1.
+Output:
+At line:105 char:39
++             -ExcludeDirs @(\"scratch\", \"tasks\", \".system_generate ...
++                                       ~
+Missing argument in parameter list.
+At line:106 char:38
++             -ExcludeFiles @(\"*.dll\", \"*.exe\", \"*.pyd\", \"*.sqli ...
++                                      ~
+Missing argument in parameter list.
+At line:112 char:39
++             -ExcludeFiles @(\"*.lock\", \"*.tmp\")
++                                       ~
+Missing argument in parameter list.
+At line:115 char:52
++         $stateFiles = @(\"antigravity_state.pbtxt\", \"agyhub_summari ...
++                                                    ~
+Missing argument in parameter list.
+At line:132 char:37
++             -ExcludeDirs @(\"cache\", \"telemetry\", \"backups\", \"d ...
++                                     ~
+Missing argument in parameter list.
+At line:133 char:38
++             -ExcludeFiles @(\"*.log\", \"*.tmp\")
++                                      ~
+Missing argument in parameter list.
+At line:146 char:43
++         $claudeFiles = @(\"history.jsonl\", \"CLAUDE.md\", \"settings ...
++                                           ~
+Missing argument in parameter list.
+At line:175 char:27
++     if ($remotes -contains \"origin\") {
++                           ~
+You must provide a value expression following the '-contains' operator.
+At line:175 char:28
++     if ($remotes -contains \"origin\") {
++                            ~~~~~~~~~~
+Unexpected token '\"origin\"' in expression or statement.
+At line:175 char:28
++     if ($remotes -contains \"origin\") {
++                            ~~~~~~~~~~
+Missing closing ')' after expression in 'if' statement.
+Not all parse errors were reported.  Correct the reported errors and try again.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingArgument
+ 
+

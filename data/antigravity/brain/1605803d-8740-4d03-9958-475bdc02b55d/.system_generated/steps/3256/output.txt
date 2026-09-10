@@ -1,0 +1,83 @@
+
+The command exited with code 0.
+Output:
+TASK — PLAN 02, TASK 9 (WEBSOCKET NOTIFICATIONS)
+============================================================
+
+Sync already works on a 30-second timer. This task cuts the latency to
+about a second by letting the server say "there are changes, pull now".
+
+It is an **optimisation over polling, never a replacement.** Every line
+you write must keep that true.
+
+------------------------------------------------------------
+1. THE MODULE IS BUILT — THE LINKAGE IS NOT
+------------------------------------------------------------
+
+The plan's Step 1 asks you to check whether Qt WebSockets exists. It
+does; that check is already done:
+
+    C:/TBuild/Libraries/win64/Qt-6.11.1/lib/Qt6WebSockets.lib
+    C:/TBuild/Libraries/win64/Qt-6.11.1/lib/cmake/Qt6WebSockets/
+
+So do NOT skip the task. But nothing in tdesktop links it yet, and the
+build is a static, non-packaged Qt (`DESKTOP_APP_USE_PACKAGED=OFF`),
+so the module will not appear on its own.
+
+Add the linkage in `Telegram/CMakeLists.txt`, NOT in the submodule:
+
+    find_package(Qt6 COMPONENTS WebSockets QUIET)
+    if (TARGET Qt6::WebSockets)
+        target_link_libraries(Telegram PRIVATE Qt6::WebSockets)
+        target_compile_definitions(Telegram PRIVATE CUSTOM_SYNC_HAS_WEBSOCKETS)
+    endif()
+
+Guard every WebSocket include and every use with
+`#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS`. A build on a machine without the
+module must still compile and must still sync on the timer. Say in your
+report that you verified the file compiles with the macro **undefined**
+as well as defined.
+
+------------------------------------------------------------
+🔴 2. THE SERVER CONTRACT — READ IT, DO NOT GUESS IT
+------------------------------------------------------------
+
+The server side is already written, and it is deployed nowhere yet, so
+you cannot probe it. These are the facts, taken from its source:
+
+  - Endpoint: `GET /ws/notify`
+  - Auth: the JWT goes in the **`access_token` query parameter**. The
+    server accepts a query token only for paths starting with `/ws`;
+    everywhere else it wants the `Authorization` header. Use the query
+    parameter here.
+  - The server pushes exactly this text frame:
+        {"type":"changes","seq":<int64>}
+  - It is sent to every connected device **except the one that pushed**.
+    You do not need a self-notification guard; do not add one.
+  - The client sends **nothing**. The server reads only to notice a
+    close frame.
+  - It fires from one place only: after a successful push applies
+    records.
+
+Scheme: derive `ws://` from `http://` and `wss://` from `https://` on
+the configured server URL. K1 — no hardcoded host, no hardcoded scheme.
+
+Treat `seq` as **logging only**. The local `pull_cursor` stays the
+single source of truth for what to fetch; a notification is a hint that
+something exists, not a statement about what. Do not use `seq` to skip
+or shortcut a pull.
+
+------------------------------------------------------------
+🔴 3. A NOTIFICATION DURING A CYCLE MUST NOT BE LOST
+------------------------------------------------------------
+
+This is the defect this task is most likely to ship.
+
+`syncNow()` is a no-op while `_inFlight` is true. So a notification
+arriving mid-cycle — which is the *common* case, because the other
+device pushed while we were talking to the same server — does nothing,
+and the change waits for the next interval. The feature would then be
+silently useless in exactly the situation it exists for.
+
+Keep a `_pendingNotify` flag. Set it when a notification arrives whi
+

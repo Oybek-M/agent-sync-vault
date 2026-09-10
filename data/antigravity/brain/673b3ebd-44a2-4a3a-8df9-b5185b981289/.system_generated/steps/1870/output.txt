@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'Telegram/SourceFiles/custom_db.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_db.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_tab_storage.cpp', LF will be replaced by CRLF the next time Git touches it
+[Oybek 7896c40ccf] feat(storage): A21-C egasi noma'lum legacy yozuvlarni qo'lda biriktirish UI'si
+ 3 files changed, 241 insertions(+)
+

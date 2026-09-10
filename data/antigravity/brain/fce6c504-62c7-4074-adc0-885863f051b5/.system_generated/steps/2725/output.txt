@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+total 1602
+drwx------  2 u0_a315 u0_a315    3488 2026-09-06 16:44 .
+drwx------ 17 u0_a315 u0_a315    3488 2026-08-11 17:51 ..
+-rw-rw----  1 u0_a315 u0_a315 1634304 2026-09-06 23:05 money_android.sqlite
+

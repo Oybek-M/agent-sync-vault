@@ -1,0 +1,76 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+      text/x-vcard:
+          StaticType: "text/x-vcard"
+        91ad886 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter c0b3547
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        76fa69d com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.NfcImportVCardActivity filter 9bbf712
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        91ad886 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter c0b3547
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+      text/vcard:
+        91ad886 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter c0b3547
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        76fa69d com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.NfcImportVCardActivity filter 9bbf712
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+          StaticType: "text/x-vcard"
+        91ad886 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter c0b3547
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        91ad886 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter c0b3547
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        91ad886 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter c0b3547
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        76fa69d com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.NfcImportVCardActivity filter 9bbf712
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        76fa69d com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.NfcImportVCardActivity filter 9bbf712
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+      com.samsung.contacts.action.SHOW_VCARD_LIST:
+          Action: "com.samsung.contacts.action.SHOW_VCARD_LIST"
+      intent.action.SEC_IMPORT_VCARD:
+        91ad886 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter 6eb8174
+          Action: "intent.action.SEC_IMPORT_VCARD"
+      com.samsung.android.contacts.setting.VCARD_TEXT_CODE:
+        59885bd com.samsung.android.app.contacts/com.samsung.android.contacts.setting.VcardTextCodeSettingActivity filter 7deb7b2
+          Action: "com.samsung.android.contacts.setting.VCARD_TEXT_CODE"
+      intent.action.VCARD:
+          Action: "intent.action.VCARD"
+          StaticType: "text/x-vcard"
+        91ad886 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter c0b3547
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        76fa69d com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.NfcImportVCardActivity filter 9bbf712
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+    queriesIntents=[Intent { act=android.intent.action.VIEW dat=samsungapps:/* }, Intent { act=com.android.camera.action.CROP }, Intent { act=android.speech.action.RECOGNIZE_SPEECH }, Intent { act=android.speech.action.WEB_SEARCH }, Intent { act=android.intent.action.SENDTO cat=[android.intent.category.DEFAULT] dat=mailto:xx }, Intent { act=android.intent.action.VIEW dat=supertoss://send/* }, Intent { act=android.intent.action.SEND dat=content://*/* typ=text/x-vcard }, Intent { act=android.intent.action.VIEW dat=content://com.android.contacts/* typ=vnd.android.cursor.item/* }, Intent { act=android.content.SyncAdapter }]
+

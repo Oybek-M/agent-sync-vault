@@ -1,0 +1,10 @@
+
+The command exited with code 1.
+Output:
+<string>:5: SyntaxWarning: "\;" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\;"? A raw string is also an option.
+<input>:5: SyntaxWarning: "\;" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\;"? A raw string is also an option.
+  File "<string>", line 6
+    for
+       ^
+SyntaxError: invalid syntax
+

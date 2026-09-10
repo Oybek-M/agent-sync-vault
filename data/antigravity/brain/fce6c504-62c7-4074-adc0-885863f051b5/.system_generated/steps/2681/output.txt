@@ -1,0 +1,22 @@
+
+The command exited with code 0.
+Output:
+ 1 | Cash - Pocket             | UZS_UZS |            0.00
+ 2 | Accounts                  | UZS_USD |            0.00
+ 3 | Card                      | UZS_USD |            0.00
+ 4 | Cash - Wallet (UZS)       | UZS_UZS |            0.00
+ 5 | Cash - Wallet (USD)       | UZS_USD |            0.00
+ 6 | Saving (UZS)              | UZS_UZS |      3000000.00
+ 7 | Tanga (UZS)               | UZS_UZS |        10100.00
+ 8 | Savings (USD)             | UZS_USD |            0.00
+ 9 | Cash - Pocket             | UZS_UZS |        -3000.00
+10 | Cash - Wallet (USD)       | UZS_USD |          650.24
+11 | Cash - Wallet (UZS)       | UZS_UZS |       705000.00
+12 | UZUM - VISA               | UZS_UZS |            0.00
+13 | UZUM - VISA               | UZS_UZS |         1413.00
+14 | Hamkor Bank - VISA        | UZS_USD |            1.33
+15 | Hamkor Bank - UzCard      | UZS_UZS |        26479.51
+16 | Hamkor Bank - HUMO        | UZS_UZS |         3942.00
+17 | NBU - HUMO                | UZS_UZS |      1691883.00
+18 | IpakYuli Bank - UzCard    | UZS_UZS |      1400000.00
+

@@ -1,0 +1,21 @@
+The search for ""Samsung Galaxy S10" "Magisk" "power on" "boot without root" "recovery"" returned the following summary:
+Because the Samsung Galaxy S10 series does not have a dedicated recovery partition with a RAM disk, Magisk must be installed by hijacking the recovery partition. This architecture is why standard booting behavior is modified on rooted devices.
+
+### Understanding Boot Modes on a Rooted Galaxy S10
+When your device is rooted with Magisk, the boot process is determined by how you power on the device:
+
+*   **To Boot Without Root (Stock System):** Simply power on the device normally by pressing only the **Power button** (or by letting it boot after a restart). This will boot the standard, unrooted Android OS.
+*   **To Boot With Root (Magisk):** You must trigger the "hijacked" recovery partition by holding the **Power + Bixby + Volume Up** buttons simultaneously. Release all buttons as soon as the "Bootloader Warning" screen appears.
+    *   *Note:* On some firmware versions (particularly Android 12+), you may be required to have the device **connected to a PC via USB cable** to successfully trigger this mode.
+
+### Accessing Stock Recovery
+If you need to access the actual Stock Recovery (e.g., for a factory reset or to clear cache) while Magisk is installed, the key combination is slightly different and requires precise timing:
+1.  Ensure the device is completely powered off (if stuck, allow the battery to drain).
+2.  Hold the **Power + Bixby + Volume Up** buttons together.
+3.  As soon as the "Bootloader Warning" screen appears, **release only the Power and Bixby buttons** while **continuing to hold the Volume Up button**.
+4.  If done correctly, this will bypass the Magisk boot and enter the stock recovery menu.
+
+### Troubleshooting
+*   **Boot Loops:** If you find yourself in a boot loop or unable to enter a specific mode, it is often due to the timing of the button releases. Because this is a manual "trick," it often requires practice.
+*   **Persistent Root:** If you are trying to avoid the button combination entirely, some users have explored custom kernels with built-in Magisk, which may allow for a standard boot directly into a rooted state. However, this is dependent on finding a custom ROM or kernel compatible with your specific device firmware.
+*   **Safety Note:** If you are ever stuck in a state where the phone will not boot into the OS or Recovery, you may need to re-flash the stock firmware using Odin to restore functionality. Always ensure you have backups of your data before modifying partitions.

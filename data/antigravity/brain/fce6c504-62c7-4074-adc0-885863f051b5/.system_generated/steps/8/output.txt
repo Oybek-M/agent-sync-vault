@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+package:/data/app/~~Q8bmUkkUn5DHaFvJzH7saw==/dcu.c.pwgbmtsqcty-YqhQZDZEa63W5EMjOgUxaA==/base.apk=dcu.c.pwgbmtsqcty
+

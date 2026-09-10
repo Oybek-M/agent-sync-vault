@@ -1,0 +1,26 @@
+
+The command exited with code 0.
+Output:
+drwx------  3 root   root    220 2026-09-04 01:50 /dev/Pqj/
+drwx--x--x  2 root   root   7300 2026-09-04 01:50 /dev/__properties__/
+drwxr-xr-x  2 root   root     40 2026-09-04 01:50 /dev/binderfs/
+drwxr-xr-x  3 system system  100 2026-09-04 01:50 /dev/blkio/
+drwxr-xr-x  5 root   root   1440 2026-09-04 01:51 /dev/block/
+drwxr-xr-x  3 root   root     60 2026-09-04 01:50 /dev/boringssl/
+dr-xr-xr-x 10 system system    0 2026-09-04 01:50 /dev/cpuctl/
+dr-xr-xr-x 11 system system    0 2026-09-04 01:50 /dev/cpuset/
+drwxr-xr-x  2 root   root     40 2026-09-04 01:50 /dev/dm-user/
+dr-x------  2 shell  shell     0 2026-09-04 01:51 /dev/fd/
+drwxr-xr-x  6 system system    0 2026-09-04 01:50 /dev/freezer/
+drwxrwx---  2 root   system   40 2026-09-04 01:51 /dev/fscklogs/
+drwxr-xr-x  2 root   root     80 2026-09-04 01:50 /dev/graphics/
+drwxr-xr-x  2 root   root    260 2026-09-04 01:50 /dev/input/
+dr-xr-xr-x  4 root   root      0 2026-09-04 01:50 /dev/memcg/
+drwxr-xr-x  2 root   root     60 2026-09-04 01:50 /dev/net/
+drwxr-xr-x  2 root   root      0 2026-09-04 01:50 /dev/pts/
+drwxr-xr-x  2 root   root   1520 2026-09-04 01:50 /dev/snd/
+drwxr-xr-x  8 root   root    780 2026-09-04 01:51 /dev/socket/
+dr-xr-xr-x  6 system system    0 2026-09-04 01:50 /dev/stune/
+drwxr-xr-x  4 system system   80 2026-09-04 01:50 /dev/sys/
+drwxrwxr-x  5 shell  shell   100 2026-09-04 01:50 /dev/usb-ffs/
+

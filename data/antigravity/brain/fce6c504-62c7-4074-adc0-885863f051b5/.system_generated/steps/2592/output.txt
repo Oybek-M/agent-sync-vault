@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+=== EXACT PRE-MERGE BALANCES IN NOTE 10+ ===
+[Accounts  ] Accounts                  | Curr: UZS_USD | Balance:            0.00
+[Card      ] Card                      | Curr: UZS_USD | Balance:            0.00
+[Card      ] UZUM - VISA               | Curr: UZS_UZS | Balance:         1413.00
+[Card      ] Hamkor Bank - VISA        | Curr: UZS_USD | Balance:            1.33
+[Card      ] Hamkor Bank - UzCard      | Curr: UZS_UZS | Balance:        26479.51
+[Card      ] Hamkor Bank - HUMO        | Curr: UZS_UZS | Balance:         3942.00
+[Card      ] NBU - HUMO                | Curr: UZS_UZS | Balance:      1691883.00
+[Card      ] IpakYuli Bank - UzCard    | Curr: UZS_UZS | Balance:      1400000.00
+[Debit Card] UZUM - VISA               | Curr: UZS_UZS | Balance:            0.00
+[Savings   ] Saving (UZS)              | Curr: UZS_UZS | Balance:      3000000.00
+[Savings   ] Tanga (UZS)               | Curr: UZS_UZS | Balance:        10100.00
+[Savings   ] Savings (USD)             | Curr: UZS_USD | Balance:            0.00
+[Cash      ] Cash - Pocket             | Curr: UZS_UZS | Balance:            0.00
+[Cash      ] Cash - Wallet (UZS)       | Curr: UZS_UZS | Balance:            0.00
+[Cash      ] Cash - Wallet (USD)       | Curr: UZS_USD | Balance:            0.00
+[Cash      ] Cash - Pocket             | Curr: UZS_UZS | Balance:        -3000.00
+[Cash      ] Cash - Wallet (USD)       | Curr: UZS_USD | Balance:          650.24
+[Cash      ] Cash - Wallet (UZS)       | Curr: UZS_UZS | Balance:       705000.00
+

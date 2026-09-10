@@ -1,0 +1,26 @@
+The search for "Samsung Galaxy S26 Ultra rumors leaks specs design camera processor" returned the following summary:
+The **Samsung Galaxy S26 Ultra** was officially released on **March 11, 2026**[1], following its announcement at the Galaxy Unpacked event on February 25, 2026[1]. As the flagship model of the S26 series, it features several hardware and performance upgrades[2][1].
+
+### Key Specifications & Features
+
+*   **Processor:** It is powered by the **Qualcomm Snapdragon 8 Elite Gen 5 for Galaxy** (3 nm), an overclocked variant designed specifically for high-performance tasks[3][2][1].
+*   **Display:** The device features a **6.9-inch Dynamic LTPO AMOLED 2X** display with a 120Hz refresh rate and peak brightness of 2,600 nits[3]. It also incorporates "Privacy Display" technology[4][2].
+*   **Camera System:**
+    *   **Main:** 200 MP, f/1.4 wide sensor with OIS[3].
+    *   **Telephoto:** 10 MP (3x optical zoom) and 50 MP (5x periscope telephoto)[3][5].
+    *   **Ultrawide:** 50 MP, f/1.9[3].
+*   **Memory & Storage:** The phone is available in configurations of 12GB or 16GB of RAM and storage options up to 1TB[3][5].
+*   **Battery & Charging:** It houses a 5,000 mAh battery with support for improved wired and wireless charging speeds[2][5].
+
+### Design
+The S26 Ultra maintains a premium build with a glass front (Gorilla Armor 2) and back, supported by an aluminum frame[3]. It is IP68 dust and water-resistant and includes the integrated S Pen[3][2]. The design features rounded corners for improved ergonomics and measures 163.6 x 78.1 x 7.9 mm, with a weight of 214 grams[3][1].
+
+### Software
+The device launched with **Android 16** and **One UI 8.5** out of the box[3][1], with support for up to 7 major OS updates[3].
+
+Sources:
+[1] [wikipedia.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8AXC9gXTHuXbgZLlzAP6e2MDZEKvGP0Rjf6G3R_LyzgQYMNmxNmjNQIT5k1pJngO0ztcFlkTYc3cEGm_cmXBHM3Ts3YJ2c85NT6t-eoCYdaeYbUb8p6Yihs-5Hh4BxcQURCeawu0=)
+[2] [androidheadlines.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnEni8zFaUGGfQI6yHpK9Qhl_yEg92dOXqbn76kAwXjbYDjztaWWCc_tgMPgqWMBaJx1NiG3axAdFvhNIUmowCQDDXy2eaLpduVCk2nNBdCNw6eje_1honAHDCyhDhfq4sc1rhLZkWi5ouF28pWFw=)
+[3] [gsmarena.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx_iOoOtiCACObhuOLonSf0K92QfVugTzJyZB1PLpLKqHJi2bjwSt8fQPVB1HpCcMGoUbslhJtl39209poca2JXwIqcFwGlDb47w0Ac_Jwop9_MjZsAG4Wh_Wl30POOENiRvgN5ju3g7BWlC9NR46oW3VjkQ==)
+[4] [samsung.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcDLAwD2enOlI2zHtYHRpaMb-Zs3ZTBUD74TYVXOb1AruIS2irOGMt2fjeXoV2zlz-xiSkbzeMXQIk4I1YyXMZT5kMxyYGANJI5HkpC3-IF0YuCIdu8CMhmKSi3ZVfCejRUIVlegBkzUo7vTsS0Q==)
+[5] [91mobiles.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEfBFTLQE2CqARQu4HSMqbwKVOmymJpfZNjqa-MxPUbSLJR8ULJgLa7EtwT7_79M_wcZjCrV2pm2Zz03nC9fAQatSeMWMxuwqqvyt7M5BL8SiXrFwAhFVKC7Dsg1wYsfpsimybiefrB8S4QG8kXC-y3x3fXkwmmg==)

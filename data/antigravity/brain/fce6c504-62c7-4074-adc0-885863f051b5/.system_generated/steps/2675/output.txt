@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+[Accounts  ] Accounts                  | Curr: UZS_USD | Balance:            0.00
+[Card      ] Card                      | Curr: UZS_USD | Balance:      -668318.00
+[Card      ] UZUM - VISA               | Curr: UZS_UZS | Balance:         1413.00
+[Card      ] Hamkor Bank - VISA        | Curr: UZS_USD | Balance:         -162.97
+[Card      ] Hamkor Bank - UzCard      | Curr: UZS_UZS | Balance:        26479.51
+[Card      ] Hamkor Bank - HUMO        | Curr: UZS_UZS | Balance:         3942.00
+[Card      ] NBU - HUMO                | Curr: UZS_UZS | Balance:      1691883.00
+[Card      ] IpakYuli Bank - UzCard    | Curr: UZS_UZS | Balance:      1400000.00
+[Card      ] ATTO (Virtual)            | Curr: UZS_UZS | Balance:         2000.00
+[Debit Card] UZUM - VISA               | Curr: UZS_UZS | Balance:            0.00
+[Savings   ] Saving (UZS)              | Curr: UZS_UZS | Balance:      3015000.00
+[Savings   ] Tanga (UZS)               | Curr: UZS_UZS | Balance:        10100.00
+[Savings   ] Savings (USD)             | Curr: UZS_USD | Balance:            0.00
+[Cash      ] Cash - Pocket             | Curr: UZS_UZS | Balance:            0.00
+[Cash      ] Cash - Wallet (UZS)       | Curr: UZS_UZS | Balance:            0.00
+[Cash      ] Cash - Wallet (USD)       | Curr: UZS_USD | Balance:            0.00
+[Cash      ] Cash - Pocket             | Curr: UZS_UZS | Balance:       -70000.00
+[Cash      ] Cash - Wallet (USD)       | Curr: UZS_USD | Balance:          650.24
+[Cash      ] Cash - Wallet (UZS)       | Curr: UZS_UZS | Balance:     -2601460.96
+

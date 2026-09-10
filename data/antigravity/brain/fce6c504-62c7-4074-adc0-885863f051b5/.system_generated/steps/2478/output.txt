@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+Account Name              | iOS End (Aug 10)   | Android Init Diff  | Delta     
+---------------------------------------------------------------------------
+Hamkor Bank - UzCard      |          230092.51 |          230095.51 |       3.00
+Hamkor Bank - HUMO        |          317255.82 |          277362.42 |  -39893.40
+Hamkor Bank - VISA        |         2455161.29 |           17076.81 | -2438084.48
+Saving (UZS)              |         2985000.00 |         3000000.00 |   15000.00
+Tanga (UZS)               |            9610.00 |           10100.00 |     490.00
+NBU - HUMO                |          694479.00 |          694479.00 |       0.00
+Cash - Pocket             |          125000.00 |           58000.00 |  -67000.00
+UZUM - VISA               |            1413.00 |            1413.00 |       0.00
+IpakYuli Bank - UzCard    |         1050000.00 |         1050000.00 |       0.00
+Cash - Wallet (USD)       |         5117389.15 |         4776729.85 | -340659.30
+Cash - Wallet (UZS)       |         5042460.96 |         1736000.00 | -3306460.96
+

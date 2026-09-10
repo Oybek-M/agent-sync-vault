@@ -1,0 +1,14 @@
+
+The command exited with code 1.
+Output:
+.\tools\sync-selftest\build\Release\sync_selftest.exe : The term 
+'.\tools\sync-selftest\build\Release\sync_selftest.exe' is not recognized as the name of a cmdlet, function, script 
+file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct 
+and try again.
+At line:1 char:1
++ .\tools\sync-selftest\build\Release\sync_selftest.exe
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.\tools\sync-se...nc_selftest.exe:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

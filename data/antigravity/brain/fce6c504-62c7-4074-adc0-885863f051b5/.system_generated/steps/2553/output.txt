@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+  mCurrentFocus=Window{5378585 u0 NotificationShade}
+  mFocusedApp=ActivityRecord{3e89071 u0 com.sec.android.app.launcher/.activities.LauncherActivity t1326}
+

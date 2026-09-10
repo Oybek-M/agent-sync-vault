@@ -1,0 +1,14 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-1401
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-1401.log
+Log output:
+<truncated 66 lines>
+
+  AppDomainGroup-group.com.google.GoogleMobile -> Users/da1976498c43c1f82cd323f6384f6b1c3bf67c09aefbdf7174cc8555f5952c9c/GMO.CredentialProvider/credentials.sqlite3 (0041f0f42a0b8fcf42716c6b76c3a89341097276)
+  AppDomainGroup-group.com.google.GoogleMobile -> Users/367989f82465774cd93e274d9fa8918709056f023c7bfcfc3e01880c09a09e66/GMO.CredentialProvider/credentials.sqlite3 (02a2e2e0d5107a7e2960217d649c13710a5d4b2a)
+  AppDomainGroup-group.com.apple.iBooks -> EngagementCollector/BooksMessages.sqlite (0a9e93caaefccde3cce2def4b4f2214576b8b6c6)
+  AppDomainGroup-group.cloud.Mindbox.com.ssdsoftwaresolutions.clickuz -> CDLogMessage.sqlite (cae6d5441ae05ea6e9eae278d3490db1a51b2053)
+  AppDomain-com.zhiliaoapp.musically -> Documents/follow_feed/hvr_user_recorder.db (70b16f61d5640183e187f57769b653f051b51116)
+  AppDomain-com.upwork.ios.apps.bolt -> Library/LocalUserData/1535486101384650752/MessagesClient/LocalCache/1535486101384650753/database/db.sqlite (bb288318136c8d3bfbf3c58f11ad846e2d31b281)
+
+Last progress: 11s ago

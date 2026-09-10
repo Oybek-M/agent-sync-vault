@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+Inserted 3087 iPhone transactions.
+Reconciled 9d9ad568-80a7-4da4-aafb-3f25678ed7f0: Delta = 15000.00 (DO_TYPE=7, Amount=15000.00)
+Reconciled eeec9cdb-b9fa-400b-8ece-6ef5e0e59457: Delta = 490.00 (DO_TYPE=7, Amount=490.00)
+Reconciled 223a82bd-4a40-4125-a90c-d8b6c800900f: Delta = -67000.00 (DO_TYPE=8, Amount=67000.00)
+Reconciled 4c0f20a6-5a58-4688-98e5-bb489af9ed70: Delta = -340659.30 (DO_TYPE=8, Amount=340659.30)
+Reconciled d8ba0378-4055-4ec5-855c-777dbf03e192: Delta = -3306460.96 (DO_TYPE=8, Amount=3306460.96)
+Exact match for 294e971d-fd98-4478-b11b-badb62fddbf5 (Delta = 0.00) - No adjustment needed!
+Exact match for f1b8b2ce-9856-43fd-b4f4-050fa2a17680 (Delta = 0.00) - No adjustment needed!
+Reconciled 52ff6585-512e-4e33-a5f2-f18d26e39adf: Delta = -39893.40 (DO_TYPE=8, Amount=39893.40)
+Reconciled 32e1ad47-7267-4dc3-941d-dd957d51e36e: Delta = 3.00 (DO_TYPE=7, Amount=3.00)
+Reconciled 7a26b46d-6a2c-40cf-b21e-c27eca9d0778: Delta = -2374117.12 (DO_TYPE=8, Amount=2374117.12)
+Exact match for 8084d288-6256-4022-9add-06cc572cf878 (Delta = 0.00) - No adjustment needed!
+Merge successfully completed! Total transactions: 3311
+

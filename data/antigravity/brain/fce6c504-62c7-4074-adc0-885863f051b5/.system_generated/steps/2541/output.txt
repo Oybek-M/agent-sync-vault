@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Device Live DB Query: 
+Device Live SMS Macros: 
+

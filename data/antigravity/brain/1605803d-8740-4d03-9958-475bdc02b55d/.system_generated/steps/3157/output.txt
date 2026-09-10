@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'Telegram/SourceFiles/custom_tab_sync.cpp', LF will be replaced by CRLF the next time Git touches it
+
++			// 🔴 QAT'IY QOIDA: EnsureMasterKeyCreated() chaqirilmaydi!
+
+
+

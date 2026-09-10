@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+Filename				Type		Size	Used	Priority
+/dev/block/zram0                        partition	8388604	2121420	-2
+lzo [lz4] deflate 
+vm.swappiness = 160
+

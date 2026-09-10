@@ -1,0 +1,40 @@
+
+The command exited with code 0.
+Output:
+commit 49b4094eef8f4d59547019c0eb2ea9f64263a2b1
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 15:16:28 2026 +0500
+
+    Implement client key sharing crypto and transport for multi-device sync
+    
+    Each enrolling device previously generated a random local master key,
+    preventing multiple devices from decrypting each other's records and
+    causing duplicate captures due to mismatched peer and record hashes.
+    This implements the client-side cryptographic wrapping and server
+    transport for shared master keys as designed in spec section 4.4.
+    
+    Master keys are wrapped with a KEK derived from a user passphrase via
+    PBKDF2-HMAC-SHA256 (600,000 iterations) using fresh 16-byte random salts
+    and 12-byte random nonces per wrap, sealed with AES-256-GCM. Unwrapping
+    strictly reads the iteration count from the wrap structure rather than
+    assuming a fixed constant.
+    
+    Outbox now exposes AdoptMasterKey to safely store and load wrapped keys
+    received from the server while refusing to overwrite any existing
+    local master key, and exposes KeyFingerprint for visual identity
+    verification across devices. Client transport endpoints provide key wrap
+    listing, retrieval, and creation, correctly parsing snake_case payloads
+    with base64 binary fields and surfacing 403 authorization failures on
+    unprivileged devices.
+
+ Telegram/CMakeLists.txt                       |   2 +
+ Telegram/SourceFiles/custom_sync_client.cpp   |  86 +++++++++++++
+ Telegram/SourceFiles/custom_sync_client.h     |   6 +
+ Telegram/SourceFiles/custom_sync_keyshare.cpp | 175 ++++++++++++++++++++++++++
+ Telegram/SourceFiles/custom_sync_keyshare.h   |  72 +++++++++++
+ Telegram/SourceFiles/custom_sync_outbox.cpp   |  37 +++++-
+ Telegram/SourceFiles/custom_sync_outbox.h     |   4 +
+ tools/sync-selftest/CMakeLists.txt            |   1 +
+ tools/sync-selftest/main.cpp                  | 149 ++++++++++++++++++++++
+ 9 files changed, 531 insertions(+), 1 deletion(-)
+

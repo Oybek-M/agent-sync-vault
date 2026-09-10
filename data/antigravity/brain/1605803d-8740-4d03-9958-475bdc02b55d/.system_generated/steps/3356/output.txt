@@ -1,0 +1,18 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\CMakeLists.txt. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -94,6 +94,12 @@
+     desktop-app::external_xxhash
+ )
+ 
++find_package(Qt6 COMPONENTS WebSockets QUIET)
++if (TARGET Qt6::WebSockets)
++    target_link_libraries(Telegram PRIVATE Qt6::WebSockets)
++    target_compile_definitions(Telegram PRIVATE CUSTOM_SYNC_HAS_WEBSOCKETS)
++endif()
++
+ if (NOT DESKTOP_APP_DISABLE_SWIFT6)
+     telegram_add_apple_swift_runtime(Telegram)
+ endif()
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

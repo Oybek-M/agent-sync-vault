@@ -1,0 +1,13 @@
+
+The command exited with code 1.
+Output:
+Extracting AddressBook to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\AddressBook.sqlitedb
+Traceback (most recent call last):
+  File "C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\extract_addressbook.py", line 13, in <module>
+    data = backup.extract_file_as_bytes(relative_path="Library/AddressBook/AddressBook.sqlitedb")
+  File "C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\venv\Lib\site-packages\iphone_backup_decrypt\iphone_backup.py", line 243, in extract_file_as_bytes
+    file_bytes = self._decrypt_inner_file(file_id=file_id, file_bplist=file_bplist)
+  File "C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\venv\Lib\site-packages\iphone_backup_decrypt\iphone_backup.py", line 171, in _decrypt_inner_file
+    raise AssertionError(f"Expected file size of {file_plist.filesize} bytes, decrypted {len(file_bytes)} bytes!")
+AssertionError: Expected file size of 90886144 bytes, decrypted 50827264 bytes!
+

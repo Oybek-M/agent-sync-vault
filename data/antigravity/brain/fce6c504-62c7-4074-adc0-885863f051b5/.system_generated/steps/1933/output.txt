@@ -1,0 +1,136 @@
+
+The command exited with code 0.
+Output:
+<truncated 64 lines>
+  /data/data/org.aka.messenger/files/account3/tgnet.dat
+  /data/data/org.aka.messenger/files/account4/cache4.db
+  /data/data/org.aka.messenger/files/account4/tgnet.dat
+  /data/data/org.aka.messenger/files/account5/cache4.db
+  /data/data/org.aka.messenger/files/account5/tgnet.dat
+  /data/data/org.aka.messenger/files/account6/cache4.db
+  /data/data/org.aka.messenger/files/account6/tgnet.dat
+  /data/data/org.aka.messenger/files/account7/cache4.db
+  /data/data/org.aka.messenger/files/account7/tgnet.dat
+  /data/data/org.aka.messenger/files/account8/cache4.db
+  /data/data/org.aka.messenger/files/account8/tgnet.dat
+  /data/data/org.aka.messenger/files/account9/cache4.db
+  /data/data/org.aka.messenger/files/account9/tgnet.dat
+  /data/data/org.telegram.messenger/files/cache4.db
+  /data/data/org.telegram.messenger/files/tgnet.dat
+  /data/data/org.telegram.messenger/files/account1/cache4.db
+  /data/data/org.telegram.messenger/files/account1/tgnet.dat
+  /data/data/org.telegram.messenger/files/account2/cache4.db
+  /data/data/org.telegram.messenger/files/account2/tgnet.dat
+  /data/data/org.telegram.messenger/files/account3/cache4.db
+  /data/data/org.telegram.messenger/files/account3/tgnet.dat
+  /data/data/com.duolingo/files/analytics_user_property/user-properties.db
+  /data/data/com.android.providers.userdictionary/databases/user_dict.db
+  /data/data/com.openai.chatgpt/databases/user-HDwSXzU3BZTAeUsDrjmLREQR__a3ae99a3-6c01-4f8e-8f19-f8a3d810afe0_conversations.db
+  /data/data/com.openai.chatgpt/databases/user-HDwSXzU3BZTAeUsDrjmLREQR__a3ae99a3-6c01-4f8e-8f19-f8a3d810afe0_websocket_topic_data.db
+  /data/data/com.openai.chatgpt/databases/user-HDwSXzU3BZTAeUsDrjmLREQR__a3ae99a3-6c01-4f8e-8f19-f8a3d810afe0_calpico_rooms_cache.db
+  /data/data/com.iMe.android/files/cache4.db
+  /data/data/com.iMe.android/files/account1/tgnet.dat
+  /data/data/com.iMe.android/files/account2/tgnet.dat
+  /data/data/com.iMe.android/files/account3/tgnet.dat
+  /data/data/com.iMe.android/files/tgnet.dat
+  /data/data/com.iMe.android/files/account4/tgnet.dat
+  /data/data/com.iMe.android/files/account5/tgnet.dat
+  /data/data/com.iMe.android/files/account6/tgnet.dat
+  /data/data/com.iMe.android/files/account7/tgnet.dat
+  /data/data/com.iMe.android/files/account8/tgnet.dat
+  /data/data/com.iMe.android/files/account9/tgnet.dat
+  /data/data/com.google.android.calendar/databases/usernotifications.db
+  /data/data/org.telegram.plus/files/cache4.db
+  /data/data/org.telegram.plus/files/tgnet.dat
+  /data/data/org.telegram.plus/files/account1/cache4.db
+  /data/data/org.telegram.plus/files/account1/tgnet.dat
+  /data/data/org.telegram.plus/files/account2/cache4.db
+  /data/data/org.telegram.plus/files/account2/tgnet.dat
+  /data/data/org.telegram.plus/files/account3/cache4.db
+  /data/data/org.telegram.plus/files/account3/tgnet.dat
+  /data/data/org.telegram.plus/files/account4/cache4.db
+  /data/data/org.telegram.plus/files/account4/tgnet.dat
+  /data/data/org.telegram.plus/files/account5/cache4.db
+  /data/data/org.telegram.plus/files/account5/tgnet.dat
+  /data/data/org.telegram.plus/files/account6/cache4.db
+  /data/data/org.telegram.plus/files/account6/tgnet.dat
+  /data/data/org.telegram.plus/files/account7/cache4.db
+  /data/data/org.telegram.plus/files/account7/tgnet.dat
+  /data/data/org.telegram.plus/files/account8/cache4.db
+  /data/data/org.telegram.plus/files/account8/tgnet.dat
+  /data/data/org.telegram.plus/files/account9/cache4.db
+  /data/data/org.telegram.plus/files/account9/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account1/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account1/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account2/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account2/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account3/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account3/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account4/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account4/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account5/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account5/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account6/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account6/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account7/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account7/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account8/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account8/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account9/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account9/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account10/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account10/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account11/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account11/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account12/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account12/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account13/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account13/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account14/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account14/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account15/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account15/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account16/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account16/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account17/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account17/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account18/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account18/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account19/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account19/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account20/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account20/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account21/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account21/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account22/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account22/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account23/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account23/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account24/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account24/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account25/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account25/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account26/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account26/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account27/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account27/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account28/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account28/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account29/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account29/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account30/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account30/tgnet.dat
+  /data/data/uz.codingtech.messengerapp/files/account31/cache4.db
+  /data/data/uz.codingtech.messengerapp/files/account31/tgnet.dat
+
+=== 3. Extracting all phone numbers currently in Phone Contacts ===
+Total unique phone numbers on device: 0
+
+=== 4. Extracting contacts with phone numbers from Telegram / Novagram ===
+Total users with phone numbers across all Telegram databases: 0
+
+=== 5. RESULTS: Telegram contacts missing from Phone contacts ===
+Total missing: 0
+

@@ -1,0 +1,112 @@
+
+The command exited with code 0.
+Output:
+Total strings: 1037
+grantpt
+socket
+socketpair
+--list
+--unlock-blocks
+--restorecon
+--clone-attr
+--clone
+--daemon
+--stop
+--post-fs-data
+--service
+--boot-complete
+--denylist
+--sqlite
+--remove-modules
+--path
+--install-module
+   -v                        print running daemon version
+   -V                        print running daemon version code
+   --list                    list all available applets
+   --remove-modules          remove all modules and reboot
+   --install-module ZIP      install a module zip file
+   --daemon                  manually start magisk daemon
+   --stop                    remove all magisk changes and stop daemon
+   --[init trigger]          start service for init trigger
+   --unlock-blocks           set BLKROSET flag to OFF for all block devices
+   --restorecon              restore selinux context on Magisk files
+   --clone-attr SRC DEST     clone permission, owner, and selinux context
+   --clone SRC DEST          clone SRC to DEST
+   --sqlite SQL              exec SQL commands to Magisk database
+   --path                    print Magisk tmpfs mount path
+   --denylist ARGS           denylist config CLI
+No daemon is currently running!
+Magisk 558710bb-alpha-2(23016) daemon started
+/data/adb/modules/.core
+--install
+persist.sys.safemode
+sqlite3_exec: %s
+sqlite3_open_v2
+sqlite3_errmsg
+sqlite3_close
+sqlite3_exec
+sqlite3_free
+Cannot load libsqlite.so
+Downgrading database is not supported
+CREATE TABLE IF NOT EXISTS policies (uid INT, package_name TEXT, policy INT, until INT, logging INT, notification INT, PRIMARY KEY(uid))
+SELECT policy, logging, notification FROM policies WHERE uid=%d AND (until=0 OR until>%li)
+* post-fs-data scripts blocking phase timeout
+* Running module %s scripts
+/data/adb/modules/%s/%s.sh
+/.magisk/modules/
+* Loading modules
+/.magisk/zygisk
+magiskpolicy
+supolicy
+%s/.magisk/modules/%s/
+/data/adb/modules_update
+Upgrade / New module: %s
+/.magisk/mirror/data/adb/modules
+/.magisk/modules
+zygisk/armeabi-v7a.so
+zygisk/arm64-v8a.so
+--file
+--delete
+--help
+   -h, --help        show this message
+   --file FILE       load props from FILE
+   --delete NAME     delete property
+  -c, --command COMMAND         pass COMMAND to the invoked shell
+  -h, --help                    display this help message and exit
+  -, -l, --login                pretend the shell to be a login shell
+  --preserve-environment        preserve the entire environment
+  -s, --shell SHELL             use SHELL instead of the default /system/bin/sh
+  -v, --version                 display version number and exit
+  --mount-master                force run in the global mount namespace
+--uri
+--user
+--method
+--es
+--ei
+--ez
+--extra
+/dev/socket/
+/.magisk/zygisk/zygisk.
+zygiskd startup error
+/.magisk/zygisk/zygisk.app_process64.1.so
+zygiskd64
+* Launching zygiskd64
+zygisk_companion_entry
+zygisk64: replaced %s#nativeForkAndSpecialize
+zygisk64: unknown signature of %s#nativeForkAndSpecialize: %s
+zygisk64: replaced %s#nativeSpecializeAppProcess
+zygisk64: unknown signature of %s#nativeSpecializeAppProcess: %s
+zygisk64: replaced %s#nativeForkSystemServer
+zygisk64: unknown signature of %s#nativeForkSystemServer: %s
+zygisk_module_entry
+zygisk64: [%s] is on the denylist
+zygisk64: xhook failed
+zygisk64: Failed to restore JNI hook of class [%s]
+zygisk64: Failed to register xhook [%s]
+zygisk64: Failed to restore xhook
+zygisk64: Failed to register hook "%s"
+Usage: magisk --denylist [action [arguments...] ]
+socket failed with %d: %s
+exec $(magisk --path)/.magisk/busybox/busybox sh -c '
+install_module
+

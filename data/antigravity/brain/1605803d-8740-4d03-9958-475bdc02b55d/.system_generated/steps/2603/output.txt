@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+commit 635fb5c09b52903159e5c4ab64967f42615a3bab
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 14:51:31 2026 +0500
+
+    docs: make key sharing the top priority and add the 12a prompt
+    
+    Every device generates its own random master key today, so two devices
+    cannot read each other's records and dedup never matches. That blocks
+    the actual goal of the project -- one account across tdesktop, Android,
+    iOS and the capture service -- so it moves ahead of the regression sweep
+    and the WebSocket work.
+    
+    The server side already ships the wrap endpoints, so this is client-only.
+    Split in two because the crypto is testable in the selftest in seconds
+    while the UI needs the 34-minute build.
+
+ .../plans/02-task12a-keyshare-prompt.md            | 283 +++++++++++++++++++++
+ docs/sync-protocol/STATUS.md                       |  19 +-
+ 2 files changed, 300 insertions(+), 2 deletions(-)
+

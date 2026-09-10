@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\CMakeLists.txt. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1150,6 +1150,8 @@
+     custom_sync_payload.h
+     custom_sync.cpp
+     custom_sync.h
++    custom_sync_keyshare.cpp
++    custom_sync_keyshare.h
+     custom_settings.cpp
+     custom_settings.h
+     custom_upstream_checker.cpp
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

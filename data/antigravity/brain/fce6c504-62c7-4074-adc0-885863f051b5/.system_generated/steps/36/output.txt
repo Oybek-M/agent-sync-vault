@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] pkg=dcu.c.pwgbmtsqcty }
+Error: Activity not started, unable to resolve Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=dcu.c.pwgbmtsqcty }
+

@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 454.82         22.01 FileSystem    C:\                                                    Users\Oybek
+
+
+

@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+Testing backup unlock at: D:\Backup iPhone 13 Pro\20260811_005227_iPhone_13_Pro\00008110-001208EC3E29801E
+SUCCESS: Backup unlocked successfully!
+ERROR unlocking backup: AttributeError: 'EncryptedBackup' object has no attribute 'decrypted_manifest_db_path'
+

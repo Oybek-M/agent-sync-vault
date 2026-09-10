@@ -1,0 +1,10 @@
+
+The command exited with code 1.
+Output:
+Traceback (most recent call last):
+  File "<string>", line 7, in <module>
+    cur.execute('SELECT min(ZTXDATESTR), max(ZTXDATESTR), count(*) FROM (SELECT ZTXDATESTR FROM sqlite_master WHERE 0);')
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: ZTXDATESTR
+Android Note 10+ transactions: [('2026-08-11', '2026-09-06', 228)]
+

@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+**********************************************************************
+** Visual Studio 2026 Developer Command Prompt v18.9.2
+** Copyright (c) 2026 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+custom_sync_client.cpp
+Telegram/SourceFiles/custom_sync_client.cpp(612): warning C4834: discarding return value of function with [[nodiscard]] attribute
+custom_sync_outbox.cpp
+

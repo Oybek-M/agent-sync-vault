@@ -1,0 +1,51 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history_box.cpp","LineNumber":175,"LineContent":"\treturn Box([=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\about_box.cpp","LineNumber":66,"LineContent":"void AboutBox(not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\about_box.cpp","LineNumber":171,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\about_sponsored_box.cpp","LineNumber":26,"LineContent":"void AboutSponsoredBox(not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\about_box.h","LineNumber":12,"LineContent":"void AboutBox(not_null\u003cUi::GenericBox*\u003e box);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\about_box.h","LineNumber":14,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\about_sponsored_box.h","LineNumber":14,"LineContent":"void AboutSponsoredBox(not_null\u003cUi::GenericBox*\u003e box);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\click_handler_types.cpp","LineNumber":329,"LineContent":"\t\t\tauto box = Box([=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\message_field.h","LineNumber":233,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\message_field.cpp","LineNumber":143,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\message_field.cpp","LineNumber":303,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\message_field.cpp","LineNumber":1538,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":173,"LineContent":"\t\t\t\tShowCustomBox(Box([=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\compose_ai_box.h","LineNumber":43,"LineContent":"void ComposeAiBox(not_null\u003cUi::GenericBox*\u003e box, ComposeAiBoxArgs \u0026\u0026args);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_box.h","LineNumber":35,"LineContent":"void CreateAiBox(not_null\u003cUi::GenericBox*\u003e box, CreateAiBoxArgs \u0026\u0026args);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\compose_ai_box.cpp","LineNumber":526,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\compose_ai_box.cpp","LineNumber":581,"LineContent":"\tconst not_null\u003cUi::GenericBox*\u003e _box;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\compose_ai_box.cpp","LineNumber":1337,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\compose_ai_box.cpp","LineNumber":1680,"LineContent":"\t_box-\u003euiShow()-\u003eshowBox(Box([=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\compose_ai_box.cpp","LineNumber":2135,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\compose_ai_box.cpp","LineNumber":2212,"LineContent":"void ComposeAiBox(not_null\u003cUi::GenericBox*\u003e box, ComposeAiBoxArgs \u0026\u0026args) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_box.cpp","LineNumber":408,"LineContent":"void CreateAiBox(not_null\u003cUi::GenericBox*\u003e box, CreateAiBoxArgs \u0026\u0026args) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_box.cpp","LineNumber":498,"LineContent":"\t\tbox-\u003euiShow()-\u003eshowBox(Box([=](not_null\u003cUi::GenericBox*\u003e chooser) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.cpp","LineNumber":244,"LineContent":"\tshow-\u003eshowBox(Box([=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.cpp","LineNumber":297,"LineContent":"\t\t\tshow-\u003eshowBox(Box([=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.cpp","LineNumber":1874,"LineContent":"\tconst auto box = [=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_tone_box.h","LineNumber":42,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_tone_box.h","LineNumber":47,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_poll_box.cpp","LineNumber":3035,"LineContent":"\t\t\t\tshow-\u003eshow(Box([=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_tone_box.cpp","LineNumber":84,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_tone_box.cpp","LineNumber":408,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_tone_box.cpp","LineNumber":591,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_tone_box.cpp","LineNumber":644,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\edit_privacy_box.cpp","LineNumber":965,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\edit_privacy_box.cpp","LineNumber":1292,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\edit_privacy_box.cpp","LineNumber":1375,"LineContent":"\t\t\t\t\t\t\tnot_null\u003cUi::GenericBox*\u003e qrBox) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\edit_privacy_box.h","LineNumber":177,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\edit_privacy_box.h","LineNumber":189,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\gift_credits_box.cpp","LineNumber":111,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\deep_links\\deep_links_settings.cpp","LineNumber":248,"LineContent":"\t\t\tcontroller-\u003eshow(Box([=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\deep_links\\deep_links_settings.cpp","LineNumber":286,"LineContent":"\tcontroller-\u003euiShow()-\u003eshow(Box([=](not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\filters\\edit_filter_box.cpp","LineNumber":508,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\moderate_messages_box.cpp","LineNumber":419,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\moderate_messages_box.cpp","LineNumber":1551,"LineContent":"void SafeSubmitOnEnter(not_null\u003cUi::GenericBox*\u003e box) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\moderate_messages_box.cpp","LineNumber":1573,"LineContent":"void DeleteChatBox(not_null\u003cUi::GenericBox*\u003e box, not_null\u003cPeerData*\u003e peer) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\moderate_messages_box.cpp","LineNumber":1748,"LineContent":"\t\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\gift_premium_box.h","LineNumber":52,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\gift_premium_box.h","LineNumber":56,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\filters\\edit_filter_box.h","LineNumber":23,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\music_attach_box.h","LineNumber":25,"LineContent":"\tnot_null\u003cUi::GenericBox*\u003e box,"}
+(...418 more results not shown)

@@ -1,0 +1,31 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_activity_history_box.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -354,6 +354,25 @@
+ 						label->hide();
+ 						delLink->hide();
+ 						Ui::Toast::Show(u"Yozuv o'chirildi"_q);
++
++						// Task 7c: Tombstone producer -- yagona o'rin (faollik yozuvini o'chirish).
++						// sync_record_map dan target record_id ni topamiz.
++						const auto accountId = qint64(session->userId().bare);
++						const auto targetRecordId = CustomSync::Outbox::FindRecordId(
++							CustomSync::Kind::Activity,
++							accountId,
++							peerId,
++							e.observedAt,
++							CustomSync::DiscriminatorFor(e.field));
++						if (!targetRecordId.isEmpty()) {
++							CustomSync::Outbox::Enqueue(
++								CustomSync::Kind::Tombstone,
++								accountId,
++								peerId,
++								CustomSync::DiscriminatorFor(targetRecordId),
++								QDateTime::currentSecsSinceEpoch(),
++								targetRecordId);
++						}
+ 					} else {
+ 						Ui::Toast::Show(u"O'chirib bo'lmadi"_q);
+ 					}
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

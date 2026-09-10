@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+Raw contacts for Zohidillo:
+6222|3|6710|Zohidillo aka | Turgunov|0|0
+6509|3|6710|Zohidillo aka Turgunov|0|0
+
+After cleanup:
+Raw contact 6509: 6509|3|6710|Zohidillo aka Turgunov|1
+Contact 6710: 6710|6509|1
+

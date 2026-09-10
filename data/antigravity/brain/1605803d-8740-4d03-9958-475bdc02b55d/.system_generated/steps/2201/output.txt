@@ -1,0 +1,6 @@
+Created the following subagents:
+{
+  "conversationId": "205eb2bb-f45b-4c2c-85d7-062b0e98b518",
+  "logAbsoluteUri": "file:///C:/Users/Oybek/.gemini/antigravity/brain/205eb2bb-f45b-4c2c-85d7-062b0e98b518/.system_generated/logs/transcript.jsonl"
+}
+The subagents will send you a message when they have completed their task or require guidance. There is no need to poll for their responses.

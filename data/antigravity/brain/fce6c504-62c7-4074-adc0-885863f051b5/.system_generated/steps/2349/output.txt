@@ -1,0 +1,32 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2347
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2347.log
+Log output:
+Extracting Documents/money.sqlite from AppDomain-com.realbyteapps.MoneyManager2...
+Extracted to C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\iphone_money.sqlite, size = 286720 bytes
+Tables in iPhone money.sqlite (23):
+  ZASSET: 3 rows
+  ZASSETGROUP: 11 rows
+  ZBUDGET: 0 rows
+  ZBUDGETAMOUNT: 0 rows
+  ZCATEGORY: 54 rows
+  ZCODEDATA: 0 rows
+  ZCODELINK: 0 rows
+  ZCURRENCY: 2 rows
+  ZETC: 32 rows
+  ZFAVTRANSACTION: 0 rows
+  ZINOUTCOME: 0 rows
+  ZMEMO: 0 rows
+  ZMESSAGEMACRO: 0 rows
+  ZMESSAGEMACRO2: 359 rows
+  ZPHOTO: 0 rows
+  ZPROPERTY: 0 rows
+  ZREPEATTRANSACTION: 0 rows
+  ZSMSRAWREAD: 0 rows
+  ZTAG: 2 rows
+  ZTXTAG: 0 rows
+  Z_METADATA: 1 rows
+  Z_MODELCACHE: 1 rows
+  Z_PRIMARYKEY: 20 rows
+
+Last progress: 3s ago

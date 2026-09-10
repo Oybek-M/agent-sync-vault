@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+445: //   PruneStaleActivityHistory  58.7 ms -> 0.32 ms   (183x)
+3506: PruneStaleActivityHistory();
+3578: void PruneStaleActivityHistory(int days) {
+3593: qDebug() << "PruneStaleActivityHistory: removed" << removed
+

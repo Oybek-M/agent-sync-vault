@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+{
+  "firstStartTime": "2026-08-25T18:10:19.439Z",
+  "machineID": "f64d81e786cb4b5da294fa2c963d16d7fb8ec4f46eb32547438cc833ea139bdb",
+  "opusProMigrationComplete": true,
+  "opusProMigrationTimestamp": 1787681419456,
+  "sonnet1m45MigrationComplete": true,
+  "seenNotifications": {},
+  "hasResetAutoModeOptInForDefaultOffer": true,
+  "migrationVersion": 13,
+  "userID": "d3421ab42d59dc4ac62b2fab505396fc9bd310c104515957e584ebd790364d37"
+}
+

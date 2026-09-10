@@ -1,0 +1,35 @@
+
+The command exited with code 0.
+Output:
+
+  Telegram\SourceFiles\custom_db.cpp:689:    //
+  Telegram\SourceFiles\custom_db.cpp:690:    // sync_state: cursor, device_id, tokenlar, oxirgi muvaffaqiyat.
+> Telegram\SourceFiles\custom_db.cpp:691:    if (version < 14) {
+  Telegram\SourceFiles\custom_db.cpp:692:        execSql("CREATE TABLE IF NOT EXISTS sync_outbox ("
+  Telegram\SourceFiles\custom_db.cpp:693:                "record_id TEXT PRIMARY KEY, "
+  Telegram\SourceFiles\custom_db.cpp:694:                "kind TEXT NOT NULL, "
+  Telegram\SourceFiles\custom_db.cpp:695:                "account_id INTEGER NOT NULL DEFAULT 0, "
+  Telegram\SourceFiles\custom_db.cpp:696:                "peer_id TEXT NOT NULL, "
+  Telegram\SourceFiles\custom_db.cpp:697:                "msg_id INTEGER NOT NULL DEFAULT 0, "
+  Telegram\SourceFiles\custom_db.cpp:698:                "occurred_at INTEGER NOT NULL, "
+  Telegram\SourceFiles\custom_db.cpp:699:                "observed_at INTEGER NOT NULL, "
+  Telegram\SourceFiles\custom_db.cpp:700:                "target_record_id TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:701:                "attempts INTEGER NOT NULL DEFAULT 0, "
+  Telegram\SourceFiles\custom_db.cpp:702:                "last_error TEXT, "
+  Telegram\SourceFiles\custom_db.cpp:703:                "next_retry_at INTEGER NOT NULL DEFAULT 0)");
+  Telegram\SourceFiles\custom_db.cpp:704:        execSql("CREATE INDEX IF NOT EXISTS idx_outbox_retry "
+  Telegram\SourceFiles\custom_db.cpp:705:                "ON sync_outbox(next_retry_at)");
+  Telegram\SourceFiles\custom_db.cpp:706:
+  Telegram\SourceFiles\custom_db.cpp:707:        execSql("CREATE TABLE IF NOT EXISTS sync_state ("
+  Telegram\SourceFiles\custom_db.cpp:708:                "key TEXT PRIMARY KEY, "
+  Telegram\SourceFiles\custom_db.cpp:709:                "value TEXT NOT NULL)");
+  Telegram\SourceFiles\custom_db.cpp:710:    }
+  Telegram\SourceFiles\custom_db.cpp:711:
+  Telegram\SourceFiles\custom_db.cpp:712:    // Update version stamp.
+  Telegram\SourceFiles\custom_db.cpp:713:    {
+  Telegram\SourceFiles\custom_db.cpp:714:        sqlite3_stmt *stmt = nullptr;
+  Telegram\SourceFiles\custom_db.cpp:715:        if (sqlite3_prepare_v2(gDb,
+  Telegram\SourceFiles\custom_db.cpp:716:                "UPDATE schema_version SET version = ? WHERE rowid = 1",
+
+
+

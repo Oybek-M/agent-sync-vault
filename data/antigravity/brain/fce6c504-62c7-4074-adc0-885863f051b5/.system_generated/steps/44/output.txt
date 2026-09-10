@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+['AndroidManifest.xml', 'META-INF/com/android/build/gradle/app-metadata.properties', 'classes.dex', 'META-INF/MANIFEST.MF', 'META-INF/CERT.SF', 'META-INF/CERT.RSA']
+

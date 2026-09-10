@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 5
+    cur.execute(" SELECT domain relativePath FROM Files WHERE domain LIKE %telegra% OR domain LIKE %tmessage% OR relativePath LIKE %telegra% LIMIT 30\)
+                ^
+SyntaxError: unterminated string literal (detected at line 5)
+

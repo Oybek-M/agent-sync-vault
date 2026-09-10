@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+Row 1905: (1905, 'Ro�zixon', '| A')
+First repr: 'Ro�zixon'
+R 0x52
+o 0x6f
+� 0x2019
+z 0x7a
+i 0x69
+x 0x78
+o 0x6f
+n 0x6e
+

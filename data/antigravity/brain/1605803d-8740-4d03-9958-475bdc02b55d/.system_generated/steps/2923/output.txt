@@ -1,0 +1,36 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-2919
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-2919.log
+Log output:
+<truncated 88 lines>
+tdi.
+
+Scheduler NextAction mantiqi tekshirilmoqda:
+  ok   scheduler/disabled/runNow
+  ok   scheduler/disabled/delay
+  ok   scheduler/inFlight/runNow
+  ok   scheduler/inFlight/delay
+  ok   scheduler/clean/runNow
+  ok   scheduler/clean/delay
+  ok   scheduler/hasMore_under_cap/runNow
+  ok   scheduler/hasMore_under_cap/delay
+  ok   scheduler/hasMore_at_cap/runNow
+  ok   scheduler/hasMore_at_cap/delay
+  ok   scheduler/failures_1_2_3/d1
+  ok   scheduler/failures_1_2_3/d2
+  ok   scheduler/failures_1_2_3/d3
+  ok   scheduler/failures_large/runNow
+  ok   scheduler/failures_large/delay
+  ok   scheduler/failure_reset/runNow
+  ok   scheduler/failure_reset/delay
+scheduler natijasi: 8/8 holat muvaffaqiyatli o'tdi.
+
+KeyShare (Wrap/Unwrap/Parser) tekshirilmoqda:
+  ok   keyshare/roundtrip/wrapType
+  ok   keyshare/roundtrip/label
+  ok   keyshare/roundtrip/iterations
+  ok   keyshare/roundtrip/has_value
+  ok   keyshare/roundtrip/key_match
+  ok   keyshare/wrong_passphrase/empty
+
+Last progress: 0s ago

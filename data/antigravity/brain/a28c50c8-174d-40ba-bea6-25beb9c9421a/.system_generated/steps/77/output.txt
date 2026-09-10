@@ -1,0 +1,20 @@
+
+The command exited with code 1.
+Output:
+At line:305 char:1
++ }
++ ~
+Unexpected token '}' in expression or statement.
+At line:316 char:71
++ ... -Path 'C:\Users\Oybek\agent-sync-vault\agent-sync.ps1' -Encoding utf8
++                                                          ~~~~~~~~~~~~~~~~
+The string is missing the terminator: '.
+At line:316 char:25
++ ... tent -Path 'C:\Users\Oybek\agent-sync-vault\agent-sync.ps1' -Encoding ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Unexpected token 'C:\Users\Oybek\agent-sync-vault\agent-sync.ps1' -Encoding utf8
+"@' in expression or statement.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+

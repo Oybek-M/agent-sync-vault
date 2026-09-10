@@ -1,0 +1,16 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":83,"LineContent":"static QSet\u003cPeerKey\u003e gPeersWithDeleted;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":84,"LineContent":"static bool gPeersWithDeletedLoaded = false;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":741,"LineContent":"    gPeersWithDeleted.clear();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":742,"LineContent":"    gPeersWithDeletedLoaded = false;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":745,"LineContent":"// A13/perf: gPeersWithDeleted ni bir marta to'ldiradi. EnsurePeerCacheLoaded"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":750,"LineContent":"        if (gPeersWithDeletedLoaded) return;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":774,"LineContent":"    gPeersWithDeleted.unite(peers);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":775,"LineContent":"    gPeersWithDeletedLoaded = true;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":976,"LineContent":"        gPeersWithDeleted.insert(key);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1049,"LineContent":"        if (!gPeersWithDeleted.contains(key)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1050,"LineContent":"            \u0026\u0026 !gPeersWithDeleted.contains(legacyKey)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1282,"LineContent":"        gPeersWithDeleted.insert(PeerKey{"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1497,"LineContent":"    // A13/perf: aynan shu ro'yxat gPeersWithDeleted filtrini to'ldiradi —"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1502,"LineContent":"    for (const auto \u0026key : gPeersWithDeleted) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3171,"LineContent":"        gPeersWithDeleted.clear(); // endi hech kimda 'deleted' yo'q"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3191,"LineContent":"        gPeersWithDeleted.clear(); // endi hech kimda 'deleted' yo'q"}

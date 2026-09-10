@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+Unique phone numbers on device (last 9 digits): 487
+Checking 932504666: True
+Checking 902117544: True
+Checking 885848581: True
+Checking 937274043: True
+Checking 887990730: False
+Checking 332300701: False
+

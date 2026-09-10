@@ -1,0 +1,74 @@
+
+The command exited with code 0.
+Output:
+Push output: 
+
+Executing scan_tg.sh with root...
+=== CHECKING ZOHIDILLO IN CONTACTS DB ===
+
+=== DUMPING DEVICE PHONE NUMBERS TO /data/local/tmp/dev_phones.txt ===
+1017 /data/local/tmp/dev_phones.txt
+
+=== SCANNING ALL TELEGRAM APPS ===
+Scanning: data (/data/data/org.aka.messenger/files/cache4.db)
+Scanning: data (/data/data/org.aka.messenger/files/account1/cache4.db)
+Scanning: data (/data/data/org.aka.messenger/files/account2/cache4.db)
+Scanning: data (/data/data/org.aka.messenger/files/account3/cache4.db)
+Scanning: data (/data/data/org.aka.messenger/files/account4/cache4.db)
+Scanning: data (/data/data/org.aka.messenger/files/account5/cache4.db)
+Scanning: data (/data/data/org.aka.messenger/files/account6/cache4.db)
+Scanning: data (/data/data/org.aka.messenger/files/account7/cache4.db)
+Scanning: data (/data/data/org.aka.messenger/files/account8/cache4.db)
+Scanning: data (/data/data/org.aka.messenger/files/account9/cache4.db)
+Scanning: data (/data/data/org.telegram.messenger/files/cache4.db)
+Scanning: data (/data/data/org.telegram.messenger/files/account1/cache4.db)
+Scanning: data (/data/data/org.telegram.messenger/files/account2/cache4.db)
+Scanning: data (/data/data/org.telegram.messenger/files/account3/cache4.db)
+Scanning: data (/data/data/com.iMe.android/files/cache4.db)
+Scanning: data (/data/data/org.telegram.plus/files/cache4.db)
+Scanning: data (/data/data/org.telegram.plus/files/account1/cache4.db)
+Scanning: data (/data/data/org.telegram.plus/files/account2/cache4.db)
+Scanning: data (/data/data/org.telegram.plus/files/account3/cache4.db)
+Scanning: data (/data/data/org.telegram.plus/files/account4/cache4.db)
+Scanning: data (/data/data/org.telegram.plus/files/account5/cache4.db)
+Scanning: data (/data/data/org.telegram.plus/files/account6/cache4.db)
+Scanning: data (/data/data/org.telegram.plus/files/account7/cache4.db)
+Scanning: data (/data/data/org.telegram.plus/files/account8/cache4.db)
+Scanning: data (/data/data/org.telegram.plus/files/account9/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account1/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account2/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account3/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account4/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account5/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account6/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account7/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account8/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account9/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account10/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account11/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account12/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account13/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account14/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account15/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account16/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account17/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account18/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account19/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account20/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account21/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account22/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account23/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account24/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account25/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account26/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account27/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account28/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account29/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account30/cache4.db)
+Scanning: data (/data/data/uz.codingtech.messengerapp/files/account31/cache4.db)
+
+Total users with phone numbers extracted from Telegram apps:
+0 /data/local/tmp/tg_users.txt
+
+

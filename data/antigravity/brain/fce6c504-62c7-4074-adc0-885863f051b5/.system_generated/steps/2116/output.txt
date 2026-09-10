@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Filesystem      Size Used Avail Use% Mounted on
+/dev/fuse       230G 101G  128G  45% /storage/emulated
+

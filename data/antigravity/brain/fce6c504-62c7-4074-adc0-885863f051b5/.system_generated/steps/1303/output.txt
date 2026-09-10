@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Properties count: [(3, 804), (4, 15), (5, 8), (22, 100), (23, 15), (46, 18), (76, 37)]
+Sample record 1 multivalues: [(1, 4, 4, 'muxtaraliyevoybek@gmail.com'), (1, 46, None, None), (1, 76, 14, '4zaeGKm6AevMGZdFNAN3G4ni6c4RW42HykWVVPvA/sha/j4gdAYNRm3/o+IJsZ6hshq+DjoM4/oylEuc9ydSNMVA7eljkteIbKdgiCJk7yyHTLcdlhyVYFvOWj0Yc9QYic0CScXFLHtCqX3uW93t/qAvpSGyi/jHcM/oq9s+Xh9rLSvq7Tk6Capgt2800/AZIXNpEQf6Imy9tl8XjO06f5LQ4Aw7qPcaUBXgdKTJteglzvIoFLtUf1gI8L15W/wpB2+NsaseBXtp72A1XhuVFxQ/bJpFpV/I/t8XQt7PwfDoZngEtXni8B9SDARCfZfaXFQnBQmFvD1Kwig9Re47D8PK+t+lXRWkFKx/7PUwwfCMKVcfsP1GPPWfZ61Tjt19KSh7qLgK/mKtN+to3ZP3lXnKIfc=')]
+

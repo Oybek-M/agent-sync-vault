@@ -1,0 +1,17 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -39,8 +39,9 @@
+         return { false, int(delay) };
+     }
+ 
+-    // ATAYLAB BUZISH: pendingNotify tekshirilmayapti
+-    if (s.hasMore && s.catchUpCycles < kMaxCatchUpCycles) {
++    // 4. Server yana ma'lumot borligini bildirdi yoki sikl davomida WebSocket
++    // orqali xabarnoma keldi va tez sikllar chegarasiga yetilmagan — darhol ishga tushirish (runNow = true)
++    if ((s.hasMore || s.pendingNotify) && s.catchUpCycles < kMaxCatchUpCycles) {
+         return { true, 0 };
+     }
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

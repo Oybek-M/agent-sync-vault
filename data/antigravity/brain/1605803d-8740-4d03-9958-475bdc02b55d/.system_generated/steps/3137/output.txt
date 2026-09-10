@@ -1,0 +1,20 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_client.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -233,14 +233,6 @@
+                 ? dt.toSecsSinceEpoch()
+                 : (QDateTime::currentSecsSinceEpoch() + 3600);
+ 
+-            // Master key: faqat birinchi marta (mavjud bo'lmasa) yaratiladi!
+-            // Mavjud bo'lsa hech qachon almashtirilmaydi (tarix undecryptable bo'lib qolmasligi uchun).
+-            // OGOHLANTIRISH / XAVF: Ikkinchi qurilma bugun boshqa master key yaratadi (gap)!
+-            if (!Outbox::EnsureMasterKeyCreated()) {
+-                if (done) done(false, QStringLiteral("master_key_creation_failed"));
+-                return;
+-            }
+-
+             if (done) done(true, QString());
+         } else {
+             if (done) done(false, resp.error.isEmpty() ? QStringLiteral("enroll_failed") : resp.error);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

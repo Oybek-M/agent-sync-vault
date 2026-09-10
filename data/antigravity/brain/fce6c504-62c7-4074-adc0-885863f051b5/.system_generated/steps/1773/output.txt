@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+CMD: content insert --uri content://com.android.contacts/data --bind raw_contact_id:i ...
+STDOUT: 
+STDERR: * daemon not running; starting now at tcp:5037
+* daemon started successfully
+CMD: content insert --uri content://com.android.contacts/data --bind raw_contact_id:i ...
+STDOUT: 
+STDERR: 
+CMD: content insert --uri content://com.android.contacts/data --bind raw_contact_id:i ...
+STDOUT: 
+STDERR: 
+CMD: content insert --uri content://com.android.contacts/data --bind raw_contact_id:i ...
+STDOUT: 
+STDERR: 
+

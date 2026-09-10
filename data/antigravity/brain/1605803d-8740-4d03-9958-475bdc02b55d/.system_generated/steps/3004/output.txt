@@ -1,0 +1,51 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_media_quota.cpp","LineNumber":100,"LineContent":"    window-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\application.cpp","LineNumber":238,"LineContent":"\t\t_webProxyFallbackBox = Ui::show(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\application.cpp","LineNumber":549,"LineContent":"\t_lastActivePrimaryWindow-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\application.cpp","LineNumber":1054,"LineContent":"\tconst auto box = Ui::show(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\add_contact_box.cpp","LineNumber":226,"LineContent":"\t\t\t\tUi::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\background_box.cpp","LineNumber":303,"LineContent":"\t\t\t_controller-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\background_box.cpp","LineNumber":373,"LineContent":"\t_controller-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_sync.cpp","LineNumber":382,"LineContent":"\t\twindow-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_storage.cpp","LineNumber":191,"LineContent":"\t\t\t\t\twindow-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_storage.cpp","LineNumber":348,"LineContent":"\t\t\t\t\t\twindow-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\click_handler_types.cpp","LineNumber":433,"LineContent":"\t\t\tcontroller-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.cpp","LineNumber":2057,"LineContent":"\t\t\t\t\tbox-\u003euiShow()-\u003eshowBox(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_tone_box.cpp","LineNumber":692,"LineContent":"\t\tshow-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\create_ai_tone_box.cpp","LineNumber":705,"LineContent":"\tshow-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\delete_messages_box.cpp","LineNumber":507,"LineContent":"\t\tuiShow()-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\filters\\edit_filter_links.cpp","LineNumber":576,"LineContent":"\treturn Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\stickers_list_widget.cpp","LineNumber":3870,"LineContent":"\tshowBoxPreventHide(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\stickers_list_widget.cpp","LineNumber":3958,"LineContent":"\treturn Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\moderate_messages_box.cpp","LineNumber":675,"LineContent":"\t\t\tbox-\u003euiShow()-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\moderate_messages_box.cpp","LineNumber":1557,"LineContent":"\t\t\t\t\tbox-\u003euiShow()-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":697,"LineContent":"\t\t\t_replacedBy = getDelegate()-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":731,"LineContent":"\t\tgetDelegate()-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":958,"LineContent":"\tgetDelegate()-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":1080,"LineContent":"\t\tgetDelegate()-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":1172,"LineContent":"\t\t\tgetDelegate()-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":1299,"LineContent":"\t\tgetDelegate()-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\local_url_handlers.cpp","LineNumber":824,"LineContent":"\t\t\tcontroller-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\add_to_community_box.cpp","LineNumber":431,"LineContent":"\t\t\tshow-\u003eshowBox(Ui::MakeConfirmBox(std::move(args)));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\phone_banned_box.cpp","LineNumber":60,"LineContent":"\t\tUi::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\add_bot_to_chat_box.cpp","LineNumber":265,"LineContent":"\t\tcontroller-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\add_participants_box.cpp","LineNumber":1477,"LineContent":"\t\t\t\t\t\tUi::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\add_participants_box.cpp","LineNumber":1497,"LineContent":"\t\t\t\t\tUi::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\add_participants_box.cpp","LineNumber":1516,"LineContent":"\t\t\t\t\tUi::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\add_participants_box.cpp","LineNumber":1600,"LineContent":"\t\t\t\t\tUi::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\add_participants_box.cpp","LineNumber":1673,"LineContent":"\t\t\t\t\tUi::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\add_participants_box.cpp","LineNumber":1693,"LineContent":"\t\t_editBox = showBox(Ui::MakeConfirmBox({ text, kickUserSure }));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\community_box.cpp","LineNumber":190,"LineContent":"\tshow-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\community_box.cpp","LineNumber":438,"LineContent":"\t\tshow-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\community_box.cpp","LineNumber":744,"LineContent":"\t\t\tbox-\u003euiShow()-\u003eshowBox(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\choose_peer_box.cpp","LineNumber":197,"LineContent":"object_ptr\u003cUi::BoxContent\u003e MakeConfirmBox("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\choose_peer_box.cpp","LineNumber":240,"LineContent":"\treturn Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\choose_peer_box.cpp","LineNumber":458,"LineContent":"\t\t\tMakeConfirmBox(_bot, peer, _query, done));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\channel_ownership_transfer.cpp","LineNumber":65,"LineContent":"\t\t_show-\u003eshowBox(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\edit_contact_box.cpp","LineNumber":722,"LineContent":"\t\t_window-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\edit_contact_box.cpp","LineNumber":767,"LineContent":"\t\t_window-\u003eshow(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\premium_limits_box.cpp","LineNumber":381,"LineContent":"\t\tUi::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\edit_discussion_link_box.cpp","LineNumber":170,"LineContent":"\tdelegate()-\u003epeerListUiShow()-\u003eshowBox(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\edit_discussion_link_box.cpp","LineNumber":201,"LineContent":"\tdelegate()-\u003epeerListUiShow()-\u003eshowBox(Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\edit_participant_box.cpp","LineNumber":154,"LineContent":"\treturn Ui::MakeConfirmBox({"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\peers\\edit_participant_box.cpp","LineNumber":728,"LineContent":"\t\t\t\t\t\t\tUi::MakeConfirmBox({"}
+(...131 more results not shown)

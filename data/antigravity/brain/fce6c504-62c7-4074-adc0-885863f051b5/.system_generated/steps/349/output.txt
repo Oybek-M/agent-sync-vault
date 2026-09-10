@@ -1,0 +1,19 @@
+The search for ""twrp" "beyondx" "SM-G977B" OR "G977N" site:dl.twrp.me OR site:xdaforums.com" returned the following summary:
+For information regarding TWRP for the Samsung Galaxy S10 5G (**beyondx**), specifically models **SM-G977B** and **SM-G977N**, you can refer to the following resources on XDA Forums:
+
+### Official and Community Resources
+*   **[RECOVERY][OFFICIAL][3.6.1-x] TWRP for Galaxy S10/e/+/5G Exynos**: This is the primary XDA thread by developer *corsicanu* for Exynos variants of the Galaxy S10 series, including the **G977B** (Global) and **G977N** (South Korea)[1].
+    *   **Codename**: The S10 5G is referred to as **beyondx**[1].
+    *   **Source**: [XDA Forums - Official TWRP for S10/e/+/5G Exynos](https://xdaforums.com/t/recovery-official-3-6-1-x-twrp-for-galaxy-s10-e-5g-exynos.4180277/)[1].
+
+### Important Considerations
+*   **Exynos vs. Snapdragon**: The TWRP builds provided by *corsicanu* are intended for **Exynos** variants[1]. There are distinct discussions regarding Snapdragon variants of the S10 5G, which require different recovery approaches[2][3]. Ensure your device matches the Exynos architecture before flashing[1].
+*   **Installation**: The standard installation process involves using Odin v3.14.1[1]. You must ensure "OEM Unlock" is enabled in your developer settings[1]. Note that unlocking the bootloader will trigger a factory reset and erase all data on the device[1].
+*   **Support**: If you encounter issues (such as mounting errors or boot loops), the community forums often discuss these in the context of specific custom ROM threads for the `beyondx` codename[4][3][5]. Always verify that the firmware or recovery you are flashing is specifically designated for your exact model number (G977B or G977N) to avoid compatibility issues[5].
+
+Sources:
+[1] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs6tayXsLWvx509LifmzdenP2s9ZMndZD3P3objWaZSlC8pqzpCLNs1-E_Pv364r3BvwV_pJQRzW0lRBnUBFDgq8ECsj_OifovEgOnOdv3aKyVVGJZcDay9YspiKLO75UOTa42NGoRJMc1z37s0Asm3bo6gngj_wJjHuv7IWqz1P2UO_NzTRQsMgPP77ruGXQ=)
+[2] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpzTl8ZdbPbvJIgLy_q3PeBRg9ltg0s9f1dlPFFAjD_QJAKkx2jLz6CmzpKnR2Yy94TUE2kglRlfYjA9n33mrs2fLi_397_atYbBcNycegi37C6awavn9MLG1lwU3eHt496YcWRu9VShs7kWpjx9sXqhNkwHv9E3z4s-cXDyFjott8o3QQmUzQS5WRRg==)
+[3] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOswBeNFT64075KYImRfcbgsLt_WtwEP4B8W8tih5JvURw-0urTW8R17GlxYzcfN4miQb9Wqi2CLo-pWduWhGZeRF5nCzIO7c_H0r5W5NeAcUA8tp7k3vEfJZOBfEotCb7w3Bp827wFys492gBdlACHHznPNjbMSe945UHl8jcz8ZowiGWDIP143YWIJEH7YVK_0NAtsPINcWXkuWnAxYG9gZWgsdPdST9bRu6Jdd0Mwf-RKiGbD_AOqqHg6QoKASF)
+[4] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBtbNeQfUtMgpWZKSf_C_4JIBbx3WYWaa65lGxEJhY8TKM0p_vV2N859TA2mCVnBoJX6GvRmyy_8Ix1rj1JrO-q7Jr5Af94uOh_cz6cfXAM91P6dmDRPdXUkzV1GOJnuP0bnaLC6WNQtgU)
+[5] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpuW_u__1d7pE93yTrIfCW0lreOaGskPjBMuqDCeyRZngIA9oVETPIK5JnQODrcphK5FsuGGHnbmrAQwT5lvtMhQ1Trr8qyda2OX0rOhCCcDcXX1XsJMsvrPNJ-jau-O9vVDcp5nPoP92D25Bblr2T5kd-JnZd28xuCvU7mSvDr115H5-5wPXh4IEKZ90InH6luybnUCxJpFobCBw3avQ=)

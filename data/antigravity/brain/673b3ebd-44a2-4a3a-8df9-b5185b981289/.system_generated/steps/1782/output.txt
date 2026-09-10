@@ -1,0 +1,15 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":313,"LineContent":"    execSql(\"CREATE INDEX IF NOT EXISTS idx_tc_cached_at \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":326,"LineContent":"    execSql(\"CREATE INDEX IF NOT EXISTS idx_activity_history_peer \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":364,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_am_peer_type \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":366,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_am_peer_msg \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":368,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_am_timestamp \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":435,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_mi_status ON media_index(status)\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":436,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_mi_peer   ON media_index(peer_id)\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":457,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_ah_observed \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":459,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_ah_peer_field \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":529,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_tc_cached_at ON text_cache(cached_at)\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":554,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_mi_status ON media_index(status)\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":555,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_mi_peer   ON media_index(peer_id)\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":576,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_am_acc_peer_msg \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":704,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_outbox_retry \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":725,"LineContent":"        execSql(\"CREATE INDEX IF NOT EXISTS idx_sync_record_map_lookup \""}

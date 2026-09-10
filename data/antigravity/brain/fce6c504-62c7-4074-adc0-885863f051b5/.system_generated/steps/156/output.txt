@@ -1,0 +1,19 @@
+The search for ""check_safe_mode" site:github.com/topjohnwu/Magisk" returned the following summary:
+The term `check_safe_mode` does not appear as a direct function name in the main Magisk repository. However, Magisk implements safe mode detection and bootloop protection logic within its native source code, typically found in files related to boot stages (e.g., `native/jni/core/bootstages.cpp` or `native/src/core/bootstages.rs`)[1][2].
+
+### Context and Implementation
+*   **Safe Mode Detection:** Magisk checks for safe mode to automatically disable modules and Zygisk if a bootloop is detected or if the user triggers a safe mode boot[2][3]. This is often implemented by checking system properties (like `persist.sys.safemode`) and hardware key combinations (using a function often referred to as `check_key_combo`)[2].
+*   **Bootloop Protection:** Magisk maintains a `BootloopCount` in its internal database[1][3]. If the device fails to reach a "boot-complete" state multiple times, Magisk increments this counter and forces safe mode on the next boot to prevent a permanent bootloop[1][4].
+*   **Issues:** Users have reported instances where this mechanism fails or is triggered falsely, such as on certain Motorola devices where off-mode charging (charger mode) is incorrectly counted as a failed boot, leading to the device entering safe mode unexpectedly[1][5][3].
+
+If you are looking at the source code to modify or debug this behavior, you should search for:
+*   `check_key_combo` (for detecting the physical button presses during boot)[2]
+*   `BootloopCount` or `DbEntryKey::BootloopCount` (for the bootloop protection logic)[1][3]
+*   `disable_modules()` (the function called when safe mode is triggered)[2]
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpIRDS_8o08PS-fxk8W_E6Ihh4tLTsZQQf3ywqvNZ6qwNYVwRtYGo-me37mXvXyTE7BX1g4nYXFt1j-Po7W_bnavQzEbcdprUI_ktFHdAsj-wHKV2xY1APTRIzqCauf6qw_a6bWQ==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY5Re7LnUrVSHXoBlXcck-oS95VjCQCHjDQ45UOImlMkTOJdyQo-aA9JshEesQs2ToeWCLSoGKwLhLRwTgYEFWe_fHf-dYeT9ac0bFmnnsOhbW03ipz3n2HHxqCkP2HHrH8JvlcA==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpIRDS_8o08PS-fxk8W_E6Ihh4tLTsZQQf3ywqvNZ6qwNYVwRtYGo-me37mXvXyTE7BX1g4nYXFt1j-Po7W_bnavQzEbcdprUI_ktFHdAsj-wHKV2xY1APTRIzqCauf6qw_a6bWQ==)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpIRDS_8o08PS-fxk8W_E6Ihh4tLTsZQQf3ywqvNZ6qwNYVwRtYGo-me37mXvXyTE7BX1g4nYXFt1j-Po7W_bnavQzEbcdprUI_ktFHdAsj-wHKV2xY1APTRIzqCauf6qw_a6bWQ==)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpIRDS_8o08PS-fxk8W_E6Ihh4tLTsZQQf3ywqvNZ6qwNYVwRtYGo-me37mXvXyTE7BX1g4nYXFt1j-Po7W_bnavQzEbcdprUI_ktFHdAsj-wHKV2xY1APTRIzqCauf6qw_a6bWQ==)

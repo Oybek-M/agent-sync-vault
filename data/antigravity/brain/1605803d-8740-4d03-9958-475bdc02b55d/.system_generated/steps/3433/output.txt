@@ -1,0 +1,229 @@
+
+The command exited with code 0.
+Output:
+<truncated 326 lines>
++        return true;
++    }
++    const int codeInt = static_cast<int>(code);
++    if (codeInt == 4401 || codeInt == 4403 || codeInt == 4001 || codeInt == 4003) {
++        return true;
++    }
++    const auto lowerReason = reason.toLower();
++    const auto lowerErr = errorStr.toLower();
++    if (lowerReason.contains(QStringLiteral("401"))
++        || lowerReason.contains(QStringLiteral("403"))
++        || lowerReason.contains(QStringLiteral("unauthorized"))
++        || lowerReason.contains(QStringLiteral("forbidden"))
++        || lowerReason.contains(QStringLiteral("auth"))) {
++        return true;
++    }
++    if (lowerErr.contains(QStringLiteral("401"))
++        || lowerErr.contains(QStringLiteral("403"))
++        || lowerErr.contains(QStringLiteral("unauthorized"))
++        || lowerErr.contains(QStringLiteral("forbidden"))) {
++        return true;
++    }
++    return false;
++}
++
++} // namespace
++
++void Client::handleWebSocketClosed() {
++    // K5: Agar sync o'chirilgan bo'lsa, qayta ulanish bo'lmaydi
++    if (!CustomSettings::SyncEnabled()) {
++        stopWebSocket();
++        return;
++    }
++
++    const auto code = _socket ? _socket->closeCode() : QWebSocketProtocol::CloseCodeNormal;
++    const auto reason = _socket ? _socket->closeReason() : QString();
++    const auto errStr = _socket ? _socket->errorString() : QString();
++
++    if (isAuthFailure(code, reason, errStr)) {
++        // Autentifikatsiya xatosi (401/403): eski token bilan serverni qayta urmaslik
++        // uchun bevosita qayta ulanmaymiz. Navbatdagi sikl tokenni yangilaganda
++        // startWebSocket chaqiriladi.
++        qWarning() << "CustomSync: WebSocket auth failure, close code:" << code
++                   << "reason:" << reason << "error:" << errStr;
++        if (_wsReconnectTimer) {
++            _wsReconnectTimer->stop();
++        }
++        return;
++    }
++
++    // Tarmoq uzilishi bo'lsa — eksponensial backoff bilan qayta ulanish
++    scheduleWebSocketReconnect();
++}
++
++void Client::handleWebSocketError(QAbstractSocket::SocketError error) {
++    Q_UNUSED(error);
++    if (!CustomSettings::SyncEnabled()) {
++        stopWebSocket();
++        return;
++    }
++    const auto code = _socket ? _socket->closeCode() : QWebSocketProtocol::CloseCodeNormal;
++    const auto reason = _socket ? _socket->closeReason() : QString();
++    const auto errStr = _socket ? _socket->errorString() : QString();
++
++    if (isAuthFailure(code, reason, errStr)) {
++        qWarning() << "CustomSync: WebSocket auth error:" << errStr;
++        if (_wsReconnectTimer) {
++            _wsReconnectTimer->stop();
++        }
++        return;
++    }
++
++    scheduleWebSocketReconnect();
++}
++
++void Client::scheduleWebSocketReconnect() {
++    if (!CustomSettings::SyncEnabled()) {
++        stopWebSocket();
++        return;
++    }
++    if (!_wsReconnectTimer) {
++        _wsReconnectTimer = new QTimer(this);
++        _wsReconnectTimer->setSingleShot(true);
++        connect(_wsReconnectTimer, &QTimer::timeout, this, [this] {
++            startWebSocket();
++        });
++    }
++    if (_wsReconnectTimer->isActive()) {
++        return;
++    }
++    const int delay = _wsBackoffSeconds;
++    _wsBackoffSeconds = std::min(_wsBackoffSeconds * 2, kMaxWsReconnectSeconds);
++    _wsReconnectTimer->start(delay * 1000);
++}
++#endif
++
+ } // namespace CustomSync
+diff --git a/Telegram/SourceFiles/custom_sync_client.h b/Telegram/SourceFiles/custom_sync_client.h
+index 323fffa929..133e2102ff 100644
+--- a/Telegram/SourceFiles/custom_sync_client.h
++++ b/Telegram/SourceFiles/custom_sync_client.h
+@@ -13,6 +13,12 @@
+ class QNetworkAccessManager;
+ class QNetworkReply;
+ 
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++#include <QtNetwork/QAbstractSocket>
++class QWebSocket;
++class QTimer;
++#endif
++
+ namespace CustomSync {
+ 
+ template <typename T>
+@@ -130,10 +136,33 @@ public:
+     void getKeyWrap(const QString &wrapId, Fn<void(bool ok, KeyShare::Wrap wrap, QString error)> done);
+     void createKeyWrap(const KeyShare::Wrap &wrap, Fn<void(bool ok, QString wrapId, QString error)> done);
+ 
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++    // WebSocket boshqaruvi (K5: faqat sync yoqilgan va autentifikatsiya qilingan bo'lsa)
++    void startWebSocket();
++    void stopWebSocket();
++#endif
++
++Q_SIGNALS:
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++    void changesAvailable(qint64 seq);
++#endif
++
+ private:
+     void ensureAccessToken(Fn<void(bool success)> done);
+     [[nodiscard]] QUrl makeUrl(const QString &path) const;
+ 
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++    [[nodiscard]] QUrl makeWebSocketUrl() const;
++    void handleWebSocketMessage(const QString &message);
++    void handleWebSocketClosed();
++    void handleWebSocketError(QAbstractSocket::SocketError error);
++    void scheduleWebSocketReconnect();
++
++    QWebSocket *_socket = nullptr;
++    QTimer *_wsReconnectTimer = nullptr;
++    int _wsBackoffSeconds = 1;
++#endif
++
+     QNetworkAccessManager *_network = nullptr;
+     QString _accessToken;
+     qint64 _tokenExpiresAt = 0; // unix timestamp (soniya)
+diff --git a/tools/sync-selftest/main.cpp b/tools/sync-selftest/main.cpp
+index 1c2eec0798..872b0a9969 100644
+--- a/tools/sync-selftest/main.cpp
++++ b/tools/sync-selftest/main.cpp
+@@ -621,7 +621,71 @@ int main(int argc, char *argv[]) {
+         check("scheduler/failure_reset/delay", QString::number(d.delaySeconds), "30");
+     }
+ 
+-    constexpr int kExpectedSchedulerCases = 8;
++    // 9. pendingNotify, not in flight, under the cap -> runs immediately
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = true;
++        s.inFlight = false;
++        s.consecutiveFailures = 0;
++        s.hasMore = false;
++        s.pendingNotify = true;
++        s.catchUpCycles = 1;
++        s.intervalSeconds = 30;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/pendingNotify_under_cap/runNow", d.runNow ? "true" : "false", "true");
++        check("scheduler/pendingNotify_under_cap/delay", QString::number(d.delaySeconds), "0");
++    }
++
++    // 10. pendingNotify while disabled -> never runs
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = false;
++        s.inFlight = false;
++        s.consecutiveFailures = 0;
++        s.hasMore = false;
++        s.pendingNotify = true;
++        s.catchUpCycles = 0;
++        s.intervalSeconds = 30;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/pendingNotify_disabled/runNow", d.runNow ? "true" : "false", "false");
++        check("scheduler/pendingNotify_disabled/delay", QString::number(d.delaySeconds), "0");
++    }
++
++    // 11. pendingNotify while inFlight -> does not run
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = true;
++        s.inFlight = true;
++        s.consecutiveFailures = 0;
++        s.hasMore = false;
++        s.pendingNotify = true;
++        s.catchUpCycles = 0;
++        s.intervalSeconds = 30;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/pendingNotify_inFlight/runNow", d.runNow ? "true" : "false", "false");
++        check("scheduler/pendingNotify_inFlight/delay", QString::number(d.delaySeconds), "0");
++    }
++
++    // 12. pendingNotify at the catch-up cap -> falls back to intervalSeconds
++    {
++        schedulerChecked++;
++        CustomSync::SchedulerState s;
++        s.enabled = true;
++        s.inFlight = false;
++        s.consecutiveFailures = 0;
++        s.hasMore = false;
++        s.pendingNotify = true;
++        s.catchUpCycles = CustomSync::kMaxCatchUpCycles;
++        s.intervalSeconds = 30;
++        const auto d = CustomSync::NextAction(s);
++        check("scheduler/pendingNotify_at_cap/runNow", d.runNow ? "true" : "false", "false");
++        check("scheduler/pendingNotify_at_cap/delay", QString::number(d.delaySeconds), "30");
++    }
++
++    constexpr int kExpectedSchedulerCases = 12;
+     if (schedulerChecked != kExpectedSchedulerCases) {
+         qWarning().noquote() << QStringLiteral("XATO: %1 ta scheduler holati kutilgan edi, lekin %2 ta tekshirildi!")
+             .arg(kExpectedSchedulerCases)
+

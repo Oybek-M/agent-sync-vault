@@ -1,0 +1,30 @@
+
+The command exited with code 0.
+Output:
+Extracted 4 SQL statements from custom_sync_payload.cpp:
+[1] SELECT original_text, sender_id, is_out, is_media FROM actioned_messages WHERE account_id = ? AND peer_id = ? AND msg_id = ? AND type = 'deleted' ORDER BY id DESC LIMIT 1
+[2] SELECT original_text, new_text, is_out FROM actioned_messages WHERE account_id = ? AND peer_id = ? AND msg_id = ? AND type = 'edited' ORDER BY id DESC LIMIT 1
+[3] SELECT field, old_value, new_value FROM activity_history WHERE peer_id = ? AND observed_at = ?
+[4] SELECT kind, file_name, rel_path, size, sha256, status, reason, layer, msg_date FROM media_index WHERE account_id = ? AND peer_id = ? AND msg_id = ?
+
+--- Testing Deleted ---
+Deleted payload: {"account_id":"111222333","peer_id":"7053823996","text":"","sender_id":"user_sender_42","is_out":false,"is_media":true}
+
+--- Testing Edited ---
+Edited payload: {"account_id":"111222333","peer_id":"7053823996","old_text":"old message text","new_text":"new message text","is_out":true}
+
+--- Testing Activity (NULL old_value) ---
+Activity null payload: {"account_id":"111222333","peer_id":"7053823996","field":"online","has_old_value":false,"old_value":null,"new_value":"last_seen_recent"}
+
+--- Testing Activity Two Rows Same Second (1787000010) ---
+Discriminator for 'about': 2604820134888194418
+Discriminator for 'first_name': 378706712368109145
+
+VERBATIM ACTIVITY JSON:
+{"account_id":"111222333","peer_id":"7053823996","field":"about","has_old_value":true,"old_value":"Old bio","new_value":"New bio"}
+
+--- Testing Media Index ---
+Media Index payload: {"account_id":"111222333","peer_id":"7053823996","kind":"photo","file_name":"cat.jpg","rel_path":"medias/images/cat.jpg","size":123456,"sha256":"","status":"present","reason":"downloaded","layer":"l1","msg_date":1787000020}
+
+ALL SQL HARNESS TESTS PASSED SUCCESSFULLY!
+

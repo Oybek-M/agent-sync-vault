@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+[init.svc.vendor_flash_recovery]: [stopped]
+[net.knoxvpn.version]: [2.2.0]
+[persist.sys.knox.device_owner]: [false]
+[persist.sys.knox.provisioning_in_progress]: [0]
+[persist.sys.knox.userinfo]: []
+[persist.sys.knoxvpn.date]: [Fri Dec 17 17:29:12 KST 2021]
+[ro.boot.recovery_offset]: [7355136]
+[ro.boot.verifiedbootstate]: [orange]
+[ro.config.knox]: [v30]
+[ro.config.knox.ucm]: [1]
+[ro.securestorage.knox]: [false]
+[sys.recovery.deleteapn]: [done]
+[sys.recovery.resizing]: [done]
+

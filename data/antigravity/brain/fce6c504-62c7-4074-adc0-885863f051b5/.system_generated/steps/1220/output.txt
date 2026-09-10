@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+At line:1 char:110
++ ... -4074-adc0-885863f051b5\scratch\venv\Scripts\pip.exe" install iphone- ...
++                                                           ~~~~~~~
+Unexpected token 'install' in expression or statement.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+

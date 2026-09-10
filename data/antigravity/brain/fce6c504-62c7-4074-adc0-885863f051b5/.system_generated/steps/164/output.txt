@@ -1,0 +1,17 @@
+The search for ""app_prompt" site:github.com/topjohnwu/Magisk OR "su_daemon.cpp"" returned the following summary:
+The file `su_daemon.cpp` is a core component of the Magisk source code responsible for handling superuser (SU) requests[1]. It is located within the `su/` directory of the Magisk repository[1].
+
+### Key Details about `su_daemon.cpp`
+*   **Functionality:** This file manages how SU requests are processed by the Magisk daemon[1]. It includes the `get_su_info` function, which evaluates incoming root requests (e.g., based on the requesting UID) and determines the access level to be granted[2][3][4].
+*   **Customization/Modification:** The file is frequently referenced in discussions regarding custom modifications of Magisk[3][4][5]. For instance, developers modifying Magisk to "hide" its presence or change default behaviors often edit `get_su_info` within `su_daemon.cpp` to force `SILENT_SU_ACCESS` or alter how root permissions are prompted[3][4].
+*   **Magisk Architecture:** `su_daemon.cpp` is compiled as part of the `magisk` binary, which serves as the central control point for Magisk's operations, including boot stage patching and daemon management[1].
+
+### Regarding "app_prompt"
+While `app_prompt` is not a standard file name or primary function typically highlighted in the core `Magisk` repository search results, logic related to user prompts for root access is handled within the broader context of Magisk's SU and daemon communication modules[1]. If you are looking for how Magisk prompts the user for root access, those interactions are typically managed by the communication between the SU daemon (in `su_daemon.cpp` and related files) and the Magisk app (the Manager).
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcqxQpytCOEjzls3RrnGoKT6kygIjmXsF7tdccTAbFq8TVNIPZ7SfMLdPp1GHe912nOrhcMF4VuzzON4bN14oRinKwBpKP3O9CUOpTN3ZCNJJTWUwSAiDZcFyU3aq1_cKewy9f_ZEdEx5_JKlE1Bf8toEMRluXAlc0OfgOjPmGcu5rqocZK47UhR29-AORSZHkrlRsnA8EpNyL3smBEMzM3b6zHX1w7Vb6ErpRv7XqhZldGdSLRQTvhUxWxA==)
+[2] [codefactor.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSM4cF30RiQ1rDSsTijPRbd3wiJmWQm8QyqlQRXRnv99QgdNIUr75OHrlMJe-VTssCN2h-EIgy_YkFePF_-MwDuqI0oivDbQxNpEUiT2r3bKm2K389Y5DaCm4RbfSULhGslE7QmEbegTMRDfWDc7mAYwjW65BsYLkutjodAP_EnZyTaar4Xfyr-5v9u5-oI_PwhA==)
+[3] [52pojie.cn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeX5Gl1iPTyt9HnPYCFW0AXnTBN9fpImmcPFyn_RgJlQVCGEODOQATUoVJAcIJKgzT3a5nZ0MXMdv_iVdNiNEIxONulRRaQWtB7WEXjuiBIzBordh8SrGEmKjnRMw6J59cODTb)
+[4] [52pojie.cn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeX5Gl1iPTyt9HnPYCFW0AXnTBN9fpImmcPFyn_RgJlQVCGEODOQATUoVJAcIJKgzT3a5nZ0MXMdv_iVdNiNEIxONulRRaQWtB7WEXjuiBIzBordh8SrGEmKjnRMw6J59cODTb)
+[5] [52pojie.cn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeX5Gl1iPTyt9HnPYCFW0AXnTBN9fpImmcPFyn_RgJlQVCGEODOQATUoVJAcIJKgzT3a5nZ0MXMdv_iVdNiNEIxONulRRaQWtB7WEXjuiBIzBordh8SrGEmKjnRMw6J59cODTb)

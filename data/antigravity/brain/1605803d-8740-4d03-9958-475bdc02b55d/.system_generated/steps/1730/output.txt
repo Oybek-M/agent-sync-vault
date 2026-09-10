@@ -1,0 +1,28 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_outbox.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -167,6 +167,22 @@
+     }
+ }
+ 
++void Drop(const QString &recordId, const QString &reason) {
++    qWarning().noquote() << QStringLiteral("[Sync] Outbox yozuvi bekor qilindi (dropped): record_id=%1, sabab=%2")
++        .arg(recordId, reason);
++    auto *db = CustomDB::RawHandle();
++    if (!db) return;
++
++    sqlite3_stmt *stmt = nullptr;
++    if (sqlite3_prepare_v2(db,
++            "DELETE FROM sync_outbox WHERE record_id = ?",
++            -1, &stmt, nullptr) == SQLITE_OK) {
++        bindText(stmt, 1, recordId);
++        sqlite3_step(stmt);
++        sqlite3_finalize(stmt);
++    }
++}
++
+ void MarkFailed(const QString &recordId, const QString &error) {
+     auto *db = CustomDB::RawHandle();
+     if (!db) return;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

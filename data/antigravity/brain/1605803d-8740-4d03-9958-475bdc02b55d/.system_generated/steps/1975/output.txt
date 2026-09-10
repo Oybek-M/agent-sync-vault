@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+ Volume in drive C has no label.
+ Volume Serial Number is 0644-B79A
+
+ Directory of C:\TBuild
+
+09/03/26  05:27 PM    <DIR>          .
+09/03/26  05:27 PM    <DIR>          ..
+06/30/26  02:03 PM    <DIR>          .claude-dev-helper
+08/25/26  02:36 PM               881 build_qtwebsockets.bat
+08/02/26  02:32 AM    <DIR>          DesktopPrivate
+05/16/26  08:43 PM    <DIR>          Libraries
+09/05/26  05:27 PM    <DIR>          tdesktop
+08/14/26  12:11 AM    <DIR>          ThirdParty
+08/25/26  02:46 PM    <DIR>          wstest
+               1 File(s)            881 bytes
+               8 Dir(s)  31,411,126,272 bytes free
+

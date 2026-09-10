@@ -1,0 +1,31 @@
+The search for ""disable zygisk" bootloop OR "safe mode" samsung" returned the following summary:
+To address a bootloop caused by Zygisk or Magisk modules, you can use one of the following methods to regain access to your device.
+
+### Method 1: Use ADB to Remove Modules (Recommended)
+If you have USB Debugging enabled, this is the most reliable way to fix a bootloop without wiping data.
+1. Connect your device to a PC.
+2. Open a command prompt or terminal window.
+3. Run the following command to wait for the device to connect and remove all installed modules:
+   `adb wait-for-device shell magisk --remove-modules`
+4. Once the command executes, your device should automatically reboot into a functional state with all modules disabled.
+
+### Method 2: Use Safe Mode
+Magisk has a built-in safety mechanism that triggers when you enter Safe Mode.
+1. **Force Restart:** Hold the **Power** and **Volume Down** buttons for 10–15 seconds until the device turns off.
+2. **Enter Safe Mode:** As soon as the device begins to power back on and you see the boot logo (Samsung logo), press and hold the **Volume Down** button.
+3. Keep holding it until the device reaches the lock screen and displays "Safe Mode" in the bottom-left corner.
+4. Once in Safe Mode, Magisk will automatically disable all modules. You can then reboot your phone normally. Once it boots, open the Magisk app to manage or uninstall the problematic module/Zygisk setting.
+
+*Note: Some devices may require you to press the volume button slightly before or during the appearance of the boot animation for Magisk's Safe Mode detection to trigger successfully.*
+
+### Method 3: Advanced Recovery (If other methods fail)
+If you have a custom recovery (like TWRP) installed:
+1. Boot into TWRP/Recovery mode.
+2. Navigate to the **File Manager** or use the terminal in recovery.
+3. Locate the `/data/adb/` directory.
+4. You can rename or remove the `modules` folder, or if necessary, delete the `magisk.db` file to reset Magisk to its default settings (this effectively disables Zygisk and all modules).
+5. Reboot your device.
+
+**If you are still stuck:**
+* **Reflash Boot Image:** If you have access to a PC and your device's stock `boot.img`, you can reflash it via Fastboot to remove root/Magisk entirely.
+* **Manual Database Edit:** If you are tech-savvy, you can pull the `/data/adb/magisk.db` file via ADB, use an SQLite editor on your PC to set the `zygisk` value to `0` in the `settings` table, and push the file back to the device.

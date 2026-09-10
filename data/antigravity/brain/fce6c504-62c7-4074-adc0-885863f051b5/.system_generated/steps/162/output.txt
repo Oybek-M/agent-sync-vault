@@ -1,0 +1,23 @@
+The search for ""su_daemon" "magiskd" socket OR "connect_magisk_app" site:github.com/topjohnwu/Magisk" returned the following summary:
+The communication mechanism between `magiskd` and client processes (such as the Magisk app or `su` requests) relies on **secure UNIX domain sockets**[1].
+
+### Key Details of the Magisk Socket Mechanism
+
+*   **Daemon Communication:** `magiskd` acts as a central daemon that listens for incoming connections on a UNIX domain socket[1]. For example, the `su` binary communicates with this daemon to request root access[1].
+*   **Socket Path:** Historically, Magisk has utilized specific paths (e.g., `/data/adb/magisk/magisk64`) to host these sockets[1].
+*   **Obfuscation:** To prevent unauthorized detection by apps or malicious actors (a technique known as "UDS detection"), Magisk obfuscates its socket names by using random 32-digit strings[2]. This makes it difficult for other processes to identify the `magiskd` socket simply by scanning for well-known names in `/proc/net/unix`[2].
+*   **Client Verification:** When a process connects to the daemon, it must pass the calling application's UID and PID[1]. The daemon then verifies authorization against its internal database (typically `magisk.db`) before granting access[1].
+*   **Zygisk Integration:** For Zygisk modules that require root privileges, Magisk allows the registration of a "companion handler"[3]. This mechanism provides the sandboxed application process with a direct UNIX socket connection to a root daemon process[3].
+
+### Source Code Context
+In the Magisk source code, relevant logic is distributed across various components responsible for daemon and client interaction[4]:
+*   `core/socket.cpp` and `su/su_daemon.cpp` are central to managing these socket connections[4][5].
+*   The system service for the daemon is often defined in `.rc` files (e.g., `su_daemon` service), which start the daemon process at boot[4][6][5].
+
+Sources:
+[1] [magiskguide.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8fCKYK4SKj79Oi7R84VEKSK2sDgJEFWHapc8niNoKaHUigCxThqs4SjUW7tc6uaoTfu7gsP8BHqJT3rpIQOQCPkU9tYTeHghGu9ZX376MfZOSfikgeQ==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyji8da3gfIgtooBfOfif-HqX8_IaM3t7WbFbGW6xnog0xkrF8pWkDORDm_d034DPvQkPRuflgzvEKZMgwrH_mevoENLnotDheumoaI16NQU1O80qotPjNz8U=)
+[3] [magiskguide.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7rS0GVRrdyiQofCxa2R-NbBWsLE23nL2ygdr512ZLXesmRBkp9pf8ZDN5Ter7n-l8-wUKPrLgrKWw3sgX0bpC5zmiilnOWQoK_ol8LJzNmxtJ)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFuWTmSokIOowpdn_zRx4dmSI80OH09R_xxNkQ1UCKnko6qkqFS7PCJjS7wJAVnYSZ05ouo6ikMaJ-VMbp6JMuq4Guwcd9bD1AYqbXAjnJ4jRTpvQGBlWYQJ4Uc5sY-XAfxHjkRZpnAv2FddFf6MIcIuLA38nM8VqId5AIJJNegHDGTszwvkGKc2y6Pf8cHjzXnFCmN4tv_7u38l7JdTYjs8ElNreNSfhzch3z0NM4Hye4ugsy2aaiSuYr)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmOH9VoQtGLPHOiC6LQMLp0FbqR_eLg1FLEOR4z2qv3bOQwK4hotRySQC18C9kCxr6nlZJ5du_JjEaP_IIQkkOq52QJPxH5wvBPclpreH4qKcGXHVYik5v)
+[6] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0OwUbsyyMUQgqhDNlGpfxk8zDe-eIrEWPVi3KBeVpnhNXPSQs5ROq0Vtd1pQVKesRvxhHEX9z3AtyeVQFPIsI2puPg_IJX9buNIjwZx-Ev6W_YwqM3TsiwNjyYWp5HkR3MID6UgFll5rXknfnFkmggH0Mrri6fTAR7cJF2N8SiwqMRMahFS7SS_o=)

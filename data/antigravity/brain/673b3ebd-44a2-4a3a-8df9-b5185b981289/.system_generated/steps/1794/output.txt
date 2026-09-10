@@ -1,0 +1,14 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_chats.cpp","LineNumber":54,"LineContent":"\t\t\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_chats.cpp","LineNumber":658,"LineContent":"\t\t\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_privacy.cpp","LineNumber":20,"LineContent":"\t\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_appearance.cpp","LineNumber":18,"LineContent":"\t\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_sync.cpp","LineNumber":38,"LineContent":"\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_common.cpp","LineNumber":272,"LineContent":"\t// Sarlavha `Ui::SettingsButton` — `AddSubsectionTitle` FlatLabel"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_common.cpp","LineNumber":277,"LineContent":"\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_archive.cpp","LineNumber":38,"LineContent":"\t\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":33,"LineContent":"\t\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":306,"LineContent":"\t\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":361,"LineContent":"\t\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_storage.cpp","LineNumber":337,"LineContent":"\t\t\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_storage.cpp","LineNumber":374,"LineContent":"\t\t\t\t\tobject_ptr\u003cUi::SettingsButton\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_system.cpp","LineNumber":82,"LineContent":"\t\tobject_ptr\u003cUi::SettingsButton\u003e("}

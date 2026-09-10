@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+/data/adb/magisk.db: 1 file pulled, 0 skipped. 12.8 MB/s (167936 bytes in 0.013s)
+

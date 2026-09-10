@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_tab_sync.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -250,7 +250,7 @@
+ 			submitBtn->setEnabled(false);
+ 			statusLabel->setText(u"Kalit yaratilmoqda va shifrlanmoqda (PBKDF2 hisoblanmoqda)…"_q);
+ 
+-			// 🔴 QAT'IY QOIDA: EnsureMasterKeyCreated() chaqirilmaydi!
++			// 🔴 QAT'IY QOIDA: Kalit avvaldan diskka saqlanmaydi!
+ 			// 32 bayt faqat xotirada (RAM) generatsiya qilinadi.
+ 			const auto rawMasterKey = CustomSync::Crypto::RandomBytes(32);
+ 			if (rawMasterKey.size() != 32) {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

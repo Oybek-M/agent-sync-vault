@@ -1,0 +1,48 @@
+
+The command exited with code 0.
+Output:
+Total cards: 23
+ - Mubina | A
+ - VCARD
+ - Zohidillo aka | Turgunov
+ - Oybek Muxtaraliyev
+ - VCARD
+ - Oybek | Oshnam
+ - VCARD
+ - Zilola | A
+ - VCARD
+ - Xurshida | V
+ - VCARD
+ - Ro�zixon | A
+ - VCARD
+ - USA
+ - VCARD
+ - Shokirjon Madaminov
+ - VCARD
+ - Arabboy | A
+ - VCARD
+ - Ozodbek | NT
+ - VCARD
+ - Shukur opa | Ustoz
+ - VCARD
+ - Mayramoy | V
+ - VCARD
+ - Ulugbek Abdulatipov
+ - VCARD
+ - Asadbek Jigar
+ - VCARD
+ - Oybek Muxtaraliyev
+ - VCARD
+ - Muhammad Ilyos | Oshnam
+ - VCARD
+ - Oybek Muxtaraliyev
+ - Ozodbek(NT)
+ - VCARD
+ - Oybek Muxtaraliyev
+ - Mayramoy | V
+ - VCARD
+ - Oybek Muxtaraliyev
+ - VCARD
+ - Saidjon | Kursdosh (Di-102)
+ - VCARD
+

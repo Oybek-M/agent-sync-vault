@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Total Missing written to missing_contacts.txt: 242
+Mubina matches in missing: [{'fn': 'Mubina | A', 'phones': ['+998 88-799-07-30', '+998 88-834-74-76', '+998 97-831-99-29', '+998978319929'], 'has_photo': True}]
+

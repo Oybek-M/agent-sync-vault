@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'Telegram/SourceFiles/custom_db.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_db.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync_client.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync_client.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync_outbox.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync_outbox.h', LF will be replaced by CRLF the next time Git touches it
+[Oybek 9398160532] feat(sync): implement pull and merge layer for incoming records
+ 6 files changed, 295 insertions(+), 4 deletions(-)
+

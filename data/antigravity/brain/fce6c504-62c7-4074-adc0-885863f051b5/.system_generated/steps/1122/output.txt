@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+Name         Used        Free Root
+----         ----        ---- ----
+C    480588435456 31398715392 C:\ 
+
+
+

@@ -1,0 +1,22 @@
+
+The command exited with code 0.
+Output:
+(1, 'Cash - Pocket', '11', 'UZS_UZS', '11')
+(2, 'Accounts', '1', 'UZS_USD', '1')
+(3, 'Card', '2', 'UZS_USD', '2')
+(4, 'Cash - Wallet (UZS)', '12ae82c4-7dda-4aeb-bab6-bdcfc20df963', 'UZS_UZS', '11')
+(5, 'Cash - Wallet (USD)', '46a9f13b-d2b2-438c-aa3a-486708f9fb8b', 'UZS_USD', '11')
+(6, 'Saving (UZS)', '9d9ad568-80a7-4da4-aafb-3f25678ed7f0', 'UZS_UZS', '4')
+(7, 'Tanga (UZS)', 'eeec9cdb-b9fa-400b-8ece-6ef5e0e59457', 'UZS_UZS', '4')
+(8, 'Savings (USD)', 'c35de9fd-a280-4083-b72e-d7489db552c6', 'UZS_USD', '4')
+(9, 'Cash - Pocket', '223a82bd-4a40-4125-a90c-d8b6c800900f', 'UZS_UZS', '11')
+(10, 'Cash - Wallet (USD)', '4c0f20a6-5a58-4688-98e5-bb489af9ed70', 'UZS_USD', '11')
+(11, 'Cash - Wallet (UZS)', 'd8ba0378-4055-4ec5-855c-777dbf03e192', 'UZS_UZS', '11')
+(12, 'UZUM - VISA ', 'd22e88e9-3432-4439-87ed-753c3a36d191', 'UZS_UZS', '3')
+(13, 'UZUM - VISA', '8084d288-6256-4022-9add-06cc572cf878', 'UZS_UZS', '2')
+(14, 'Hamkor Bank - VISA', '7a26b46d-6a2c-40cf-b21e-c27eca9d0778', 'UZS_USD', '2')
+(15, 'Hamkor Bank - UzCard', '32e1ad47-7267-4dc3-941d-dd957d51e36e', 'UZS_UZS', '2')
+(16, 'Hamkor Bank - HUMO', '52ff6585-512e-4e33-a5f2-f18d26e39adf', 'UZS_UZS', '2')
+(17, 'NBU - HUMO', 'f1b8b2ce-9856-43fd-b4f4-050fa2a17680', 'UZS_UZS', '2')
+(18, 'IpakYuli Bank - UzCard', '294e971d-fd98-4478-b11b-badb62fddbf5', 'UZS_UZS', '2')
+

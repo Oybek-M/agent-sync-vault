@@ -1,0 +1,13 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -89,6 +89,7 @@
+     int _consecutiveFailures = 0;
+     qint64 _lastSuccessAt = 0;
+     QString _lastError;
++    uint64 _currentCycleId = 0;
+ };
+ 
+ [[nodiscard]] Orchestrator *GetOrchestrator();
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

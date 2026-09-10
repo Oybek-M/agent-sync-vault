@@ -1,0 +1,31 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+09-04 15:34:08.056  7825  8051 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:920)
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: FATAL EXCEPTION: Thread-6
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: Process: com.samsung.android.timezone.updater, PID: 26246
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: java.lang.IllegalArgumentException: com.samsung.android.timezone.updater: Targeting S+ (version 31 and above) requires that one of FLAG_IMMUTABLE or FLAG_MUTABLE be specified when creating a PendingIntent.
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: Strongly consider using FLAG_IMMUTABLE, only use FLAG_MUTABLE if some functionality depends on the PendingIntent being mutable, e.g. if it needs to be used with inline replies or bubbles.
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: 	at android.app.PendingIntent.checkFlags(PendingIntent.java:382)
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: 	at android.app.PendingIntent.getBroadcastAsUser(PendingIntent.java:673)
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: 	at android.app.PendingIntent.getBroadcast(PendingIntent.java:660)
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: 	at com.samsung.android.timezone.updater.util.StubSilentInstall.createIntentSender(StubSilentInstall.java:54)
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: 	at com.samsung.android.timezone.updater.util.StubSilentInstall.commitSession(StubSilentInstall.java:134)
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: 	at com.samsung.android.timezone.updater.util.StubSilentInstall.access$100(StubSilentInstall.java:19)
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: 	at com.samsung.android.timezone.updater.util.StubSilentInstall$1.run(StubSilentInstall.java:39)
+09-05 22:21:54.818 26246 27533 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:920)
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: FATAL EXCEPTION: Thread-6
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: Process: com.samsung.android.timezone.updater, PID: 25980
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: java.lang.IllegalArgumentException: com.samsung.android.timezone.updater: Targeting S+ (version 31 and above) requires that one of FLAG_IMMUTABLE or FLAG_MUTABLE be specified when creating a PendingIntent.
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: Strongly consider using FLAG_IMMUTABLE, only use FLAG_MUTABLE if some functionality depends on the PendingIntent being mutable, e.g. if it needs to be used with inline replies or bubbles.
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: 	at android.app.PendingIntent.checkFlags(PendingIntent.java:382)
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: 	at android.app.PendingIntent.getBroadcastAsUser(PendingIntent.java:673)
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: 	at android.app.PendingIntent.getBroadcast(PendingIntent.java:660)
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: 	at com.samsung.android.timezone.updater.util.StubSilentInstall.createIntentSender(StubSilentInstall.java:54)
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: 	at com.samsung.android.timezone.updater.util.StubSilentInstall.commitSession(StubSilentInstall.java:134)
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: 	at com.samsung.android.timezone.updater.util.StubSilentInstall.access$100(StubSilentInstall.java:19)
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: 	at com.samsung.android.timezone.updater.util.StubSilentInstall$1.run(StubSilentInstall.java:39)
+09-05 22:21:58.125 25980 28218 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:920)
+

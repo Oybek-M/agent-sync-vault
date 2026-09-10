@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Cleaned up temp migration db copy directory
+

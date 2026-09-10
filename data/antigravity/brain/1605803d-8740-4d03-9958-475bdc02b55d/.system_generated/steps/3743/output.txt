@@ -1,0 +1,80 @@
+
+The command exited with code 1.
+Output:
+<truncated 1 lines>
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.94]     CustomSync.Tests.ArchiveTargetTests.Test4_DownloadAsync_on_nonexistent_location_returns_null_without_throwing [FAIL]
+[xUnit.net 00:00:00.95]     CustomSync.Tests.ArchiveTargetTests.Test3_Rooted_path_as_archive_name_is_refused [FAIL]
+[xUnit.net 00:00:00.95]     CustomSync.Tests.ArchiveTargetTests.Test2_Path_traversal_archive_name_is_refused_and_nothing_written_outside [FAIL]
+[xUnit.net 00:00:00.95]     CustomSync.Tests.ArchiveTargetTests.Test8_ValidateRoots_refuses_staging_root_inside_media_root [FAIL]
+[xUnit.net 00:00:00.95]     CustomSync.Tests.ArchiveTargetTests.Test1_Round_trip_upload_and_download_matches_bytes_and_sha256 [FAIL]
+[xUnit.net 00:00:00.95]     CustomSync.Tests.ArchiveTargetTests.Test7_HealthCheckAsync_creates_staging_directory_when_absent [FAIL]
+[xUnit.net 00:00:00.95]     CustomSync.Tests.ArchiveTargetTests.Test5_Failed_upload_leaves_no_file_behind [FAIL]
+[xUnit.net 00:00:00.96]     CustomSync.Tests.ArchiveTargetTests.Test9_ListStaged_and_DeleteStaged_manage_archives [FAIL]
+  Failed CustomSync.Tests.ArchiveTargetTests.Test4_DownloadAsync_on_nonexistent_location_returns_null_without_throwing [123 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.Targets.ManualDownloadTarget.DownloadAsync(String location, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\Targets\ManualDownloadTarget.cs:line 33
+   at CustomSync.Tests.ArchiveTargetTests.Test4_DownloadAsync_on_nonexistent_location_returns_null_without_throwing() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveTargetTests.cs:line 93
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.ArchiveTargetTests.Test3_Rooted_path_as_archive_name_is_refused [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.Targets.ManualDownloadTarget.UploadAsync(String archiveName, Stream content, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\Targets\ManualDownloadTarget.cs:line 28
+   at CustomSync.Tests.ArchiveTargetTests.Test3_Rooted_path_as_archive_name_is_refused() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveTargetTests.cs:line 80
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.ArchiveTargetTests.Test2_Path_traversal_archive_name_is_refused_and_nothing_written_outside [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.Targets.ManualDownloadTarget.UploadAsync(String archiveName, Stream content, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\Targets\ManualDownloadTarget.cs:line 28
+   at CustomSync.Tests.ArchiveTargetTests.Test2_Path_traversal_archive_name_is_refused_and_nothing_written_outside() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveTargetTests.cs:line 57
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.ArchiveTargetTests.Test8_ValidateRoots_refuses_staging_root_inside_media_root [1 ms]
+  Error Message:
+   Assert.Throws() Failure: Exception type was not an exact match
+Expected: typeof(System.InvalidOperationException)
+Actual:   typeof(System.NotImplementedException)
+---- System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Tests.ArchiveTargetTests.Test8_ValidateRoots_refuses_staging_root_inside_media_root() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveTargetTests.cs:line 146
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+----- Inner Stack Trace -----
+   at CustomSync.Services.Storage.Targets.ManualDownloadTarget.ValidateRoots(String stagingRoot, String mediaRoot) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\Targets\ManualDownloadTarget.cs:line 48
+   at CustomSync.Tests.ArchiveTargetTests.<>c__DisplayClass9_0.<Test8_ValidateRoots_refuses_staging_root_inside_media_root>b__0() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveTargetTests.cs:line 147
+  Failed CustomSync.Tests.ArchiveTargetTests.Test1_Round_trip_upload_and_download_matches_bytes_and_sha256 [3 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.Targets.ManualDownloadTarget.UploadAsync(String archiveName, Stream content, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\Targets\ManualDownloadTarget.cs:line 28
+   at CustomSync.Tests.ArchiveTargetTests.Test1_Round_trip_upload_and_download_matches_bytes_and_sha256() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveTargetTests.cs:line 37
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.ArchiveTargetTests.Test7_HealthCheckAsync_creates_staging_directory_when_absent [1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.Targets.ManualDownloadTarget.HealthCheckAsync(CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\Targets\ManualDownloadTarget.cs:line 22
+   at CustomSync.Tests.ArchiveTargetTests.Test7_HealthCheckAsync_creates_staging_directory_when_absent() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveTargetTests.cs:line 132
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.ArchiveTargetTests.Test5_Failed_upload_leaves_no_file_behind [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.Targets.ManualDownloadTarget.UploadAsync(String archiveName, Stream content, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\Targets\ManualDownloadTarget.cs:line 28
+   at CustomSync.Tests.ArchiveTargetTests.Test5_Failed_upload_leaves_no_file_behind() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveTargetTests.cs:line 104
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.ArchiveTargetTests.Test9_ListStaged_and_DeleteStaged_manage_archives [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.Targets.ManualDownloadTarget.UploadAsync(String archiveName, Stream content, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\Targets\ManualDownloadTarget.cs:line 28
+   at CustomSync.Tests.ArchiveTargetTests.Test9_ListStaged_and_DeleteStaged_manage_archives() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveTargetTests.cs:line 161
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     8, Passed:     1, Skipped:     0, Total:     9, Duration: 9 ms - CustomSync.Tests.dll (net8.0)
+

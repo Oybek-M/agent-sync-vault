@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+DB exists: False C:\Users\Oybek\customizationMainFolder\db\actioned_messages.db
+

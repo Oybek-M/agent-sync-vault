@@ -1,0 +1,65 @@
+
+The command exited with code 0.
+Output:
+
+  Telegram\SourceFiles\custom_db.cpp:808:        if (sqlite3_prepare_v2(gDb,
+  Telegram\SourceFiles\custom_db.cpp:809:                "SELECT msg_id, original_text FROM actioned_messages "
+> Telegram\SourceFiles\custom_db.cpp:810:                "WHERE peer_id = ? AND type IN ('backup', 'edited') "
+  Telegram\SourceFiles\custom_db.cpp:811:                "AND account_id IN (0, ?) ORDER BY rowid ASC",
+  Telegram\SourceFiles\custom_db.cpp:812:                -1, &stmt, nullptr) == SQLITE_OK) {
+  Telegram\SourceFiles\custom_db.cpp:813:            bindText(stmt, 1, key.peerId);
+  Telegram\SourceFiles\custom_db.cpp:814:            sqlite3_bind_int64(stmt, 2, key.accountId);
+  Telegram\SourceFiles\custom_db.cpp:815:            while (sqlite3_step(stmt) == SQLITE_ROW) {
+  Telegram\SourceFiles\custom_db.cpp:1190:        ? "SELECT peer_id, msg_id, original_text, new_text, msg_date, 
+timestamp, read_at "
+  Telegram\SourceFiles\custom_db.cpp:1191:          "FROM actioned_messages "
+> Telegram\SourceFiles\custom_db.cpp:1192:          "WHERE type IN ('edited', 'backup') AND read_at <> 0 "
+  Telegram\SourceFiles\custom_db.cpp:1193:          "ORDER BY read_at DESC "
+  Telegram\SourceFiles\custom_db.cpp:1194:          "LIMIT ?"
+  Telegram\SourceFiles\custom_db.cpp:1195:        : "SELECT peer_id, msg_id, original_text, new_text, msg_date, 
+timestamp, read_at "
+  Telegram\SourceFiles\custom_db.cpp:1196:          "FROM actioned_messages "
+> Telegram\SourceFiles\custom_db.cpp:1197:          "WHERE type IN ('edited', 'backup') "
+  Telegram\SourceFiles\custom_db.cpp:1198:          "ORDER BY timestamp DESC "
+  Telegram\SourceFiles\custom_db.cpp:1199:          "LIMIT ?";
+  Telegram\SourceFiles\custom_db.cpp:1200:
+  Telegram\SourceFiles\custom_db.cpp:1201:    sqlite3_stmt *stmt = nullptr;
+  Telegram\SourceFiles\custom_db.cpp:1202:    if (sqlite3_prepare_v2(gDb, sql, -1, &stmt, nullptr) == SQLITE_OK) {
+  Telegram\SourceFiles\custom_db.cpp:1310:    }
+  Telegram\SourceFiles\custom_db.cpp:1311:
+> Telegram\SourceFiles\custom_db.cpp:1312:    if (msg.type == u"edited"_q) {
+  Telegram\SourceFiles\custom_db.cpp:1313:        CustomSync::Outbox::Enqueue(CustomSync::Kind::Edited, msg.accountId, 
+msg.peerId, msg.msgId, msg.msgDate > 0 ? qint64(msg.msgDate) : msg.timestamp.toSecsSinceEpoch());
+  Telegram\SourceFiles\custom_db.cpp:1314:    }
+  Telegram\SourceFiles\custom_db.cpp:1315:}
+  Telegram\SourceFiles\custom_db.cpp:1316:
+  Telegram\SourceFiles\custom_db.cpp:1317:void FlushPendingWrites() {
+  Telegram\SourceFiles\custom_db.cpp:2263:    msg.peerId = key.peerId;
+  Telegram\SourceFiles\custom_db.cpp:2264:    msg.msgId = msgId;
+> Telegram\SourceFiles\custom_db.cpp:2265:    msg.type = "edited";
+  Telegram\SourceFiles\custom_db.cpp:2266:    msg.originalText = oldText;
+  Telegram\SourceFiles\custom_db.cpp:2267:    msg.newText = newText;
+  Telegram\SourceFiles\custom_db.cpp:2268:    msg.isOut = isOut;
+  Telegram\SourceFiles\custom_db.cpp:2269:    msg.msgDate = msgDate;
+  Telegram\SourceFiles\custom_db.cpp:2270:    msg.timestamp = QDateTime::currentDateTime();
+  Telegram\SourceFiles\custom_db.cpp:3153:        sqlite3_stmt *stmt = nullptr;
+  Telegram\SourceFiles\custom_db.cpp:3154:        if (sqlite3_prepare_v2(gDb,
+> Telegram\SourceFiles\custom_db.cpp:3155:                "SELECT COUNT(*) FROM actioned_messages WHERE type='edited' 
+OR type='backup'",
+  Telegram\SourceFiles\custom_db.cpp:3156:                -1, &stmt, nullptr) == SQLITE_OK) {
+  Telegram\SourceFiles\custom_db.cpp:3157:            if (sqlite3_step(stmt) == SQLITE_ROW)
+  Telegram\SourceFiles\custom_db.cpp:3158:                stats.editedCount = sqlite3_column_int(stmt, 0);
+  Telegram\SourceFiles\custom_db.cpp:3159:            sqlite3_finalize(stmt);
+  Telegram\SourceFiles\custom_db.cpp:3160:        }
+  Telegram\SourceFiles\custom_db.cpp:3175:void ClearEditedArchive() {
+  Telegram\SourceFiles\custom_db.cpp:3176:    Init();
+> Telegram\SourceFiles\custom_db.cpp:3177:    execSql("DELETE FROM actioned_messages WHERE type='edited' OR 
+type='backup'");
+  Telegram\SourceFiles\custom_db.cpp:3178:    {
+  Telegram\SourceFiles\custom_db.cpp:3179:        QMutexLocker locker(&gCacheMutex);
+  Telegram\SourceFiles\custom_db.cpp:3180:        gEditedCache.clear();
+  Telegram\SourceFiles\custom_db.cpp:3181:    }
+  Telegram\SourceFiles\custom_db.cpp:3182:}
+
+
+

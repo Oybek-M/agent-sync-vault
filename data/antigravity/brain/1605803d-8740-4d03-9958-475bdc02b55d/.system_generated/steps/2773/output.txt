@@ -1,0 +1,105 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync_client.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync_outbox.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync_outbox.h', LF will be replaced by CRLF the next time Git touches it
+diff --git a/Telegram/SourceFiles/custom_sync_client.h b/Telegram/SourceFiles/custom_sync_client.h
+index 0acea09f45..323fffa929 100644
+--- a/Telegram/SourceFiles/custom_sync_client.h
++++ b/Telegram/SourceFiles/custom_sync_client.h
+@@ -1,6 +1,7 @@
+ #pragma once
+ 
+ #include "custom_sync_record.h"
++#include "custom_sync_keyshare.h"
+ 
+ #include <QtCore/QObject>
+ #include <QtCore/QString>
+@@ -124,6 +125,11 @@ public:
+     // Serverdan yozuvlarni tortib olib (pull), ularni lokal bazaga kiritadi (merge)
+     void pullAndMerge(Fn<void(int merged, int rejected, bool hasMore, QString error)> done);
+ 
++    // Key sharing (Task 12a)
++    void listKeyWraps(Fn<void(bool ok, QVector<KeyShare::Wrap> wraps, QString error)> done);
++    void getKeyWrap(const QString &wrapId, Fn<void(bool ok, KeyShare::Wrap wrap, QString error)> done);
++    void createKeyWrap(const KeyShare::Wrap &wrap, Fn<void(bool ok, QString wrapId, QString error)> done);
++
+ private:
+     void ensureAccessToken(Fn<void(bool success)> done);
+     [[nodiscard]] QUrl makeUrl(const QString &path) const;
+diff --git a/Telegram/SourceFiles/custom_sync_outbox.cpp b/Telegram/SourceFiles/custom_sync_outbox.cpp
+index a06ee0c996..e8aa1578e8 100644
+--- a/Telegram/SourceFiles/custom_sync_outbox.cpp
++++ b/Telegram/SourceFiles/custom_sync_outbox.cpp
+@@ -407,7 +407,34 @@ void SetState(const QString &key, const QString &value) {
+ // passphrase-wrap oqimi (/api/v1/keys/wraps) va parolni kiritish oynasi talab
+ // qilinadi (keyingi vazifa). Ungacha ikkinchi qurilmani enroll qilish bir-birining
+ // yozuvlarini ocholmaydigan va record_id'lari hech qachon mos kelmaydigan
+-// ikkita mustaqil qurilma hosil qiladi — va bu haqda hech narsa ogohlantirmaydi.
++bool AdoptMasterKey(const QByteArray &masterKey) {
++    if (masterKey.size() != 32) {
++        return false;
++    }
++
++    // Agar master key allaqachon mavjud bo'lsa, uni HECH QACHON almashtirmaymiz!
++    // Avval yuborilgan barcha yozuvlar shu kalitga bog'liq; uni almashtirish
++    // butun tarixni ochib bo'lmas holga keltirib qo'yadi.
++    const auto existingProtected = GetState(QStringLiteral("master_key_protected"));
++    if (!existingProtected.isEmpty()) {
++        return false;
++    }
++
++    if (!Keystore::Available()) {
++        return false;
++    }
++
++    const auto protectedBlob = Keystore::ProtectBytes(masterKey);
++    if (!protectedBlob.has_value() || protectedBlob->isEmpty()) {
++        return false;
++    }
++
++    SetState(QStringLiteral("master_key_protected"),
++             QString::fromLatin1(protectedBlob->toBase64()));
++
++    return LoadMasterKey();
++}
++
+ bool EnsureMasterKeyCreated() {
+     // Agar master key allaqachon mavjud bo'lsa, uni HECH QACHON almashtirmaymiz!
+     // Chunki avval yuborilgan barcha yozuvlar shu kalitdan hosil qilingan;
+@@ -477,6 +504,14 @@ QByteArray MasterKey() {
+     return gMasterKey;
+ }
+ 
++QString KeyFingerprint() {
++    const auto key = MasterKey();
++    if (key.isEmpty()) {
++        return QString();
++    }
++    return Crypto::KeyFingerprint(key);
++}
++
+ QByteArray ContentKey() {
+     // Yuklash muvaffaqiyatsiz bo'lsa BO'SH qaytaramiz va buni oshkora
+     // qilamiz. Aks holda chaqiruvchi bo'sh kalit bilan HMAC hisoblab,
+diff --git a/Telegram/SourceFiles/custom_sync_outbox.h b/Telegram/SourceFiles/custom_sync_outbox.h
+index 8c36283a9e..a77c7fa58d 100644
+--- a/Telegram/SourceFiles/custom_sync_outbox.h
++++ b/Telegram/SourceFiles/custom_sync_outbox.h
+@@ -98,10 +98,14 @@ void MarkFailed(const QString &recordId, const QString &error);
+ void SetState(const QString &key, const QString &value);
+ 
+ // Master kalit boshqaruvi:
++// Serverdan ochilgan master kalitni O'RNATADI. Lokal kalit allaqachon
++// bo'lsa -- FALSE qaytaradi va hech narsani o'zgartirmaydi.
++[[nodiscard]] bool AdoptMasterKey(const QByteArray &masterKey);
+ // Faqat birinchi marta (enroll paytida) yaratiladi, mavjud bo'lsa hech qachon almashtirilmaydi.
+ [[nodiscard]] bool EnsureMasterKeyCreated();
+ [[nodiscard]] bool LoadMasterKey();
+ [[nodiscard]] QByteArray MasterKey();
++[[nodiscard]] QString KeyFingerprint();
+ [[nodiscard]] QByteArray ContentKey();
+ [[nodiscard]] QByteArray PeerKey();
+ [[nodiscard]] QByteArray AccountKey();
+

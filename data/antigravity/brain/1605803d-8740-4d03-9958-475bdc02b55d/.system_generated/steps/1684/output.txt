@@ -1,0 +1,44 @@
+
+The command exited with code 0.
+Output:
+
+  Telegram\SourceFiles\custom_db.cpp:84:static bool gPeersWithDeletedLoaded = false;
+  Telegram\SourceFiles\custom_db.cpp:85:
+> Telegram\SourceFiles\custom_db.cpp:86:// Batch write queue: SaveMessage() enqueues here; FlushPendingWrites() 
+commits all at once.
+  Telegram\SourceFiles\custom_db.cpp:87:static QVector<ActionedMessage> gPendingWrites;
+  Telegram\SourceFiles\custom_db.cpp:88:static QTimer *gFlushTimer = nullptr;
+  Telegram\SourceFiles\custom_db.cpp:879:    }
+  Telegram\SourceFiles\custom_db.cpp:880:
+> Telegram\SourceFiles\custom_db.cpp:881:    CustomSync::Outbox::Enqueue(CustomSync::Kind::GhostRead, key.accountId, 
+key.peerId, msgId, QDateTime::currentSecsSinceEpoch());
+  Telegram\SourceFiles\custom_db.cpp:882:}
+  Telegram\SourceFiles\custom_db.cpp:883:
+  Telegram\SourceFiles\custom_db.cpp:1029:    SaveActionedMessage(msg);
+  Telegram\SourceFiles\custom_db.cpp:1030:
+> Telegram\SourceFiles\custom_db.cpp:1031:    CustomSync::Outbox::Enqueue(CustomSync::Kind::Deleted, key.accountId, 
+key.peerId, msgId, msgDate > 0 ? qint64(msgDate) : QDateTime::currentSecsSinceEpoch());
+  Telegram\SourceFiles\custom_db.cpp:1032:}
+  Telegram\SourceFiles\custom_db.cpp:1033:
+  Telegram\SourceFiles\custom_db.cpp:1311:
+  Telegram\SourceFiles\custom_db.cpp:1312:    if (msg.type == u"edited"_q) {
+> Telegram\SourceFiles\custom_db.cpp:1313:        CustomSync::Outbox::Enqueue(CustomSync::Kind::Edited, msg.accountId, 
+msg.peerId, msg.msgId, msg.msgDate > 0 ? qint64(msg.msgDate) : msg.timestamp.toSecsSinceEpoch());
+  Telegram\SourceFiles\custom_db.cpp:1314:    }
+  Telegram\SourceFiles\custom_db.cpp:1315:}
+  Telegram\SourceFiles\custom_db.cpp:1557:    }
+  Telegram\SourceFiles\custom_db.cpp:1558:
+> Telegram\SourceFiles\custom_db.cpp:1559:    CustomSync::Outbox::Enqueue(CustomSync::Kind::MediaIndex, key.accountId, 
+entry.peerId, entry.msgId, entry.msgDate > 0 ? qint64(entry.msgDate) : (entry.archivedAt > 0 ? 
+qint64(entry.archivedAt) : QDateTime::currentSecsSinceEpoch()));
+  Telegram\SourceFiles\custom_db.cpp:1560:}
+  Telegram\SourceFiles\custom_db.cpp:1561:
+  Telegram\SourceFiles\custom_db.cpp:3275:    }
+  Telegram\SourceFiles\custom_db.cpp:3276:
+> Telegram\SourceFiles\custom_db.cpp:3277:    CustomSync::Outbox::Enqueue(CustomSync::Kind::Activity, key.accountId, 
+key.peerId, CustomSync::DiscriminatorFor(field), observedAt);
+  Telegram\SourceFiles\custom_db.cpp:3278:}
+  Telegram\SourceFiles\custom_db.cpp:3279:
+
+
+

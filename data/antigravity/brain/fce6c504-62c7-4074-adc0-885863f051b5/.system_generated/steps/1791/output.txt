@@ -1,0 +1,19 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\check_aggregate.py. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -12,8 +12,9 @@
+ print(f"Aggregated contact in contacts table (ID: {contact_id}):")
+ print(q(f"SELECT _id, display_name FROM contacts WHERE _id={contact_id};"))
+ 
+-print("\nSearch dialer phones for 2300701:")
+-cmd_dialer = ["adb", "-s", "R3CM90447WH", "shell", "content query --uri content://com.android.contacts/data/phones --projection display_name:data1 --where \"data1 LIKE '%2300701%'\""]
+-res = subprocess.run(cmd_dialer, capture_output=True, text=True, encoding='utf-8', errors='replace')
+-print("Dialer search result:", res.stdout.strip())
++print("\nDirect sqlite check in data table for 2300701:")
++print(q("SELECT _id, raw_contact_id, mimetype_id, data1 FROM data WHERE data1 LIKE '%2300701%';"))
++
++print("\nCheck phones view for 2300701:")
++print(q("SELECT raw_contact_id, display_name, data1 FROM view_data_usage_stat WHERE data1 LIKE '%2300701%';"))
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

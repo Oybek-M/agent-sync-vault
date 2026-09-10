@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                                              
+--------                                                              
+C:\Users\Oybek\Downloads\Odin3_v3.14.4                                
+C:\Users\Oybek\Downloads\bachelor-allows (Odina).pdf                  
+C:\Users\Oybek\Downloads\bachelor-allows(Odina).pdf                   
+C:\Users\Oybek\Downloads\bachelor-answers(Odina).pdf                  
+C:\Users\Oybek\Downloads\bachelor-answers-mandat (Odina).pdf          
+C:\Users\Oybek\Downloads\Odin3_v3.14.4.zip                            
+C:\Users\Oybek\Downloads\Odin3_v3.14.4\Odin3_v3.14.4                  
+C:\Users\Oybek\Downloads\Odin3_v3.14.4\Odin3_v3.14.4\Odin3.ini        
+C:\Users\Oybek\Downloads\Odin3_v3.14.4\Odin3_v3.14.4\Odin3_v3.14.4.exe
+
+
+

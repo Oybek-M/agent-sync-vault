@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+diff --git a/cmake b/cmake
+--- a/cmake
++++ b/cmake
+@@ -1 +1 @@
+-Subproject commit d762a382425f5932697eb9acd855d826fa8a97c9
++Subproject commit d762a382425f5932697eb9acd855d826fa8a97c9-dirty
+

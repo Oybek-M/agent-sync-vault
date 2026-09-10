@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+=== Results for Mahmud ===
+  (1942, 'Mahmudjon Aka', '| CoWorker', 'IBOS', None, '+998 99-052-63-84')
+  (2348, 'Mahmudjon', '| Kursdosh (Di)', None, None, '+998 83212007')
+  (4707, 'Mahmudxon Aka 2005', None, None, None, '+998946976762')
+  (4762, 'Mahmudxon Aka 2005', None, None, None, None)
+  (4874, 'Mahmudxon Aka 2005', None, None, None, None)
+  (5018, 'Mahmudxon Aka 2005', None, None, None, '+998946976762')
+=== Results for Mahmudjon ===
+  (1942, 'Mahmudjon Aka', '| CoWorker', 'IBOS', None, '+998 99-052-63-84')
+  (2348, 'Mahmudjon', '| Kursdosh (Di)', None, None, '+998 83212007')
+=== Results for Maxmud ===
+  (1941, 'Muslimaxon', 'Maxmudjonova', 'School', '200808', '+998 97-338-38-51')
+  (1941, 'Muslimaxon', 'Maxmudjonova', 'School', '200808', '+998 90-382-38-51')
+

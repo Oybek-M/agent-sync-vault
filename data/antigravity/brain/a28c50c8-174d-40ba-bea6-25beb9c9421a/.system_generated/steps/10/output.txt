@@ -1,0 +1,43 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\.claude
+
+
+Mode          LastWriteTime Length Name                                                             
+----          ------------- ------ ----                                                             
+d-----     5/6/26   3:11 PM        agents                                                           
+d-----    9/10/26   6:35 PM        backups                                                          
+d-----     2/3/26   4:06 PM        cache                                                            
+d-----    4/11/26   2:04 PM        debug                                                            
+d-----    2/19/26   3:50 PM        downloads                                                        
+d-----    9/10/26   5:25 PM        file-history                                                     
+d-----     9/2/26   1:37 PM        ide                                                              
+d-----    9/10/26   6:35 PM        plugins                                                          
+d-----     9/7/26   6:40 PM        projects                                                         
+d-----    7/13/26   4:12 PM        scheduled-tasks                                                  
+d-----     9/7/26   6:42 PM        security                                                         
+d-----    9/10/26   5:35 PM        session-env                                                      
+d-----    9/10/26   6:36 PM        sessions                                                         
+d-----    9/10/26   5:26 PM        shell-snapshots                                                  
+d-----     6/4/26  11:29 AM        skills                                                           
+d-----    8/30/26   2:17 PM        tasks                                                            
+d-----    9/10/26   5:36 PM        telemetry                                                        
+-a----    8/25/26  11:10 PM    435 .claude.json                                                     
+-a----    9/10/26   6:35 PM  33305 .credentials.json                                                
+-a----    9/10/26   5:45 PM     24 .last-cleanup                                                    
+-a----     5/6/26   3:12 PM   1996 CLAUDE.md                                                        
+-a----    1/16/26   7:32 AM    220 config.json                                                      
+-a----    7/19/26   4:45 PM   2862 history.jsonl                                                    
+-a----    9/10/26   6:35 PM   3532 mcp-needs-auth-cache.json                                        
+-a----    6/15/26  11:11 PM    184 policy-limits.json                                               
+-a----    6/15/26  11:11 PM      2 remote-settings.json                                             
+-a----    8/15/26   5:34 PM     89 security_warnings_state_c2e2de8a-c7c4-4a64-a258-2bd25ec52d38.json
+-a----    8/30/26   3:30 PM    106 security_warnings_state_f14e9c1c-2cd3-4891-add5-db18bbc2dd7a.json
+-a----     8/5/26   1:20 PM   1421 settings.json                                                    
+-a----    2/15/26  10:47 PM    985 stats-cache.json                                                 
+
+
+

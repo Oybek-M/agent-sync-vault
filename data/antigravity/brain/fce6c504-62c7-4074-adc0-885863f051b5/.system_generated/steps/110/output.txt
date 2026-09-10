@@ -1,0 +1,155 @@
+
+The command exited with code 1.
+Output:
+<truncated 1 lines>
+  stop-user [-w] [-f] <USER_ID>
+      Stop execution of USER_ID, not allowing it to run any
+      code until a later explicit start or switch to it.
+      -w: wait for stop-user to complete.
+      -f: force stop even if there are related users that cannot be stopped.
+  is-user-stopped <USER_ID>
+      Returns whether <USER_ID> has been stopped or not.
+  get-started-user-state <USER_ID>
+      Gets the current state of the given started user.
+  track-associations
+      Enable association tracking.
+  untrack-associations
+      Disable and clear association tracking.
+  get-uid-state <UID>
+      Gets the process state of an app given its <UID>.
+  attach-agent <PROCESS> <FILE>
+    Attach an agent to the specified <PROCESS>, which may be either a process name or a PID.
+  get-config [--days N] [--device] [--proto] [--display <DISPLAY_ID>]
+      Retrieve the configuration and any recent configurations of the device.
+      --days: also return last N days of configurations that have been seen.
+      --device: also output global device configuration info.
+      --proto: return result as a proto; does not include --days info.
+      --display: Specify for which display to run the command; if not 
+          specified then run for the default display.
+  supports-multiwindow
+      Returns true if the device supports multiwindow.
+  supports-split-screen-multi-window
+      Returns true if the device supports split screen multiwindow.
+  suppress-resize-config-changes <true|false>
+      Suppresses configuration changes due to user resizing an activity/task.
+  set-inactive [--user <USER_ID>] <PACKAGE> true|false
+      Sets the inactive state of an app.
+  get-inactive [--user <USER_ID>] <PACKAGE>
+      Returns the inactive state of an app.
+  set-standby-bucket [--user <USER_ID>] <PACKAGE> active|working_set|frequent|rare|restricted
+      Puts an app in the standby bucket.
+  get-standby-bucket [--user <USER_ID>] <PACKAGE>
+      Returns the standby bucket of an app.
+  send-trim-memory [--user <USER_ID>] <PROCESS>
+          [HIDDEN|RUNNING_MODERATE|BACKGROUND|RUNNING_LOW|MODERATE|RUNNING_CRITICAL|COMPLETE]
+      Send a memory trim event to a <PROCESS>.  May also supply a raw trim int level.
+  display [COMMAND] [...]: sub-commands for operating on displays.
+       move-stack <STACK_ID> <DISPLAY_ID>
+           Move <STACK_ID> from its current display to <DISPLAY_ID>.
+  stack [COMMAND] [...]: sub-commands for operating on activity stacks.
+       move-task <TASK_ID> <STACK_ID> [true|false]
+           Move <TASK_ID> from its current stack to the top (true) or
+           bottom (false) of <STACK_ID>.
+       list
+           List all of the activity stacks and their sizes.
+       info <WINDOWING_MODE> <ACTIVITY_TYPE>
+           Display the information about activity stack in <WINDOWING_MODE> and <ACTIVITY_TYPE>.
+       remove <STACK_ID>
+           Remove stack <STACK_ID>.
+  task [COMMAND] [...]: sub-commands for operating on activity tasks.
+       lock <TASK_ID>
+           Bring <TASK_ID> to the front and don't allow other tasks to run.
+       lock stop
+           End the current task lock.
+       resizeable <TASK_ID> [0|1|2|3]
+           Change resizeable mode of <TASK_ID> to one of the following:
+           0: unresizeable
+           1: crop_windows
+           2: resizeable
+           3: resizeable_and_pipable
+       resize <TASK_ID> <LEFT,TOP,RIGHT,BOTTOM>
+           Makes sure <TASK_ID> is in a stack with the specified bounds.
+           Forces the task to be resizeable and creates a stack if no existing stack
+           has the specified bounds.
+  update-appinfo <USER_ID> <PACKAGE_NAME> [<PACKAGE_NAME>...]
+      Update the ApplicationInfo objects of the listed packages for <USER_ID>
+      without restarting any processes.
+  write
+      Write all pending state to storage.
+  compat [COMMAND] [...]: sub-commands for toggling app-compat changes.
+         enable|disable [--no-kill] <CHANGE_ID|CHANGE_NAME> <PACKAGE_NAME>
+            Toggles a change either by id or by name for <PACKAGE_NAME>.
+            It kills <PACKAGE_NAME> (to allow the toggle to take effect) unless --no-kill is provided.
+         reset <CHANGE_ID|CHANGE_NAME> <PACKAGE_NAME>
+            Toggles a change either by id or by name for <PACKAGE_NAME>.
+            It kills <PACKAGE_NAME> (to allow the toggle to take effect).
+         enable-all|disable-all <targetSdkVersion> <PACKAGE_NAME>
+            Toggles all changes that are gated by <targetSdkVersion>.
+         reset-all [--no-kill] <PACKAGE_NAME>
+            Removes all existing overrides for all changes for 
+            <PACKAGE_NAME> (back to default behaviour).
+            It kills <PACKAGE_NAME> (to allow the toggle to take effect) unless --no-kill is provided.
+  memory-factor [command] [...]: sub-commands for overriding memory pressure factor
+         set <NORMAL|MODERATE|LOW|CRITICAL>
+            Overrides memory pressure factor. May also supply a raw int level
+         show
+            Shows the existing memory pressure factor
+         reset
+            Removes existing override for memory pressure factor
+  service-restart-backoff <COMMAND> [...]: sub-commands to toggle service restart backoff policy.
+         enable|disable <PACKAGE_NAME>
+            Toggles the restart backoff policy on/off for <PACKAGE_NAME>.
+         show <PACKAGE_NAME>
+            Shows the restart backoff policy state for <PACKAGE_NAME>.
+  get-isolated-pids <UID>
+         Get the PIDs of isolated processes with packages in this <UID>
+
+<INTENT> specifications include these flags and arguments:
+    [-a <ACTION>] [-d <DATA_URI>] [-t <MIME_TYPE>] [-i <IDENTIFIER>]
+    [-c <CATEGORY> [-c <CATEGORY>] ...]
+    [-n <COMPONENT_NAME>]
+    [-e|--es <EXTRA_KEY> <EXTRA_STRING_VALUE> ...]
+    [--esn <EXTRA_KEY> ...]
+    [--ez <EXTRA_KEY> <EXTRA_BOOLEAN_VALUE> ...]
+    [--ei <EXTRA_KEY> <EXTRA_INT_VALUE> ...]
+    [--el <EXTRA_KEY> <EXTRA_LONG_VALUE> ...]
+    [--ef <EXTRA_KEY> <EXTRA_FLOAT_VALUE> ...]
+    [--eu <EXTRA_KEY> <EXTRA_URI_VALUE> ...]
+    [--ecn <EXTRA_KEY> <EXTRA_COMPONENT_NAME_VALUE>]
+    [--eia <EXTRA_KEY> <EXTRA_INT_VALUE>[,<EXTRA_INT_VALUE...]]
+        (mutiple extras passed as Integer[])
+    [--eial <EXTRA_KEY> <EXTRA_INT_VALUE>[,<EXTRA_INT_VALUE...]]
+        (mutiple extras passed as List<Integer>)
+    [--ela <EXTRA_KEY> <EXTRA_LONG_VALUE>[,<EXTRA_LONG_VALUE...]]
+        (mutiple extras passed as Long[])
+    [--elal <EXTRA_KEY> <EXTRA_LONG_VALUE>[,<EXTRA_LONG_VALUE...]]
+        (mutiple extras passed as List<Long>)
+    [--efa <EXTRA_KEY> <EXTRA_FLOAT_VALUE>[,<EXTRA_FLOAT_VALUE...]]
+        (mutiple extras passed as Float[])
+    [--efal <EXTRA_KEY> <EXTRA_FLOAT_VALUE>[,<EXTRA_FLOAT_VALUE...]]
+        (mutiple extras passed as List<Float>)
+    [--esa <EXTRA_KEY> <EXTRA_STRING_VALUE>[,<EXTRA_STRING_VALUE...]]
+        (mutiple extras passed as String[]; to embed a comma into a string,
+         escape it using "\,")
+    [--esal <EXTRA_KEY> <EXTRA_STRING_VALUE>[,<EXTRA_STRING_VALUE...]]
+        (mutiple extras passed as List<String>; to embed a comma into a string,
+         escape it using "\,")
+    [-f <FLAG>]
+    [--grant-read-uri-permission] [--grant-write-uri-permission]
+    [--grant-persistable-uri-permission] [--grant-prefix-uri-permission]
+    [--debug-log-resolution] [--exclude-stopped-packages]
+    [--include-stopped-packages]
+    [--activity-brought-to-front] [--activity-clear-top]
+    [--activity-clear-when-task-reset] [--activity-exclude-from-recents]
+    [--activity-launched-from-history] [--activity-multiple-task]
+    [--activity-no-animation] [--activity-no-history]
+    [--activity-no-user-action] [--activity-previous-is-top]
+    [--activity-reorder-to-front] [--activity-reset-task-if-needed]
+    [--activity-single-top] [--activity-clear-task]
+    [--activity-task-on-home] [--activity-match-external]
+    [--receiver-registered-only] [--receiver-replace-pending]
+    [--receiver-foreground] [--receiver-no-abort]
+    [--receiver-include-background]
+    [--selector]
+    [<URI> | <PACKAGE> | <COMPONENT>]
+

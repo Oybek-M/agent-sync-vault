@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+total 0
+lr-x------ 1 shell shell 64 2026-09-04 01:55 0 -> /dev/null
+lrwx------ 1 shell shell 64 2026-09-04 01:55 1 -> socket:[67521]
+lrwx------ 1 shell shell 64 2026-09-04 01:55 2 -> socket:[67523]
+lrwx------ 1 shell shell 64 2026-09-04 01:55 3 -> socket:[76340]
+

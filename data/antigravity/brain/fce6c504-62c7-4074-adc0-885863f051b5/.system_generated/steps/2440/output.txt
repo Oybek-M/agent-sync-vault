@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+iPhone transactions: [('2024-11-12', '2026-08-10', 3087)]
+

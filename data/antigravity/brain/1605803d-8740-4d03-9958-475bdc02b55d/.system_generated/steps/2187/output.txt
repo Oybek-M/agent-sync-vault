@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+commit dc9a434aa142cce7c2b7a9e964f4f1a21a0501bc
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Sat Sep 5 21:09:34 2026 +0500
+
+    Implement tombstone synchronization and schema v15 record mapping
+    
+    Tombstones require resolving a metadata hash (record_id) back to local records, which previously lacked an inverse lookup table. Schema v15 introduces sync_record_map to bridge record_id to local primary keys across outbox capture and incoming merges, with a composite lookup index for activity entry reverse resolution.
+    
+    Applying incoming tombstones selectively purges target records without destroying independent archive entries for the same message ID, and invalidates all corresponding in-memory caches to prevent stale reads. Unresolved tombstones arriving prior to their targets are tracked in pending_tombstones to reject late-arriving records, and the pull cursor is reset once to backfill any tombstones bypassed in prior passes. Tombstone production is strictly scoped to user deletion of activity history entries to avoid conflating local Telegram deletions or bulk wipes with distributed archive deletions.
+
+ .../SourceFiles/custom_activity_history_box.cpp    |  21 +++
+ Telegram/SourceFiles/custom_db.cpp                 | 182 +++++++++++++++++++++
+ Telegram/SourceFiles/custom_db.h                   |  14 +-
+ Telegram/SourceFiles/custom_sync_client.cpp        | 123 +++++++++++++-
+ Telegram/SourceFiles/custom_sync_outbox.cpp        | 124 ++++++++++++++
+ Telegram/SourceFiles/custom_sync_outbox.h          |  31 ++++
+ 6 files changed, 490 insertions(+), 5 deletions(-)
+

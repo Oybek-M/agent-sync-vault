@@ -1,0 +1,34 @@
+
+The command exited with code 0.
+Output:
+commit 9b18631858474f142c558a982aba91ed5e2ccb56
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 12:12:17 2026 +0500
+
+    Implement sync orchestrator on the main thread
+    
+    The sync orchestrator coordinates periodic push and pull cycles to keep
+    local captured data synchronized with the multi-device sync server.
+    The loop runs strictly on the main thread via QTimer because
+    QNetworkAccessManager is not thread-safe and must live on the GUI
+    thread, and database writes via custom_db touch unguarded buffers like
+    gPendingWrites.
+    
+    An inFlight guard prevents overlapping network ticks from re-selecting
+    and duplicate-pushing pending outbox records. Each cycle executes push
+    before pull to preserve observation timestamps, and pull is attempted even
+    if push encounters failures. Consecutive fast cycles are bounded when
+    hasMore is returned by the server, and exponential cycle-level backoff
+    is applied on persistent server outages. The pure decision policy
+    NextAction is isolated and verified with selftest test cases.
+
+ Telegram/CMakeLists.txt                     |   2 +
+ Telegram/SourceFiles/custom_sync.cpp        | 238 ++++++++++++++++++++++++++++
+ Telegram/SourceFiles/custom_sync.h          |  88 ++++++++++
+ Telegram/SourceFiles/custom_sync_client.cpp |   9 +-
+ Telegram/SourceFiles/custom_sync_client.h   |   2 +-
+ Telegram/SourceFiles/main/main_session.cpp  |   5 +
+ tools/sync-selftest/CMakeLists.txt          |   3 +
+ tools/sync-selftest/main.cpp                | 144 +++++++++++++++++
+ 8 files changed, 485 insertions(+), 6 deletions(-)
+

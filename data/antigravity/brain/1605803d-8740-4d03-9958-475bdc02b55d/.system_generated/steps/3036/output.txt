@@ -1,0 +1,51 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_cloud_password.cpp","LineNumber":173,"LineContent":"\t\tusing Flag = MTPDaccount_passwordInputSettings::Flag;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_cloud_password.cpp","LineNumber":191,"LineContent":"\t\tconst auto settings = MTP_account_passwordInputSettings("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_cloud_password.cpp","LineNumber":409,"LineContent":"\t\tconst auto settings = MTP_account_passwordInputSettings("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_cloud_password.cpp","LineNumber":410,"LineContent":"\t\t\tMTP_flags(MTPDaccount_passwordInputSettings::Flag::f_email),"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_cloud_password.cpp","LineNumber":474,"LineContent":"\t\tusing Flag = MTPDaccount_passwordInputSettings::Flag;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_cloud_password.cpp","LineNumber":479,"LineContent":"\t\tconst auto settings = MTP_account_passwordInputSettings("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.h","LineNumber":21,"LineContent":"class PasswordInput;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.cpp","LineNumber":719,"LineContent":"\tQPointer\u003cUi::PasswordInput\u003e _password;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.cpp","LineNumber":1695,"LineContent":"\t_password = Ui::CreateChild\u003cUi::PasswordInput\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.cpp","LineNumber":1697,"LineContent":"\t\tst::connectionPasswordInputField,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\connection_box.style","LineNumber":18,"LineContent":"connectionPasswordInputField: InputField(defaultInputField) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\crash_report_window.cpp","LineNumber":1152,"LineContent":", _passwordInput(this, true)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\crash_report_window.cpp","LineNumber":1171,"LineContent":"\t_passwordInput.setText(password);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\crash_report_window.cpp","LineNumber":1191,"LineContent":"\t_passwordInput.setGeometry(_passwordLabel.x(), _passwordLabel.y() + _passwordLabel.height(), width() - padding - _passwordLabel.x(), _passwordInput.height());"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\crash_report_window.cpp","LineNumber":1198,"LineContent":"\tQString host = _hostInput.text().trimmed(), port = _portInput.text().trimmed(), username = _usernameInput.text().trimmed(), password = _passwordInput.text().trimmed();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\crash_report_window.cpp","LineNumber":1233,"LineContent":"\t_passwordInput.updateGeometry();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\crash_report_window.cpp","LineNumber":1234,"LineContent":"\t_passwordInput.resize(_passwordInput.sizeHint());"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\crash_report_window.h","LineNumber":207,"LineContent":"\tPreLaunchInput _hostInput, _portInput, _usernameInput, _passwordInput;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":826,"LineContent":"\tconst auto flags = MTPDaccount_passwordInputSettings::Flag::f_new_algo"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":827,"LineContent":"\t\t| MTPDaccount_passwordInputSettings::Flag::f_new_password_hash"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":828,"LineContent":"\t\t| MTPDaccount_passwordInputSettings::Flag::f_hint"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":829,"LineContent":"\t\t| MTPDaccount_passwordInputSettings::Flag::f_email;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":832,"LineContent":"\t\tMTP_account_passwordInputSettings("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":856,"LineContent":"\tusing Flag = MTPDaccount_passwordInputSettings::Flag;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":863,"LineContent":"\tconst auto settings = MTP_account_passwordInputSettings("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":969,"LineContent":"\tusing Flag = MTPDaccount_passwordInputSettings::Flag;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":972,"LineContent":"\t\tMTP_account_passwordInputSettings("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":1009,"LineContent":"\tauto flags = MTPDaccount_passwordInputSettings::Flag::f_new_algo"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":1010,"LineContent":"\t\t| MTPDaccount_passwordInputSettings::Flag::f_new_password_hash"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":1011,"LineContent":"\t\t| MTPDaccount_passwordInputSettings::Flag::f_hint;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":1015,"LineContent":"\t\tflags |= MTPDaccount_passwordInputSettings::Flag::f_new_secure_settings;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":1026,"LineContent":"\t\tMTP_account_passwordInputSettings("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.cpp","LineNumber":1281,"LineContent":"\t\t\t\tMTPaccount_PasswordInputSettings()"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.h","LineNumber":24,"LineContent":"class PasswordInput;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.h","LineNumber":176,"LineContent":"\tobject_ptr\u003cUi::PasswordInput\u003e _oldPasscode;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.h","LineNumber":177,"LineContent":"\tobject_ptr\u003cUi::PasswordInput\u003e _newPasscode;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\passcode_box.h","LineNumber":178,"LineContent":"\tobject_ptr\u003cUi::PasswordInput\u003e _reenterPasscode;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\window\\window_unlock_passcode_box.cpp","LineNumber":47,"LineContent":"\t\tnot_null\u003cUi::PasswordInput*\u003e field,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\window\\window_session_controller.cpp","LineNumber":4096,"LineContent":"\t\t\tshowSettings(Settings::CloudPasswordInputId());"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\window\\window_lock_widgets.h","LineNumber":21,"LineContent":"class PasswordInput;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\window\\window_lock_widgets.h","LineNumber":99,"LineContent":"\tobject_ptr\u003cUi::PasswordInput\u003e _passcode;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\mtproto\\scheme\\api.tl","LineNumber":678,"LineContent":"account.passwordInputSettings#c23727c9 flags:# new_algo:flags.0?PasswordKdfAlgo new_password_hash:flags.0?bytes hint:flags.0?string email:flags.1?string new_secure_settings:flags.2?SecureSecretSettings = account.PasswordInputSettings;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\mtproto\\scheme\\api.tl","LineNumber":2301,"LineContent":"auth.recoverPassword#37096c70 flags:# code:string new_settings:flags.0?account.PasswordInputSettings = auth.Authorization;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\mtproto\\scheme\\api.tl","LineNumber":2343,"LineContent":"account.updatePasswordSettings#a59b102f password:InputCheckPasswordSRP new_settings:account.PasswordInputSettings = Bool;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\webauthn\\webauthn_common.cpp","LineNumber":175,"LineContent":"\t\tconst auto field = Ui::CreateChild\u003cUi::PasswordInput\u003e("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\settings\\sections\\settings_privacy_security.cpp","LineNumber":591,"LineContent":"\t\t\t\tshowOther(CloudPasswordInputId());"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\passport\\passport_form_controller.cpp","LineNumber":1109,"LineContent":"\tusing Flag = MTPDaccount_passwordInputSettings::Flag;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\passport\\passport_form_controller.cpp","LineNumber":1112,"LineContent":"\t\tMTP_account_passwordInputSettings("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\passport\\passport_form_controller.cpp","LineNumber":2319,"LineContent":"\tusing Flag = MTPDaccount_passwordInputSettings::Flag;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\passport\\passport_form_controller.cpp","LineNumber":2322,"LineContent":"\t\tMTP_account_passwordInputSettings("}
+(...24 more results not shown)

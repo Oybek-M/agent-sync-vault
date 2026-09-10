@@ -1,0 +1,21 @@
+The search for ""su_request_timeout" site:github.com/topjohnwu/Magisk inurl:cpp OR inurl:native" returned the following summary:
+The string `su_request_timeout` is defined as a constant in the Magisk codebase within the `Config.kt` file[1].
+
+It is located at:
+`app/core/src/main/java/com/topjohnwu/magisk/core/Config.kt`[1][2]
+
+```kotlin
+// From Magisk/app/core/src/main/java/com/topjohnwu/magisk/core/Config.kt
+object Key {
+    // ...
+    const val SU_REQUEST_TIMEOUT = "su_request_timeout"
+    // ...
+}
+```
+
+This constant is part of the Magisk app's configuration settings[1]. As it is defined in a Kotlin file (`.kt`) within the app's core module, it does not appear in `cpp` or `native` source directories[1][3].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDPlZ5jFlQuXnqaBKyLv1Phuz81E8xEry6ePRV6Knyqo-LqZnB4-z4eY3juCB12ZUi1v2TNpY7MFnfGhCzEdnK3LneQyWL4rlHFS-wD9v3TI-4vXbv4Hlm-n-Aa3P0XlZJ-G2v-4mBDeIZyX8NhYjTU-agjx9-22jH2o3NXGpHiwti7ZkeLm4cpP94UkEHVEHZgSxHwlBNdk__-W0SdHeB)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDPlZ5jFlQuXnqaBKyLv1Phuz81E8xEry6ePRV6Knyqo-LqZnB4-z4eY3juCB12ZUi1v2TNpY7MFnfGhCzEdnK3LneQyWL4rlHFS-wD9v3TI-4vXbv4Hlm-n-Aa3P0XlZJ-G2v-4mBDeIZyX8NhYjTU-agjx9-22jH2o3NXGpHiwti7ZkeLm4cpP94UkEHVEHZgSxHwlBNdk__-W0SdHeB)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDPlZ5jFlQuXnqaBKyLv1Phuz81E8xEry6ePRV6Knyqo-LqZnB4-z4eY3juCB12ZUi1v2TNpY7MFnfGhCzEdnK3LneQyWL4rlHFS-wD9v3TI-4vXbv4Hlm-n-Aa3P0XlZJ-G2v-4mBDeIZyX8NhYjTU-agjx9-22jH2o3NXGpHiwti7ZkeLm4cpP94UkEHVEHZgSxHwlBNdk__-W0SdHeB)

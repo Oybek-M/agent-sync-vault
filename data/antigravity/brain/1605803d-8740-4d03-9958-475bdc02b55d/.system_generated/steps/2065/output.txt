@@ -1,0 +1,4 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3277,"LineContent":"    CustomSync::Outbox::Enqueue(CustomSync::Kind::Activity, key.accountId, key.peerId, CustomSync::DiscriminatorFor(field), observedAt);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync_record.cpp","LineNumber":66,"LineContent":"qint64 DiscriminatorFor(const QString \u0026text) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync_record.h","LineNumber":77,"LineContent":"[[nodiscard]] qint64 DiscriminatorFor(const QString \u0026text);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync_payload.cpp","LineNumber":126,"LineContent":"        if (CustomSync::DiscriminatorFor(field) == entry.msgId) {"}

@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+Name              Length
+----              ------
+Manifest.plist    391526
+Manifest.db    141778960
+Status.plist         189
+Info.plist       9082677
+apps.json        1995033
+desktop.xml        72508
+
+
+

@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+agent-sync.ps1 successfully updated with clean error handling
+

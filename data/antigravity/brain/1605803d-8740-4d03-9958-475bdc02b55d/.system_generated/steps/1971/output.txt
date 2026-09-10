@@ -1,0 +1,121 @@
+
+The command exited with code 1.
+Output:
+<truncated 1 lines>
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Oybek\...grams\Microsoft:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\Users\Oybek\.dotnet\tools : The term 'C:\Users\Oybek\.dotnet\tools' is not recognized as the name of a cmdlet, 
+function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the 
+path is correct and try again.
+At line:1 char:4094
++ ... l\Programs\Microsoft VS Code\bin;C:\Users\Oybek\.dotnet\tools;C:\ffmp ...
++                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Oybek\.dotnet\tools:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\ffmpeg\bin : The term 'C:\ffmpeg\bin' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:4123
++ ... rosoft VS Code\bin;C:\Users\Oybek\.dotnet\tools;C:\ffmpeg\bin;C:\User ...
++                                                     ~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\ffmpeg\bin:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\Users\Oybek\AppData\Local\Programs\Antigravity\bin : The term 
+'C:\Users\Oybek\AppData\Local\Programs\Antigravity\bin' is not recognized as the name of a cmdlet, function, script 
+file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct 
+and try again.
+At line:1 char:4137
++ ... \ffmpeg\bin;C:\Users\Oybek\AppData\Local\Programs\Antigravity\bin;C:\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Oybek\...Antigravity\bin:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\Users\Oybek\AppData\Roaming\npm : The term 'C:\Users\Oybek\AppData\Roaming\npm' is not recognized as the name of a 
+cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify 
+that the path is correct and try again.
+At line:1 char:4191
++ ... l\Programs\Antigravity\bin;C:\Users\Oybek\AppData\Roaming\npm;C:\User ...
++                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Oybek\AppData\Roaming\npm:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\Users\Oybek\AppData\Local\Programs\Warp\bin : The term 'C:\Users\Oybek\AppData\Local\Programs\Warp\bin' is not 
+recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if 
+a path was included, verify that the path is correct and try again.
+At line:1 char:4226
++ ... ta\Roaming\npm;C:\Users\Oybek\AppData\Local\Programs\Warp\bin;C:\Prog ...
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Oybek\...ograms\Warp\bin:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\Program : The term 'C:\Program' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:4273
++ ... npm;C:\Users\Oybek\AppData\Local\Programs\Warp\bin;C:\Program Files\G ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+x86 : The term 'x86' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:4315
++ ... ograms\Warp\bin;C:\Program Files\Go\bin;C:\Program Files (x86)\Nmap;C ...
++                                                               ~~~
+    + CategoryInfo          : ObjectNotFound: (x86:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\Program : The term 'C:\Program' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:4325
++ ... :\Program Files\Go\bin;C:\Program Files (x86)\Nmap;C:\Program Files\C ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\Ngrok : The term 'C:\Ngrok' is not recognized as the name of a cmdlet, function, script file, or operable program. 
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:4352
++ ... \Program Files (x86)\Nmap;C:\Program Files\CMake\bin;C:\Ngrok;C:\MinG ...
++                                                          ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Ngrok:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\MinGW\bin : The term 'C:\MinGW\bin' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:4361
++ ... s (x86)\Nmap;C:\Program Files\CMake\bin;C:\Ngrok;C:\MinGW\bin;C:\User ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\MinGW\bin:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\Users\Oybek\AppData\Local\Programs\Antigravity : The term 'C:\Users\Oybek\AppData\Local\Programs\Antigravity' is 
+not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or 
+if a path was included, verify that the path is correct and try again.
+At line:1 char:4374
++ ... :\MinGW\bin;C:\Users\Oybek\AppData\Local\Programs\Antigravity IDE\bin ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Oybek\...ams\Antigravity:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+C:\Users\Oybek\AppData\Local\Microsoft\WinGet\Packages\Google.PlatformTools_Microsoft.Winget.Source_8wekyb3d8bbwe\platf
+orm-tools : The term 'C:\Users\Oybek\AppData\Local\Microsoft\WinGet\Packages\Google.PlatformTools_Microsoft.Winget.Sour
+ce_8wekyb3d8bbwe\platform-tools' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:4432
++ ... ity IDE\bin;C:\Users\Oybek\AppData\Local\Microsoft\WinGet\Packages\Go ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Oybek\...\platform-tools:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+& : The term 'C:\TBuild\st-build\Release\sync_selftest.exe' is not recognized as the name of a cmdlet, function, 
+script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is 
+correct and try again.
+At line:1 char:4565
++ ... form-tools;; & 'C:\TBuild\st-build\Release\sync_selftest.exe' 'C:\TBu ...
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\TBuild\st-bu...nc_selftest.exe:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

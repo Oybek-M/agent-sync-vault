@@ -1,0 +1,20 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2292
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2292.log
+Log output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+1
+XSG
+package:com.samsung.android.knox.containercore
+package:com.samsung.android.knox.kpecore
+package:com.samsung.android.knox.pushmanager
+package:com.samsung.android.knox.attestation
+package:com.samsung.android.knox.containeragent
+package:com.sec.android.gallery3d
+package:com.samsung.knox.securefolder
+package:com.fast.free.unblock.secure.vpn
+package:com.samsung.android.knox.analytics.uploader
+package:com.knox.vpn.proxyhandler
+
+Last progress: 2s ago

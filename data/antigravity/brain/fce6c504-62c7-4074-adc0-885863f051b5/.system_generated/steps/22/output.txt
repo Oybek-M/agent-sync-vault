@@ -1,0 +1,70 @@
+
+The command exited with code 0.
+Output:
+START_TAG: str_1310740 []
+START_TAG: str_1310740 []
+END_TAG: uses-sdk
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+END_TAG: uses-permission
+START_TAG: str_1310740 []
+START_TAG: str_1310740 []
+START_TAG: str_1310740 []
+START_TAG: str_1310740 []
+END_TAG: action
+START_TAG: str_1310740 []
+END_TAG: category
+END_TAG: intent-filter
+END_TAG: activity
+START_TAG: str_1310740 []
+END_TAG: service
+START_TAG: str_1310740 []
+END_TAG: service
+START_TAG: str_1310740 []
+END_TAG: provider
+START_TAG: str_1310740 []
+START_TAG: str_1310740 []
+START_TAG: str_1310740 []
+END_TAG: action
+START_TAG: str_1310740 []
+END_TAG: action
+END_TAG: intent-filter
+START_TAG: str_1310740 []
+START_TAG: str_1310740 []
+END_TAG: action
+START_TAG: str_1310740 []
+END_TAG: action
+START_TAG: str_1310740 []
+END_TAG: data
+END_TAG: intent-filter
+END_TAG: receiver
+START_TAG: str_1310740 []
+START_TAG: str_1310740 []
+START_TAG: str_1310740 []
+END_TAG: action
+START_TAG: str_1310740 []
+END_TAG: category
+END_TAG: intent-filter
+END_TAG: activity
+END_TAG: application
+END_TAG: manifest
+

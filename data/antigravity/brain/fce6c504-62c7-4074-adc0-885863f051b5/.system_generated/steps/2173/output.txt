@@ -1,0 +1,28 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 7
+    cur.execute(" SELECT relativePath FROM Files WHERE domain=CameraRollDomain AND relativePath LIKE Media/DCIM/% AND flags=1
+                ^
+SyntaxError: unterminated string literal (detected at line 7)
+\)
+paths = [r[0] for r in cur.fetchall()]
+basenames = [os.path.basename(p) for p in paths]
+print(f'Total paths: {len(paths)}, Unique basenames: {len(set(basenames))}, Duplicates: {len(paths) - 
+len(set(basenames))}')
+ : The term '\)
+paths = [r[0] for r in cur.fetchall()]
+basenames = [os.path.basename(p) for p in paths]
+print(f'Total paths: {len(paths)}, Unique basenames: {len(set(basenames))}, Duplicates: {len(paths) - 
+len(set(basenames))}')
+' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the 
+name, or if a path was included, verify that the path is correct and try again.
+At line:7 char:127
++ ... ameraRollDomain' AND relativePath LIKE 'Media/DCIM/%' AND flags=1;\")
++                                                                       ~~~
+    + CategoryInfo          : ObjectNotFound: (\)
+paths = [r[0...basenames))}')
+:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

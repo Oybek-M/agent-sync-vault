@@ -1,0 +1,34 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-3349
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-3349.log
+Log output:
+<truncated 111 lines>
+nwrap/Parser) tekshirilmoqda:
+  ok   keyshare/roundtrip/wrapType
+  ok   keyshare/roundtrip/label
+  ok   keyshare/roundtrip/iterations
+  ok   keyshare/roundtrip/has_value
+  ok   keyshare/roundtrip/key_match
+  ok   keyshare/wrong_passphrase/empty
+  ok   keyshare/tampered_wrappedKey/empty
+  ok   keyshare/tampered_salt/empty
+  ok   keyshare/fresh_salt_different
+  ok   keyshare/fresh_nonce_different
+  ok   keyshare/fresh_unwrap1_match
+  ok   keyshare/fresh_unwrap2_match
+  ok   keyshare/custom_iterations/has_value
+  ok   keyshare/custom_iterations/key_match
+  ok   keyshare/parsing/error_empty
+  ok   keyshare/parsing/wrap_id
+  ok   keyshare/parsing/wrap_type
+  ok   keyshare/parsing/label
+  ok   keyshare/parsing/iterations
+  ok   keyshare/parsing/salt_bytes
+  ok   keyshare/parsing/nonce_bytes
+  ok   keyshare/parsing/wrapped_key_bytes
+  ok   keyshare/parsing/base64_not_hex
+keyshare natijasi: 7/7 holat muvaffaqiyatli o'tdi.
+
+Barcha vektorlar va tekshiruvlar mos keldi.
+
+Last progress: 8s ago

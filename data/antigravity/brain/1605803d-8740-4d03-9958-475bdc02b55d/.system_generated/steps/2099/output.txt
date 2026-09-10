@@ -1,0 +1,106 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_db.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -2418,6 +2418,100 @@
+ }
+ 
+ // ---------------------------------------------------------------------------
++// Tombstone / sync delete support (Task 7c)
++// ---------------------------------------------------------------------------
++
++bool DeleteDeletedMessageForSync(const PeerKey &key, long long msgId) {
++    Init();
++    if (!gDb) return false;
++
++    // 1. SQLite'dan faqat type='deleted' qatorini o'chirish (PermanentlyDeleteMessage ishlatilmaydi)
++    sqlite3_stmt *stmt = nullptr;
++    if (sqlite3_prepare_v2(gDb,
++            "DELETE FROM actioned_messages WHERE account_id = ? AND peer_id = ? AND msg_id = ? AND type = 'deleted'",
++            -1, &stmt, nullptr) == SQLITE_OK) {
++        sqlite3_bind_int64(stmt, 1, key.accountId);
++        bindText(stmt, 2, key.peerId);
++        sqlite3_bind_int64(stmt, 3, msgId);
++        sqlite3_step(stmt);
++        sqlite3_finalize(stmt);
++    }
++
++    // 2. In-memory keshlarni tozalash (gDeletedCache va gPeersWithDeleted)
++    {
++        QMutexLocker locker(&gCacheMutex);
++        if (gDeletedCache.contains(key)) {
++            gDeletedCache[key].remove(msgId);
++            if (gDeletedCache[key].isEmpty() && gLoadedPeers.contains(key)) {
++                gPeersWithDeleted.remove(key);
++            }
++        }
++    }
++
++    // 3. Hali yozilmagan buferlangan xabarlarni o'chirish
++    gPendingWrites.erase(
++        std::remove_if(gPendingWrites.begin(), gPendingWrites.end(),
++            [&](const ActionedMessage &m) {
++                return m.peerId == key.peerId && m.msgId == msgId && m.accountId == key.accountId && m.type == u"deleted"_q;
++            }),
++        gPendingWrites.end());
++
++    return true;
++}
++
++bool DeleteEditedMessageForSync(const PeerKey &key, long long msgId) {
++    Init();
++    if (!gDb) return false;
++
++    // 1. SQLite'dan faqat type='edited' qatorini o'chirish (PermanentlyDeleteMessage ishlatilmaydi)
++    sqlite3_stmt *stmt = nullptr;
++    if (sqlite3_prepare_v2(gDb,
++            "DELETE FROM actioned_messages WHERE account_id = ? AND peer_id = ? AND msg_id = ? AND type = 'edited'",
++            -1, &stmt, nullptr) == SQLITE_OK) {
++        sqlite3_bind_int64(stmt, 1, key.accountId);
++        bindText(stmt, 2, key.peerId);
++        sqlite3_bind_int64(stmt, 3, msgId);
++        sqlite3_step(stmt);
++        sqlite3_finalize(stmt);
++    }
++
++    // 2. In-memory keshni tozalash (gEditedCache)
++    {
++        QMutexLocker locker(&gCacheMutex);
++        if (gEditedCache.contains(key)) {
++            gEditedCache[key].remove(msgId);
++        }
++    }
++
++    // 3. Hali yozilmagan buferlangan xabarlarni o'chirish
++    gPendingWrites.erase(
++        std::remove_if(gPendingWrites.begin(), gPendingWrites.end(),
++            [&](const ActionedMessage &m) {
++                return m.peerId == key.peerId && m.msgId == msgId && m.accountId == key.accountId && m.type == u"edited"_q;
++            }),
++        gPendingWrites.end());
++
++    return true;
++}
++
++bool DeleteMediaIndexForSync(const PeerKey &key, long long msgId) {
++    Init();
++    if (!gDb) return false;
++
++    sqlite3_stmt *stmt = nullptr;
++    if (sqlite3_prepare_v2(gDb,
++            "DELETE FROM media_index WHERE account_id = ? AND peer_id = ? AND msg_id = ?",
++            -1, &stmt, nullptr) == SQLITE_OK) {
++        sqlite3_bind_int64(stmt, 1, key.accountId);
++        bindText(stmt, 2, key.peerId);
++        sqlite3_bind_int64(stmt, 3, msgId);
++        sqlite3_step(stmt);
++        sqlite3_finalize(stmt);
++    }
++    return true;
++}
++
++// ---------------------------------------------------------------------------
+ // Export / Import
+ // ---------------------------------------------------------------------------
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

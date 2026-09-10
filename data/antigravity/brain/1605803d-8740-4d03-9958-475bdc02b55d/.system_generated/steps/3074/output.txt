@@ -1,0 +1,2 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\lib_ui\\ui\\layers\\generic_box.h","LineNumber":30,"LineContent":"\tGenericBox("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\lib_ui\\ui\\layers\\generic_box.h","LineNumber":222,"LineContent":"inline GenericBox::GenericBox("}

@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+=== 1. Google account (oybekmuxtaraliyev@gmail.com) raw_contacts count ===
+Total Google raw_contacts: 1745
+
+=== 2. Total unique phone numbers on device ===
+Total phone records: 
+
+=== 3. Contacts with phone numbers in contacts table (what Dialer displays) ===
+Total contacts with phone numbers: 1070
+
+=== 4. Testing sample imported Telegram contacts in Google account ===
+ - 'tirkashev': 
+ - 'firdavs': 
+ - 'shohruh': 
+ - 'abdulaziz macbook': 
+ - 'kurbanov': 
+ - 'Zohidillo': 
+ - 'Mubina': 
+

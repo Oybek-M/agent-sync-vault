@@ -1,0 +1,6 @@
+{
+  "summary": "Implementation plan for Task 6b: Authorization Roles and Immediate Revocation. Covers migrations, DeviceService adjustments, JWT issuer roles, endpoint authorization filters, in-memory revocation cache, and 6 integration tests.",
+  "updatedAt": "2026-08-27T09:05:13.110400800Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

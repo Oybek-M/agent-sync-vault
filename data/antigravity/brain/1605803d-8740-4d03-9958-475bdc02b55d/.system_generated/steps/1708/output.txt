@@ -1,0 +1,4 @@
+{"File":"C:\\TBuild\\tdesktop\\docs\\superpowers\\plans\\02-task7a-prompt.md","LineNumber":176,"LineContent":"--- `activity` ---  spec §3.2: `{field, old_value, has_old_value, new_value}`"}
+{"File":"C:\\TBuild\\tdesktop\\docs\\superpowers\\plans\\02-task7a-prompt.md","LineNumber":203,"LineContent":"`has_old_value` is `old_value IS NOT NULL` — read it from the column's"}
+{"File":"C:\\TBuild\\tdesktop\\docs\\superpowers\\plans\\02-task7a-prompt.md","LineNumber":346,"LineContent":"  - `has_old_value` comes from SQL NULL, not from an empty string"}
+{"File":"C:\\TBuild\\tdesktop\\docs\\superpowers\\specs\\2026-07-29-multi-device-sync-backend-design.md","LineNumber":564,"LineContent":"| `activity` | 0 | `{field, old_value, has_old_value, new_value}` |"}

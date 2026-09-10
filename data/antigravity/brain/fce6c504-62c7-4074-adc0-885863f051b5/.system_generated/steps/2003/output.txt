@@ -1,0 +1,22 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 5
+    cmd = ['adb', '-s', 'R3CM90447WH', 'shell', f" su -c \\\/data/user/0/com.zalexdev.stryker/files/sqlite3
+                                                ^
+SyntaxError: unterminated f-string literal (detected at line 5)
+\)
+    print(f' - {s}: {res}')
+ : The term '\)
+    print(f' - {s}: {res}')
+' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the 
+name, or if a path was included, verify that the path is correct and try again.
+At line:20 char:130
++ ...  account_id=3 AND display_name LIKE '%{s}%' AND deleted=0 LIMIT 1;\")
++                                                                       ~~~
+    + CategoryInfo          : ObjectNotFound: (\)
+    print(f' - {s}: {res}')
+:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

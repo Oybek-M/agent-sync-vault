@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+Contact_id from raw_contacts for 6509:
+CID: 6710
+
+Row in contacts table for CID:
+6710|6222||||0|0|0|0||0|0|1|1142i2c9364f18f089dcb.1196r6466-5C46383A303A4040462A3E2A50524C3652444654.1142i3888b67d0bc4c135.1142i4b48542e8ff4b5af||1788633322486|0|0|0|4||0||3|7|0||||||0|||
+
+Search contacts table by name Zohidillo:
+
+

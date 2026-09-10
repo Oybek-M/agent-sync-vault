@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+Count for account_id=3 (oybekmuxtaraliyev@gmail.com):
+1126
+
+Recent raw_contacts in account_id=3:
+6467||1
+6465||0
+6464||0
+6318|Abdujalil Aka | Holis Service|0
+6317|Bunyodbek Ibrat|0
+

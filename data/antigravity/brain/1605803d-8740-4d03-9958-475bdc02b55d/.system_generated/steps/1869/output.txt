@@ -1,0 +1,25 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_outbox.h. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -25,6 +25,19 @@
+ // Hozircha doim false qaytaradi — soxta record_id yozilishining oldini oladi (K5).
+ [[nodiscard]] bool KeysAvailable();
+ 
++// Merge davomida enqueue'ni o'chiradi. THREAD_LOCAL bo'lishi SHART:
++// merge sync oqimida ishlaydi, foydalanuvchi esa ayni paytda UI
++// oqimida xabar o'chirishi mumkin -- global bayroq o'sha haqiqiy
++// hodisani ham yutib yuborardi.
++class MergeGuard {
++public:
++    MergeGuard();
++    ~MergeGuard();
++    MergeGuard(const MergeGuard &) = delete;
++    MergeGuard &operator=(const MergeGuard &) = delete;
++};
++[[nodiscard]] bool MergeInProgress();
++
+ // Navbatga qo'shadi. KeysAvailable() false bo'lsa hech narsa qilmaydi (bazaga tegmaydi).
+ // Bu funksiya custom_db.cpp dagi capture funksiyalarining OXIRIDA chaqiriladi.
+ void Enqueue(
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

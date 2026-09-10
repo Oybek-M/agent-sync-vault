@@ -1,0 +1,15 @@
+
+The command exited with code 1.
+Output:
+iphone_money_real integrity: [('ok',)]
+Transaction dates in real db: [(753085403, 808081151.694997)]
+
+Extracting Documents/temp/tempCloudDB.sqlite...
+WARN: decrypted 1392640 bytes of 'C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\iphone_tempCloudDB.sqlite', expected 1454080 bytes!
+tempCloudDB integrity: [('ok',)]
+Traceback (most recent call last):
+  File "C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\check_mm_integrity.py", line 27, in <module>
+    cur2.execute("SELECT count(*) FROM ZINOUTCOME;")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: ZINOUTCOME
+

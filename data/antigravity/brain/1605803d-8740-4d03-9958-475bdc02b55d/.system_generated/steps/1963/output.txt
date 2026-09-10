@@ -1,0 +1,12 @@
+
+The command exited with code 1.
+Output:
+tools\sync-selftest\build\Release\sync_selftest.exe : The module 'tools' could not be loaded. For more information, 
+run 'Import-Module tools'.
+At line:1 char:1
++ tools\sync-selftest\build\Release\sync_selftest.exe
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (tools\sync-self...nc_selftest.exe:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CouldNotAutoLoadModule
+ 
+

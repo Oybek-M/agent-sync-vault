@@ -1,0 +1,28 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":293,"LineContent":"\tconst auto accountId = qint64(session-\u003euserId().bare);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":380,"LineContent":"\tpending.accountId = qint64(session-\u003euserId().bare);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":451,"LineContent":"\t\tCustomDB::PeerKey{qint64(session-\u003euserId().bare), peerId}, field, hadPrevious, oldValue, newValue, observedAt);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":638,"LineContent":"\t\t\t\tCustomDB::PeerKey{ qint64(session-\u003euserId().bare), peerId2 },"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":680,"LineContent":"\tconst auto accountId = qint64(session-\u003euserId().bare);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_archive.cpp","LineNumber":328,"LineContent":"\t\t\tqint64(item-\u003ehistory()-\u003esession().userId().bare),"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_archive.cpp","LineNumber":574,"LineContent":"\trow.accountId = qint64(item-\u003ehistory()-\u003esession().userId().bare);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_archive.cpp","LineNumber":612,"LineContent":"\tconst auto peers = CustomDB::GetPeersWithDeletedMessages(qint64(session-\u003euserId().bare));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\message_field.cpp","LineNumber":93,"LineContent":"\t\tconst auto id = session-\u003euserId().bare;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\message_field.cpp","LineNumber":381,"LineContent":"\t\t+ QString::number(user-\u003esession().userId().bare);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":737,"LineContent":"\t\t\t\t).arg(_user-\u003esession().userId().bare));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_peer_key.cpp","LineNumber":21,"LineContent":"\t\t.accountId = qint64(session.userId().bare),"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\compose_ai_box.cpp","LineNumber":1963,"LineContent":"\t\t\t\t.selfId = _session-\u003euserId().bare,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\click_handler_types.cpp","LineNumber":497,"LineContent":"\t\t.selfId = _session-\u003euserId().bare,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\preview_ai_tone_box.cpp","LineNumber":527,"LineContent":"\t\t\t\t.selfId = session-\u003euserId().bare,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":218,"LineContent":"\t\t\t\t\t\tconst auto accountId = qint64(controller-\u003esession().userId().bare);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_text_entities.cpp","LineNumber":50,"LineContent":"\tif (!parsed.userId || parsed.selfId != session-\u003euserId().bare) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_text_entities.cpp","LineNumber":162,"LineContent":"\t\t\t\t.selfId = session-\u003euserId().bare,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_text_entities.cpp","LineNumber":179,"LineContent":"\t\t\t\t\t.selfId = session-\u003euserId().bare,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_text_entities.cpp","LineNumber":180,"LineContent":"\t\t\t\t\t.userId = session-\u003euserId().bare,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_text_entities.cpp","LineNumber":185,"LineContent":"\t\t\t\t\t.selfId = session-\u003euserId().bare,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\main\\main_session.cpp","LineNumber":435,"LineContent":"\treturn userId().bare"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\support\\support_helper.cpp","LineNumber":688,"LineContent":"\t\t\tif (window-\u003esession().userId().bare"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\admin_log\\history_admin_log_item.cpp","LineNumber":582,"LineContent":"\t\t\t.selfId = session-\u003euserId().bare,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\iv\\iv_cached_media.cpp","LineNumber":1270,"LineContent":"\t\t.selfId = _session-\u003euserId().bare,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\iv\\iv_rich_page.cpp","LineNumber":599,"LineContent":"\t\t.selfId = session-\u003euserId().bare,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\iv\\iv_rich_message_serializer.cpp","LineNumber":299,"LineContent":"\t} else if (userId == context-\u003esession-\u003euserId().bare) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\iv\\iv_rich_message_serializer.cpp","LineNumber":323,"LineContent":"\tif (!fields.userId || fields.selfId != context-\u003esession-\u003euserId().bare) {"}

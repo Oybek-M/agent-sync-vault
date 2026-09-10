@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+1: ['FN;CHARSET=UTF-8:Mubina | A'] | phones: 5 | has_photo: True
+2: ['FN;CHARSET=UTF-8:Zohidillo aka | Turgunov'] | phones: 1 | has_photo: False
+3: ['FN;CHARSET=UTF-8:Oybek Muxtaraliyev'] | phones: 1 | has_photo: True
+4: ['FN;CHARSET=UTF-8:Oybek | Oshnam'] | phones: 2 | has_photo: True
+5: ['FN;CHARSET=UTF-8:Zilola | A'] | phones: 2 | has_photo: True
+6: ['FN;CHARSET=UTF-8:Xurshida | V'] | phones: 2 | has_photo: True
+7: ['FN;CHARSET=UTF-8:Ro�zixon | A'] | phones: 1 | has_photo: True
+8: ['FN;CHARSET=UTF-8:USA'] | phones: 1 | has_photo: True
+9: ['FN;CHARSET=UTF-8:Shokirjon Madaminov'] | phones: 1 | has_photo: True
+10: ['FN;CHARSET=UTF-8:Arabboy | A'] | phones: 1 | has_photo: True
+11: ['FN;CHARSET=UTF-8:Ozodbek | NT'] | phones: 1 | has_photo: True
+12: ['FN;CHARSET=UTF-8:Shukur opa | Ustoz'] | phones: 2 | has_photo: True
+13: ['FN;CHARSET=UTF-8:Mayramoy | V'] | phones: 2 | has_photo: True
+14: ['FN;CHARSET=UTF-8:Ulugbek Abdulatipov'] | phones: 1 | has_photo: True
+15: ['FN;CHARSET=UTF-8:Asadbek Jigar'] | phones: 1 | has_photo: True
+16: ['FN;CHARSET=UTF-8:Oybek Muxtaraliyev'] | phones: 1 | has_photo: True
+17: ['FN;CHARSET=UTF-8:Muhammad Ilyos | Oshnam'] | phones: 2 | has_photo: True
+18: ['FN;CHARSET=UTF-8:Oybek Muxtaraliyev'] | phones: 1 | has_photo: True
+19: ['FN;CHARSET=UTF-8:Ozodbek(NT)'] | phones: 1 | has_photo: True
+20: ['FN;CHARSET=UTF-8:Oybek Muxtaraliyev'] | phones: 1 | has_photo: True
+21: ['FN;CHARSET=UTF-8:Mayramoy | V'] | phones: 1 | has_photo: True
+22: ['FN;CHARSET=UTF-8:Oybek Muxtaraliyev'] | phones: 1 | has_photo: True
+23: ['FN;CHARSET=UTF-8:Saidjon | Kursdosh (Di-102)'] | phones: 2 | has_photo: True
+

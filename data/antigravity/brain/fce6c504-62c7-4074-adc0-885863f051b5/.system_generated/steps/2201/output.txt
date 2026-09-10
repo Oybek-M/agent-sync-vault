@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Total files that need to be synced: 317
+Total size to sync: 1164.68 MB (1.14 GB)
+

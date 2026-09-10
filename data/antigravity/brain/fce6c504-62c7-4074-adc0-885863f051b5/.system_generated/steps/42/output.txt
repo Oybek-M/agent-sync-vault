@@ -1,0 +1,5 @@
+
+The command exited with code 1.
+Output:
+ls: /proc/5339/fd: Permission denied
+

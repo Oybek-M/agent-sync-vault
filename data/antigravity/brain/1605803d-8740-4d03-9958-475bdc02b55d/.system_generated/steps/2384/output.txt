@@ -1,0 +1,30 @@
+
+The command exited with code 1.
+Output:
+**********************************************************************
+** Visual Studio 2026 Developer Command Prompt v18.9.2
+** Copyright (c) 2026 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+custom_sync_client.cpp
+custom_sync.cpp
+Telegram/SourceFiles/custom_sync.cpp(62): error C2027: use of undefined type 'CustomSync::QTimer'
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h(48): note: see declaration of 'CustomSync::QTimer'
+Telegram/SourceFiles/custom_sync.cpp(64): error C2027: use of undefined type 'CustomSync::QTimer'
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h(48): note: see declaration of 'CustomSync::QTimer'
+Telegram/SourceFiles/custom_sync.cpp(65): error C2027: use of undefined type 'CustomSync::QTimer'
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h(48): note: see declaration of 'CustomSync::QTimer'
+Telegram/SourceFiles/custom_sync.cpp(65): error C2065: 'timeout': undeclared identifier
+Telegram/SourceFiles/custom_sync.cpp(90): error C2027: use of undefined type 'CustomSync::QTimer'
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h(48): note: see declaration of 'CustomSync::QTimer'
+Telegram/SourceFiles/custom_sync.cpp(100): error C2027: use of undefined type 'CustomSync::QTimer'
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h(48): note: see declaration of 'CustomSync::QTimer'
+Telegram/SourceFiles/custom_sync.cpp(116): error C2027: use of undefined type 'CustomSync::QTimer'
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h(48): note: see declaration of 'CustomSync::QTimer'
+Telegram/SourceFiles/custom_sync.cpp(121): error C2027: use of undefined type 'CustomSync::QTimer'
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h(48): note: see declaration of 'CustomSync::QTimer'
+Telegram/SourceFiles/custom_sync.cpp(121): error C3861: 'singleShot': identifier not found
+Telegram/SourceFiles/custom_sync.cpp(125): error C2027: use of undefined type 'CustomSync::QTimer'
+C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync.h(48): note: see declaration of 'CustomSync::QTimer'
+probe_check.cpp
+

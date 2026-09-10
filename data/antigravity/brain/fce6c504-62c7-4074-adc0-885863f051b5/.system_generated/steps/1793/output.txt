@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+Raw contact 6509:
+6509|3|6710|Zohidillo aka Turgunov|0
+Aggregated contact in contacts table (ID: 6710):
+
+
+Direct sqlite check in data table for 2300701:
+
+
+Check phones view for 2300701:
+
+

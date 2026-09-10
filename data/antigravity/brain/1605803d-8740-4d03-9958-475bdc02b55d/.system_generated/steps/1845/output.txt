@@ -1,0 +1,19 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":95,"LineContent":"void PruneStaleBufferedActivity(qint64 now) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":127,"LineContent":"\t\tPruneStaleBufferedActivity(now);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_archive.cpp","LineNumber":61,"LineContent":"\t\ttrue); // archived = true → PruneStaleCachedText tegmaydi (D4)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":100,"LineContent":"void PruneStaleGhostReads(int days = 30);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":447,"LineContent":"// PruneStaleCachedText() unga tegmaydi. Standart false — mavjud"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":485,"LineContent":"void PruneStaleCachedText(int days = 30);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":592,"LineContent":"void PruneStaleActivityHistory(int days = 30);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":397,"LineContent":"    //   0 = vaqtinchalik cache (eskirsa PruneStaleCachedText o'chirishi mumkin)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":445,"LineContent":"    //   PruneStaleActivityHistory  58.7 ms -\u003e 0.32 ms   (183x)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":864,"LineContent":"        PruneStaleGhostReads(30);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":934,"LineContent":"void PruneStaleGhostReads(int days) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":948,"LineContent":"            qDebug() \u003c\u003c \"PruneStaleGhostReads: removed\" \u003c\u003c removed"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1478,"LineContent":"void PruneStaleCachedText(int days) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2173,"LineContent":"        PruneStaleCachedText(30);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3237,"LineContent":"        PruneStaleActivityHistory();"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3306,"LineContent":"// PruneStaleGhostReads, but observed_at is a unix-timestamp INTEGER column"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3309,"LineContent":"void PruneStaleActivityHistory(int days) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3324,"LineContent":"            qDebug() \u003c\u003c \"PruneStaleActivityHistory: removed\" \u003c\u003c removed"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\main\\main_session.cpp","LineNumber":215,"LineContent":"\t\tCustomDB::PruneStaleActivityHistory();"}

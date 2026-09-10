@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+1
+uid=0(root) gid=0(root) groups=0(root) context=u:r:magisk:s0
+

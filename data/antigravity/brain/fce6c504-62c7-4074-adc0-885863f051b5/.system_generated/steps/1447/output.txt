@@ -1,0 +1,20 @@
+
+The command exited with code 1.
+Output:
+name : The term 'name' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:159
++ ... CT name FROM sqlite_master WHERE type=\\\"table\\\" AND (name LIKE \\ ...
++                                                              ~~~~
+    + CategoryInfo          : ObjectNotFound: (name:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+\' : The term '\'' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:216
++ ... \" AND (name LIKE \\\"%user%\\\" OR name LIKE \\\"%contact%\\\");\"'"
++                                                                      ~~~~
+    + CategoryInfo          : ObjectNotFound: (\':String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

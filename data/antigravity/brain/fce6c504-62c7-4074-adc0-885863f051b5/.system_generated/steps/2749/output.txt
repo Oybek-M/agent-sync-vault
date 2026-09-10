@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Local MD5: 7118c4fea9d8b20fb89b51e0f3e6e572
+

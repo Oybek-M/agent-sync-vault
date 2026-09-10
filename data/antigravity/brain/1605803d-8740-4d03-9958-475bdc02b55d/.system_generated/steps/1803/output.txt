@@ -1,0 +1,36 @@
+
+The command exited with code 0.
+Output:
+
+Telegram\SourceFiles\custom_db.h:42:struct ActionedMessage {
+Telegram\SourceFiles\custom_db.h:46:    QString type; // "deleted", "edited", "backup"
+Telegram\SourceFiles\custom_db.h:62:// v13 (A17): actioned_messages ga read_at ustuni
+Telegram\SourceFiles\custom_db.h:72:// Startup: load all deleted/edited records into fast in-memory caches
+Telegram\SourceFiles\custom_db.h:76:bool IsDeletedLocally(const PeerKey &key, long long msgId);
+Telegram\SourceFiles\custom_db.h:81:// Empty if the message was never edited (or not tracked).
+Telegram\SourceFiles\custom_db.h:101:void MarkDeleted(
+Telegram\SourceFiles\custom_db.h:119:// Clear the pending flag after processMessagesDeleted has handled the message.
+Telegram\SourceFiles\custom_db.h:124:void SaveActionedMessage(const ActionedMessage &msg);
+Telegram\SourceFiles\custom_db.h:146:struct DeletedMessage {
+Telegram\SourceFiles\custom_db.h:157:QVector<DeletedMessage> GetDeletedMessages(const PeerKey &key);
+Telegram\SourceFiles\custom_db.h:159:// Cross-chat deleted messages archive: returns up to |limit| most recent deleted
+Telegram\SourceFiles\custom_db.h:161:struct DeletedMessageWithPeer {
+Telegram\SourceFiles\custom_db.h:175:QVector<DeletedMessageWithPeer> GetAllDeletedMessages(
+Telegram\SourceFiles\custom_db.h:189:[[nodiscard]] QVector<QString> GetPeersWithDeletedMessages(qint64 accountId);
+Telegram\SourceFiles\custom_db.h:249://   <msgId>_<nom>           - setDeletedLocally() zaxira yo'li
+Telegram\SourceFiles\custom_db.h:316:    QDateTime editedAt;   // when the edit was recorded locally
+Telegram\SourceFiles\custom_db.h:322:QVector<EditRecord> GetAllEditedMessages(int limit = 300, bool onlyRead = false);
+Telegram\SourceFiles\custom_db.h:335:// The callback should refresh all open history views (call loadDeletedMessages 
+on each peer).
+Telegram\SourceFiles\custom_db.h:400://   nothing already on this device is deleted.
+Telegram\SourceFiles\custom_db.h:474:// Cache dan eski matnni o'qib, actioned_messages ga 'edited' yozadi.
+Telegram\SourceFiles\custom_db.h:501:// yoqilgan peer bo'lsa - 'deleted' yozuvi yaratamiz.
+Telegram\SourceFiles\custom_db.h:505:// Sprint 4: Return the locally-saved media path for a deleted message 
+(peerId+msgId),
+Telegram\SourceFiles\custom_db.h:512:    int deletedCount = 0;
+Telegram\SourceFiles\custom_db.h:513:    int editedCount = 0;
+Telegram\SourceFiles\custom_db.h:516:void ClearDeletedArchive();
+Telegram\SourceFiles\custom_db.h:517:void ClearEditedArchive();
+
+
+

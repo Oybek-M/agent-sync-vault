@@ -1,0 +1,16 @@
+
+The command exited with code 1.
+Output:
+Traceback (most recent call last):
+  File "<string>", line 16, in <module>
+    print(f'{r[0]:2} | {r[3]} | {r[4]:4} | {r[1]:36} | {repr(r[2])}')
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\encodings\cp1251.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f3c5' in position 56: character maps to <undefined>
+ID | TYPE | TX_COUNT | UID | NAME
+ 5 | 0 |   72 | 5                                    | 'Other'
+55 | 0 |   86 | e57b3d64-0c96-44c7-b681-33bab36f10d6 | 'Return'
+57 | 0 |    2 | 2d25fb7d-46d6-484b-87f6-665cc38a0965 | 'Sotish/Sotib olish'
+

@@ -1,0 +1,2 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":244,"LineContent":"int ReconcileMediaIndex(const QString \u0026archiveRoot);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":432,"LineContent":"// tiklaydi. Fayllarni joyiga qo'yadi, so'ng ReconcileMediaIndex() orqali"}

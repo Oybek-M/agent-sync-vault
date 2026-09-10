@@ -1,0 +1,14 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-1239
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-1239.log
+Log output:
+<truncated 121 lines>
+2b
+Domain: HomeDomain | Path: Library/ContactsMetadata/.CNContactMetadata_SUPPORT/_EXTERNAL_DATA/A753C720-8134-44DE-9F16-BDDE5FCCAA7E | FileID: c46227cb3f5e35d243fef5f7fb25f8a8ee30ffe5
+Domain: HomeDomain | Path: Library/ContactsMetadata/.CNContactMetadata_SUPPORT/_EXTERNAL_DATA/D9938899-909E-487C-A237-31D206216558 | FileID: 972a35e4f3895560a546ee5b61f2e19e4621b72b
+Domain: AppDomain-com.duolingo.DuolingoMobile | Path: Library/Preferences/1175103929-contact-sync.plist | FileID: 893a3fd646d64eba0da2ce2f923b3660479c3bd7
+Domain: AppDomainGroup-group.com.apple.sharingd | Path: KnownPairedContacts/DB013F09-229A-4E65-833A-59E14EFCAC7B.plist | FileID: 1a524da6963137c8c1e808b794e2b7a916bb15f9
+Domain: AppDomainGroup-group.com.apple.contacts.private-access | Path: ContactsPickerView.privateaccess | FileID: 1aa12ddea1a6e6da1c09d04dc1e96ddffc2d7494
+Domain: AppDomain-com.google.chrome.ios | Path: Documents/Akam - Legacy Contact Access Key.pdf | FileID: 1b48ab1d1fceb76bc2fd1d95b8f968497a0ad81b
+
+Last progress: 17s ago

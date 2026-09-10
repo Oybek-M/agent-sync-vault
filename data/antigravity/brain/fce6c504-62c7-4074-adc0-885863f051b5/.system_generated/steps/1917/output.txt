@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+Total in AppDomainGroup: 8
+  
+  Library
+  Library/Sounds
+  Library/Preferences
+  Library/Sounds/5078299559046677209.mp3
+  Library/Sounds/5078299559046677202.mp3
+  Library/Sounds/5078299559046677206.mp3
+  Library/Sounds/5078299559046677208.mp3
+

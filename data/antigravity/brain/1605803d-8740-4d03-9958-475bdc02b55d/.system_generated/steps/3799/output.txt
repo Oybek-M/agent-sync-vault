@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+commit 146e58d7e6381f2a3f36cd5f01d0361eb0583918
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Thu Sep 10 17:20:36 2026 +0500
+
+    feat: add archive target seam and manual download target with traversal guards
+    
+    Introduces IArchiveTarget with RequiresExplicitConfirmation and implements
+    ManualDownloadTarget with staging root isolation, safe temp-file write-and-rename
+    semantics, read-back SHA-256 computation, and strict path traversal validation.
+    Ensures that archives stored on the server's own disk cannot pass automated
+    verification without human confirmation, prevents staging inside the media root
+    to avoid quota distortion, and provides staging file management.
+
+ src/CustomSync.Api/Program.cs                      |   9 +-
+ src/CustomSync.Api/appsettings.json                |   3 +-
+ .../Storage/Targets/IArchiveTarget.cs              |  36 +++
+ .../Storage/Targets/ManualDownloadTarget.cs        | 243 +++++++++++++++++++++
+ tests/CustomSync.Tests/ArchiveTargetTests.cs       | 191 ++++++++++++++++
+ 5 files changed, 480 insertions(+), 2 deletions(-)
+

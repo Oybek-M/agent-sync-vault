@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+Row: 0 _data=/storage/emulated/0/DCIM/iPhone_13_Pro/Photos/IMG_4402.HEIC
+Row: 1 _data=/storage/emulated/0/DCIM/iPhone_13_Pro/Photos/IMG_4401.HEIC
+Row: 2 _data=/storage/emulated/0/DCIM/iPhone_13_Pro/Photos/IMG_4400.HEIC
+Row: 3 _data=/storage/emulated/0/DCIM/iPhone_13_Pro/Photos/IMG_4398.HEIC
+Row: 4 _data=/storage/emulated/0/DCIM/iPhone_13_Pro/Photos/IMG_3637.HEIC
+

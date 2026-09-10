@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+Starting: Intent { cmp=dcu.c.pwgbmtsqcty/K.g }
+Error type 3
+Error: Activity class {dcu.c.pwgbmtsqcty/K.g} does not exist.
+Starting: Intent { cmp=dcu.c.pwgbmtsqcty/.K.g }
+Error type 3
+Error: Activity class {dcu.c.pwgbmtsqcty/dcu.c.pwgbmtsqcty.K.g} does not exist.
+Starting: Intent { cmp=dcu.c.pwgbmtsqcty/.K.g }
+Error type 3
+Error: Activity class {dcu.c.pwgbmtsqcty/dcu.c.pwgbmtsqcty.K.g} does not exist.
+

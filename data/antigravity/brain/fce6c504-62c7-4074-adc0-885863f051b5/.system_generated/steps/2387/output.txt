@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+package:com.realbyteapps.moneymanagerfree
+

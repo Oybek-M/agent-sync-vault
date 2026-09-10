@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+Recent raw_contacts:
+6509|3|
+6508|29|Dilrabo Opa | Ustoz
+6507|29|Xurshida | V
+

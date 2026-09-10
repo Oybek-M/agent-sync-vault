@@ -1,0 +1,33 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-1476
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-1476.log
+Log output:
+<truncated 138 lines>
+nd sort the result by name in ascending order.
+  adb shell content query --uri content://settings/secure --projection name:value --where "name='new_setting'" --sort "name ASC"
+
+usage: adb shell content call --uri <URI> --method <METHOD> [--arg <ARG>]
+       [--extra <BINDING> ...]
+  <METHOD> is the name of a provider-defined method
+  <ARG> is an optional string argument
+  <BINDING> is like --bind above, typed data of the form <KEY>:{b,s,i,l,f,d}:<VAL>
+
+usage: adb shell content read --uri <URI> [--user <USER_ID>]
+  Example:
+  adb shell 'content read --uri content://settings/system/ringtone_cache' > host.ogg
+
+usage: adb shell content write --uri <URI> [--user <USER_ID>]
+  Example:
+  adb shell 'content write --uri content://settings/system/ringtone_cache' < host.ogg
+
+usage: adb shell content gettype --uri <URI> [--user <USER_ID>]
+  Example:
+  adb shell content gettype --uri content://media/internal/audio/media/
+
+
+[ERROR] For input string: ""
+DONE
+
+Shell stderr: 
+
+Last progress: 13s ago

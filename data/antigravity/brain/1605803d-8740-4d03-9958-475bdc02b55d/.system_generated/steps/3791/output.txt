@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'src/CustomSync.Api/Program.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Api/appsettings.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Services/Storage/Targets/IArchiveTarget.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Services/Storage/Targets/ManualDownloadTarget.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/CustomSync.Tests/ArchiveTargetTests.cs', LF will be replaced by CRLF the next time Git touches it
+

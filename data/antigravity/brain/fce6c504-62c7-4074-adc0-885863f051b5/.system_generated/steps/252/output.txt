@@ -1,0 +1,23 @@
+
+The command exited with code 1.
+Output:
+resetprop - System Property Manipulation Tool
+
+Usage: resetprop [flags] [options...]
+
+Options:
+   -h, --help        show this message
+   (no arguments)    print all properties
+   NAME              get property
+   NAME VALUE        set property entry NAME with VALUE
+   --file FILE       load props from FILE
+   --delete NAME     delete property
+
+Flags:
+   -v      print verbose output to stderr
+   -n      set props without going through property_service
+           (this flag only affects setprop)
+   -p      read/write props from/to persistent storage
+           (this flag only affects getprop and delprop)
+
+

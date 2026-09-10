@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+[Oybek 9b18631858] Implement sync orchestrator on the main thread
+ 8 files changed, 485 insertions(+), 6 deletions(-)
+ create mode 100644 Telegram/SourceFiles/custom_sync.cpp
+ create mode 100644 Telegram/SourceFiles/custom_sync.h
+

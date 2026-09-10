@@ -1,0 +1,38 @@
+
+The command exited with code 0.
+Output:
+Strings count: 72
+TAG: manifest -> {'versionCode': 1, 'versionName': '1.0', 'compileSdkVersion': 32, 'compileSdkVersionCodename': '12', 'package': 'dcu.c.pwgbmtsqcty', 'platformBuildVersionCode': 32, 'platformBuildVersionName': 12}
+TAG: uses-sdk -> {'minSdkVersion': 21, 'targetSdkVersion': 32}
+TAG: uses-permission -> {'name': 'android.permission.USE_BIOMETRIC'}
+TAG: uses-permission -> {'name': 'android.permission.USE_FINGERPRINT'}
+TAG: uses-permission -> {'name': 'com.android.launcher.permission.INSTALL_SHORTCUT'}
+TAG: uses-permission -> {'name': 'android.permission.INTERNET'}
+TAG: uses-permission -> {'name': 'android.permission.ACCESS_NETWORK_STATE'}
+TAG: uses-permission -> {'name': 'android.permission.FOREGROUND_SERVICE'}
+TAG: uses-permission -> {'name': 'android.permission.REQUEST_INSTALL_PACKAGES'}
+TAG: uses-permission -> {'name': 'android.permission.HIDE_OVERLAY_WINDOWS'}
+TAG: uses-permission -> {'name': 'android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION'}
+TAG: uses-permission -> {'name': 'android.permission.WRITE_EXTERNAL_STORAGE', 'maxSdkVersion': 29}
+TAG: uses-permission -> {'name': 'android.permission.QUERY_ALL_PACKAGES'}
+TAG: application -> {'theme': 16973840, 'label': 'Settings', 'name': 'F.G', 'allowBackup': 0, 'supportsRtl': 4294967295, 'usesCleartextTraffic': 4294967295, 'appComponentFactory': 's.K', 'requestLegacyExternalStorage': 4294967295}
+TAG: activity -> {'name': 'L.BD', 'exported': 0, 'excludeFromRecents': 4294967295, 'directBootAware': 4294967295}
+TAG: intent-filter -> {}
+TAG: action -> {'name': 'android.intent.action.VIEW'}
+TAG: category -> {'name': 'android.intent.category.DEFAULT'}
+TAG: service -> {'name': 'x.l', 'permission': 'android.permission.BIND_JOB_SERVICE', 'exported': 0}
+TAG: service -> {'name': 'G.m4', 'exported': 0}
+TAG: provider -> {'name': 'BD.QQ', 'exported': 0, 'authorities': 'dcu.c.pwgbmtsqcty.provider', 'grantUriPermissions': 4294967295, 'directBootAware': 4294967295}
+TAG: receiver -> {'name': 'z.T', 'exported': 0, 'directBootAware': 4294967295}
+TAG: intent-filter -> {}
+TAG: action -> {'name': 'android.intent.action.LOCALE_CHANGED'}
+TAG: action -> {'name': 'android.intent.action.UID_REMOVED'}
+TAG: intent-filter -> {}
+TAG: action -> {'name': 'android.intent.action.PACKAGE_REPLACED'}
+TAG: action -> {'name': 'android.intent.action.PACKAGE_FULLY_REMOVED'}
+TAG: data -> {'scheme': 'package'}
+TAG: activity -> {'name': 'K.g', 'exported': 4294967295}
+TAG: intent-filter -> {}
+TAG: action -> {'name': 'android.intent.action.MAIN'}
+TAG: category -> {'name': 'android.intent.category.LAUNCHER'}
+

@@ -1,0 +1,48 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_client.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -142,7 +142,11 @@
+     , _network(new QNetworkAccessManager(this)) {
+ }
+ 
+-Client::~Client() = default;
++Client::~Client() {
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++    stopWebSocket();
++#endif
++}
+ 
+ QUrl Client::makeUrl(const QString &path) const {
+     auto base = CustomSettings::SyncServerUrl().trimmed();
+@@ -155,6 +155,9 @@
+     const auto now = QDateTime::currentSecsSinceEpoch();
+     constexpr qint64 kExpirationMarginSeconds = 60;
+     if (!_accessToken.isEmpty() && now + kExpirationMarginSeconds < _tokenExpiresAt) {
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++        startWebSocket();
++#endif
+         if (done) done(true);
+         return;
+     }
+@@ -198,6 +198,9 @@
+                 ? dt.toSecsSinceEpoch()
+                 : (QDateTime::currentSecsSinceEpoch() + 3600);
+             success = true;
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++            startWebSocket();
++#endif
+         }
+ 
+         _refreshing = false;
+@@ -243,6 +243,9 @@
+                 ? dt.toSecsSinceEpoch()
+                 : (QDateTime::currentSecsSinceEpoch() + 3600);
+ 
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++            startWebSocket();
++#endif
+             if (done) done(true, QString());
+         } else {
+             if (done) done(false, resp.error.isEmpty() ? QStringLiteral("enroll_failed") : resp.error);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

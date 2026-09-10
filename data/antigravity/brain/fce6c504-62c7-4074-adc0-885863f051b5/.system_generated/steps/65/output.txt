@@ -1,0 +1,18 @@
+
+The command exited with code 1.
+Output:
+  bash arg: -p
+  bash arg: dcu.c.pwgbmtsqcty
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, dcu.c.pwgbmtsqcty, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "dcu.c.pwgbmtsqcty"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="dcu.c.pwgbmtsqcty"
+data="android.intent.category.LAUNCHER"
+** No activities found to run, monkey aborted.
+

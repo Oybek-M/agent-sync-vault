@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+=== AND CURRENCY ===
+  (1, 'UZS_USD', 'USD - USA (US$)', 'USD', 'UZS', 0, 100, 11941.824618, '$', 'I', 'P', 0, 1, 1786463010209, 2, 0, None, None)
+  (2, 'UZS_UZS', 'UZS - Uzbekistan (UZS)', 'UZS', 'UZS', 0, 101, 1.0, 'UZS', 'I', 'P', 1, 1, 1786463010211, 2, 0, None, None)
+=== IOS ZCURRENCY ===
+  (1, 8, 1, 0, None, 1, 1, 0, 1, 2, 0, 1731080474907, 752773274.907358, 1.0, None, 'I', 'UZS', 'UZS', 'UZS - Uzbekistan (UZS)', 'UZS', 'P', 'UZS_UZS')
+  (2, 8, 3, 0, 0, 0, 1, 2, 2, 2, 0, 1731080486215, 752773286.215692, 12793.472863, None, 'I', 'USD', 'UZS', 'USD - USA (US$)', 'US$', 'P', 'UZS_USD')
+

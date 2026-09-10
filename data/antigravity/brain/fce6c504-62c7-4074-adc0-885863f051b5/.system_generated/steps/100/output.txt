@@ -1,0 +1,6 @@
+
+The command exited with code 1.
+Output:
+/system/bin/sh: zygisk: inaccessible or not found
+cat: /proc/5358/maps: Permission denied
+

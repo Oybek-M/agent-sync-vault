@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+reconnecting R3CM705YCCH [unauthorized]
+
+List of devices attached
+
+

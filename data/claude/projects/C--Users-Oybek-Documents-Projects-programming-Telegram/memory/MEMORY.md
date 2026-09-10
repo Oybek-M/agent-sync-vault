@@ -1,0 +1,31 @@
+# Memory Index
+
+- [Telegram Repos Setup](project_telegram_repos.md) — Git remotes + branch flow: dev→SafeWall→Customizations↔Oybek. Upstream ga push QATʻIY TAQIQ. Sync holati 2026-07-10 da yangilangan.
+- [GitHub Write Permission Rule](feedback_github_write_permission.md) — Never push/write to GitHub without explicit per-action user approval
+- [Read Always Allowed](feedback_read_always_allowed.md) — Read tool calls always accepted, no confirmation needed
+- [Read/Write Always Allowed](feedback_full_autonomy.md) — Read and Write files freely without confirmation (except critical/destructive); still ask for direction when needed
+- [Custom Mod Persistence](project_custom_mod_state.md) — O'chirilgan/tahrirlangan xabarlar restart da saqlash: addOlderSlice/addNewerSlice ga loadDeletedMessages() hook qo'shildi
+- [Tashabbus Vote Bot](project_tashabbus_vote_bot.md) — New project at /Telegram BOTs/tashabbus-vote-bot — Python+aiogram3+2Captcha for tashabbus.sport.uz voting automation
+- [Git Commits by User](feedback_git_commits.md) — User does all git commits themselves; Claude only writes code, never runs git add/commit unless asked
+- [SinoMed Hackathon Project](project_sinomed_hackathon.md) — National AI Hackathon 2026, Fedora jamoasi: Django+AI tibbiy platforma. Organizations app, 3-step registration, org approval flow, superadmin CRUD UI, audit/analysis logs. PRD: SinoMed/docs/PRD.md. Handoff: SinoMed/HANDOFF.md
+- [SinoMed Git Auto-commit](feedback_sinomed_git_autocommit.md) — SinoMed repo uchun commit+push ruxsati berilgan (branch: Oybek), boshqa proyektlarda eski qoida. MUHIM: commit larda Co-Authored-By QABUL EMAS
+- [tdesktop Git Auto-commit](feedback_tdesktop_git_autocommit.md) — tdesktop repo uchun ham commit+push ruxsati (origin/Oybek FAQAT, upstream ga HECH QACHON), Co-Authored-By QABUL EMAS
+- [CustomMod v2.0 Plan Status](project_custom_mod_v2_plan.md) — 2026-07-11: barcha 9 vazifa (Fase 1-4) implement/tekshirilgan va push qilingan. Hali BUILD qilinmagan. Faqat qo'lda sinov (Vazifa 4.2) qoldi.
+- [Telegram Client Forks Reference](reference_telegram_client_forks.md) — Unigram/Nekogram/SwiftGram/exteraGram/AyuGram URL'lari + kelajakdagi noma'lum integratsiya loyihasi eslatmasi
+- [Upstream Sync Plan (552 commit)](project_upstream_sync_plan.md) — 2026-07-11: 552 commit Oybek'ga merge qilindi va push qilindi (worktree ishlatilib, keyin tozalandi). Faqat BUILD qoldi.
+- [Custom Window Redesign](project_custom_window_redesign.md) — General+Peers tab qayta dizayni: 6 vazifa implement+review qilindi. BUILD 2026-07-21 da muvaffaqiyatli o'tdi, qo'lda sinov hali qoldi.
+- [Mutual-Contact Indikator](project_mutual_contact_indicator.md) — Contact-qo'shgan indikator (5 vazifa implement+review qilindi). BUILD 2026-07-21 da muvaffaqiyatli o'tdi (1 ta haqiqiy bug tuzatilgach: history->peer() -> history->peer). Last seen/rasm bypass g'oyalari RAD ETILDI.
+- [Activity History Log](project_activity_history_log.md) — Kontakt ism/username/rasm/last-seen o'zgarishlarini kuzatish (6 vazifa implement+review qilindi 2026-07-20). BUILD 2026-07-21 da muvaffaqiyatli o'tdi (2 ta bug tuzatilgach: _q suffix + lang_keys include). Photo maydoni faqat ID-marker (v1 scope reduction).
+- [Manual-Test Batch 2026-07-22](project_activity_history_manual_test_batch.md) — 6 yangi topilma (perf regression, offline-first, Include/Exclude UI, backup gap, pruning, crash-FIXED). Implement qilishdan avval user'dan ruxsat so'rash kerak.
+- [Build resource conflict](feedback_build_resource_conflict.md) — Build ishga tushirishdan oldin doim user'dan so'rash kerak, og'ir ilovalar bilan bir vaqtda ishlaydi.
+- [Upstream Sync v7.0.5](project_upstream_sync_v7_0_5.md) — 2026-07-24: 361 commit Oybek'ga merge qilindi (2 konflikt hal qilindi), swipe-fix tasdiqlandi. BUILD hali qilinmagan.
+- [🔴 Qt6 build muhiti](project_qt5_lib_ui_patch.md) — `QT` user env 6.11.1 bo'lishi SHART (VS uni meros qiladi, CMake keshni FORCE bilan qayta yozadi) + dnsapi.lib. Eski "Qt5 da qoling" yozuvi BEKOR.
+- [Multi-Device Sync (5-app ekotizim)](project_multi_device_sync.md) — 2026-07-29: backend+webapp+tdesktop sync spec yozildi. Asosiy qarorlar: local-first, SQLite lokal/PostgreSQL serverda, WebSocket (SignalR emas), PBKDF2 (Argon2 emas), key-wrapping, peer HMAC.
+- [🔴 Qt6 build tugadi + 4 muammo](project_qt6_post_build_issues.md) — 2026-08-14: build MUVAFFAQIYATLI. Real sinovda 4 muammo (tartib 3-2-4-1); 3 va 2 hal, 4 va 1 qoldi. Tarqatish uchun versiya ko'tarish kerak.
+- [⚠️ Build daraxti C:\TBuild ga ko'chdi](project_build_tree_moved.md) — 2026-08-14: repo endi `C:\TBuild\tdesktop` (eski yo'ldagi bo'sh joy prepare.py ni buzardi). Eski yo'llar eskirgan.
+- [AntiDelete matn xabar bug (A13)](project_antidelete_text_bug.md) — KRITIK, 2026-08-13: shaxsiy chatda matnli xabar o'chirilganda AntiDelete saqlab qololmadi. Investigatsiya hali BOSHLANMAGAN, root cause noma'lum.
+- [Media backup + eksport v3](project_media_backup_export.md) — 2026-08-15: 14 vazifa kodi tayyor, 11 LOKAL commit (push yo'q), build+sinov qoldi. 3 ta haqiqiy xato yo'l-yo'lakay tuzatildi.
+- [Loyiha yo'nalishlari holati](project_track_status.md) — A=tdesktop build kutmoqda, C=customsync-server FAOL (01b Task 6 keyingi). Always-on capture (TDLib) = plan 05, hali qurilmagan.
+- [Account Isolation v10](project_account_isolation_v10.md) — ✅ TUGALLANDI 2026-08-28. Multi-akkaunt DB izolyatsiyasi + arvoh yozuvlar tuzatildi (Akam: 218→15). activity_history ataylab filtrlanmaydi (§0.13).
+- [DB buzilishi 2026-08-27](project_db_corruption_20260827.md) — EnsureArchiveLayout begona WAL/SHM ni ko'chirib bazani buzgan; tuzatildi, 272k yozuv tiklandi. v10 migratsiyasi aybdor emas edi.
+- [tdesktop katta partiya — build kutilmoqda](project_a16_activity_gaps.md) — A17/A14/A18/A19/A20/UX-7tab kodda tayyor (2026-09-01). Sxema v13. Gemini diffini tekshirish usuli ham shu yerda.

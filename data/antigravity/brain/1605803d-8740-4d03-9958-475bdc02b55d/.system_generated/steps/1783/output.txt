@@ -1,0 +1,30 @@
+
+The command exited with code 0.
+Output:
+commit 107eb018d4ba2dc20ce69738796bbee016f3ba06
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Sat Sep 5 16:51:40 2026 +0500
+
+    feat(sync): construct push payloads from local database tables
+    
+    Pushing queued outbox entries to the sync server requires reading the
+    underlying local message, activity, or media rows and compiling their
+    cleartext fields into serialized JSON before E2E encryption. Because
+    source rows may be removed by archiving or prune operations while
+    queued, entries whose source data is gone must be cleanly dropped rather
+    than wedging the queue in infinite retry cycles.
+    
+    Every payload incorporates explicit account and peer identifiers to
+    enable receiving clients to reconstruct chat bindings from one-way
+    envelope HMACs. Activity fields are resolved through local discriminator
+    matching across merged accounts, and payloads are built idempotently
+    using compact JSON serialization.
+
+ Telegram/CMakeLists.txt                      |   2 +
+ Telegram/SourceFiles/custom_sync_client.cpp  |  46 ++---
+ Telegram/SourceFiles/custom_sync_outbox.cpp  |  17 ++
+ Telegram/SourceFiles/custom_sync_outbox.h    |   3 +
+ Telegram/SourceFiles/custom_sync_payload.cpp | 253 +++++++++++++++++++++++++++
+ Telegram/SourceFiles/custom_sync_payload.h   |  25 +++
+ 6 files changed, 319 insertions(+), 27 deletions(-)
+

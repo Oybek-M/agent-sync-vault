@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+drwxrwx--- 7 system cache 4096 2026-09-03 23:26 /cache
+

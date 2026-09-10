@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 3
+    cmd = ['adb', '-s', 'R3CM90447WH', 'shell', 'su -c " ls -la /data/user/0/com.samsung.android.providers.contacts/databases/contacts2.db\']
+                                                ^
+SyntaxError: unterminated string literal (detected at line 3); perhaps you escaped the end quote?
+

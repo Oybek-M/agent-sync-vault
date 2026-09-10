@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_activity_history_box.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -3,6 +3,8 @@
+ #include "custom_activity_history.h"
+ #include "custom_db.h"
+ #include "custom_settings.h" // ArchiveRoot (saqlangan avatar yo'li)
++#include "custom_sync_outbox.h"
++#include "custom_sync_record.h"
+ #include "main/main_session.h"
+ #include "ui/layers/generic_box.h"
+ #include "ui/widgets/buttons.h" // Ui::LinkButton
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

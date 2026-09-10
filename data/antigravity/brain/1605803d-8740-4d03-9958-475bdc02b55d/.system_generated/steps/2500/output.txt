@@ -1,0 +1,42 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_mod_window.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -149,6 +149,9 @@
+ 
+ 	// 7. Tizim
+ 	fillSystemTab(makeInner(6), this, *rebuildArchive);
++
++	// 8. Sinxronizatsiya
++	fillSyncTab(makeInner(7), this);
+ }
+ 
+ void CustomModWindow::resizeEvent(QResizeEvent *) {
+@@ -155,7 +155,7 @@
+ 	_tabBar->setGeometry(0, 0, width(), tabH);
+ 	const auto panelW = width();
+ 	const auto panelH = height() - tabH;
+-	for (auto i = 0; i < 7; ++i) {
++	for (auto i = 0; i < 8; ++i) {
+ 		_panels[i]->setGeometry(0, tabH, panelW, panelH);
+ 		if (const auto inner = _inners[i].data(); inner && panelW > 0) {
+ 			inner->resizeToWidth(panelW);
+@@ -181,7 +181,7 @@
+ 		const auto panelW = width();
+ 		const auto panelH = height() - _tabBar->height();
+ 		if (panelW > 0 && panelH > 0) {
+-			for (auto i = 0; i < 7; ++i) {
++			for (auto i = 0; i < 8; ++i) {
+ 				if (const auto inner = _inners[i].data()) {
+ 					inner->resizeToWidth(panelW);
+ 					inner->update();
+@@ -195,7 +195,7 @@
+ 
+ void CustomModWindow::switchTab(int index) {
+ 	_tabBar->setActiveTab(index);
+-	for (auto i = 0; i < 7; ++i) {
++	for (auto i = 0; i < 8; ++i) {
+ 		_panels[i]->setVisible(i == index);
+ 	}
+ 	if (const auto inner = _inners[index].data()) {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

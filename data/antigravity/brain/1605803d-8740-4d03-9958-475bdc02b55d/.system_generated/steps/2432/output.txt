@@ -1,0 +1,42 @@
+
+The command exited with code 0.
+Output:
+commit 219e6cd52bdd7370bfc6db285fff052f0929081e
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 12:18:07 2026 +0500
+
+    fix: keep one sync client instead of building it every cycle
+    
+    The access token lives in Client, so a fresh instance each cycle always
+    found it empty and went to /devices/refresh first. That refresh token is
+    single-use and the server kills the old one, so a device was spending an
+    extra round trip and a full token rotation every thirty seconds, and
+    never reusing a TLS connection.
+    
+    It is also one refactor away from being unrecoverable: two Client objects
+    alive at once would each rotate the same refresh token and one would be
+    left holding credentials the server had already revoked.
+
+diff --git a/Telegram/SourceFiles/custom_sync.cpp b/Telegram/SourceFiles/custom_sync.cpp
+index 1d286b8d2d..d09463a2ba 100644
+--- a/Telegram/SourceFiles/custom_sync.cpp
++++ b/Telegram/SourceFiles/custom_sync.cpp
+@@ -138,12 +138,13 @@ void Orchestrator::runCycle() {
+     Q_EMIT statusChanged(status());
+ 
+     // Avval push, keyin pull (spec §3.4: observed_at iloji boricha yaqin bo'lishi uchun)
+-    auto *client = new Client(this);
+-    client->pushPending([this, client](int sent, int failed) {
++    if (!_client) {
++        _client = new Client(this);
++    }
++    _client->pushPending([this](int sent, int failed) {
+         // Push xato bo'lsa ham pull baribir urinib ko'riladi
+-        client->pullAndMerge([this, client, sent, failed](
++        _client->pullAndMerge([this, sent, failed](
+                 int merged, int rejected, bool hasMore, QString error) {
+-            client->deleteLater();
+             onCycleFinished(sent, failed, merged, rejected, hasMore, error);
+         });
+     });
+

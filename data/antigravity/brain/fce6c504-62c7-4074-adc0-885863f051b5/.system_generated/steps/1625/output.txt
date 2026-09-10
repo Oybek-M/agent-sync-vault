@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 8
+    print(f'Card {i}: {m}, has_photo: {" PHOTO\
+                                       ^
+SyntaxError: unterminated string literal (detected at line 8)
+

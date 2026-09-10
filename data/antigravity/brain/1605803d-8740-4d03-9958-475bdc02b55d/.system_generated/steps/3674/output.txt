@@ -1,0 +1,36 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\RetentionPolicy.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -78,8 +78,8 @@
+         int minDays,
+         DateTime now)
+     {
+-        // DELIBERATE BREAK: step 1 disabled; never_delete competes on priority in step 2
+-        /*
++        // 1. Any matching never_delete policy -> ShouldAct = false
++        // never_delete boshqa hamma siyosatlardan ustun turadi (ustuvorlikdan qat'i nazar).
+         foreach (var policy in policies)
+         {
+             if (string.Equals(policy.Action, RetentionActions.NeverDelete, StringComparison.OrdinalIgnoreCase) &&
+@@ -93,7 +93,6 @@
+                     Reason: $"NeverDelete himoya siyosati '{policy.Name}' ({policy.PolicyId}) bo'yicha saqlanadi");
+             }
+         }
+-        */
+ 
+         // 2. Highest-priority matching valid policy -> its Action applies
+         var validMatches = new List<RetentionPolicyEntity>();
+@@ -100,6 +100,11 @@
+ 
+         foreach (var policy in policies)
+         {
++            if (string.Equals(policy.Action, RetentionActions.NeverDelete, StringComparison.OrdinalIgnoreCase))
++            {
++                continue;
++            }
++
+             if (!MatchesScope(policy, candidate))
+             {
+                 continue;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

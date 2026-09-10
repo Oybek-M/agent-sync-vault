@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Decrypted 10 files (17.00 MB) in 6.203s!
+Decryption throughput: 2.74 MB/s
+

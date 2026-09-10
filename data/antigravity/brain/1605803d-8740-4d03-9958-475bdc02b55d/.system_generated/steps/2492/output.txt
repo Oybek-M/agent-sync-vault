@@ -1,0 +1,16 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_mod_window.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -19,8 +19,8 @@
+ 	void setupContent(not_null<Window::SessionController*> controller);
+ 
+ 	CustomTabBar *_tabBar = nullptr;
+-	std::array<Ui::ScrollArea*, 7> _panels = {};
+-	std::array<QPointer<Ui::VerticalLayout>, 7> _inners = {};
++	std::array<Ui::ScrollArea*, 8> _panels = {};
++	std::array<QPointer<Ui::VerticalLayout>, 8> _inners = {};
+ 	std::unique_ptr<Ui::LayerManager> _layerManager;
+ };
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

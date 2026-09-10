@@ -1,0 +1,14 @@
+The search for ""magisk --stop" topjohnwu OR site:github.com/topjohnwu/Magisk" returned the following summary:
+The command `magisk --stop` is not a standard or documented command provided by the official Magisk toolset developed by John Wu (`topjohnwu`).
+
+Based on common Magisk usage and community discussions:
+
+*   **Official Magisk Usage:** Magisk generally does not provide a `--stop` command-line argument. Management of Magisk, its modules, and root status is typically handled through the Magisk app (UI) or by removing the Magisk installation entirely (often by renaming the APK to `uninstall.apk` or flashing an uninstaller zip).
+*   **"Stop" Modules:** You may have encountered references to a "Magisk stop" or "freeze" module[1]. These are third-party, community-created modules intended to temporarily disable or "freeze" Magisk functionality without uninstalling it. These are not part of the official Magisk source code[1].
+*   **Troubleshooting:** If you are trying to disable Magisk because of issues (such as apps detecting root or bootloops), the recommended approach is usually to use the **Safe Mode** feature of Android[2]. Booting into Safe Mode automatically disables all Magisk modules[2], which often resolves bootloops or conflicts and allows you to uninstall the problematic module or app from within the Magisk app[2].
+
+If you are looking for specific CLI commands for `magisk` or `magiskboot`, you can find the current, documented options by running `magisk --help` in a terminal/ADB shell on a device where Magisk is already installed.
+
+Sources:
+[1] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjtlpmXFYTOxADSaEgA0uN39ctTn9yl_TyUlYjuKATAjaY_KaaV6PEz0FZRcNbtEnP7KIgov0s0Uv6vqK9sQdqwSN1Hke9Bm2gPbYPrlXV8QXazpgpZnGwwiyuHZAv0by113Gl9oZ3zOBwpAXH9y6-d8WpQeMeYmEhrMr6FvH00T89Y0TOmTyutD70mf8=)
+[2] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5nbwWQ48wL-jyb4Ta9xZJy4X7f-c8SnoAwY7n2H5KhmChGYSbS8NtpZyWKHRgtNa3ypJa2PBOa3vn4pZxqEkMdUTz6c7er4toMTecD_EdpX7oLV6blPze3aDNwDZQYw4bM1BQK4cGFqoPr8x8d81Lo-Ds7G7jMglY9POlI3ls4g==)

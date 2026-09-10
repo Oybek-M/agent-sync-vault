@@ -1,0 +1,37 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+
+== Service global info: ==
+
+Number of camera devices: 5
+Number of normal camera devices: 4
+Number of public camera devices visible to API1: 4
+    Device 0 maps to "0"
+    Device 1 maps to "1"
+    Device 2 maps to "2"
+    Device 3 maps to "3"
+Active Camera Clients:
+[]
+Allowed user IDs: 0, 150
+
+== Camera service events log (most recent at top): ==
+  09-05 17:52:52 : DISCONNECT device 0 client for package uz.codingtech.messengerapp (PID 10740)
+  09-05 17:52:49 : CONNECT device 0 client for package uz.codingtech.messengerapp (PID 10740, priority 0)
+  09-05 15:22:50 : DISCONNECT device 1 client for package com.sec.android.app.camera (PID 23420)
+  09-05 15:22:37 : CONNECT device 1 client for package com.sec.android.app.camera (PID 23420, priority 0)
+  09-05 15:22:37 : DISCONNECT device 20 client for package com.sec.android.app.camera (PID 23420)
+  09-05 15:22:35 : CONNECT device 20 client for package com.sec.android.app.camera (PID 23420, priority 0)
+  09-05 12:02:30 : DISCONNECT device 20 client for package com.sec.android.app.camera (PID 6677)
+  09-05 12:02:28 : CONNECT device 20 client for package com.sec.android.app.camera (PID 6677, priority 0)
+  09-05 12:02:19 : DISCONNECT device 20 client for package com.sec.android.app.camera (PID 6677)
+  09-05 12:02:08 : CONNECT device 20 client for package com.sec.android.app.camera (PID 6677, priority 0)
+  09-05 12:02:07 : DISCONNECT device 20 client for package com.sec.android.app.camera (PID 6677)
+  09-05 12:01:49 : CONNECT device 20 client for package com.sec.android.app.camera (PID 6677, priority 0)
+  09-05 12:01:49 : DISCONNECT device 1 client for package com.sec.android.app.camera (PID 6677)
+  09-05 12:01:48 : CONNECT device 1 client for package com.sec.android.app.camera (PID 6677, priority 0)
+  09-05 11:24:52 : DISCONNECT device 1 client for package com.sec.android.app.camera (PID 6677)
+Failed to write while dumping service media.camera: Broken pipe
+

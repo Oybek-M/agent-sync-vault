@@ -1,0 +1,15 @@
+
+The command exited with code 1.
+Output:
+=== ANDROID USD TRANSACTIONS IN ORIGINAL DB ===
+('2026-09-02', 'Claude Ai Pro Plan', '267496.87', '22.4', 22.4, 'UZS_USD', '7a26b46d-6a2c-40cf-b21e-c27eca9d0778', '1')
+('2026-09-02', 'Difference', '1791.27', '0.15', 0.15, 'UZS_USD', '7a26b46d-6a2c-40cf-b21e-c27eca9d0778', '0')
+Traceback (most recent call last):
+  File "C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\inspect_and_usd.py", line 14, in <module>
+    print(r)
+    ~~~~~^^^
+  File "C:\Python314\Lib\encodings\cp1251.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 17: character maps to <undefined>
+

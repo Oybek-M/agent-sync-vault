@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+/data/app/~~Q8bmUkkUn5DHaFvJzH7saw==/dcu.c.pwgbmtsqcty-YqhQZDZEa63W5EMjOgUxaA==/base.apk: 1 file pulled, 0 skipped. 5.2 MB/s (26345 bytes in 0.005s)
+

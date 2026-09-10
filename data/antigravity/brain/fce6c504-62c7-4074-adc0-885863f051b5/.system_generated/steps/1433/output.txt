@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+Search on Note 10+ found 16 rows:
+  Row: 4289 raw_contact_id=1189, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/name, data1=Zohidillo aka | Turgunov
+  Row: 4290 raw_contact_id=1189, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=8239489337
+  Row: 4291 raw_contact_id=1189, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=8239489337
+  Row: 4292 raw_contact_id=1189, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=8239489337
+  Row: 8227 raw_contact_id=2267, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/name, data1=Zohidillo aka | Turgunov
+  Row: 8228 raw_contact_id=2267, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=8239489337
+  Row: 8229 raw_contact_id=2267, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=8239489337
+  Row: 8230 raw_contact_id=2267, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=8239489337
+  Row: 12957 raw_contact_id=4305, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/name, data1=Zohidillo aka | Turgunov
+  Row: 12958 raw_contact_id=4305, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.profile, data1=8239489337
+  Row: 12959 raw_contact_id=4305, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call, data1=8239489337
+  Row: 12960 raw_contact_id=4305, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/vnd.org.telegram.messenger.android.call.video, data1=8239489337
+  Row: 18704 raw_contact_id=6222, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/group_membership, data1=5
+  Row: 18705 raw_contact_id=6222, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/name, data1=Zohidillo aka | Turgunov
+  Row: 18706 raw_contact_id=6222, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/nickname, data1=NULL
+  Row: 18707 raw_contact_id=6222, display_name=Zohidillo aka | Turgunov, mimetype=vnd.android.cursor.item/note, data1=NULL
+

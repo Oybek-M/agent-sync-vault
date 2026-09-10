@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+commit f0268d42a644f9dd268bf33c22a73dd05abaa358
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Wed Sep 9 18:38:10 2026 +0500
+
+    feat: add storage summary metrics and growth projection to stats service
+    
+    Extends StatsService with SummaryAsync rather than introducing a redundant
+    StorageMetricsService, reusing the existing aggregation and peer statistics.
+    Daily growth accounts for both records and media blobs inside a configurable
+    window, dividing by observed server age to avoid over-optimistic projections
+    on young instances, and reports null DaysUntilFull on zero growth to prevent
+    false full-disk alerts.
+
+ src/CustomSync.Services/SettingsService.cs    |   1 +
+ src/CustomSync.Services/StatsService.cs       | 127 +++++++++++++++++++++-
+ tests/CustomSync.Tests/StorageMetricsTests.cs | 148 ++++++++++++++++++++++++++
+ 3 files changed, 275 insertions(+), 1 deletion(-)
+

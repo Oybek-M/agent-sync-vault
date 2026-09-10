@@ -1,0 +1,9 @@
+
+The command exited with code 1.
+Output:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sqlite3; conn = sqlite3.connect(r'D:\Backup iPhone 13 Pro\20260811_005227_iPhone_13_Pro\00008110-001208EC3E29801E\Manifest.db'); cur = conn.cursor(); cur.execute('SELECT count(*) FROM Files'); print('Total files in Manifest.db:', cur.fetchone()[0]); conn.close()
+                                                                                                                                                                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.DatabaseError: file is not a database
+

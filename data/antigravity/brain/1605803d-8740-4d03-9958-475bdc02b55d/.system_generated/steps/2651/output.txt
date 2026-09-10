@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\.ssh
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----            8/2/26   4:06 PM            419 customsync-release                                                   
+-a----            8/2/26   4:06 PM            108 customsync-release.pub                                               
+
+
+

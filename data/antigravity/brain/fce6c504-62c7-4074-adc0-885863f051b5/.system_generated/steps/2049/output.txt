@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+1. Decrypting 1 test file (IMG_0038.HEIC)...
+Decrypted 2799723 bytes in 10.67s
+2. Creating test directory on phone...
+3. Pushing test file to phone...
+Push output: 
+Pushed in 0.14s (Speed: 19.53 MB/s)
+Test completed successfully.
+

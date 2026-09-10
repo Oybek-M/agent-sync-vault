@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+
+Name            Length    
+----            ------    
+modules                   
+release-staging           
+tdata                     
+log.txt         17892     
+log_start0.txt  1562      
+Packer.exe      21928960  
+Packer.pdb      163614720 
+Telegram.pdb    3865567232
+Updater.exe     177664    
+Updater.pdb     5165056   
+
+
+

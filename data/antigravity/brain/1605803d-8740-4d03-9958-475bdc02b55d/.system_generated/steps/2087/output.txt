@@ -1,0 +1,15 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_db.h. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -64,7 +64,8 @@
+ // v12 (A16 §1): mavjud story yozuvlarini status shkalasiga ko'chirish (backfill)
+ // v13 (A17): actioned_messages ga read_at ustuni
+ // v14 (sync): sync_outbox + sync_state jadvallari
+-constexpr int kCurrentSchemaVersion = 14;
++// v15 (sync): sync_record_map jadvali va indeksi
++constexpr int kCurrentSchemaVersion = 15;
+ 
+ void Init();
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

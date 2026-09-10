@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+['ID', 'CARD_DAY_FIN', 'CARD_DAY_PAY', 'NIC_NAME', 'ORDERSEQ', 'ZDATA', 'ZDATA1', 'ZDATA2', 'IS_TRANS_EXPENSE', 'IS_CARD_AUTO_PAY', 'APP_PACKAGE', 'APP_NAME', 'SMS_TEL', 'SMS_STRING', 'A_UTIME', 'CARD_USAGE_HURDLE_TYPE', 'CARD_USAGE_HURDLE_START_DATE', 'CARD_USAGE_HURDLE_AMOUNT', 'uid', 'currencyUid', 'cardAssetUid', 'groupUid', 'isSynced', 'syncTime', 'syncVersion']
+(3, '1', '1', 'Card', 2, '1', '', '0', 0, 0, None, None, '', '', 1786463025750, 1, None, 0.0, '2', 'UZS_USD', '1', '2', 0, None, None)
+

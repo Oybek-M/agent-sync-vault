@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\TBuild\tdesktop\out\Telegram
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----            9/7/26   3:37 PM        1545031 Telegram.vcxproj                                                     
+
+
+

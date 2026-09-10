@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+Landroid/database/Cursor;
+Ldalvik/system/DexClassLoader;
+"Ljava/lang/ClassNotFoundException;
+Ljava/net/HttpURLConnection;
+addDataScheme
+getData
+~~R8{"backend":"dex","compilation-mode":"release","has-checksums":false,"min-api":21,"pg-map-id":"8a39965","r8-mode":"compatibility","version":"3.0.76"}
+

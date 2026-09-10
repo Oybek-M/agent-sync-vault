@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+Collecting iphone-backup-decrypt
+  Downloading iphone_backup_decrypt-0.9.0-py3-none-any.whl.metadata (5.6 kB)
+Collecting pycryptodome>=3.20.0 (from iphone-backup-decrypt)
+  Downloading pycryptodome-3.23.0-cp37-abi3-win_amd64.whl.metadata (3.5 kB)
+Downloading iphone_backup_decrypt-0.9.0-py3-none-any.whl (15 kB)
+Downloading pycryptodome-3.23.0-cp37-abi3-win_amd64.whl (1.8 MB)
+   ---------------------------------------- 1.8/1.8 MB 4.2 MB/s  0:00:00
+Installing collected packages: pycryptodome, iphone-backup-decrypt
+
+Successfully installed iphone-backup-decrypt-0.9.0 pycryptodome-3.23.0
+
+[notice] A new release of pip is available: 25.3 -> 26.2.1
+[notice] To update, run: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\venv\Scripts\python.exe -m pip install --upgrade pip
+

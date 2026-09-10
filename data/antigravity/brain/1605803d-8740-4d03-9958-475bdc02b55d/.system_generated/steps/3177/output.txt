@@ -1,0 +1,52 @@
+
+The command exited with code 0.
+Output:
+commit 333a67d94a7eb6c9f0b3a928ffc43cb67f8b7167
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 15:47:47 2026 +0500
+
+    docs: record the empty ghost_reads table as the ghost-read lead
+    
+    The live database has 42k actioned messages and 160k activity rows but
+    zero ghost_reads, while the read side is wired in five places. The write
+    side has a single gate, ShouldGhost(), so the next step is deciding
+    whether ghost mode is off or the gate is failing -- fixing the wrong one
+    would be easy and useless.
+
+commit f012c6762a7906b1a714a4a0319902ed6aedd906
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 15:43:16 2026 +0500
+
+    docs: add the task 12b prompt for the key-sharing UI flow
+    
+    The ordering is the whole task: list the wraps before creating any key,
+    and adopt a newly generated one only after the server has accepted the
+    wrap. Using EnsureMasterKeyCreated would persist the key first, and a
+    403 on POST would then strand the device with a key it can never share
+    and AdoptMasterKey will not replace.
+    
+    PBKDF2 finally runs for real here, so it is the one place in the sync
+    feature that belongs on a background thread.
+
+commit 51f4f2326e6762320e9f0f62883b69ab4553fe46
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 15:41:30 2026 +0500
+
+    Add in-flight watchdog and regression verification checklist for sync
+    
+    If an asynchronous network callback is lost or never fires, the orchestrator's
+    _inFlight flag would remain true indefinitely, freezing sync until application
+    restart with no indication of failure. This adds a watchdog single-shot timer
+    proportional to the sync interval that triggers when a cycle times out, clears
+    _inFlight, records a cycle timeout error, and rearms through the exponential
+    failure backoff.
+    
+    A monotonically increasing cycle identifier distinguishes active cycles from
+    stale ones, preventing a late-firing timer or lagging network reply from
+    interfering with subsequent cycles.
+    
+    The database migration statements for v14 and v15 were verified against an
+    isolated copy of the live archive database with integrity checks confirmed,
+    and the comprehensive manual regression checklist covering K5 isolation and
+    sync tab operation has been documented for all client platforms.
+

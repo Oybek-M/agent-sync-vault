@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+Account Name              | Balance BEFORE   | Balance AFTER    | Diff      
+---------------------------------------------------------------------------
+Accounts                  |             0.00 |             0.00 |       0.00
+Card                      |             0.00 |       -200000.00 | -200000.00
+Cash - Pocket             |             0.00 |             0.00 |       0.00
+Cash - Pocket             |         -3000.00 |       -128000.00 | -125000.00
+Cash - Wallet (USD)       |             0.00 |             0.00 |       0.00
+Cash - Wallet (USD)       |       7765094.78 |       7765094.78 |       0.00
+Cash - Wallet (UZS)       |             0.00 |             0.00 |       0.00
+Cash - Wallet (UZS)       |        705000.00 |        705000.00 |       0.00
+Hamkor Bank - HUMO        |          3942.00 |          3942.00 |       0.00
+Hamkor Bank - UzCard      |         26479.51 |         26479.51 |      -0.00
+Hamkor Bank - VISA        |         15823.19 |         15823.19 |       0.00
+IpakYuli Bank - UzCard    |       1400000.00 |       1400000.00 |       0.00
+NBU - HUMO                |       1691883.00 |       1691883.00 |       0.00
+Saving (UZS)              |       3000000.00 |       3000000.00 |       0.00
+Savings (USD)             |             0.00 |             0.00 |       0.00
+Tanga (UZS)               |         10100.00 |         10100.00 |       0.00
+UZUM - VISA               |          1413.00 |          1413.00 |       0.00
+UZUM - VISA               |             0.00 |             0.00 |       0.00
+

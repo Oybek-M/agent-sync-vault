@@ -1,0 +1,30 @@
+
+The command exited with code 0.
+Output:
+commit 93981605325760ab3cf937a69a8393f9bcdc66e2
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Sat Sep 5 17:27:10 2026 +0500
+
+    feat(sync): implement pull and merge layer for incoming records
+    
+    Integrating records received from peer devices requires verifying their
+    authenticity, filtering stale entries, and writing them safely to the
+    local database. Merging must never trigger outbound re-enqueueing of the
+    same events, and individual record failures or corruption must not stall
+    the synchronization cursor.
+    
+    Incoming records are decrypted using the local content key and verified
+    against peer and account hashes using their cleartext pre-images. A
+    thread-local merge guard suppresses duplicate outbox capture during
+    insertion, while kind-specific retention checks protect against pruning
+    feedback loops. Idempotency guards across all write paths guarantee that
+    repeated synchronization batches do not duplicate database rows.
+
+ Telegram/SourceFiles/custom_db.cpp          |   2 +-
+ Telegram/SourceFiles/custom_db.h            |   9 +-
+ Telegram/SourceFiles/custom_sync_client.cpp | 235 ++++++++++++++++++++++++++++
+ Telegram/SourceFiles/custom_sync_client.h   |  24 +++
+ Telegram/SourceFiles/custom_sync_outbox.cpp |  16 ++
+ Telegram/SourceFiles/custom_sync_outbox.h   |  13 ++
+ 6 files changed, 295 insertions(+), 4 deletions(-)
+

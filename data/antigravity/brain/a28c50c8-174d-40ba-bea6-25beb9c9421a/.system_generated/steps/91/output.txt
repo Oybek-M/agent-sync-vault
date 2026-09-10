@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\agent-sync-vault
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/10/26  11:40 PM            446 .gitignore                                                           
+-a----           9/10/26  11:43 PM          12202 agent-sync.ps1                                                       
+-a----           9/10/26  11:43 PM           2004 install.ps1                                                          
+-a----           9/10/26  11:43 PM           1785 README.md                                                            
+
+
+

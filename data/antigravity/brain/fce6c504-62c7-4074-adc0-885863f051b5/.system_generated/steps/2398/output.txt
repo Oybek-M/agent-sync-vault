@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+total 798
+drwxrwx--x  2 u0_a315 u0_a315   3488 2026-08-11 17:56 .
+drwx------ 17 u0_a315 u0_a315   3488 2026-08-11 17:51 ..
+-rw-rw----  1 u0_a315 u0_a315  28672 2026-08-28 11:34 ads.db
+-rw-------  1 u0_a315 u0_a315      0 2026-08-11 17:56 ads.db-journal
+-rw-rw----  1 u0_a315 u0_a315  57344 2026-09-06 16:02 com.google.android.datatransport.events
+-rw-------  1 u0_a315 u0_a315      0 2026-08-11 17:50 com.google.android.datatransport.events-journal
+-rw-rw----  1 u0_a315 u0_a315  28672 2026-09-06 15:58 google_analytics_v4.db
+-rw-------  1 u0_a315 u0_a315      0 2026-08-11 17:50 google_analytics_v4.db-journal
+-rw-rw----  1 u0_a315 u0_a315  16384 2026-09-06 15:58 google_app_measurement_local.db
+-rw-------  1 u0_a315 u0_a315      0 2026-08-11 17:50 google_app_measurement_local.db-journal
+-rw-rw----  1 u0_a315 u0_a315  16384 2026-09-06 15:58 supersonic_sdk.db
+-rw-------  1 u0_a315 u0_a315      0 2026-08-11 17:50 supersonic_sdk.db-journal
+-rw-rw----  1 u0_a315 u0_a315  20480 2026-08-11 17:50 traceback.kv.db
+-rw-------  1 u0_a315 u0_a315      0 2026-08-11 17:50 traceback.kv.db-journal
+-rw-rw----  1 u0_a315 u0_a315  20480 2026-09-06 16:02 traceback.kv.db.analytics
+-rw-------  1 u0_a315 u0_a315      0 2026-08-11 17:50 traceback.kv.db.analytics-journal
+-rw-rw----  1 u0_a315 u0_a315  20480 2026-09-06 15:58 traceback.kv.db.remoteconfig
+-rw-------  1 u0_a315 u0_a315      0 2026-08-11 17:50 traceback.kv.db.remoteconfig-journal
+-rw-rw----  1 u0_a315 u0_a315 602112 2026-09-06 15:58 traceback.kv.db.remotedb
+-rw-------  1 u0_a315 u0_a315      0 2026-08-11 17:50 traceback.kv.db.remotedb-journal
+

@@ -1,0 +1,8 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":22,"LineContent":"\tstd::array\u003cUi::ScrollArea*, 7\u003e _panels = {};"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":23,"LineContent":"\tstd::array\u003cQPointer\u003cUi::VerticalLayout\u003e, 7\u003e _inners = {};"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":44,"LineContent":"\t\tresize(600, 720);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":64,"LineContent":"\tfor (auto i = 0; i \u003c 7; ++i) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":149,"LineContent":"\t// 7. Tizim"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":158,"LineContent":"\tfor (auto i = 0; i \u003c 7; ++i) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":185,"LineContent":"\t\t\tfor (auto i = 0; i \u003c 7; ++i) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_mod_window.cpp","LineNumber":200,"LineContent":"\tfor (auto i = 0; i \u003c 7; ++i) {"}

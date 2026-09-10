@@ -1,0 +1,105 @@
+
+The command exited with code 0.
+Output:
+<truncated 1099 lines>
+                                                  2026-03-03 14-54-47-222.jpg                                          
+-a----           2/28/26  11:40 AM         113643 517a8270-e208-4022-9f71-261712731cef-1772260834584_image.png         
+-a----           2/28/26   4:24 PM         165454 7c34ee9c-96cc-4bcd-98ef-d3366c2ee671-1772277842874_bandicam          
+                                                  2026-02-28 16-18-43-032.jpg                                          
+-a----            3/1/26  12:12 AM         204817 85d34637-4b5c-4961-ad3a-346f1a505c37-1772305940503_bandicam          
+                                                  2026-03-01 00-12-10-000.jpg                                          
+-a----           2/27/26  11:52 PM         236058 868afe24-044b-4eac-9289-44bb1ee24cea-1772218347970_image.png         
+-a----           2/27/26   3:10 PM         160427 92ea9f3a-1499-42a5-a038-9439c91df05e-1772187022816_image.png         
+-a----           6/15/26  11:36 PM         298353 9954caac-f573-494e-8716-f5240171656c-1781548596814_image.png         
+-a----            3/1/26   1:07 AM         249977 b686d9b4-0ff7-445e-88ae-8c2d297fc024-1772309234451_image.png         
+-a----            3/3/26   2:53 PM         144614 c5614774-38f0-4179-948f-0c9cf5f92c43-1772531638908_image.png         
+-a----           4/13/26   4:05 PM         238103 cd8fb90d-99d6-40c4-8181-cd923e715154-1776078334367_image.png         
+-a----            3/2/26   4:20 PM         133857 d67b3373-1b67-416b-8b84-8906934ce845-1772450429980_image.png         
+-a----            3/3/26   2:55 PM         222963 d8f620d7-f441-4aef-aee3-22c1b229c529-1772531725959_bandicam          
+                                                  2026-03-03 14-54-53-181.jpg                                          
+-a----            3/1/26   1:23 AM         182700 dba91ed9-0adf-465a-a91a-220ac594f7dd-1772310224207_bandicam          
+                                                  2026-03-01 01-23-16-962.jpg                                          
+-a----           2/28/26   4:22 PM         165454 e8fc0955-03b9-40f6-b32c-4364ec6eeff7-1772277730417_bandicam          
+                                                  2026-02-28 16-18-43-032.jpg                                          
+
+
+    Directory: C:\Users\Oybek\AppData\Roaming\Claude\sentry
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----            9/4/26   2:33 PM                queue                                                                
+-a----           9/10/26   6:36 PM          20199 scope_v3.json                                                        
+
+
+    Directory: C:\Users\Oybek\AppData\Roaming\Claude\Session Storage
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           2/25/26   4:25 PM          13106 000005.ldb                                                           
+-a----           8/26/26  11:16 AM          85325 000071.ldb                                                           
+-a----           8/29/26  11:11 AM          15832 000074.ldb                                                           
+-a----           9/10/26  11:52 AM          15843 000076.ldb                                                           
+-a----           9/10/26   6:36 PM           8870 000077.log                                                           
+-a----            1/6/26   4:43 PM             16 CURRENT                                                              
+-a----            1/6/26   4:43 PM              0 LOCK                                                                 
+-a----           9/10/26   5:34 PM            275 LOG                                                                  
+-a----           9/10/26   3:26 PM            275 LOG.old                                                              
+-a----           9/10/26  11:52 AM           2954 MANIFEST-000001                                                      
+
+
+    Directory: C:\Users\Oybek\AppData\Roaming\Claude\Shared Dictionary
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----            1/6/26   4:43 PM                cache                                                                
+-a----           2/19/26   3:22 PM          45056 db                                                                   
+-a----           2/19/26   3:22 PM              0 db-journal                                                           
+
+
+    Directory: C:\Users\Oybek\AppData\Roaming\Claude\shared_proto_db
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----           8/26/26   5:32 PM                metadata                                                             
+-a----           8/26/26   5:34 PM            769 000003.log                                                           
+-a----           6/10/26   4:35 PM             16 CURRENT                                                              
+-a----           6/10/26   4:35 PM              0 LOCK                                                                 
+-a----           8/26/26   5:32 PM            271 LOG                                                                  
+-a----            7/2/26   7:24 AM            274 LOG.old                                                              
+-a----           6/10/26   4:35 PM             41 MANIFEST-000001                                                      
+
+
+    Directory: C:\Users\Oybek\AppData\Roaming\Claude\VideoDecodeStats
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           6/10/26   4:35 PM              0 LOCK                                                                 
+-a----           8/26/26   5:32 PM              0 LOG                                                                  
+-a----            7/2/26   7:24 AM              0 LOG.old                                                              
+
+
+    Directory: C:\Users\Oybek\AppData\Roaming\Claude\vm_bundles
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----            9/2/26   5:38 PM                claudevm.bundle                                                      
+d-----           8/18/26   2:31 PM                warm                                                                 
+
+
+    Directory: C:\Users\Oybek\AppData\Roaming\Claude\WebStorage
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----            8/7/26   2:19 PM                7                                                                    
+-a----           9/10/26   6:36 PM          40960 QuotaManager                                                         
+-a----           9/10/26   6:36 PM              0 QuotaManager-journal                                                 
+
+
+

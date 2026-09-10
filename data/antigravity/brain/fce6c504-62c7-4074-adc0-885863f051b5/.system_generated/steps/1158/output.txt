@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+
+DriveLetter FileSystemLabel DriveType SizeRemaining          Size
+----------- --------------- --------- -------------          ----
+          C                 Fixed       24920641536  511987150848
+          D Umrbek          Fixed     2975536775168 4000634109952
+
+
+

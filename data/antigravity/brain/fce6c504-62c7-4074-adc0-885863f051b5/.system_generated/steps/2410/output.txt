@@ -1,0 +1,18 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2408
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2408.log
+Log output:
+<truncated 3 lines>
+oneymanagerfree/files/.crashlytics.v3/com.realbyteapps.moneymanagerfree
+/data/data/com.realbyteapps.moneymanagerfree/files/phenotype/shared/com.google.android.gms.measurement#com.realbyteapps.moneymanagerfree.pb
+/sdcard/Android/data/com.realbyteapps.moneymanagerfree
+/sdcard/Android/data/net.wargaming.wot.blitz/files/packs/3d/FX/UI/MoneyBoxGlow.sc2.dvpl
+/sdcard/Android/data/net.wargaming.wot.blitz/files/packs/3d/FX/UI/MoneyBoxRays.sc2.dvpl
+/sdcard/Android/data/net.wargaming.wot.blitz/files/packs/Gfx/UI/BattleResultsScreen/SpecialOffer/imagexpmoney@2x.packed.webp.dvpl
+/sdcard/Android/data/net.wargaming.wot.blitz/files/packs/Gfx/Particles/UI/MoneyBoxCoins
+/sdcard/Android/data/net.wargaming.wot.blitz/files/packs/Gfx/Particles/UI/MoneyBoxRays
+/sdcard/Android/data/com.happymod.apk/files/HappyMod/TorrentsData/up-mod-download-truckers-of-europe-3-mod-unlimited-money-0-49-9-149_19.apk
+/sdcard/Pictures/MoneyManager
+/sdcard/DCIM/Screenshots/Screenshot_20260904-030432_Money Manager.jpg
+
+Last progress: 11s ago

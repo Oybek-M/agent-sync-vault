@@ -1,0 +1,65 @@
+
+The command exited with code 0.
+Output:
+=== ACCOUNTS (ASSETS) ===
+Android (18):
+   (1, '11', 'Cash - Pocket', '11', 'UZS_UZS')
+   (2, '1', 'Accounts', '1', 'UZS_USD')
+   (3, '2', 'Card', '2', 'UZS_USD')
+   (4, '12ae82c4-7dda-4aeb-bab6-bdcfc20df963', 'Cash - Wallet (UZS)', '11', 'UZS_UZS')
+   (5, '46a9f13b-d2b2-438c-aa3a-486708f9fb8b', 'Cash - Wallet (USD)', '11', 'UZS_USD')
+   (6, '9d9ad568-80a7-4da4-aafb-3f25678ed7f0', 'Saving (UZS)', '4', 'UZS_UZS')
+   (7, 'eeec9cdb-b9fa-400b-8ece-6ef5e0e59457', 'Tanga (UZS)', '4', 'UZS_UZS')
+   (8, 'c35de9fd-a280-4083-b72e-d7489db552c6', 'Savings (USD)', '4', 'UZS_USD')
+   (9, '223a82bd-4a40-4125-a90c-d8b6c800900f', 'Cash - Pocket', '11', 'UZS_UZS')
+   (10, '4c0f20a6-5a58-4688-98e5-bb489af9ed70', 'Cash - Wallet (USD)', '11', 'UZS_USD')
+   (11, 'd8ba0378-4055-4ec5-855c-777dbf03e192', 'Cash - Wallet (UZS)', '11', 'UZS_UZS')
+   (12, 'd22e88e9-3432-4439-87ed-753c3a36d191', 'UZUM - VISA ', '3', 'UZS_UZS')
+   (13, '8084d288-6256-4022-9add-06cc572cf878', 'UZUM - VISA', '2', 'UZS_UZS')
+   (14, '7a26b46d-6a2c-40cf-b21e-c27eca9d0778', 'Hamkor Bank - VISA', '2', 'UZS_USD')
+   (15, '32e1ad47-7267-4dc3-941d-dd957d51e36e', 'Hamkor Bank - UzCard', '2', 'UZS_UZS')
+   (16, '52ff6585-512e-4e33-a5f2-f18d26e39adf', 'Hamkor Bank - HUMO', '2', 'UZS_UZS')
+   (17, 'f1b8b2ce-9856-43fd-b4f4-050fa2a17680', 'NBU - HUMO', '2', 'UZS_UZS')
+   (18, '294e971d-fd98-4478-b11b-badb62fddbf5', 'IpakYuli Bank - UzCard', '2', 'UZS_UZS')
+iOS (15):
+   (1, '1', 'Cash (Wallet - UZS)', '11', 'UZS_UZS')
+   (2, '2', 'Bank Accounts', '1', 'UZS_UZS')
+   (3, '3', 'Card', '2', 'UZS_UZS')
+   (4, '079C430E-5830-461E-A079-13CE8DF1E42B', 'UzCard (HB)', '2', 'UZS_UZS')
+   (5, 'A1B16599-168A-4CF2-B24D-E2CEFB8D9A78', 'Humo (HB)', '2', 'UZS_UZS')
+   (6, 'FD80A9BC-8389-4363-9F94-D308D01275B0', 'VISA (HB)', '2', 'UZS_USD')
+   (7, '488F6987-6B0B-43DB-9457-941A259B44AB', 'Cash B-day (UZS)', '4', 'UZS_UZS')
+   (8, 'D86BF2DD-9475-471C-8867-26567472CBE0', 'Tanga', '4', 'UZS_UZS')
+   (9, '14E5DB53-47A3-4B18-9F6F-17E9ED4F0702', 'ATTO (Virtual)', '2', 'UZS_UZS')
+   (10, '1D24817F-39CD-4B3A-A6E2-F30ED2BFCFAC', 'Humo (NBU)', '2', 'UZS_UZS')
+   (11, '6EF0DD5A-0D97-4261-BAB4-76E7C933C5B4', 'Cash (Pocket)', '11', 'UZS_UZS')
+   (12, 'BC41BD8D-95CA-464F-A295-0A8AFE26C39D', 'VISA (UZUM)', '2', 'UZS_UZS')
+   (13, 'C29D3020-1723-42C9-8877-35C8ED317733', 'UzCard (Ipak yuli)', '2', 'UZS_UZS')
+   (14, '84787323-FB8E-4382-A2B7-0CF4CEE108B1', 'Cash (Wallet - USD)', '11', 'UZS_USD')
+   (15, 'BD26B48E-189E-4BE0-A5B9-59B9E64B0058', 'Cash B-Day (USD)', '4', 'UZS_USD')
+
+=== CATEGORIES (ZCATEGORY) ===
+Android (63):
+iOS (62):
+
+Common category UIDs: 54 / 62
+iOS only category UIDs: 8
+  Missing on Android: UID=93102687-0004-4FA1-AF8B-B90A7140412B, Name=Debt
+  Missing on Android: UID=C7C1FD1C-E06C-404F-829C-D1AF1F1AA426, Name=Party
+  Missing on Android: UID=76B0AF8C-C5FD-4984-BC1E-CFC6B4B2C731, Name=Government
+  Missing on Android: UID=187E154B-F41E-4D89-AAD7-CB401705140A, Name=Transfer
+  Missing on Android: UID=795C1FA1-A33E-4AD2-A9AC-75C67CE1C0BD, Name=Return
+  Missing on Android: UID=913B5203-F2FF-4969-811C-63BBAF72DAE6, Name=Premium app
+  Missing on Android: UID=0C5D06A3-0E31-4E1F-B6EF-B6E7F832A6F1, Name=Debt
+  Missing on Android: UID=C8692541-B5D5-48BE-A083-44166D918B5B, Name=Transfer
+Android only category UIDs: 9
+  New on Android: UID=e57b3d64-0c96-44c7-b681-33bab36f10d6, Name=Return
+  New on Android: UID=fcf2177d-aa24-49f3-a9d8-390bb220c46f, Name=Car
+  New on Android: UID=fe31a7dd-d61a-4663-b214-151365b88bb2, Name=Debt
+  New on Android: UID=2d25fb7d-46d6-484b-87f6-665cc38a0965, Name=Sotish/Sotib olish
+  New on Android: UID=2fd00e4a-62c9-48bc-a482-58adbab5191a, Name=Premium apps
+  New on Android: UID=36b3acca-ec55-41fb-80ed-4aa542bea99a, Name=Party
+  New on Android: UID=eac3f56e-215b-46c8-a5c1-ef38b8d08437, Name=Government
+  New on Android: UID=0d0f418d-e544-41ca-8091-c9fb2d8a07a8, Name=Online payment
+  New on Android: UID=dbd428d8-0444-4b78-b68f-d39bc103cd8e, Name=Electronics
+

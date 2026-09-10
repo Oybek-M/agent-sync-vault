@@ -1,0 +1,15 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":413,"LineContent":"    // allaqachon kiradi (ExportFullBackup 1-qadam), demak \"indeks doim"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2842,"LineContent":"ExportResult ExportFullBackup("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":2926,"LineContent":"            qDebug() \u003c\u003c \"ExportFullBackup: registry export failed:\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3323,"LineContent":"void ExportFullBackupAsync("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3329,"LineContent":"        const auto result = ExportFullBackup("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3980,"LineContent":"    // block the UI thread for as long as ExportFullBackup() took (the same"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3993,"LineContent":"    ExportFullBackupAsync("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":362,"LineContent":"// May be called from a background thread (see ExportFullBackupAsync) — the"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":364,"LineContent":"// direct ExportFullBackup() callers are responsible for their own thread"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":403,"LineContent":"// Prefer ExportFullBackupAsync() from UI code; this is kept for callers"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":405,"LineContent":"ExportResult ExportFullBackup("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":416,"LineContent":"// sourcePath may be a .zip file produced by ExportFullBackup(), or a plain folder."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":425,"LineContent":"// Synchronous, same caveat as ExportFullBackup() above — prefer"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":434,"LineContent":"void ExportFullBackupAsync("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_storage.cpp","LineNumber":529,"LineContent":"\t\t\tCustomDB::ExportFullBackupAsync("}

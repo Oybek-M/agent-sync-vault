@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+      3,271K: Ashmem
+      2,785K: .ttf mmap
+      1,543K: Other dev
+          0K: Cursor
+          0K: Gfx dev
+
+Total RAM: 11,562,176K (status normal)
+ Free RAM: 6,190,142K (1,390,238K cached pss + 3,177,044K cached kernel + 1,622,860K free)
+ Used RAM: 6,123,487K (5,410,095K used pss +   713,392K kernel)
+ Lost RAM:   633,502K
+     ZRAM:   464,344K physical used for 2,121,420K in swap (8,388,604K total swap)
+   Tuning: 256 (large 512), oom   322,560K, restore limit   107,520K (high-end-gfx)
+

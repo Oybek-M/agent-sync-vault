@@ -1,0 +1,1 @@
+{"File":"C:\\TBuild\\tdesktop\\out\\Telegram\\Telegram.vcxproj","LineNumber":4,"LineContent":"    \u003cPreferredToolArchitecture\u003ex64\u003c/PreferredToolArchitecture\u003e"}

@@ -1,0 +1,29 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2190
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2190.log
+Log output:
+<truncated 6 lines>
+ESULTS ---
+Single-name files matched perfectly: 9280
+Single-name files completely missing: 59
+Single-name files with size mismatch: 0
+Basenames with duplicates in backup: 259 (covering 518 files)
+
+Sample completely missing files:
+  Media/DCIM/110APPLE/IMG_0707.AAE (952 bytes)
+  Media/DCIM/110APPLE/IMG_0708.AAE (952 bytes)
+  Media/DCIM/110APPLE/IMG_0718.MOV (101201715 bytes)
+  Media/DCIM/110APPLE/IMG_0929.JPG (250663 bytes)
+  Media/DCIM/110APPLE/IMG_0930.JPG (213879 bytes)
+  Media/DCIM/110APPLE/IMG_0931.JPG (188592 bytes)
+  Media/DCIM/110APPLE/IMG_0932.JPG (170650 bytes)
+  Media/DCIM/110APPLE/IMG_0933.JPG (192377 bytes)
+  Media/DCIM/110APPLE/IMG_0934.JPG (198981 bytes)
+  Media/DCIM/110APPLE/IMG_0935.JPG (239587 bytes)
+  Media/DCIM/110APPLE/IMG_0936.JPG (139690 bytes)
+  Media/DCIM/110APPLE/IMG_0937.MP4 (3773754 bytes)
+  Media/DCIM/110APPLE/IMG_0938.JPG (178435 bytes)
+  Media/DCIM/110APPLE/IMG_0939.JPG (172650 bytes)
+  Media/DCIM/110APPLE/IMG_0940.JPG (205440 bytes)
+
+Last progress: 6s ago

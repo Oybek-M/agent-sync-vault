@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+FN;CHARSET=UTF-8:Zilola | A
+ORG;CHARSET=UTF-8:School
+NOTE;CHARSET=UTF-8:Gg
+TEL;TYPE=CELL:+998 93-733-85-50
+TEL;TYPE=CELL:+998 99-327-66-05
+======
+FN;CHARSET=UTF-8:Zilola | A | 1-akk
+======
+

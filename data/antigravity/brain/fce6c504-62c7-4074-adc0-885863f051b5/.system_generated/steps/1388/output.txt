@@ -1,0 +1,11 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-1386
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-1386.log
+Log output:
+<truncated 35 lines>
+ontacts class=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity instanceId=137023081 taskRootPackage=com.samsung.android.app.contacts taskRootClass=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity flags=0x0 
+    time="2026-09-05 22:21:01" type=ACTIVITY_STOPPED package=com.samsung.android.app.contacts class=com.samsung.android.contacts.legacy.vcard.ImportVCardActivity instanceId=58639244 taskRootPackage=com.samsung.android.app.contacts taskRootClass=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity flags=0x0 
+    time="2026-09-05 22:21:01" type=ACTIVITY_STOPPED package=com.samsung.android.app.contacts class=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity instanceId=137023081 taskRootPackage=com.samsung.android.app.contacts taskRootClass=com.samsung.android.contacts.legacy.vcard.ImportVCardPreviewActivity flags=0x0 
+    Wake lock ActivityManager-Sleep: 842ms partial (34 times) max=610 actual=2716 realtime
+
+Last progress: 2s ago

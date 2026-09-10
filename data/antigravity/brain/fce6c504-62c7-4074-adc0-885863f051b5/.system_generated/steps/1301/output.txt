@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+ABPerson columns: ['ROWID', 'First', 'Last', 'Middle', 'FirstPhonetic', 'MiddlePhonetic', 'LastPhonetic', 'Organization', 'Department', 'Note', 'Kind', 'Birthday', 'JobTitle', 'Nickname', 'Prefix', 'Suffix', 'FirstSort', 'LastSort', 'CreationDate', 'ModificationDate', 'CompositeNameFallback', 'ExternalIdentifier', 'ExternalModificationTag', 'ExternalUUID', 'StoreID']
+ABMultiValue columns: ['UID', 'record_id', 'property', 'identifier', 'label', 'value', 'guid']
+Sample contacts: [(1, 'Oybek', 'Muxtaraliyev', None, None, None), (2, 'Mehnatobod', 'Wi-fi', None, None, None), (3, 'Gulnora', 'Momam', None, None, None), (4, 'Nosir', "Tog'am", None, None, None), (5, 'Shohista', 'Opam', None, None, None)]
+

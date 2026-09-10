@@ -1,0 +1,105 @@
+
+The command exited with code 0.
+Output:
+    if ($LASTEXITCODE -ge 8) {
+        Write-Warning "Robocopy ogohlantirish berdi (ExitCode: $LASTEXITCODE) - Manba: $Source"
+    }
+}
+
+# 1. PUSH (Eksport va Gitga chiqarish)
+function Invoke-Push {
+    param([string]$CommitMsg)
+
+    Write-Host "`n�??? [1/3] Agent ma'lumotlarini saralab olish boshlandi..." -ForegroundColor Cyan
+
+    # Antigravity'dan saralab olish
+    if (Test-Path $GeminiSource) {
+        Write-Host "  -> Antigravity (Gemini) chatlari va transkriptlari olinmoqda..." -ForegroundColor Gray
+        
+        # Brain (transcripts va markdown artefaktlar)
+        $brainSrc = Join-Path $GeminiSource "brain"
+        $brainDst = Join-Path $GeminiDataDir "brain"
+        $exDirs = @("scratch", "tasks", "bin", "crashes")
+        $exFiles = @("*.dll", "*.exe", "*.pyd", "*.sqlite", "*.sqlitedb", "installation_id")
+        Invoke-RoboCopySafe -Source $brainSrc -Destination $brainDst -ExcludeDirs $exDirs -ExcludeFiles $exFiles
+
+        # Conversations (*.db)
+        $convSrc = Join-Path $GeminiSource "conversations"
+        $convDst = Join-Path $GeminiDataDir "conversations"
+        Invoke-RoboCopySafe -Source $convSrc -Destination $convDst -ExcludeFiles @("*.lock", "*.tmp")
+
+        # Holat fayllari
+        $stateFiles = @("antigravity_state.pbtxt", "agyhub_summaries_proto.pb", "user_settings.pb", "mcp_config.json")
+        foreach ($f in $stateFiles) {
+            $sf = Join-Path $GeminiSource $f
+            if (Test-Path $sf) {
+                Copy-Item -Path $sf -Destination (Join-Path $GeminiDataDir $f) -Force
+            }
+        }
+    }
+
+    # Claude'dan saralab olish
+    if (Test-Path $ClaudeSource) {
+        Write-Host "  -> Claude (Desktop/Code) loyihalari va sessiyalari olinmoqda..." -ForegroundColor Gray
+        
+        # Projects (Loyiha chatlari va xotirasi)
+        $projSrc = Join-Path $ClaudeSource "projects"
+        $projDst = Join-Path $ClaudeDataDir "projects"
+        $cExDirs = @("cache", "telemetry", "backups", "debug")
+        Invoke-RoboCopySafe -Source $projSrc -Destination $projDst -ExcludeDirs $cExDirs -ExcludeFiles @("*.log", "*.tmp")
+
+        # Sessions
+        $sessSrc = Join-Path $ClaudeSource "sessions"
+        $sessDst = Join-Path $ClaudeDataDir "sessions"
+        Invoke-RoboCopySafe -Source $sessSrc -Destination $sessDst
+
+        # Skills & Agents
+        $skillSrc = Join-Path $ClaudeSource "skills"
+        $skillDst = Join-Path $ClaudeDataDir "skills"
+        Invoke-RoboCopySafe -Source $skillSrc -Destination $skillDst
+
+        # Asosiy sozlama va tarix fayllari (Credentials va MachineID HECH QACHON olinmaydi)
+        $claudeFiles = @("history.jsonl", "CLAUDE.md", "settings.json", "config.json", "policy-limits.json")
+        foreach ($f in $claudeFiles) {
+            $cf = Join-Path $ClaudeSource $f
+            if (Test-Path $cf) {
+                Copy-Item -Path $cf -Destination (Join-Path $ClaudeDataDir $f) -Force
+            }
+        }
+    }
+
+    Write-Host "�?"� [2/3] Ma'lumotlar xavfsiz papkaga yig'ildi." -ForegroundColor Green
+
+    # Git operatsiyalari
+    Set-Location $RepoDir
+    $status = git status --porcelain
+    if (-not $status) {
+        Write-Host "�?: Hech qanday yangi o'zgarish yo'q. Barcha chatlar allaqachon sinxronlangan!" -ForegroundColor Green
+        return
+    }
+
+    Write-Host "�?"� [3/3] GitHub repozitoriyasiga yuklanmoqda..." -ForegroundColor Cyan
+    git add -A
+
+    $defaultMsg = "Agent sync: " + (Get-Date -Format "yyyy-MM-dd HH:mm")
+    $finalMsg = if ([string]::IsNullOrWhiteSpace($CommitMsg)) { $defaultMsg } else { $CommitMsg }
+
+    git commit -m "$finalMsg" | Out-Null
+
+    # Remote mavjudligini tekshirish
+    $remotes = git remote
+    if ($remotes -contains "origin") {
+        try {
+            git push origin HEAD
+            Write-Host "`n�??% MUVAFFAQIYATLI YUKLANDI!" -ForegroundColor Green
+            Write-Host "Oxirgi commit: $finalMsg" -ForegroundColor Yellow
+        } catch {
+            Write-Warning "GitHub'ga push qilishda xatolik bo'ldi. Internet yoki SSH/HTTPS ulanishini tekshiring."
+        }
+    } else {
+        Write-Host "`n�"�? Repozitoriy lokal saqlandi (remote 'origin' hali ulanmagan)." -ForegroundColor Yellow
+        Write-Host "Commit: $finalMsg" -ForegroundColor Gray
+    }
+}
+
+

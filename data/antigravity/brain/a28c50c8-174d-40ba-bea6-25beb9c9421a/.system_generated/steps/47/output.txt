@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+Name                                                              Length
+----                                                              ------
+agent-sdk-venv                                                          
+.sdk_bootstrap_spawned                                            0     
+agent-sdk-venv.building                                           0     
+log.txt                                                           111335
+security_warnings_state_25c9aa91-ce37-4b89-8936-66cf1c54b1e3.json 72    
+security_warnings_state_b3204be4-1b52-445d-bda4-356116f46fb9.json 195   
+
+
+

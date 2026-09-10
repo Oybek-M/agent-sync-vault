@@ -1,0 +1,15 @@
+
+The command exited with code 1.
+Output:
+At line:1 char:175
++ ... C_NAME, a.currencyUid, SUM(CASE WHEN i.DO_TYPE IN (\x270\x27, \x274\x ...
++                                                                 ~
+Missing argument in parameter list.
+At line:1 char:249
++ ... x277\x27) THEN i.AMOUNT_ACCOUNT WHEN i.DO_TYPE IN (\x271\x27, \x273\x ...
++                                                                 ~
+Missing argument in parameter list.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingArgument
+ 
+

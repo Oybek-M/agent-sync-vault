@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+  mCurrentFocus=Window{6a6bc44 u0 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity}
+  mFocusedApp=ActivityRecord{cd7a97a u0 com.sec.android.app.launcher/.activities.LauncherActivity t1262}
+

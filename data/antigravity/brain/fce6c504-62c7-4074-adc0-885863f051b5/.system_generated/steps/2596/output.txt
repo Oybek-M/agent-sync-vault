@@ -1,0 +1,22 @@
+
+The command exited with code 0.
+Output:
+=== IPHONE VISA (HB) TRANSACTIONS ===
+('2026-08-10', 'Difference', '1', 2302.83, 0.18000000000000016, 'UZS_USD')
+('2026-08-10', 'Telegram Stars', '1', 25399.0, 1.99, 'UZS_UZS')
+('2026-08-10', 'Difference', '1', 30192.6, 2.36, 'UZS_USD')
+('2026-08-10', '', '4', 30000.0, 2.34, 'UZS_UZS')
+('2026-08-10', 'Telegram Stars', '1', 25399.0, 1.99, 'UZS_UZS')
+('2026-08-10', 'Kk', '4', 30000.0, 2.34, 'UZS_UZS')
+('2026-08-10', 'Difference', '0', 2046.96, 0.16000000000000014, 'UZS_USD')
+('2026-08-10', 'Kk', '4', 30000.0, 2.34, 'UZS_UZS')
+('2026-08-10', 'Difference', '1', 4093.91, 0.31999999999999995, 'UZS_USD')
+('2026-08-10', 'Telegram Premium', '1', 155999.0, 12.19, 'UZS_UZS')
+('2026-08-10', 'Ozimga', '4', 156000.0, 12.19, 'UZS_UZS')
+('2026-08-03', 'Claude.ai Pro plan', '1', 286573.79, 22.4, 'UZS_USD')
+('2026-08-03', 'Difference', '0', 17399.12, 1.3599999999999994, 'UZS_USD')
+('2026-08-03', 'Ozimga', '4', 274284.0, 21.44, 'UZS_UZS')
+('2026-07-18', 'Sherikga', '1', 25586.95, 2.0, 'UZS_USD')
+Total sum on iPhone in USD (ZAMOUNTACCOUNT): 165.48000000000002
+Total sum on iPhone in UZS (ZAMOUNT): 2391193.93
+

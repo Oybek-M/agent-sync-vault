@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+/system/bin/su
+/system/bin/magisk
+/system/bin/magiskpolicy
+/system/bin/resetprop
+

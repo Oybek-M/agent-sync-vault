@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+ .../SourceFiles/custom_activity_history_box.cpp    |  21 +++
+ Telegram/SourceFiles/custom_db.cpp                 | 182 +++++++++++++++++++++
+ Telegram/SourceFiles/custom_db.h                   |  14 +-
+ Telegram/SourceFiles/custom_sync_client.cpp        | 123 +++++++++++++-
+ Telegram/SourceFiles/custom_sync_outbox.cpp        | 124 ++++++++++++++
+ Telegram/SourceFiles/custom_sync_outbox.h          |  31 ++++
+ 6 files changed, 490 insertions(+), 5 deletions(-)
+

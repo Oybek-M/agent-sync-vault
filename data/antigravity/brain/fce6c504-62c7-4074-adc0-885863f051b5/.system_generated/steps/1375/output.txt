@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+=== Results for Maxmudjon ===
+  (1941, 'Muslimaxon', 'Maxmudjonova', 'School', '200808', '+998 97-338-38-51')
+  (1941, 'Muslimaxon', 'Maxmudjonova', 'School', '200808', '+998 90-382-38-51')
+=== Results for Abdulaziz ===
+  (1948, 'Abdulaziz Aka', '| CoWorker', 'IBOS', None, '+998 94-001-74-41')
+  (1948, 'Abdulaziz Aka', '| CoWorker', 'IBOS', None, '+998 94-112-38-32')
+  (4174, 'Abdulaziz', '| V', 'School', None, '+998 94-972-17-07')
+  (4174, 'Abdulaziz', '| V', 'School', None, '+998 90-387-11-40')
+  (4174, 'Abdulaziz', '| V', 'School', None, '+998 90-766-78-05')
+  (4174, 'Abdulaziz', '| V', 'School', None, '+998880470907')
+  (5252, 'Abdulaziz', '| DC', None, None, '+998 90-141-53-33')
+

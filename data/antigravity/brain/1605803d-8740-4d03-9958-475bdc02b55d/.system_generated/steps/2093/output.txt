@@ -1,0 +1,29 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_db.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -709,6 +709,23 @@
+                 "value TEXT NOT NULL)");
+     }
+ 
++    // v14 → v15 (sync): sync_record_map jadvali va indeksi.
++    //
++    // record_id -> (kind, account_id, peer_id, msg_id, occurred_at) xaritasi.
++    // Kelgan tombstone'larni lokal qatorlarga bog'lash va teskari lookup
++    // (producer'lar uchun record_id ni topish) uchun xizmat qiladi.
++    if (version < 15) {
++        execSql("CREATE TABLE IF NOT EXISTS sync_record_map ("
++                "record_id TEXT PRIMARY KEY, "
++                "kind TEXT NOT NULL, "
++                "account_id INTEGER NOT NULL DEFAULT 0, "
++                "peer_id TEXT NOT NULL, "
++                "msg_id INTEGER NOT NULL DEFAULT 0, "
++                "occurred_at INTEGER NOT NULL DEFAULT 0)");
++        execSql("CREATE INDEX IF NOT EXISTS idx_sync_record_map_lookup "
++                "ON sync_record_map(kind, account_id, peer_id, occurred_at)");
++    }
++
+     // Update version stamp.
+     {
+         sqlite3_stmt *stmt = nullptr;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+=== Running Double-Merge Tests ===
+deleted row count: before=1, after=1
+edited row count: before=1, after=1
+activity row count: before=1, after=1
+ghost_read row count: before=1, after=1
+media_index row count: before=1, after=1
+
+=== Running Retention Filter Tests ===
+Activity 40 days old result: rejected_retention
+Deleted 3 years old result: inserted
+Verified 3-year-old deleted message exists in DB with exact text and msg_date.
+
+ALL ROUND-TRIP HARNESS TESTS PASSED SUCCESSFULLY!
+

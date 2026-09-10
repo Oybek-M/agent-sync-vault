@@ -1,0 +1,214 @@
+
+The command exited with code 0.
+Output:
+<truncated 338 lines>
++						const auto fp = CustomSync::Outbox::KeyFingerprint();
++						Ui::Toast::Show(u"Yangi arxiv muvaffaqiyatli yaratildi! Kalit barmoq izi (FP): %1 ✓"_q.arg(fp));
++						if (onComplete) {
++							onComplete();
++						}
++					});
++				});
++			});
++		});
++
++		box->addButton(rpl::single(u"Bekor qilish"_q), [=] {
++			if (pass1Input) pass1Input->setText(QString());
++			if (pass2Input) pass2Input->setText(QString());
++			box->closeBox();
++			if (onCancel) onCancel();
++		});
++	}));
++}
++
++} // namespace
++
+ void fillSyncTab(
+ 		not_null<Ui::VerticalLayout*> content,
+ 		QWidget *dialogParent) {
+@@ -172,6 +499,20 @@ void fillSyncTab(
+ 			st::boxLabel),
+ 		st::boxRowPadding);
+ 
++	const auto keyStatusLabel = sStatus->add(
++		object_ptr<Ui::FlatLabel>(
++			sStatus,
++			rpl::single(u"Kalit holati: Tekshirilmoqda..."_q),
++			st::boxLabel),
++		st::boxRowPadding);
++
++	const auto keyFingerprintLabel = sStatus->add(
++		object_ptr<Ui::FlatLabel>(
++			sStatus,
++			rpl::single(u"Kalit barmoq izi (FP): Tekshirilmoqda..."_q),
++			st::boxLabel),
++		st::boxRowPadding);
++
+ 	const auto lastSuccessLabel = sStatus->add(
+ 		object_ptr<Ui::FlatLabel>(
+ 			sStatus,
+@@ -225,8 +566,8 @@ void fillSyncTab(
+ 			object_ptr<Ui::FlatLabel>(
+ 				sDiag,
+ 				rpl::single(u"Ushbu yozuvlar boshqa qurilmaning master kaliti bilan shifrlangan bo'lishi mumkin. "
+-					"Qurilmalar o'rtasida kalit almashish (passphrase wrap) qo'llab-quvvatlanmaguncha "
+-					"bu yozuvlar ochilmaydi."_q),
++					"Barcha qurilmalarda bir xil arxiv parolidan foydalanilganiga va kalit barmoq izi (FP) "
++					"mos kelishiga ishonch hosil qiling."_q),
+ 				st::customModHintLabel),
+ 			st::boxRowPadding,
+ 			style::al_justify);
+@@ -252,13 +593,14 @@ void fillSyncTab(
+ 		st::boxRowPadding);
+ 
+ 	Ui::AddSkip(sDiag, 4);
+-	const auto hasKey = !CustomSync::Outbox::GetState(QStringLiteral("master_key_protected")).isEmpty();
++	const auto hasDiagKey = !CustomSync::Outbox::MasterKey().isEmpty();
++	const auto diagFp = CustomSync::Outbox::KeyFingerprint();
+ 	sDiag->add(
+ 		object_ptr<Ui::FlatLabel>(
+ 			sDiag,
+-			rpl::single(hasKey
+-				? u"Lokal master kalit: mavjud (DPAPI bilan himoyalangan) ✓"_q
+-				: u"Lokal master kalit: hali yaratilmagan (ro'yxatdan o'tgach yaratiladi)"_q),
++			rpl::single(hasDiagKey
++				? u"Lokal master kalit: mavjud (FP: %1) ✓"_q.arg(diagFp)
++				: u"Lokal master kalit: yo'q — ro'yxatdan o'ting"_q),
+ 			st::customModHintLabel),
+ 		st::boxRowPadding);
+ 
+@@ -271,6 +613,16 @@ void fillSyncTab(
+ 			orchStateLabel->setText(u"Holat: Sinxronizatsiya orkestratori faol ✓"_q);
+ 		}
+ 
++		const auto fp = CustomSync::Outbox::KeyFingerprint();
++		const bool hasKey = !CustomSync::Outbox::MasterKey().isEmpty();
++		if (hasKey && !fp.isEmpty()) {
++			keyStatusLabel->setText(u"Kalit: mavjud (DPAPI bilan himoyalangan) ✓"_q);
++			keyFingerprintLabel->setText(u"Kalit barmoq izi (FP): %1"_q.arg(fp));
++		} else {
++			keyStatusLabel->setText(u"Kalit: yo'q — ro'yxatdan o'ting"_q);
++			keyFingerprintLabel->setText(u"Kalit barmoq izi (FP): yo'q"_q);
++		}
++
+ 		if (st.lastSuccessAt > 0) {
+ 			lastSuccessLabel->setText(u"Oxirgi muvaffaqiyatli: %1"_q.arg(
+ 				QDateTime::fromSecsSinceEpoch(st.lastSuccessAt).toString(u"yyyy-MM-dd HH:mm:ss"_q)));
+@@ -300,6 +652,7 @@ void fillSyncTab(
+ 		const auto currentDev = CustomSync::Outbox::GetState(QStringLiteral("device_id"));
+ 		const bool canSyncNow = CustomSettings::SyncEnabled()
+ 			&& !currentDev.isEmpty()
++			&& hasKey
+ 			&& !st.inFlight;
+ 		syncNowBtn->setEnabled(canSyncNow);
+ 	};
+@@ -346,13 +699,17 @@ void fillSyncTab(
+ 			Ui::Toast::Show(u"Avval qurilmani ro'yxatdan o'tkazing"_q);
+ 			return;
+ 		}
++		if (CustomSync::Outbox::MasterKey().isEmpty()) {
++			Ui::Toast::Show(u"Master kalit mavjud emas. Avval ro'yxatdan o'tib kalitni oling"_q);
++			return;
++		}
+ 		syncNowBtn->setEnabled(false);
+ 		CustomSync::SyncNow();
+ 		Ui::Toast::Show(u"Sinxronlash so'rovi yuborildi ✓"_q);
+ 		updateStatus(CustomSync::CurrentSyncStatus());
+ 	});
+ 
+-	// ─── Ro'yxatdan o'tish tugmasi va Tasdiqlash oynasi ────────────────────────
++	// ─── Ro'yxatdan o'tish tugmasi va Kalit almashish oqimi ────────────────────
+ 	enrollBtn->addClickHandler([=] {
+ 		// K5: Sinxronizatsiya o'chiq bo'lsa tarmoqqa tegilmaydi
+ 		if (!CustomSettings::SyncEnabled()) {
+@@ -375,43 +732,54 @@ void fillSyncTab(
+ 			return;
+ 		}
+ 
+-		// 🔴 MUHIM: Ikkinchi qurilma boshqa kalit yaratishi haqida qat'iy ogohlantirish
+-		const auto window = Core::App().activeWindow();
+-		if (!window) return;
+-
+-		window->show(Ui::MakeConfirmBox({
+-			.text = u"⚠️ DIQQAT: Kalit almashish (passphrase wrap) hali joriy qilinmagan!\n\n"
+-				"Bu qurilma o'zining alohida master kalitini yaratadi. Natijada:\n"
+-				"• Boshqa qurilmalardan yuborilgan yozuvlar bu yerda ochilmaydi (deshifrlanmaydi);\n"
+-				"• Har bir qurilma o'zining alohida arxivini saqlaydi;\n"
+-				"• Bir-birining yozuvlari bilan birlashmaydi (deduplikatsiya bo'lmaydi).\n\n"
+-				"Qurilmani ro'yxatdan o'tkazishni davom ettirasizmi?"_q,
+-			.confirmed = [=](Fn<void()> close) {
+-				close();
+-				enrollBtn->setEnabled(false);
+-				enrollStatusLabel->setText(u"Serverga ulanmoqda..."_q);
+-
+-				auto *client = new CustomSync::Client(content);
+-				client->enroll(url, code, deviceName, [=](bool success, QString error) {
++		enrollBtn->setEnabled(false);
++		enrollStatusLabel->setText(u"Serverga ulanmoqda..."_q);
++
++		auto *client = new CustomSync::Client(content);
++		client->enroll(url, code, deviceName, [=](bool success, QString error) {
++			enrollBtn->setEnabled(true);
++			if (!success) {
++				client->deleteLater();
++				enrollStatusLabel->setText(u"Ro'yxatdan o'tishda xatolik: %1"_q.arg(error));
++				Ui::Toast::Show(u"Server xatosi: %1"_q.arg(error));
++				return;
++			}
++
++			const auto newDevId = CustomSync::Outbox::GetState(QStringLiteral("device_id"));
++			enrollStatusLabel->setText(u"Qurilma ro'yxatdan o'tdi ✓ (ID: %1). Serverdagi kalitlar tekshirilmoqda…"_q.arg(newDevId));
++
++			// 🔴 TARTIB: Har doim birinchi bo'lib listKeyWraps() tekshiriladi!
++			client->listKeyWraps([=](bool ok, QVector<CustomSync::KeyShare::Wrap> wraps, QString listError) {
++				if (!ok) {
+ 					client->deleteLater();
+-					enrollBtn->setEnabled(true);
+-					if (success) {
+-						const auto newDevId = CustomSync::Outbox::GetState(QStringLiteral("device_id"));
+-						enrollStatusLabel->setText(u"Holat: Qurilma ro'yxatdan o'tdi ✓ (ID: %1)"_q.arg(newDevId));
+-						Ui::Toast::Show(u"Ro'yxatdan o'tish muvaffaqiyatli yakunlandi! ID: %1"_q.arg(newDevId));
+-						updateStatus(CustomSync::CurrentSyncStatus());
+-						if (CustomSettings::SyncEnabled()) {
+-							CustomSync::Start();
+-						}
+-					} else {
+-						enrollStatusLabel->setText(u"Ro'yxatdan o'tishda xatolik: %1"_q.arg(error));
+-						Ui::Toast::Show(u"Server xatosi: %1"_q.arg(error));
++					enrollStatusLabel->setText(u"Kalitlarni tekshirishda xatolik: %1"_q.arg(listError));
++					Ui::Toast::Show(u"Serverdan kalitlarni tekshirib bo'lmadi: %1"_q.arg(listError));
++					return;
++				}
++
++				const auto onComplete = [=] {
++					client->deleteLater();
++					enrollStatusLabel->setText(u"Holat: Qurilma ro'yxatdan o'tgan ✓ (ID: %1)"_q.arg(newDevId));
++					updateStatus(CustomSync::CurrentSyncStatus());
++					if (CustomSettings::SyncEnabled()) {
++						CustomSync::Start();
+ 					}
+-				});
+-			},
+-			.confirmText = u"Ha, davom etish"_q,
+-			.cancelText = u"Bekor qilish"_q,
+-		}));
++				};
++
++				const auto onCancel = [=] {
++					client->deleteLater();
++					enrollStatusLabel->setText(u"Qurilma ro'yxatdan o'tdi (ID: %1), lekin arxivga ulanish bekor qilindi"_q.arg(newDevId));
++				};
++
++				if (!wraps.isEmpty()) {
++					// ── A shoxcha: Serverda o'ram mavjud -> Umumiy arxivga ulanish ──
++					ShowJoinArchiveBox(dialogParent, client, wraps, onComplete, onCancel);
++				} else {
++					// ── B shoxcha: Serverda o'ram yo'q -> Yangi arxiv yaratish ──
++					ShowCreateArchiveBox(dialogParent, client, deviceName, onComplete, onCancel);
++				}
++			});
++		});
+ 	});
+ 
+ 	Ui::AddSkip(content, st::settingsThumbSkip);
+

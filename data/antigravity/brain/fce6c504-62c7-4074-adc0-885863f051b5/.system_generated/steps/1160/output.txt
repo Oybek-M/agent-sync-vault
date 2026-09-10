@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+
+Name                               Mode   Length    
+----                               ----   ------    
+mk11                               d-----           
+1.Mine                             d-----           
+2.Ohana                            d-----           
+Oybek                              d-----           
+Gumbaz PC rezerv                   d-----           
+From Note10+ 5G                    d-----           
+Backup iPhone 13 Pro               d-----           
+Microsoft_Office_2021_Pro_Plus.iso -a---- 2414346240
+
+
+

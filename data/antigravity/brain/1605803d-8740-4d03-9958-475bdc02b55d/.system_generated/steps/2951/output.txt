@@ -1,0 +1,60 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/custom_sync.h', LF will be replaced by CRLF the next time Git touches it
+diff --git a/Telegram/SourceFiles/custom_sync.cpp b/Telegram/SourceFiles/custom_sync.cpp
+index d09463a2ba..9c8216812f 100644
+--- a/Telegram/SourceFiles/custom_sync.cpp
++++ b/Telegram/SourceFiles/custom_sync.cpp
+@@ -135,16 +135,35 @@ void Orchestrator::runCycle() {
+     }
+ 
+     _inFlight = true;
++    const auto cycleId = ++_currentCycleId;
+     Q_EMIT statusChanged(status());
+ 
++    // Watchdog: agar tarmoq callback'i hech qachon kelmasa, _inFlight abadiy
++    // qotib qolmasligi uchun himoya taymeri (timeout intervaldan hisoblanadi).
++    const int interval = CustomSettings::SyncIntervalSeconds();
++    const int watchdogTimeoutMs = std::max(60, interval * 3) * 1000;
++    QTimer::singleShot(watchdogTimeoutMs, this, [this, cycleId] {
++        if (_inFlight && _currentCycleId == cycleId) {
++            qWarning() << "CustomSync: cycle" << cycleId
++                       << "watchdog fired; clearing inFlight flag and applying backoff";
++            onCycleFinished(0, 0, 0, 0, false, QStringLiteral("cycle_timeout"));
++        }
++    });
++
+     // Avval push, keyin pull (spec §3.4: observed_at iloji boricha yaqin bo'lishi uchun)
+     if (!_client) {
+         _client = new Client(this);
+     }
+-    _client->pushPending([this](int sent, int failed) {
++    _client->pushPending([this, cycleId](int sent, int failed) {
++        if (_currentCycleId != cycleId) {
++            return;
++        }
+         // Push xato bo'lsa ham pull baribir urinib ko'riladi
+-        _client->pullAndMerge([this, sent, failed](
++        _client->pullAndMerge([this, cycleId, sent, failed](
+                 int merged, int rejected, bool hasMore, QString error) {
++            if (_currentCycleId != cycleId) {
++                return;
++            }
+             onCycleFinished(sent, failed, merged, rejected, hasMore, error);
+         });
+     });
+diff --git a/Telegram/SourceFiles/custom_sync.h b/Telegram/SourceFiles/custom_sync.h
+index 6a924763e0..0710fc0d67 100644
+--- a/Telegram/SourceFiles/custom_sync.h
++++ b/Telegram/SourceFiles/custom_sync.h
+@@ -89,6 +89,7 @@ private:
+     int _consecutiveFailures = 0;
+     qint64 _lastSuccessAt = 0;
+     QString _lastError;
++    quint64 _currentCycleId = 0;
+ };
+ 
+ [[nodiscard]] Orchestrator *GetOrchestrator();
+

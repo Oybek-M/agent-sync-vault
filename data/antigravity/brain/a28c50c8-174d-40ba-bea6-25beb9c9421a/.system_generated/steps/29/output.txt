@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\.claude\projects\C--Users-Oybek-Documents-Projects-programming-SmartCRM
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----            8/3/26  12:00 PM                0b716dbc-28c2-4911-bcae-db87867ab489                                 
+-a----            9/3/26  11:52 AM        2654701 0b716dbc-28c2-4911-bcae-db87867ab489.jsonl                           
+
+
+

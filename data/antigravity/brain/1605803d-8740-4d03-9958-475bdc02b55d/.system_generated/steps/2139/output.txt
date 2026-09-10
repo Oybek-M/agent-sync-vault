@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+1. Map round trip test...
+  PASS: Map round trip verified.
+2. Isolation test: deleted vs edited on same msg_id...
+  Before: deleted rows=1, edited rows=1
+  After edited tombstone: deleted rows=1, edited rows=0
+  PASS: Isolation verified. Deleting edited left deleted completely intact.
+  PASS: ghost_reads and media_index deletes verified.
+3. Activity deletion discriminator test...
+  PASS: Discriminator correctly identified and deleted status row, leaving photo row intact.
+4. Double-apply idempotency (K4)...
+  PASS: Double-apply left state completely unchanged (K4).
+5. Pending tombstones and late-arriving record...
+  PASS: Late arriving record rejected (killed_by_pending_tombstone), removed from pending_tombstones.
+
+ALL 5 SQL HARNESS TESTS PASSED PERFECTLY!
+

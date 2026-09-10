@@ -1,0 +1,41 @@
+
+The command exited with code 0.
+Output:
+
+Name       Count TotalMB
+----       ----- -------
+.sqlite        8  340.86
+.sqlitedb      2   62.38
+.jsonl       298    50.5
+.geojson       1    29.5
+.vcf           7    27.6
+.dll           6   27.31
+.js           29   20.37
+.pyd          51    14.4
+.txt        1810      12
+.pyc         716    9.68
+.py          846    7.97
+.log         348    3.28
+.jpg          13    2.53
+.exe          11    1.51
+.json        541    1.45
+.png           4       1
+              74     0.3
+.pem           1    0.28
+.pyi         105    0.08
+.md           14    0.07
+.APACHE        2    0.02
+.rst           3    0.01
+.ps1           1    0.01
+.BSD           2       0
+.bat           5       0
+.fish          1       0
+.sh            5       0
+.h             1       0
+.cfg           1       0
+.typed        16       0
+.cpp           1       0
+.gitignore     2       0
+
+
+

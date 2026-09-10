@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+333a67d94a docs: record the empty ghost_reads table as the ghost-read lead
+f012c6762a docs: add the task 12b prompt for the key-sharing UI flow
+51f4f2326e Add in-flight watchdog and regression verification checklist for sync
+7085368cdc docs: drop the build from the delegate's list in task 11
+93cbed967a docs: forbid delegates from starting the full build
+

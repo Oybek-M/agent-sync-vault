@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\TBuild\DesktopPrivate
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----            8/2/26   2:03 AM            236 alpha_private.h                                                      
+-a----            8/2/26   2:02 AM            902 customsync-updates-private.pem                                       
+-a----            8/2/26   2:02 AM            256 customsync-updates-public.pem                                        
+-a----            8/2/26   2:03 AM           1277 packer_private.h                                                     
+-a----            8/2/26   2:32 AM             94 vps-mirror-secrets.txt                                               
+
+
+

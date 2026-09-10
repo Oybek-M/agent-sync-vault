@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+
+  Telegram\SourceFiles\custom_db.h:553:// Akkaunt bo'yicha filtrlanmaydi (activity_history akkauntlar aro birlashgan).
+> Telegram\SourceFiles\custom_db.h:554:[[nodiscard]] bool HasActivityEntryAt(
+  Telegram\SourceFiles\custom_db.h:555:    const QString &peerId,
+  Telegram\SourceFiles\custom_db.h:556:    const QString &field,
+
+
+

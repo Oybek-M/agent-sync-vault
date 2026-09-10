@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+Traceback (most recent call last):
+  File "<string>", line 9, in <module>
+    print(dict(r))
+          ~~~~^^^
+TypeError: object is not iterable
+Cannot convert dictionary update sequence element #0 to a sequence
+iOS ZUID=3 txs: [(3, '2025-03-25', '2025-04-04')]
+

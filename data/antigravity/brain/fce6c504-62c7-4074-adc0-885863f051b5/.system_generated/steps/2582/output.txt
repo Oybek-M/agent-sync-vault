@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+{'AID': 1, 'WDATE': '2026-08-11', 'DO_TYPE': '7', 'ZMONEY': '3000000.0', 'IN_ZMONEY': '3000000.0', 'AMOUNT_ACCOUNT': 3000000.0, 'currencyUid': 'UZS_UZS', 'assetUid': '9d9ad568-80a7-4da4-aafb-3f25678ed7f0', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+{'AID': 2, 'WDATE': '2026-08-11', 'DO_TYPE': '7', 'ZMONEY': '10100.0', 'IN_ZMONEY': '10100.0', 'AMOUNT_ACCOUNT': 10100.0, 'currencyUid': 'UZS_UZS', 'assetUid': 'eeec9cdb-b9fa-400b-8ece-6ef5e0e59457', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+{'AID': 3, 'WDATE': '2026-08-11', 'DO_TYPE': '7', 'ZMONEY': '17000.0', 'IN_ZMONEY': '17000.0', 'AMOUNT_ACCOUNT': 17000.0, 'currencyUid': 'UZS_UZS', 'assetUid': '223a82bd-4a40-4125-a90c-d8b6c800900f', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+{'AID': 4, 'WDATE': '2026-08-11', 'DO_TYPE': '7', 'ZMONEY': '41000.0', 'IN_ZMONEY': '41000.0', 'AMOUNT_ACCOUNT': 41000.0, 'currencyUid': 'UZS_UZS', 'assetUid': '223a82bd-4a40-4125-a90c-d8b6c800900f', 'ZCONTENT': 'Difference', 'ZDATA': "Cho'ntakda yuradigan pullarim"}
+{'AID': 5, 'WDATE': '2026-08-11', 'DO_TYPE': '7', 'ZMONEY': '4776729.847200001', 'IN_ZMONEY': '400.0', 'AMOUNT_ACCOUNT': 400.0, 'currencyUid': 'UZS_USD', 'assetUid': '4c0f20a6-5a58-4688-98e5-bb489af9ed70', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+{'AID': 6, 'WDATE': '2026-08-11', 'DO_TYPE': '7', 'ZMONEY': '1736000.0', 'IN_ZMONEY': '1736000.0', 'AMOUNT_ACCOUNT': 1736000.0, 'currencyUid': 'UZS_UZS', 'assetUid': 'd8ba0378-4055-4ec5-855c-777dbf03e192', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+{'AID': 42, 'WDATE': '2026-08-13', 'DO_TYPE': '7', 'ZMONEY': '1050000.0', 'IN_ZMONEY': '1050000.0', 'AMOUNT_ACCOUNT': 1050000.0, 'currencyUid': 'UZS_UZS', 'assetUid': '294e971d-fd98-4478-b11b-badb62fddbf5', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+{'AID': 43, 'WDATE': '2026-08-13', 'DO_TYPE': '7', 'ZMONEY': '694479.0', 'IN_ZMONEY': '694479.0', 'AMOUNT_ACCOUNT': 694479.0, 'currencyUid': 'UZS_UZS', 'assetUid': 'f1b8b2ce-9856-43fd-b4f4-050fa2a17680', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+{'AID': 44, 'WDATE': '2026-08-13', 'DO_TYPE': '7', 'ZMONEY': '277362.42', 'IN_ZMONEY': '277362.42', 'AMOUNT_ACCOUNT': 277362.42, 'currencyUid': 'UZS_UZS', 'assetUid': '52ff6585-512e-4e33-a5f2-f18d26e39adf', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+{'AID': 45, 'WDATE': '2026-08-13', 'DO_TYPE': '7', 'ZMONEY': '230095.51', 'IN_ZMONEY': '230095.51', 'AMOUNT_ACCOUNT': 230095.51, 'currencyUid': 'UZS_UZS', 'assetUid': '32e1ad47-7267-4dc3-941d-dd957d51e36e', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+{'AID': 46, 'WDATE': '2026-08-13', 'DO_TYPE': '7', 'ZMONEY': '17076.80920374', 'IN_ZMONEY': '1.43', 'AMOUNT_ACCOUNT': 1.43, 'currencyUid': 'UZS_USD', 'assetUid': '7a26b46d-6a2c-40cf-b21e-c27eca9d0778', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+{'AID': 47, 'WDATE': '2026-08-13', 'DO_TYPE': '7', 'ZMONEY': '1413.0', 'IN_ZMONEY': '1413.0', 'AMOUNT_ACCOUNT': 1413.0, 'currencyUid': 'UZS_UZS', 'assetUid': '8084d288-6256-4022-9add-06cc572cf878', 'ZCONTENT': 'Difference', 'ZDATA': ''}
+

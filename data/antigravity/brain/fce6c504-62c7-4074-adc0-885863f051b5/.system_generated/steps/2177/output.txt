@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+Total paths in backup: 9857
+Unique basenames: 9598
+Number of filenames that appear more than once: 259
+Total files involved in duplicates: 518
+Sample duplicates: [('IMG_0049.HEIC', 2), ('IMG_0045.HEIC', 2), ('IMG_0032.HEIC', 2), ('IMG_0048.HEIC', 2), ('IMG_0049.AAE', 2), ('IMG_0044.HEIC', 2), ('IMG_0048.AAE', 2), ('IMG_0038.HEIC', 2), ('IMG_0039.AAE', 2), ('IMG_0038.AAE', 2)]
+

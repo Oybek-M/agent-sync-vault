@@ -1,0 +1,123 @@
+
+The command exited with code 0.
+Output:
+<truncated 606 lines>
+[8744/9857] 51.34/71.62 GB (71.7%) | Speed: 20.0 MB/s | ETA: 17.3m
+[8748/9857] 51.61/71.62 GB (72.1%) | Speed: 20.0 MB/s | ETA: 17.1m
+[8769/9857] 51.86/71.62 GB (72.4%) | Speed: 20.0 MB/s | ETA: 16.9m
+[8792/9857] 52.26/71.62 GB (73.0%) | Speed: 20.0 MB/s | ETA: 16.5m
+[8806/9857] 52.64/71.62 GB (73.5%) | Speed: 20.0 MB/s | ETA: 16.2m
+[8814/9857] 52.97/71.62 GB (74.0%) | Speed: 20.0 MB/s | ETA: 15.9m
+[8819/9857] 53.26/71.62 GB (74.4%) | Speed: 20.0 MB/s | ETA: 15.6m
+[8829/9857] 53.71/71.62 GB (75.0%) | Speed: 20.1 MB/s | ETA: 15.2m
+[8836/9857] 53.97/71.62 GB (75.3%) | Speed: 20.1 MB/s | ETA: 15.0m
+[8853/9857] 55.04/71.62 GB (76.8%) | Speed: 20.1 MB/s | ETA: 14.1m
+[8859/9857] 55.32/71.62 GB (77.2%) | Speed: 20.1 MB/s | ETA: 13.8m
+[8861/9857] 56.98/71.62 GB (79.6%) | Speed: 20.2 MB/s | ETA: 12.4m
+[8865/9857] 57.57/71.62 GB (80.4%) | Speed: 20.2 MB/s | ETA: 11.9m
+[8874/9857] 57.93/71.62 GB (80.9%) | Speed: 20.2 MB/s | ETA: 11.6m
+[8880/9857] 58.34/71.62 GB (81.5%) | Speed: 20.2 MB/s | ETA: 11.2m
+[8881/9857] 58.62/71.62 GB (81.8%) | Speed: 20.2 MB/s | ETA: 11.0m
+[8887/9857] 58.89/71.62 GB (82.2%) | Speed: 20.2 MB/s | ETA: 10.7m
+[8905/9857] 59.37/71.62 GB (82.9%) | Speed: 20.2 MB/s | ETA: 10.3m
+[8919/9857] 59.77/71.62 GB (83.4%) | Speed: 20.3 MB/s | ETA: 10.0m
+[8936/9857] 60.06/71.62 GB (83.8%) | Speed: 20.3 MB/s | ETA: 9.7m
+[8966/9857] 60.29/71.62 GB (84.2%) | Speed: 20.3 MB/s | ETA: 9.5m
+[8968/9857] 60.59/71.62 GB (84.6%) | Speed: 20.3 MB/s | ETA: 9.3m
+[8973/9857] 60.92/71.62 GB (85.1%) | Speed: 20.3 MB/s | ETA: 9.0m
+[9003/9857] 61.10/71.62 GB (85.3%) | Speed: 20.3 MB/s | ETA: 8.9m
+Batch push fallback: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4392.PNG: 1 file pushed, 0 skipped. 73.6 MB/s (539639 bytes in 0.007s)
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4393.PNG: 1 file pushed, 0 skipped. 151.5 MB/s (3148481 bytes in 0.020s)
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4394.MOV: 1 file pushed, 0 skipped. 30.3 MB/s (153699600 bytes in 4.836s)
+adb: error: failed to read copy response: EOF
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4395.MOV: 1 file pushed, 0 skipped. 41.4 MB/s (89079032 bytes in 2.052s)
+adb: error: failed to read copy response: EOF
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4396.HEIC: 1 file pushed, 0 skipped. 204.9 MB/s (2758216 bytes in 0.013s)
+adb: error: failed to read copy response: EOF
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4397.HEIC: 1 file pushed, 0 skipped. 205.2 MB/s (2741770 bytes in 0.013s)
+adb: error: failed to read copy response: EOF
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4398.HEIC: 1 file pushed, 0 skipped. 203.0 MB/s (2422529 bytes in 0.011s)
+adb: error: failed to read copy response: EOF
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4399.HEIC: 1 file pushed, 0 skipped. 181.9 MB/s (2372475 bytes in 0.012s)
+adb: error: failed to read copy response: EOF
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4400.HEIC: 1 file pushed, 0 skipped. 145.1 MB/s (1990571 bytes in 0.013s)
+adb: error: failed to read copy response: EOF
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4401.HEIC: 1 file pushed, 0 skipped. 116.1 MB/s (1772591 bytes in 0.015s)
+adb: error: failed to read copy response: EOF
+C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\staging\Photos\IMG_4402.HEIC: 1 file pushed, 0 skipped. 143.3 MB/s (1814999 bytes in 0.012s)
+adb: error: failed to read copy response: EOF
+11 files pushed, 0 skipped. 35.7 MB/s (262339903 bytes in 7.015s)
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+ADB PUSH ERROR: adb: error: failed to get feature set: device 'R3CM90447WH' not found
+
+[9003/9857] 61.10/71.62 GB (85.3%) | Speed: 20.2 MB/s | ETA: 8.9m
+[9033/9857] 61.15/71.62 GB (85.4%) | Speed: 20.2 MB/s | ETA: 8.8m
+[9044/9857] 61.82/71.62 GB (86.3%) | Speed: 20.2 MB/s | ETA: 8.3m
+[9047/9857] 62.07/71.62 GB (86.7%) | Speed: 20.3 MB/s | ETA: 8.1m
+[9051/9857] 62.39/71.62 GB (87.1%) | Speed: 20.3 MB/s | ETA: 7.8m
+[9077/9857] 62.67/71.62 GB (87.5%) | Speed: 20.3 MB/s | ETA: 7.5m
+[9107/9857] 62.87/71.62 GB (87.8%) | Speed: 20.3 MB/s | ETA: 7.4m
+[9128/9857] 63.12/71.62 GB (88.1%) | Speed: 20.3 MB/s | ETA: 7.2m
+[9138/9857] 63.38/71.62 GB (88.5%) | Speed: 20.3 MB/s | ETA: 6.9m
+[9145/9857] 63.64/71.62 GB (88.8%) | Speed: 20.3 MB/s | ETA: 6.7m
+[9175/9857] 63.69/71.62 GB (88.9%) | Speed: 20.3 MB/s | ETA: 6.7m
+[9194/9857] 63.93/71.62 GB (89.3%) | Speed: 20.3 MB/s | ETA: 6.5m
+[9202/9857] 64.27/71.62 GB (89.7%) | Speed: 20.3 MB/s | ETA: 6.2m
+[9226/9857] 64.52/71.62 GB (90.1%) | Speed: 20.3 MB/s | ETA: 6.0m
+[9256/9857] 64.63/71.62 GB (90.2%) | Speed: 20.3 MB/s | ETA: 5.9m
+[9265/9857] 65.12/71.62 GB (90.9%) | Speed: 20.3 MB/s | ETA: 5.5m
+[9276/9857] 65.48/71.62 GB (91.4%) | Speed: 20.3 MB/s | ETA: 5.2m
+[9305/9857] 65.73/71.62 GB (91.8%) | Speed: 20.3 MB/s | ETA: 4.9m
+[9335/9857] 65.86/71.62 GB (92.0%) | Speed: 20.3 MB/s | ETA: 4.8m
+[9365/9857] 66.00/71.62 GB (92.1%) | Speed: 20.3 MB/s | ETA: 4.7m
+[9382/9857] 66.25/71.62 GB (92.5%) | Speed: 20.3 MB/s | ETA: 4.5m
+[9412/9857] 66.47/71.62 GB (92.8%) | Speed: 20.3 MB/s | ETA: 4.3m
+[9442/9857] 66.69/71.62 GB (93.1%) | Speed: 20.3 MB/s | ETA: 4.1m
+[9472/9857] 66.81/71.62 GB (93.3%) | Speed: 20.3 MB/s | ETA: 4.0m
+[9487/9857] 67.12/71.62 GB (93.7%) | Speed: 20.3 MB/s | ETA: 3.8m
+[9517/9857] 67.16/71.62 GB (93.8%) | Speed: 20.3 MB/s | ETA: 3.8m
+[9538/9857] 67.55/71.62 GB (94.3%) | Speed: 20.3 MB/s | ETA: 3.4m
+[9542/9857] 67.81/71.62 GB (94.7%) | Speed: 20.3 MB/s | ETA: 3.2m
+[9566/9857] 68.09/71.62 GB (95.1%) | Speed: 20.3 MB/s | ETA: 3.0m
+[9596/9857] 68.24/71.62 GB (95.3%) | Speed: 20.3 MB/s | ETA: 2.8m
+[9611/9857] 68.49/71.62 GB (95.6%) | Speed: 20.3 MB/s | ETA: 2.6m
+[9641/9857] 68.61/71.62 GB (95.8%) | Speed: 20.3 MB/s | ETA: 2.5m
+[9666/9857] 68.94/71.62 GB (96.2%) | Speed: 20.3 MB/s | ETA: 2.3m
+[9668/9857] 69.21/71.62 GB (96.6%) | Speed: 20.3 MB/s | ETA: 2.0m
+[9673/9857] 69.60/71.62 GB (97.2%) | Speed: 20.4 MB/s | ETA: 1.7m
+[9703/9857] 69.73/71.62 GB (97.4%) | Speed: 20.4 MB/s | ETA: 1.6m
+[9725/9857] 70.02/71.62 GB (97.8%) | Speed: 20.4 MB/s | ETA: 1.3m
+[9735/9857] 70.47/71.62 GB (98.4%) | Speed: 20.4 MB/s | ETA: 1.0m
+[9755/9857] 70.73/71.62 GB (98.8%) | Speed: 20.4 MB/s | ETA: 0.7m
+[9761/9857] 70.99/71.62 GB (99.1%) | Speed: 20.4 MB/s | ETA: 0.5m
+
+======================================================================
+MEDIA MIGRATION COMPLETE!
+Total files migrated: 9762 (Skipped: 1)
+Total data transferred: 70.99 GB
+Total time elapsed: 59.44 minutes
+======================================================================
+
+Triggering Android Media Scanner for Samsung Gallery...
+Media scanner triggered successfully.
+

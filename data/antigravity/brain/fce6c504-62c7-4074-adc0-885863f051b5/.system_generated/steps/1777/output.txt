@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+Data rows for 6509:
+25739|11|5|||
+25810|7|Zohidillo aka | Turgunov|Zohidillo aka|Turgunov|
+25811|5|+998 33 230 07 01|2||
+25812|4|DC|||TeamLead in DC
+25813|12|TeamLead in DC|||
+

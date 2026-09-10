@@ -1,0 +1,14 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-1340
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-1340.log
+Log output:
+<truncated 66 lines>
+d.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter c0b3547
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        76fa69d com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.NfcImportVCardActivity filter 9bbf712
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+    queriesIntents=[Intent { act=android.intent.action.VIEW dat=samsungapps:/* }, Intent { act=com.android.camera.action.CROP }, Intent { act=android.speech.action.RECOGNIZE_SPEECH }, Intent { act=android.speech.action.WEB_SEARCH }, Intent { act=android.intent.action.SENDTO cat=[android.intent.category.DEFAULT] dat=mailto:xx }, Intent { act=android.intent.action.VIEW dat=supertoss://send/* }, Intent { act=android.intent.action.SEND dat=content://*/* typ=text/x-vcard }, Intent { act=android.intent.action.VIEW dat=content://com.android.contacts/* typ=vnd.android.cursor.item/* }, Intent { act=android.content.SyncAdapter }]
+
+Last progress: 4s ago

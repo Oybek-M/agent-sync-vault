@@ -1,0 +1,38 @@
+
+The command exited with code 0.
+Output:
+commit 9b18631858474f142c558a982aba91ed5e2ccb56
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 7 12:12:17 2026 +0500
+
+    Implement sync orchestrator on the main thread
+    
+    The sync orchestrator coordinates periodic push and pull cycles to keep
+    local captured data synchronized with the multi-device sync server.
+    The loop runs strictly on the main thread via QTimer because
+    QNetworkAccessManager is not thread-safe and must live on the GUI
+    thread, and database writes via custom_db touch unguarded buffers like
+    gPendingWrites.
+    
+    An inFlight guard prevents overlapping network ticks from re-selecting
+    and duplicate-pushing pending outbox records. Each cycle executes push
+    before pull to preserve observation timestamps, and pull is attempted even
+    if push encounters failures. Consecutive fast cycles are bounded when
+    hasMore is returned by the server, and exponential cycle-level backoff
+    is applied on persistent server outages. The pure decision policy
+    NextAction is isolated and verified with selftest test cases.
+
+diff --git a/Telegram/CMakeLists.txt b/Telegram/CMakeLists.txt
+index e4474fd3d6..3c2bdaba6f 100644
+--- a/Telegram/CMakeLists.txt
++++ b/Telegram/CMakeLists.txt
+@@ -1148,6 +1148,8 @@ PRIVATE
+     custom_sync_client.h
+     custom_sync_payload.cpp
+     custom_sync_payload.h
++    custom_sync.cpp
++    custom_sync.h
+     custom_settings.cpp
+     custom_settings.h
+     custom_upstream_checker.cpp
+

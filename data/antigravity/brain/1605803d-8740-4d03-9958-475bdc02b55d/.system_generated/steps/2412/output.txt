@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'options_win.cmake', LF will be replaced by CRLF the next time Git touches it
+diff --git a/options_win.cmake b/options_win.cmake
+index dd86342..034e7fb 100644
+--- a/options_win.cmake
++++ b/options_win.cmake
+@@ -31,7 +31,9 @@ if (MSVC)
+         # /Qspectre
+         /utf-8
+         /W4
+-        /MP     # Enable multi process build.
++        /MP6    # LOKAL O'ZGARISH: raqamsiz /MP barcha 16 yadroni oladi;
++                # har bir cl.exe /O2 bilan 1-2 GB yeydi va 15 GB RAM
++                # to'lib OS muzlaydi. 6 ta jarayon ~70-80% kuchlanish.
+         /EHsc   # Catch C++ exceptions only, extern C functions never throw a C++ exception.
+         /w15038 # wrong initialization order
+         /w14265 # class has virtual functions, but destructor is not virtual
+

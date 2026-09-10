@@ -1,0 +1,18 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-2934
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-2934.log
+Log output:
+<truncated 36 lines>
+Release\external_qt_static_plugins.lib
+  lib_crl.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_crl\lib_crl.dir\Release\lib_crl.lib
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (external_lz4_bundled.dir\Release\) contains files shared from another project (external_lz4_bundled.vcxproj).  This can lead to incorrect clean and rebuild behavior. [C:\TBuild\tdesktop\out\cmake\external\lz4\external_lz4_bundled.vcxproj]
+  external_lz4_bundled.vcxproj -> C:\TBuild\tdesktop\out\cmake\external\lz4\Release\external_lz4_bundled.lib
+  lib_base.vcxproj -> C:\TBuild\tdesktop\out\Telegram\lib_base\Release\lib_base.lib
+  codegen_emoji.vcxproj -> C:\TBuild\tdesktop\out\Telegram\codegen\codegen\emoji\Release\codegen_emoji.exe
+  1>
+  codegen_style.vcxproj -> C:\TBuild\tdesktop\out\Telegram\codegen\codegen\style\Release\codegen_style.exe
+  1>
+  1>
+  1>Automatic MOC for target lib_ui
+
+Last progress: 0s ago

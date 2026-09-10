@@ -1,0 +1,28 @@
+
+The command exited with code 0.
+Output:
+
+  Telegram\SourceFiles\custom_db.h:98:// E22: Delete ghost_reads entries older than |days| days (default 30).
+  Telegram\SourceFiles\custom_db.h:99:// Called automatically by SaveGhostRead(); safe to call manually.
+> Telegram\SourceFiles\custom_db.h:100:void PruneStaleGhostReads(int days = 30);
+  Telegram\SourceFiles\custom_db.h:101:void MarkDeleted(
+  Telegram\SourceFiles\custom_db.h:102:    long long msgId,
+  Telegram\SourceFiles\custom_db.h:445:// cache ga tushadi, shunda background delete da o'chirilganini bilib qolamiz).
+  Telegram\SourceFiles\custom_db.h:446:// A13/D4: archived=true bo'lsa yozuv DOIMIY arxiv sifatida belgilanadi va
+> Telegram\SourceFiles\custom_db.h:447:// PruneStaleCachedText() unga tegmaydi. Standart false - mavjud
+  Telegram\SourceFiles\custom_db.h:448:// chaqiruvchilar xatti-harakati o'zgarmaydi.
+  Telegram\SourceFiles\custom_db.h:449:void CacheMessageText(
+  Telegram\SourceFiles\custom_db.h:483:// Eski cache yozuvlarini tozalash. Avtomatik chaqiriladi (har CacheMessageText 
+da).
+  Telegram\SourceFiles\custom_db.h:484:// A13/D4: is_archived=1 bo'lgan (doimiy arxiv) qatorlarga TEGMAYDI.
+> Telegram\SourceFiles\custom_db.h:485:void PruneStaleCachedText(int days = 30);
+  Telegram\SourceFiles\custom_db.h:486:
+  Telegram\SourceFiles\custom_db.h:487:// A13/D5: WAL faylini asosiy DB ga ko'chiradi - to'satdan tok o'chganda
+  Telegram\SourceFiles\custom_db.h:590:// yozuvlari kuniga ~10 600 ta; 365 kunda jadval ~3.9 mln qatorga yetardi.
+  Telegram\SourceFiles\custom_db.h:591:// 30 kunda ~320 ming qatorda barqarorlashadi.
+> Telegram\SourceFiles\custom_db.h:592:void PruneStaleActivityHistory(int days = 30);
+  Telegram\SourceFiles\custom_db.h:593:
+  Telegram\SourceFiles\custom_db.h:594:// 2026-08-24: faollik keshi FON oqimida yuklanadi - startup'ni bloklamaydi.
+
+
+

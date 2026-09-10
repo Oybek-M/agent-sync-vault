@@ -1,0 +1,139 @@
+
+The command exited with code 0.
+Output:
+<truncated 237 lines>
+          StaticType: "text/directory"
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        76fa69d com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.NfcImportVCardActivity filter 9bbf712
+          Action: "android.nfc.action.NDEF_DISCOVERED"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+        76fa69d com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.NfcImportVCardActivity filter 9bbf712
+          Action: "android.nfc.action.NDEF_DISCOVERED"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+
+  Wild MIME Types:
+      image:
+        360fb05 com.samsung.android.app.contacts/com.samsung.android.contacts.editor.AttachPhotoActivity filter 7a4975a
+          Action: "android.intent.action.ATTACH_DATA"
+--
+          Action: "com.samsung.contacts.action.SHOW_MY_EMERGENCY_DETAIL"
+          Category: "android.intent.category.DEFAULT"
+      com.samsung.contacts.action.SHOW_VCARD_LIST:
+        dfbd78f com.samsung.android.app.contacts/com.samsung.android.dialtacts.common.picker.ContactSelectionActivity filter d3c2c08
+          Action: "com.samsung.contacts.action.SHOW_VCARD_LIST"
+          Category: "android.intent.category.DEFAULT"
+      intent.action.INTERACTION_ICE:
+        dfbd78f com.samsung.android.app.contacts/com.samsung.android.dialtacts.common.picker.ContactSelectionActivity filter 96c00b4
+          Action: "intent.action.INTERACTION_ICE"
+          Category: "android.intent.category.DEFAULT"
+--
+          Action: "intent.action.INTERACTION_TAB"
+          Category: "android.intent.category.DEFAULT"
+      intent.action.SEC_IMPORT_VCARD:
+        91ad886 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter 6eb8174
+          Action: "intent.action.SEC_IMPORT_VCARD"
+      com.sec.android.app.secsetupwizard.APP_PERMISSIONS_FOR_CHINA:
+        f91bd4b com.samsung.android.app.contacts/com.samsung.android.contacts.setting.PermissionNoticeActivity filter bbca328
+          Action: "com.samsung.android.spv.ACTION_VIEW_DETAIL"
+          Action: "com.sec.android.app.secsetupwizard.APP_PERMISSIONS_FOR_CHINA"
+          Category: "android.intent.category.DEFAULT"
+--
+          Action: "com.samsung.contacts.action.MERGE_CONTACT"
+          Category: "android.intent.category.DEFAULT"
+      com.samsung.android.contacts.setting.VCARD_TEXT_CODE:
+        59885bd com.samsung.android.app.contacts/com.samsung.android.contacts.setting.VcardTextCodeSettingActivity filter 7deb7b2
+          Action: "com.samsung.android.contacts.setting.VCARD_TEXT_CODE"
+          Category: "android.intent.category.DEFAULT"
+      com.samsung.android.contacts.setting.ACTION_VIEW_APP_PERMISSIONS:
+        f91bd4b com.samsung.android.app.contacts/com.samsung.android.contacts.setting.PermissionNoticeActivity filter 1f7d841
+          Action: "com.samsung.android.contacts.setting.ACTION_VIEW_APP_PERMISSIONS"
+          Category: "android.intent.category.DEFAULT"
+      intent.action.VCARD:
+        dfbd78f com.samsung.android.app.contacts/com.samsung.android.dialtacts.common.picker.ContactSelectionActivity filter 718f79e
+          Action: "intent.action.VCARD"
+          Category: "android.intent.category.DEFAULT"
+      com.sec.android.contacts.action.emergencymessagecontactcreateactivity:
+        4416f7b com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.emergencymessage.EmergencyMessageContactCreateActivity filter 3f62198
+          Action: "com.sec.android.contacts.action.emergencymessagecontactcreateactivity"
+          Category: "android.intent.category.DEFAULT"
+--
+          StaticType: "vnd.android.cursor.dir/email_v2"
+          StaticType: "vnd.android.cursor.item/profile_relation"
+          StaticType: "text/x-vcard"
+      android.intent.action.SEND:
+        ce0d8b com.samsung.android.app.contacts/com.samsung.android.contacts.editor.SetProfilePhotoActivity filter 45e4e68
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "image"
+--
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "vnd.android.cursor.item/group"
+        91ad886 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity filter c0b3547
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/directory"
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+      android.provider.Contacts.SEARCH_SUGGESTION_CLICKED:
+        83915c0 com.samsung.android.app.contacts/com.samsung.android.contacts.detail.ContactDetailActivity filter ddb823e
+          Action: "com.android.contacts.action.QUICK_CONTACT"
+          Action: "android.provider.action.QUICK_CONTACT"
+          Action: "com.samsung.contacts.action.QUICK_CONTACT"
+--
+          StaticType: "vnd.android.cursor.item/raw_contact"
+      android.nfc.action.NDEF_DISCOVERED:
+        76fa69d com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.NfcImportVCardActivity filter 9bbf712
+          Action: "android.nfc.action.NDEF_DISCOVERED"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/vcard"
+          StaticType: "text/x-vcard"
+      com.samsung.contacts.detail.FORWARD_TO_INTERMEDIATE:
+        9601dcb com.samsung.android.app.contacts/com.samsung.android.contacts.detail.StartRelationDetailActivity filter d02b9a8
+          Action: "com.samsung.contacts.detail.FORWARD_TO_INTERMEDIATE"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "vnd.android.cursor.item/raw_contact"
+--
+Preferred Activities User 0:
+  Full MIME Types:
+      text/x-vcard:
+        8375260 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity
+         mMatch=0x600000 mAlways=false
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/x-vcard"
+
+  Base MIME Types:
+      text:
+        8375260 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity
+         mMatch=0x600000 mAlways=false
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/x-vcard"
+
+  MIME Typed Actions:
+      android.intent.action.VIEW:
+        8375260 com.samsung.android.app.contacts/com.samsung.android.contacts.legacy.vcard.ImportVCardActivity
+         mMatch=0x600000 mAlways=false
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/x-vcard"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.samsung.android.dialtacts.common.groups.GROUP_LIST] (59bb60d):
+--
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVILEGED PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=android.intent.action.VIEW dat=samsungapps:/* }, Intent { act=com.android.camera.action.CROP }, Intent { act=android.speech.action.RECOGNIZE_SPEECH }, Intent { act=android.speech.action.WEB_SEARCH }, Intent { act=android.intent.action.SENDTO cat=[android.intent.category.DEFAULT] dat=mailto:xx }, Intent { act=android.intent.action.VIEW dat=supertoss://send/* }, Intent { act=android.intent.action.SEND dat=content://*/* typ=text/x-vcard }, Intent { act=android.intent.action.VIEW dat=content://com.android.contacts/* typ=vnd.android.cursor.item/* }, Intent { act=android.content.SyncAdapter }]
+    dataDir=/data/user/0/com.samsung.android.app.contacts
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+

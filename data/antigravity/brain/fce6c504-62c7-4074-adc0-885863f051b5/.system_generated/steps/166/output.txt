@@ -1,0 +1,18 @@
+The search for ""su_daemon.cpp" "topjohnwu" "am start" OR "broadcast"" returned the following summary:
+The term `su_daemon.cpp` refers to a core component of the **Magisk** root solution, developed by `topjohnwu`[1][2]. Within the Magisk architecture, the `su` daemon is responsible for managing root requests[3][4].
+
+Regarding your query about `"am start"` or `"broadcast"`:
+
+*   **Mechanism:** When an application requests root access, the `su` binary (executed by the app) communicates with the `su` daemon via a UNIX domain socket[4]. The daemon then manages the authorization process[3].
+*   **UI Interaction:** To prompt the user for permission (grant/deny), the daemon interacts with the Magisk app (Magisk Manager/the Magisk app itself)[3][5]. While the specific implementation details may change across versions, the daemon typically triggers the Magisk app to display the UI prompt[3][6].
+*   **Usage of `am` (Activity Manager):** Historically or in specific internal implementations, components like `am start` or `am broadcast` (or their internal Binder equivalents) have been used in Android to launch activities or send broadcasts (e.g., to wake up the Magisk app or bring the prompt to the foreground). However, these are often handled via high-level Android system services rather than being hardcoded as simple shell commands in the C++ daemon code.
+
+If you are looking for specific code references, you may want to examine the `su` directory within the [Magisk repository on GitHub](https://github.com/topjohnwu/Magisk), specifically searching for functions related to **socket communication** or **binder transactions**, as these are the primary methods the daemon uses to interact with the Android framework and the Magisk app.
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLtsiFP5B8g7MWU3Bjkl5uIhEmaTFPUO2Mu0kZzFUdk07CORzbsGIgp06ptzZFrUW_OKGVMMamEEG8k81oUi_sTfrEi5lTlD86iP8hsnSQl20ioHUpsBieO6fwzbcnYjy8i9PHRw==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLtsiFP5B8g7MWU3Bjkl5uIhEmaTFPUO2Mu0kZzFUdk07CORzbsGIgp06ptzZFrUW_OKGVMMamEEG8k81oUi_sTfrEi5lTlD86iP8hsnSQl20ioHUpsBieO6fwzbcnYjy8i9PHRw==)
+[3] [stackexchange.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWfex8TzY7Y09vjbYkJBebt02tRosUrM6NYrD1O9nbKf2eZWOQDCtzAjJ5eaa4E3xwMNu0B3gvjd2dmcmdA3SweW0OMcq3VVjszn_DRG-R_eKyjb3mX8qdGJug4Y7lTVKSnbZ4q8-IASwJcR4HBPkaMrox6vebvZHWqWqDZg==)
+[4] [stackexchange.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWfex8TzY7Y09vjbYkJBebt02tRosUrM6NYrD1O9nbKf2eZWOQDCtzAjJ5eaa4E3xwMNu0B3gvjd2dmcmdA3SweW0OMcq3VVjszn_DRG-R_eKyjb3mX8qdGJug4Y7lTVKSnbZ4q8-IASwJcR4HBPkaMrox6vebvZHWqWqDZg==)
+[5] [stackexchange.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWfex8TzY7Y09vjbYkJBebt02tRosUrM6NYrD1O9nbKf2eZWOQDCtzAjJ5eaa4E3xwMNu0B3gvjd2dmcmdA3SweW0OMcq3VVjszn_DRG-R_eKyjb3mX8qdGJug4Y7lTVKSnbZ4q8-IASwJcR4HBPkaMrox6vebvZHWqWqDZg==)
+[6] [stackexchange.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWfex8TzY7Y09vjbYkJBebt02tRosUrM6NYrD1O9nbKf2eZWOQDCtzAjJ5eaa4E3xwMNu0B3gvjd2dmcmdA3SweW0OMcq3VVjszn_DRG-R_eKyjb3mX8qdGJug4Y7lTVKSnbZ4q8-IASwJcR4HBPkaMrox6vebvZHWqWqDZg==)

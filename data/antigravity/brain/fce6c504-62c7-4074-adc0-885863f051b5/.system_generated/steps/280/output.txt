@@ -1,0 +1,188 @@
+
+The command exited with code 0.
+Output:
+<truncated 119 lines>
+Yandex                                     
+Adobe                                      
+AFLICS                                     
+AIMP3                                      
+Android                                    
+AnyDesk                                    
+Application Verifier                       
+Autodesk                                   
+Bandicam                                   
+Bonjour                                    
+Chimera                                    
+ColorMania                                 
+Common Files                               
+Convertilla                                
+dotnet                                     
+E-IMZO                                     
+EaseUS                                     
+Foxit Software                             
+Google                                     
+IIS                                        
+IIS Express                                
+Internet Explorer                          
+Java                                       
+Lavasoft                                   
+Microsoft                                  
+Microsoft Analysis Services                
+Microsoft Help Viewer                      
+Microsoft SDKs                             
+Microsoft SQL Server                       
+Microsoft SQL Server Management Studio 20  
+Microsoft Visual Studio                    
+Microsoft Web Tools                        
+Microsoft XNA                              
+Microsoft.NET                              
+Mozilla Maintenance Service                
+MSBuild                                    
+MSXML 4.0                                  
+Nmap                                       
+NuGet                                      
+NVIDIA Corporation                         
+OpenAL                                     
+PostgreSQL                                 
+Radmin VPN                                 
+Reference Assemblies                       
+Steam                                      
+Tenorshare                                 
+Thonny                                     
+TI                                         
+Vicon                                      
+Visual Studio                              
+webrec                                     
+Windows Defender                           
+Windows Kits                               
+Windows Mail                               
+Windows Media Player                       
+Windows Multimedia Platform                
+Windows NT                                 
+Windows Photo Viewer                       
+Windows Portable Devices                   
+WindowsPowerShell                          
+Wondershare                                
+Xprinter Windows Driver for PSK            
+Yandex                                     
+Z3X                                        
+DLLs                                       
+Doc                                        
+include                                    
+Lib                                        
+libs                                       
+Scripts                                    
+tcl                                        
+DLLs                                       
+Doc                                        
+include                                    
+Lib                                        
+libs                                       
+Scripts                                    
+tcl                                        
+.claude-dev-helper                         
+DesktopPrivate                             
+Libraries                                  
+tdesktop                                   
+ThirdParty                                 
+wstest                                     
+Oybek                                      
+Public                                     
+TEMP                                       
+TEMP.Font Driver Host                      
+TEMP.Font Driver Host.000                  
+TEMP.Font Driver Host.001                  
+UMFD-0                                     
+UMFD-0.Font Driver Host                    
+UMFD-0.Font Driver Host.000                
+UMFD-0.Font Driver Host.001                
+lib                                        
+Oybek                                      
+3F5C371F8EA24F259D3DD0B4526E3AEA.TMP       
+AAct_Tools                                 
+addins                                     
+appcompat                                  
+apppatch                                   
+AppReadiness                               
+assembly                                   
+ASUS                                       
+bcastdvr                                   
+Boot                                       
+Branding                                   
+CbsTemp                                    
+Containers                                 
+CSC                                        
+Cursors                                    
+debug                                      
+diagnostics                                
+DiagTrack                                  
+DigitalLocker                              
+Downloaded Program Files                   
+en-US                                      
+Firmware                                   
+Fonts                                      
+GameBarPresenceWriter                      
+Globalization                              
+Help                                       
+IdentityCRL                                
+IME                                        
+ImmersiveControlPanel                      
+InboxApps                                  
+INF                                        
+InputMethod                                
+L2Schemas                                  
+LastGood.Tmp                               
+LiveKernelReports                          
+Logs                                       
+Media                                      
+Microsoft.NET                              
+Migration                                  
+Minidump                                   
+ModemLogs                                  
+OCR                                        
+Offline Web Pages                          
+Panther                                    
+Performance                                
+PLA                                        
+PolicyDefinitions                          
+Prefetch                                   
+PrintDialog                                
+Provisioning                               
+Registration                               
+RemotePackages                             
+rescache                                   
+Resources                                  
+ru-RU                                      
+SchCache                                   
+schemas                                    
+security                                   
+ServiceProfiles                            
+ServiceState                               
+servicing                                  
+Setup                                      
+ShellComponents                            
+ShellExperiences                           
+SKB                                        
+SoftwareDistribution                       
+Speech                                     
+Speech_OneCore                             
+System                                     
+System32                                   
+SystemApps                                 
+SystemResources                            
+SystemTemp                                 
+SysWOW64                                   
+TAPI                                       
+Tasks                                      
+Temp                                       
+tracing                                    
+twain_32                                   
+Vss                                        
+WaaS                                       
+Web                                        
+WebManagement                              
+WinSxS                                     
+2024.2 M-1                                 
+
+
+

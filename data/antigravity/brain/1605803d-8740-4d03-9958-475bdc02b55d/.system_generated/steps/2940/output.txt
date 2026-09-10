@@ -1,0 +1,48 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-2934
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-2934.log
+Log output:
+<truncated 82 lines>
+esktop\out\cmake\external\cmark_gfm\cmark-gfm-build\src\Release\cmark-gfm_static.lib
+  td_iv.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_iv.dir\Release\td_iv.lib
+  td_mtproto.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_mtproto.dir\Release\td_mtproto.lib
+  td_tde2e.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_tde2e.dir\Release\td_tde2e.lib
+  td_webauthn.vcxproj -> C:\TBuild\tdesktop\out\Telegram\td_webauthn.dir\Release\td_webauthn.lib
+  Packer.vcxproj -> C:\TBuild\tdesktop\out\Release\Packer.exe
+  1>
+  1>
+  1>
+  Updater.vcxproj -> C:\TBuild\tdesktop\out\Release\Updater.exe
+  allocators.c
+  arrays.c
+  bytestrings.c
+  callbacks.c
+  common.c
+  encoding.c
+  floats_ctrls.c
+  builder_callbacks.c
+  encoders.c
+  loaders.c
+  memory_utils.c
+  stack.c
+  unicode.c
+  ints.c
+  maps.c
+  serialization.c
+  streaming.c
+  strings.c
+  tags.c
+  aes256.c
+  assert.c
+  authkey.c
+  bio.c
+  blob.c
+  buf.c
+  compress.c
+  config.c
+  cred.c
+  credman.c
+  dev.c
+  ecdh.c
+
+Last progress: 0s ago

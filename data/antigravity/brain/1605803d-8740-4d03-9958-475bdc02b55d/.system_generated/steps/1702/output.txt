@@ -1,0 +1,108 @@
+
+The command exited with code 0.
+Output:
+<truncated 5 lines>
+  Telegram\SourceFiles\custom_db.cpp:386:    //   is_media  - media xabar (matn bo'sh) edi: background delete da
+  Telegram\SourceFiles\custom_db.cpp:387:    //               o'chirilganini bilib, placeholder ko'rsatamiz.
+  Telegram\SourceFiles\custom_db.cpp:389:    if (version < 5) {
+> Telegram\SourceFiles\custom_db.cpp:390:        execSql("ALTER TABLE actioned_messages ADD COLUMN sender_id TEXT 
+DEFAULT ''");
+  Telegram\SourceFiles\custom_db.cpp:391:        execSql("ALTER TABLE actioned_messages ADD COLUMN is_media INTEGER 
+DEFAULT 0");
+> Telegram\SourceFiles\custom_db.cpp:392:        execSql("ALTER TABLE text_cache ADD COLUMN sender_id TEXT DEFAULT 
+''");
+  Telegram\SourceFiles\custom_db.cpp:393:        execSql("ALTER TABLE text_cache ADD COLUMN is_media INTEGER DEFAULT 
+0");
+  Telegram\SourceFiles\custom_db.cpp:394:    }
+  Telegram\SourceFiles\custom_db.cpp:395:
+  Telegram\SourceFiles\custom_db.cpp:518:                "cached_at INTEGER, "
+> Telegram\SourceFiles\custom_db.cpp:519:                "sender_id TEXT DEFAULT '', "
+  Telegram\SourceFiles\custom_db.cpp:520:                "is_media INTEGER DEFAULT 0, "
+  Telegram\SourceFiles\custom_db.cpp:521:                "is_archived INTEGER DEFAULT 0, "
+  Telegram\SourceFiles\custom_db.cpp:522:                "PRIMARY KEY(account_id, peer_id, msg_id))");
+  Telegram\SourceFiles\custom_db.cpp:523:        execSql("INSERT INTO text_cache_v10 (account_id, peer_id, msg_id, 
+text, "
+> Telegram\SourceFiles\custom_db.cpp:524:                "is_out, msg_date, cached_at, sender_id, is_media, 
+is_archived) "
+  Telegram\SourceFiles\custom_db.cpp:525:                "SELECT 0, peer_id, msg_id, text, is_out, msg_date, 
+cached_at, "
+> Telegram\SourceFiles\custom_db.cpp:526:                "sender_id, is_media, is_archived FROM text_cache");
+  Telegram\SourceFiles\custom_db.cpp:527:        execSql("DROP TABLE text_cache");
+  Telegram\SourceFiles\custom_db.cpp:528:        execSql("ALTER TABLE text_cache_v10 RENAME TO text_cache");
+  Telegram\SourceFiles\custom_db.cpp:529:        execSql("CREATE INDEX IF NOT EXISTS idx_tc_cached_at ON 
+text_cache(cached_at)");
+  Telegram\SourceFiles\custom_db.cpp:980:    // Try UPDATE; if it touched 0 rows the record doesn't exist yet  INSERT.
+> Telegram\SourceFiles\custom_db.cpp:981:    // v5: sender_id va is_media ham bo'sh bo'lmagan holda yangilanadi.
+  Telegram\SourceFiles\custom_db.cpp:982:    // 2026-08-26: WHERE ga account_id IN (0, ?) qo'shildi - aks holda
+  Telegram\SourceFiles\custom_db.cpp:983:    // boshqa akkauntning (peer_id, msg_id) satri ustidan yozib yuborardik
+  Telegram\SourceFiles\custom_db.cpp:984:    // (aynan shu bug arvoh xabarlarga olib kelgan edi). SET account_id=?
+  Telegram\SourceFiles\custom_db.cpp:993:                "    msg_date      = CASE WHEN ?>0         THEN ? ELSE 
+msg_date      END,"
+> Telegram\SourceFiles\custom_db.cpp:994:                "    sender_id     = CASE WHEN LENGTH(?)>0 THEN ? ELSE 
+sender_id     END,"
+  Telegram\SourceFiles\custom_db.cpp:995:                "    is_media      = CASE WHEN ?<>0        THEN ? ELSE 
+is_media      END,"
+  Telegram\SourceFiles\custom_db.cpp:996:                "    account_id    = ? "
+  Telegram\SourceFiles\custom_db.cpp:997:                "WHERE peer_id=? AND msg_id=? AND type='deleted' AND 
+account_id IN (0, ?)",
+  Telegram\SourceFiles\custom_db.cpp:1057:            "SELECT msg_id, media_path, is_out, msg_date, original_text, "
+> Telegram\SourceFiles\custom_db.cpp:1058:            "sender_id, is_media, account_id, read_at "
+  Telegram\SourceFiles\custom_db.cpp:1059:            "FROM actioned_messages "
+  Telegram\SourceFiles\custom_db.cpp:1060:            "WHERE peer_id = ? AND type = 'deleted' AND account_id IN (0, 
+?)",
+  Telegram\SourceFiles\custom_db.cpp:1061:            -1, &stmt, nullptr) == SQLITE_OK) {
+  Telegram\SourceFiles\custom_db.cpp:1148:    const auto sql = onlyRead
+> Telegram\SourceFiles\custom_db.cpp:1149:        ? "SELECT peer_id, msg_id, original_text, media_path, is_out, 
+msg_date, sender_id, is_media, read_at "
+  Telegram\SourceFiles\custom_db.cpp:1150:          "FROM actioned_messages "
+  Telegram\SourceFiles\custom_db.cpp:1151:          "WHERE type = 'deleted' AND read_at <> 0 "
+  Telegram\SourceFiles\custom_db.cpp:1152:          "ORDER BY read_at DESC "
+  Telegram\SourceFiles\custom_db.cpp:1153:          "LIMIT ?"
+> Telegram\SourceFiles\custom_db.cpp:1154:        : "SELECT peer_id, msg_id, original_text, media_path, is_out, 
+msg_date, sender_id, is_media, read_at "
+  Telegram\SourceFiles\custom_db.cpp:1155:          "FROM actioned_messages "
+  Telegram\SourceFiles\custom_db.cpp:1156:          "WHERE type = 'deleted' "
+  Telegram\SourceFiles\custom_db.cpp:1157:          "ORDER BY msg_date DESC "
+  Telegram\SourceFiles\custom_db.cpp:1291:            "(peer_id, msg_id, type, original_text, new_text, media_path, 
+is_out, "
+> Telegram\SourceFiles\custom_db.cpp:1292:            "msg_date, timestamp, sender_id, is_media, account_id, read_at) "
+  Telegram\SourceFiles\custom_db.cpp:1293:            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+  Telegram\SourceFiles\custom_db.cpp:1294:            -1, &stmt, nullptr) == SQLITE_OK) {
+  Telegram\SourceFiles\custom_db.cpp:1295:        bindText(stmt, 1, msg.peerId);
+  Telegram\SourceFiles\custom_db.cpp:2152:            "(account_id, peer_id, msg_id, text, is_out, msg_date, 
+cached_at, "
+> Telegram\SourceFiles\custom_db.cpp:2153:            "sender_id, is_media, is_archived) "
+  Telegram\SourceFiles\custom_db.cpp:2154:            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+  Telegram\SourceFiles\custom_db.cpp:2155:            -1, &stmt, nullptr) == SQLITE_OK) {
+  Telegram\SourceFiles\custom_db.cpp:2156:        sqlite3_bind_int64(stmt, 1, key.accountId);
+  Telegram\SourceFiles\custom_db.cpp:2212:    if (sqlite3_prepare_v2(gDb,
+> Telegram\SourceFiles\custom_db.cpp:2213:            "SELECT text, msg_date, sender_id, is_media FROM text_cache "
+  Telegram\SourceFiles\custom_db.cpp:2214:            "WHERE peer_id=? AND msg_id=? AND account_id IN (0, ?) LIMIT 1",
+  Telegram\SourceFiles\custom_db.cpp:2215:            -1, &stmt, nullptr) == SQLITE_OK) {
+  Telegram\SourceFiles\custom_db.cpp:2216:        bindText(stmt, 1, key.peerId);
+  Telegram\SourceFiles\custom_db.cpp:2238:
+> Telegram\SourceFiles\custom_db.cpp:2239:    // YANGI-2: avvalgi cache yozuvidan sender_id + is_media ni ham o'qib 
+olamiz.
+  Telegram\SourceFiles\custom_db.cpp:2240:    // INSERT OR REPLACE butun qatorni almashtirgani uchun, re-cache da 
+bularni
+  Telegram\SourceFiles\custom_db.cpp:2241:    // saqlab qolmasak - T36 (haqiqiy yuboruvchi) editdelete ketma-ketligida
+  Telegram\SourceFiles\custom_db.cpp:2242:    // yo'qolardi.
+  Telegram\SourceFiles\custom_db.cpp:2308:    if (sqlite3_prepare_v2(gDb,
+> Telegram\SourceFiles\custom_db.cpp:2309:            "SELECT account_id, peer_id, text, is_out, msg_date, sender_id, 
+is_media "
+  Telegram\SourceFiles\custom_db.cpp:2310:            "FROM text_cache WHERE msg_id=?",
+  Telegram\SourceFiles\custom_db.cpp:2311:            -1, &stmt, nullptr) == SQLITE_OK) {
+  Telegram\SourceFiles\custom_db.cpp:2312:        sqlite3_bind_int64(stmt, 1, msgId);
+  Telegram\SourceFiles\custom_db.cpp:2911:            "INSERT INTO main.actioned_messages "
+> Telegram\SourceFiles\custom_db.cpp:2912:            "(peer_id, msg_id, type, original_text, new_text, media_path, 
+is_out, msg_date, timestamp, notes, sender_id, is_media) "
+  Telegram\SourceFiles\custom_db.cpp:2913:            "SELECT imp.peer_id, imp.msg_id, imp.type, imp.original_text, 
+imp.new_text, imp.media_path, "
+> Telegram\SourceFiles\custom_db.cpp:2914:            "       imp.is_out, imp.msg_date, imp.timestamp, imp.notes, 
+imp.sender_id, imp.is_media "
+  Telegram\SourceFiles\custom_db.cpp:2915:            "FROM import_db.actioned_messages imp "
+  Telegram\SourceFiles\custom_db.cpp:2916:            "WHERE NOT EXISTS ("
+  Telegram\SourceFiles\custom_db.cpp:2917:            "  SELECT 1 FROM main.actioned_messages cur "
+
+
+

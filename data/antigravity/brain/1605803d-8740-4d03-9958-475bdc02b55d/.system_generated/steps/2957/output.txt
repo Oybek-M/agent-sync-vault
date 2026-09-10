@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is ahead of 'origin/Oybek' by 27 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+  (commit or discard the untracked or modified content in submodules)
+	modified:   Telegram/SourceFiles/custom_sync.cpp
+	modified:   Telegram/SourceFiles/custom_sync.h
+	modified:   cmake (modified content)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	docs/superpowers/plans/02-task11-manual-checklist.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+

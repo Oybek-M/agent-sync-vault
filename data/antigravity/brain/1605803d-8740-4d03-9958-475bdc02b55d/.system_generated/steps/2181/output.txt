@@ -1,0 +1,75 @@
+
+The command exited with code 0.
+Output:
+diff --git a/Telegram/SourceFiles/custom_activity_history_box.cpp b/Telegram/SourceFiles/custom_activity_history_box.cpp
+index dd9be59b97..6934166dfa 100644
+--- a/Telegram/SourceFiles/custom_activity_history_box.cpp
++++ b/Telegram/SourceFiles/custom_activity_history_box.cpp
+@@ -3,6 +3,8 @@
+ #include "custom_activity_history.h"
+ #include "custom_db.h"
+ #include "custom_settings.h" // ArchiveRoot (saqlangan avatar yo'li)
++#include "custom_sync_outbox.h"
++#include "custom_sync_record.h"
+ #include "main/main_session.h"
+ #include "ui/layers/generic_box.h"
+ #include "ui/widgets/buttons.h" // Ui::LinkButton
+@@ -352,6 +354,25 @@ object_ptr<Ui::BoxContent> MakeHistoryBox(
+ 						label->hide();
+ 						delLink->hide();
+ 						Ui::Toast::Show(u"Yozuv o'chirildi"_q);
++
++						// Task 7c: Tombstone producer -- yagona o'rin (faollik yozuvini o'chirish).
++						// sync_record_map dan target record_id ni topamiz.
++						const auto accountId = qint64(session->userId().bare);
++						const auto targetRecordId = CustomSync::Outbox::FindRecordId(
++							CustomSync::Kind::Activity,
++							accountId,
++							peerId,
++							e.observedAt,
++							CustomSync::DiscriminatorFor(e.field));
++						if (!targetRecordId.isEmpty()) {
++							CustomSync::Outbox::Enqueue(
++								CustomSync::Kind::Tombstone,
++								accountId,
++								peerId,
++								CustomSync::DiscriminatorFor(targetRecordId),
++								QDateTime::currentSecsSinceEpoch(),
++								targetRecordId);
++						}
+ 					} else {
+ 						Ui::Toast::Show(u"O'chirib bo'lmadi"_q);
+ 					}
+diff --git a/Telegram/SourceFiles/custom_db.h b/Telegram/SourceFiles/custom_db.h
+index 27a0383437..3bf6ec6d7b 100644
+--- a/Telegram/SourceFiles/custom_db.h
++++ b/Telegram/SourceFiles/custom_db.h
+@@ -64,7 +64,8 @@ struct ActionedMessage {
+ // v12 (A16 §1): mavjud story yozuvlarini status shkalasiga ko'chirish (backfill)
+ // v13 (A17): actioned_messages ga read_at ustuni
+ // v14 (sync): sync_outbox + sync_state jadvallari
+-constexpr int kCurrentSchemaVersion = 14;
++// v15 (sync): sync_record_map jadvali va indeksi
++constexpr int kCurrentSchemaVersion = 15;
+ 
+ void Init();
+ 
+@@ -564,6 +565,17 @@ void SaveActivityHistoryEntry(
+ // yaxlitligini buzadi. O'chirilgan bo'lsa true qaytaradi.
+ [[nodiscard]] bool DeleteActivityEntry(qint64 id);
+ 
++// Task 7c: Sinxronizatsiya orqali kelgan tombstone uchun faollik yozuvini o'chiradi.
++// `source != 'observed'` to'sig'i bu yerda ATAYLAB YO'Q: bu amal foydalanuvchi
++// tomonidan boshqa qurilmada qilingan o'chirishni takrorlaydi.
++// O'chirilgan yozuv eng so'nggi holat keshida bo'lsa, kesh ham yangilanadi.
++bool DeleteActivityEntryForSync(qint64 id);
++
++// Tombstone / sync delete va kesh tozalash yordamchilari (Task 7c)
++bool DeleteDeletedMessageForSync(const PeerKey &key, long long msgId);
++bool DeleteEditedMessageForSync(const PeerKey &key, long long msgId);
++bool DeleteMediaIndexForSync(const PeerKey &key, long long msgId);
++
+ // Shu peer/field uchun eng oxirgi yozilgan qiymatni qaytaradi.
+ // Qaytish qiymati: true — topildi (outValue to'ldirildi), false — hali
+ // hech qanday yozuv yo'q (birinchi kuzatish bo'ladi).
+

@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+121: ## Build haqida muhim eslatma
+136: ## File Structure
+166: ## Task 1: Mustaqil test dasturi va `record_id`
+518: ## Task 2: Kriptografik primitivlar
+864: ## Task 3: Sxema v6 - outbox va sync_state
+945: ## Task 4: Outbox qatlami va enqueue nuqtalari
+1069: ## Task 5: Kalit saqlash (OS keystore)
+1208: ## Task 6: HTTP klient - enroll va push
+1379: ## Task 7: Pull va lokal merge
+1429: ## Task 8: Orkestrator
+1473: ## Task 9: WebSocket (shartli)
+1510: ## Task 10: UI bo'limi
+1569: ## Task 11: Regressiya tekshiruvi (qoida K5)
+1625: ## Qabul qilish mezonlari (02)
+1639: ## Keyingi qadam
+

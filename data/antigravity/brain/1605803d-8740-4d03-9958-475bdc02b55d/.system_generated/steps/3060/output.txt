@@ -1,0 +1,87 @@
+
+The command exited with code 0.
+Output:
+record_id vektorlari tekshirilmoqda:
+  ok   deleted:8ce7fd6f:395278
+  ok   edited:8ce7fd6f:390234
+  ok   activity:empty_acc:0
+  ok   media_index:8ce7fd6f:597
+  ok   media_index:8ce7fd6f:-5190442718973336697
+  ok   media_index:8ce7fd6f:-12345
+  ok   tombstone:8ce7fd6f:0
+  ok   activity:empty_acc:0
+  ok   activity:empty_acc:0
+  ok   deleted:8ce7fd6f:999999
+  ok   deleted:ba9d47f3:999999
+record_id natijasi: 11/11 holat muvaffaqiyatli o'tdi.
+
+Record ToJson/FromJson roundtrip tekshirilmoqda:
+  ok   roundtrip.record_id
+  ok   roundtrip.kind
+  ok   roundtrip.account_hash
+  ok   roundtrip.peer_hash
+  ok   roundtrip.msg_id
+  ok   roundtrip.occurred_at
+  ok   roundtrip.observed_at
+  ok   roundtrip.device_id
+  ok   roundtrip.nonce
+  ok   roundtrip.payload
+  ok   roundtrip.target_record_id
+  ok   roundtrip.media_count
+  ok   roundtrip.media_hash
+  ok   roundtrip.media_size
+  ok   non-tombstone target_record_id omitted
+
+HKDF-SHA256 vektorlari tekshirilmoqda:
+  ok   customsync-account-v1
+  ok   customsync-content-v1
+  ok   customsync-media-v1
+  ok   customsync-peer-v1
+hkdf natijasi: 4/4 holat muvaffaqiyatli o'tdi.
+
+account_hash vektorlari tekshirilmoqda:
+  ok   account_hash:111222333
+  ok   account_hash:444555666
+  ok   account_hash:0
+account_hash natijasi: 3/3 holat muvaffaqiyatli o'tdi.
+
+peer_hash vektorlari tekshirilmoqda:
+  ok   peer_hash:7053823996
+  ok   peer_hash:562952781246744
+  ok   peer_hash:0
+peer_hash natijasi: 3/3 holat muvaffaqiyatli o'tdi.
+
+AES-256-GCM vektorlari tekshirilmoqda:
+  ok   aes_gcm/encrypt/bo'sh matn/ciphertext
+  ok   aes_gcm/encrypt/bo'sh matn/tag
+  ok   aes_gcm/decrypt/bo'sh matn
+  ok   aes_gcm/encrypt/oddiy JSON/ciphertext
+  ok   aes_gcm/encrypt/oddiy JSON/tag
+  ok   aes_gcm/decrypt/oddiy JSON
+  ok   aes_gcm/encrypt/UTF-8 va emoji/ciphertext
+  ok   aes_gcm/encrypt/UTF-8 va emoji/tag
+  ok   aes_gcm/decrypt/UTF-8 va emoji
+  ok   aes_gcm/tamper (buzilgan tag rad etiladi)
+aes_gcm natijasi: 3/3 holat muvaffaqiyatli o'tdi.
+
+PBKDF2-HMAC-SHA256 vektorlari tekshirilmoqda:
+  ok   pbkdf2/parol123/600000
+  ok   pbkdf2/parol123/2000000
+  ok   pbkdf2/uzun par/600000
+pbkdf2 natijasi: 3/3 holat muvaffaqiyatli o'tdi.
+
+OS Keystore (Windows DPAPI) tekshirilmoqda:
+  ok   keystore/roundtrip (32 bayt random)
+  ok   keystore/empty (bo'sh bayt to'g'ri qaytdi)
+  ok   keystore/tamper (buzilgan blob rad etildi)
+  ok   keystore/junk (not-a-blob rad etildi)
+keystore natijasi: 4/4 holat muvaffaqiyatli o'tdi.
+
+record_id_from_master vektorlari tekshirilmoqda:
+  ok   record_id_from_master/deleted
+  ok   record_id_from_master/activity
+  ok   record_id_from_master/media_index_negative
+record_id_from_master natijasi: 3/3 holat muvaffaqiyatli o'tdi.
+
+Barcha vektorlar va tekshiruvlar mos keldi.
+

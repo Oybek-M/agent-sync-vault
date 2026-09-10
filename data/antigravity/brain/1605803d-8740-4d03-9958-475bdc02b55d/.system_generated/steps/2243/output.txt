@@ -1,0 +1,84 @@
+
+The command exited with code 0.
+Output:
+= : The term '=' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:177
++ ... anscript.jsonl' | Select-Object -Last 5 | ForEach-Object {  =  | Conv ...
++                                                                 ~
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.type : The term '.type' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:204
++ ...  -Last 5 | ForEach-Object {  =  | ConvertFrom-Json; if (.type -eq 'US ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (.type:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+= : The term '=' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:177
++ ... anscript.jsonl' | Select-Object -Last 5 | ForEach-Object {  =  | Conv ...
++                                                                 ~
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.type : The term '.type' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:204
++ ...  -Last 5 | ForEach-Object {  =  | ConvertFrom-Json; if (.type -eq 'US ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (.type:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+= : The term '=' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:177
++ ... anscript.jsonl' | Select-Object -Last 5 | ForEach-Object {  =  | Conv ...
++                                                                 ~
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.type : The term '.type' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:204
++ ...  -Last 5 | ForEach-Object {  =  | ConvertFrom-Json; if (.type -eq 'US ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (.type:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+= : The term '=' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:177
++ ... anscript.jsonl' | Select-Object -Last 5 | ForEach-Object {  =  | Conv ...
++                                                                 ~
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.type : The term '.type' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:204
++ ...  -Last 5 | ForEach-Object {  =  | ConvertFrom-Json; if (.type -eq 'US ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (.type:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+= : The term '=' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:177
++ ... anscript.jsonl' | Select-Object -Last 5 | ForEach-Object {  =  | Conv ...
++                                                                 ~
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.type : The term '.type' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:204
++ ...  -Last 5 | ForEach-Object {  =  | ConvertFrom-Json; if (.type -eq 'US ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (.type:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

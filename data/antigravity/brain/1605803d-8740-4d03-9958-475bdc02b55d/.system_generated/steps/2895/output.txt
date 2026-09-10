@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+Telegram/SourceFiles\custom_db.cpp:911: PruneStaleGhostReads(kActivityRetentionDays);
+Telegram/SourceFiles\custom_db.h:16: constexpr int kActivityRetentionDays = 30;
+Telegram/SourceFiles\custom_db.h:102: // E22: Delete ghost_reads entries older than |days| days (default kActivityRetentionDays).
+Telegram/SourceFiles\custom_db.h:104: void PruneStaleGhostReads(int days = kActivityRetentionDays);
+Telegram/SourceFiles\custom_db.h:622: void PruneStaleActivityHistory(int days = kActivityRetentionDays);
+Telegram/SourceFiles\custom_sync_client.cpp:654: .addDays(-CustomDB::kActivityRetentionDays)
+

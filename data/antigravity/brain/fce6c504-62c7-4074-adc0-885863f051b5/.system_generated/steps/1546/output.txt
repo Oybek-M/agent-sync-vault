@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+Missing with phones: 116
+  FN: Murodjon Aka Qo?shnim | Phones: ['+998 93 250 46 66', '+998932504666'] | HasPhoto: False
+  FN: Tog?am Beeline | Phones: ['+998902117544'] | HasPhoto: False
+  FN: Rasuljon Yog?och | Phones: ['+998885848581', '998885848581'] | HasPhoto: False
+  FN: Abdug?ofur Aka | Phones: ['+998 93 727 40 43', '+998937274043'] | HasPhoto: False
+  FN: Husn Tog?a Quva | Phones: ['+998916534745'] | HasPhoto: False
+  FN: Sherzod Tog?am Humans | Phones: ['+998331107544', '998331107544'] | HasPhoto: False
+  FN: Muqaddam Xola Qo?shni | Phones: ['+998 93-567-26-65', '+998938172665', '935672665'] | HasPhoto: False
+  FN: MuhammadQodir | V | Phones: ['+998 89812121', '+998 93-317-06-86'] | HasPhoto: False
+  FN: Muazzam xola | Qo?shni | Phones: ['+998 93-242-71-15'] | HasPhoto: False
+  FN: ???????? 2 | Phones: ['975813307'] | HasPhoto: False
+  FN: Mastura | A | Phones: ['+998 33-686-28-06', '+998 50-307-57-37', '+998 93-046-28-06', '+998 93-168-22-84', '+998 94-786-89-81', '+998503075737'] | HasPhoto: False
+  FN: MuhammadMuso | V | Phones: ['+998942722008'] | HasPhoto: False
+  FN: Abdullox | V | Phones: ['+998931594070'] | HasPhoto: False
+  FN: Feruza Qo?shni | Phones: ['+998 93 439 11 97'] | HasPhoto: False
+  FN: Muhammadxon | Phones: ['+998 501119248'] | HasPhoto: False
+

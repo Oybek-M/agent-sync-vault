@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+
+IPAddress    InterfaceAlias            
+---------    --------------            
+172.31.128.1 vEthernet (WSL)           
+172.27.176.1 vEthernet (Default Switch)
+26.46.216.47 Radmin VPN                
+192.168.1.2  �஢� �         
+
+
+

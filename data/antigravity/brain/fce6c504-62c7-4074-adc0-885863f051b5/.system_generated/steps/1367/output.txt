@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+<truncated 9 lines>
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN;CHARSET=UTF-8:Zilola | A | 1-akk
+N;CHARSET=UTF-8:;;;;
+END:VCARD
+
+

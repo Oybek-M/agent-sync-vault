@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+    codePath=/data/app/~~nA8ARD6deqjSWXxZ9MPH0Q==/uz.codingtech.messengerapp-kpIOGQAGqV3rtXpS5_mtoQ==
+

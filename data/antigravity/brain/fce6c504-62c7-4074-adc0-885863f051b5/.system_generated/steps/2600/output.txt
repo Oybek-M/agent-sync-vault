@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+{'AID': 160, 'uid': '14eb0fa4-9a27-4624-b28b-31fcedf63484', 'assetUid': '52ff6585-512e-4e33-a5f2-f18d26e39adf', 'CARDDIVIDMONTH': '0', 'ctgUid': '-4', 'toAssetUid': '', 'ZCONTENT': 'Difference', 'ZDATE': '1787898903847', 'WDATE': '2026-08-28', 'wtime': None, 'paid': None, 'DO_TYPE': '8', 'ZMONEY': '29958.42', 'txUidTrans': '', 'ZDATA': '', 'SMS_RDATE': None, 'IN_ZMONEY': '29958.42', 'ASSET_NIC': None, 'CATEGORY_NAME': None, 'cardDivideUid': '', 'CARD_DIVIDE_MONTH_STR': '', 'MARK': 0, 'txUidFee': None, 'SMS_ORIGIN': None, 'SMS_PARSE_CONTENT': None, 'IS_DEL': 0, 'UTIME': 1787898903847, 'currencyUid': 'UZS_UZS', 'AMOUNT_ACCOUNT': 29958.42, 'lat': None, 'lng': None, 'gstd': None, 'isSynced': 0, 'syncTime': None, 'syncVersion': 0}
+

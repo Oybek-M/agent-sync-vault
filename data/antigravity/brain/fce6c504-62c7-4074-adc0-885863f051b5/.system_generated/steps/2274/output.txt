@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+8748
+95
+50
+963
+

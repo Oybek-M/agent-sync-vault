@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Size on disk: 50827280
+

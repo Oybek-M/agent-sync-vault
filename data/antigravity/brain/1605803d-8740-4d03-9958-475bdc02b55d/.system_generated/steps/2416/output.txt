@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'Telegram/CMakeLists.txt', LF will be replaced by CRLF the next time Git touches it
+diff --git a/Telegram/CMakeLists.txt b/Telegram/CMakeLists.txt
+index e4474fd3d6..3c2bdaba6f 100644
+--- a/Telegram/CMakeLists.txt
++++ b/Telegram/CMakeLists.txt
+@@ -1148,6 +1148,8 @@ PRIVATE
+     custom_sync_client.h
+     custom_sync_payload.cpp
+     custom_sync_payload.h
++    custom_sync.cpp
++    custom_sync.h
+     custom_settings.cpp
+     custom_settings.h
+     custom_upstream_checker.cpp
+

@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+Distinct accounts in raw_contacts:
+
+
+Recent raw_contacts:
+
+

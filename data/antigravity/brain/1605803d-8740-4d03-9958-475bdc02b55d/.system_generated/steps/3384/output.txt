@@ -1,0 +1,30 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_client.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -15,6 +15,13 @@
+ #include <QtCore/QDebug>
+ #include <sqlite3.h>
+ 
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++#include <QtWebSockets/QWebSocket>
++#include <QtWebSockets/QWebSocketProtocol>
++#include <QtCore/QUrlQuery>
++#include <QtCore/QTimer>
++#endif
++
+ #include <optional>
+ #include <algorithm>
+ 
+@@ -21,4 +21,10 @@
+ 
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++// WebSocket qayta ulanish chegaralari (eksponensial backoff: 1s -> 60s)
++constexpr int kMinWsReconnectSeconds = 1;
++constexpr int kMaxWsReconnectSeconds = 60;
++#endif
++
+ EnrollResponse ParseEnrollResponse(const QByteArray &jsonBytes, int httpStatus) {
+     EnrollResponse res;
+     QJsonParseError err;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_client.h. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -122,7 +122,7 @@
+     void pushPending(Fn<void(int sentCount, int failedCount)> done = nullptr);
+ 
+     // Serverdan yozuvlarni tortib olib (pull), ularni lokal bazaga kiritadi (merge)
+-    void pullAndMerge(Fn<void(int merged, int rejected, QString error)> done);
++    void pullAndMerge(Fn<void(int merged, int rejected, bool hasMore, QString error)> done);
+ 
+ private:
+     void ensureAccessToken(Fn<void(bool success)> done);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,101 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_client.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -623,11 +623,29 @@
+         const QByteArray &contentKey,
+         const QByteArray &peerKey,
+         const QByteArray &accountKey) {
+-    // 0. Tombstone tekshiruvi (Task 7c gacha kechiktirilgan)
++    // 0. Pending tombstones tekshiruvi (§0.13, 3-band)
++    // Agar bu record_id uchun avval tombstone kelgan bo'lsa, merge qilinmaydi,
++    // pending_tombstones ro'yxatidan o'chiriladi va rejected deb hisoblanadi.
++    if (CheckAndRemovePendingTombstone(record.recordId)) {
++        qDebug().noquote() << QStringLiteral("[Sync] Yozuv pending_tombstones ro'yxatida topildi va merge bekor qilindi: record_id=")
++            << record.recordId;
++        return { MergeStatus::Rejected, QStringLiteral("killed_by_pending_tombstone") };
++    }
++
++    // Tombstone yozuvini qayta ishlash (Task 7c)
+     if (record.kind == QLatin1String(Kind::Tombstone)) {
+-        qWarning().noquote() << QStringLiteral("[Sync] Tombstone yozuvi qabul qilindi lekin hozircha o'tkazib yuborildi (Task 7c da bajariladi): record_id=%1, target=%2")
+-            .arg(record.recordId, record.targetRecordId);
+-        return { MergeStatus::TombstoneSkipped, QStringLiteral("tombstone_deferred_to_7c") };
++        if (record.targetRecordId.isEmpty()) {
++            return { MergeStatus::Corrupt, QStringLiteral("tombstone_missing_target") };
++        }
++        const auto mapped = Outbox::LookupRecordMap(record.targetRecordId);
++        if (!mapped.has_value()) {
++            // Target hali xaritada yo'q -- kechikib kelishi mumkin (§0.13, 3-band).
++            // pending_tombstones ro'yxatiga saqlaymiz.
++            AddPendingTombstone(record.targetRecordId);
++            return { MergeStatus::Merged, QStringLiteral("tombstone_pending") };
++        }
++        ApplyTombstone(*mapped);
++        return { MergeStatus::Merged, QString() };
+     }
+ 
+     // 1. Retention filter (faqat activity va ghost_read uchun!)
+@@ -689,6 +689,7 @@
+         const bool isMedia = obj.value(QStringLiteral("is_media")).toBool();
+         const auto msgDate = static_cast<unsigned int>(std::max<qint64>(0, record.occurredAt));
+         CustomDB::MarkDeleted(record.msgId, key, QString(), text, msgDate, isOut, senderId, isMedia);
++        Outbox::SaveRecordMap(record.recordId, record.kind, key.accountId, key.peerId, record.msgId, record.occurredAt);
+         return { MergeStatus::Merged, QString() };
+     }
+ 
+@@ -695,6 +695,7 @@
+         auto *db = CustomDB::RawHandle();
+         if (HasEditedMessage(db, key, record.msgId)) {
+             // Allaqachon mavjud -- qayta insert qilmaymiz (K4 idempotency)
++            Outbox::SaveRecordMap(record.recordId, record.kind, key.accountId, key.peerId, record.msgId, record.occurredAt);
+             return { MergeStatus::Merged, QStringLiteral("already_exists") };
+         }
+         const auto oldText = obj.value(QStringLiteral("old_text")).toString();
+@@ -712,6 +712,7 @@
+             ? QDateTime::fromSecsSinceEpoch(record.observedAt)
+             : QDateTime::currentDateTime();
+         CustomDB::SaveActionedMessage(msg);
++        Outbox::SaveRecordMap(record.recordId, record.kind, key.accountId, key.peerId, record.msgId, record.occurredAt);
+         return { MergeStatus::Merged, QString() };
+     }
+ 
+@@ -721,9 +721,11 @@
+         const auto newValue = obj.value(QStringLiteral("new_value")).toString();
+         if (CustomDB::HasActivityEntryAt(key.peerId, field, record.occurredAt)) {
+             // Allaqachon mavjud -- qayta insert qilmaymiz (K4 idempotency)
++            Outbox::SaveRecordMap(record.recordId, record.kind, key.accountId, key.peerId, record.msgId, record.occurredAt);
+             return { MergeStatus::Merged, QStringLiteral("already_exists") };
+         }
+         CustomDB::SaveActivityHistoryEntry(key, field, hasOldValue, oldValue, newValue, record.occurredAt, u"observed"_q);
++        Outbox::SaveRecordMap(record.recordId, record.kind, key.accountId, key.peerId, record.msgId, record.occurredAt);
+         return { MergeStatus::Merged, QString() };
+     }
+ 
+@@ -730,4 +730,5 @@
+         CustomDB::SaveGhostRead(key, record.msgId);
++        Outbox::SaveRecordMap(record.recordId, record.kind, key.accountId, key.peerId, record.msgId, record.occurredAt);
+         return { MergeStatus::Merged, QString() };
+     }
+ 
+@@ -745,6 +745,7 @@
+         entry.msgDate = static_cast<unsigned int>(obj.value(QStringLiteral("msg_date")).toVariant().toLongLong());
+         entry.archivedAt = static_cast<unsigned int>(QDateTime::currentSecsSinceEpoch());
+         CustomDB::UpsertMediaIndex(key, entry);
++        Outbox::SaveRecordMap(record.recordId, record.kind, key.accountId, key.peerId, record.msgId, record.occurredAt);
+         return { MergeStatus::Merged, QString() };
+     }
+ 
+@@ -756,6 +756,11 @@
+         return;
+     }
+ 
++    if (Outbox::GetState(QStringLiteral("tombstone_backfill_done")) != QStringLiteral("1")) {
++        Outbox::SetState(QStringLiteral("pull_cursor"), QStringLiteral("0"));
++        Outbox::SetState(QStringLiteral("tombstone_backfill_done"), QStringLiteral("1"));
++    }
++
+     const auto cursorStr = Outbox::GetState(QStringLiteral("pull_cursor"), QStringLiteral("0"));
+     const qint64 since = cursorStr.toLongLong();
+     const int limit = CustomSettings::SyncPushChunkSize();
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

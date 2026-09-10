@@ -1,0 +1,39 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_sync_client.h. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -130,6 +130,17 @@
+     void getKeyWrap(const QString &wrapId, Fn<void(bool ok, KeyShare::Wrap wrap, QString error)> done);
+     void createKeyWrap(const KeyShare::Wrap &wrap, Fn<void(bool ok, QString wrapId, QString error)> done);
+ 
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++    // WebSocket boshqaruvi (K5: faqat sync yoqilgan va autentifikatsiya qilingan bo'lsa)
++    void startWebSocket();
++    void stopWebSocket();
++#endif
++
++Q_SIGNALS:
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++    void changesAvailable(qint64 seq);
++#endif
++
+ private:
+     void ensureAccessToken(Fn<void(bool success)> done);
+     [[nodiscard]] QUrl makeUrl(const QString &path) const;
+@@ -136,3 +136,15 @@
++#ifdef CUSTOM_SYNC_HAS_WEBSOCKETS
++    [[nodiscard]] QUrl makeWebSocketUrl() const;
++    void handleWebSocketMessage(const QString &message);
++    void handleWebSocketClosed();
++    void handleWebSocketError(QAbstractSocket::SocketError error);
++    void scheduleWebSocketReconnect();
++
++    QWebSocket *_socket = nullptr;
++    QTimer *_wsReconnectTimer = nullptr;
++    int _wsBackoffSeconds = 1;
++#endif
++
+     QNetworkAccessManager *_network = nullptr;
+     QString _accessToken;
+     qint64 _tokenExpiresAt = 0; // unix timestamp (soniya)
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

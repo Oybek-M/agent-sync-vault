@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+537: // ArchiveRoot() media arxivlash yo'lida chaqiriladi, shuning uchun har
+538: // safar QSettings ochmaymiz. SetArchiveRoot() keshni bekor qiladi.
+539: QString gCachedArchiveRoot;
+543: QString DefaultArchiveRoot() {
+547: QString ArchiveRoot() {
+548: if (!gCachedArchiveRoot.isEmpty()) {
+549: return gCachedArchiveRoot;
+555: gCachedArchiveRoot = custom.isEmpty()
+556: ? DefaultArchiveRoot()
+558: return gCachedArchiveRoot;
+561: QString ArchiveMediasDir()  { return ArchiveRoot() + "/medias"; }
+562: QString ArchiveDbDir()      { return ArchiveRoot() + "/db"; }
+563: QString ArchiveConfigDir()  { return ArchiveRoot() + "/config"; }
+564: QString ArchiveBackupsDir() { return ArchiveRoot() + "/backups"; }
+566: void SetArchiveRoot(const QString &path) {
+570: if (clean.isEmpty() || QDir::cleanPath(clean) == DefaultArchiveRoot()) {
+577: gCachedArchiveRoot.clear();
+580: void ScheduleArchiveRootMove(const QString &fromPath) {
+627: const auto root = ArchiveRoot();
+
