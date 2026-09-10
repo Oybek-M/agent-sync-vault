@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     Agent-Sync vositasini tizim PowerShell profiliga o'rnatish.
     Ushbu skriptni ishga tushirgandan so'ng, istalgan papkadan turib
@@ -40,11 +40,11 @@ if ($profileContent -match "# >>> AGENT-SYNC AUTOMATION >>>") {
     $pattern = '(?s)# >>> AGENT-SYNC AUTOMATION >>>.*?# <<< AGENT-SYNC AUTOMATION <<<'
     $newContent = [regex]::Replace($profileContent, $pattern, $functionDef.Trim())
     Set-Content -Path $ProfilePath -Value $newContent -Encoding utf8
-    Write-Host "✅ agent-sync PowerShell profilida muvaffaqiyatli yangilandi!" -ForegroundColor Green
+    Write-Host "[OK] agent-sync PowerShell profilida muvaffaqiyatli yangilandi!" -ForegroundColor Green
 } else {
     # Qo'shish
     Add-Content -Path $ProfilePath -Value "`n$functionDef" -Encoding utf8
-    Write-Host "✅ agent-sync PowerShell profiliga muvaffaqiyatli qo'shildi!" -ForegroundColor Green
+    Write-Host "[OK] agent-sync PowerShell profiliga muvaffaqiyatli qo'shildi!" -ForegroundColor Green
 }
 
 Write-Host "`nProfil manzili: $ProfilePath" -ForegroundColor Gray

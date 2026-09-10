@@ -1,4 +1,4 @@
-﻿# Credentials & Machine Identifiers (CRITICAL)
+# Credentials & Machine Identifiers (CRITICAL)
 *.credentials.json
 .credentials.json
 .claude.json
@@ -6,7 +6,9 @@ installation_id
 *token*
 *secret*
 
-# Python & Virtual Environments
+# Dependencies & Virtual Environments
+node_modules/
+*/node_modules/*
 venv/
 .venv/
 agent-sdk-venv/

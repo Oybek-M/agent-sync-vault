@@ -1,13 +1,13 @@
 # 🔄 Agent-Sync Vault
 
-Antigravity (Google Gemini) va Claude Desktop/Code agentlarining chat xotirasini, transkriptlarini va sessiyalarini kompyuterlar (Laptop ↔ PC) o'rtasida xavfsiz sinxronlashtiruvchi shaxsiy repozitoriy.
+Antigravity (Google Gemini) va Claude Desktop/Code agentlarining chat xotirasini, transkriptlarini va sessiyalarini kompyuterlar (Laptop <-> PC) o'rtasida xavfsiz sinxronlashtiruvchi shaxsiy repozitoriy.
 
 ---
 
 ## 🔒 Xavfsizlik qoidalari
 
 * **Mutlaqo saqlanmaydi:** `.credentials.json`, `.claude.json` (machine-id), OAuth tokenlar, login parollari.
-* **Og'ir fayllar chetlatilgan:** Python virtual muhitlari (`agent-sdk-venv`), vaqtinchalik bazalar (`scratch/*.sqlite`), `.dll`, `.exe`, loglar.
+* **Og'ir fayllar chetlatilgan:** Python virtual muhitlari (`agent-sdk-venv`), `node_modules/`, vaqtinchalik bazalar (`scratch/*.sqlite`), `.dll`, `.exe`, loglar.
 * **Faqat haqiqiy kontekst saqlanadi:** `brain/` transkriptlari, `conversations/*.db` (suhbatlar indeksi), `projects/*.jsonl` (Claude loyiha chatlari), `sessions/`, `skills/`.
 
 ---

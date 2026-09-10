@@ -5,8 +5,8 @@
 
 .DESCRIPTION
     Faqatgina kerakli chat tarixi, transkriptlar, loyiha xotiralari va sessiyalarni 
-    yig'ib oladi. Maxfiy tokenlar (.credentials.json), og'ir virtual muhitlar (venv) 
-    va vaqtinchalik fayllarni mutlaqo chetlab o'tadi.
+    yig'ib oladi. Maxfiy tokenlar (.credentials.json), og'ir virtual muhitlar (venv), 
+    node_modules va vaqtinchalik fayllarni mutlaqo chetlab o'tadi.
 
 .EXAMPLE
     agent-sync push "Laptopdagi bugungi ishlar"
@@ -66,14 +66,22 @@ function Invoke-RoboCopySafe {
         "/np"
     )
 
-    if ($ExcludeDirs.Count -gt 0) {
+    # Doimiy chetlatiladigan kataloglar
+    $alwaysExcludeDirs = @("node_modules", "scratch", "tasks", "bin", "crashes", "cache", "telemetry", "backups", "debug")
+    $mergedDirs = ($ExcludeDirs + $alwaysExcludeDirs) | Select-Object -Unique
+
+    if ($mergedDirs.Count -gt 0) {
         $params += "/XD"
-        $params += $ExcludeDirs
+        $params += $mergedDirs
     }
 
-    if ($ExcludeFiles.Count -gt 0) {
+    # Doimiy chetlatiladigan fayllar
+    $alwaysExcludeFiles = @(".credentials.json", ".claude.json", "installation_id", "*.dll", "*.exe", "*.pyd", "*.pyc", "*.log", "*.tmp")
+    $mergedFiles = ($ExcludeFiles + $alwaysExcludeFiles) | Select-Object -Unique
+
+    if ($mergedFiles.Count -gt 0) {
         $params += "/XF"
-        $params += $ExcludeFiles
+        $params += $mergedFiles
     }
 
     & robocopy.exe @params | Out-Null
@@ -96,14 +104,12 @@ function Invoke-Push {
         # Brain (transcripts va markdown artefaktlar)
         $brainSrc = Join-Path $GeminiSource "brain"
         $brainDst = Join-Path $GeminiDataDir "brain"
-        $exDirs = @("scratch", "tasks", "bin", "crashes")
-        $exFiles = @("*.dll", "*.exe", "*.pyd", "*.sqlite", "*.sqlitedb", "installation_id")
-        Invoke-RoboCopySafe -Source $brainSrc -Destination $brainDst -ExcludeDirs $exDirs -ExcludeFiles $exFiles
+        Invoke-RoboCopySafe -Source $brainSrc -Destination $brainDst -ExcludeFiles @("*.sqlite", "*.sqlitedb")
 
         # Conversations (*.db)
         $convSrc = Join-Path $GeminiSource "conversations"
         $convDst = Join-Path $GeminiDataDir "conversations"
-        Invoke-RoboCopySafe -Source $convSrc -Destination $convDst -ExcludeFiles @("*.lock", "*.tmp")
+        Invoke-RoboCopySafe -Source $convSrc -Destination $convDst -ExcludeFiles @("*.lock")
 
         # Holat fayllari
         $stateFiles = @("antigravity_state.pbtxt", "agyhub_summaries_proto.pb", "user_settings.pb", "mcp_config.json")
@@ -122,8 +128,7 @@ function Invoke-Push {
         # Projects (Loyiha chatlari va xotirasi)
         $projSrc = Join-Path $ClaudeSource "projects"
         $projDst = Join-Path $ClaudeDataDir "projects"
-        $cExDirs = @("cache", "telemetry", "backups", "debug")
-        Invoke-RoboCopySafe -Source $projSrc -Destination $projDst -ExcludeDirs $cExDirs -ExcludeFiles @("*.log", "*.tmp")
+        Invoke-RoboCopySafe -Source $projSrc -Destination $projDst
 
         # Sessions
         $sessSrc = Join-Path $ClaudeSource "sessions"
@@ -135,7 +140,7 @@ function Invoke-Push {
         $skillDst = Join-Path $ClaudeDataDir "skills"
         Invoke-RoboCopySafe -Source $skillSrc -Destination $skillDst
 
-        # Asosiy sozlama va tarix fayllari (Credentials va MachineID HECH QACHON olinmaydi)
+        # Asosiy sozlama va tarix fayllari
         $claudeFiles = @("history.jsonl", "CLAUDE.md", "settings.json", "config.json", "policy-limits.json")
         foreach ($f in $claudeFiles) {
             $cf = Join-Path $ClaudeSource $f
