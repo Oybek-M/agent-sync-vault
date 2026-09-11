@@ -2,6 +2,8 @@
 
 Antigravity (Google Gemini) va Claude Desktop/Code agentlarining chat xotirasini, transkriptlarini va sessiyalarini kompyuterlar (Laptop <-> PC) o'rtasida xavfsiz sinxronlashtiruvchi shaxsiy repozitoriy.
 
+Endi **PowerShell** va **CMD (Command Prompt)** terminallarida birdek ishlaydi!
+
 ---
 
 ## 🔒 Xavfsizlik qoidalari
@@ -12,18 +14,18 @@ Antigravity (Google Gemini) va Claude Desktop/Code agentlarining chat xotirasini
 
 ---
 
-## 🚀 Ishlatish bo'yicha qo'llanma
+## 🚀 Ishlatish bo'yicha qo'llanma (CMD va PowerShell)
+
+Istalgan terminalda (CMD yoki PowerShell):
 
 ### 1. Laptop'dan chiqishdan oldin:
-Terminalda shunchaki yozing:
-```powershell
+```cmd
 agent-sync push "Oxirgi o'zgarishlar va chatlar"
 ```
 *(Yoki qisqacha: `agent-sync save`)*
 
 ### 2. PC (stol kompyuteri)ga o'tirganda:
-Terminalda shunchaki yozing:
-```powershell
+```cmd
 agent-sync pull
 ```
 *(Yoki qisqacha: `agent-sync load`)*
@@ -31,7 +33,7 @@ agent-sync pull
 > Skript avtomatik ravishda barcha suhbatlar va xotiralarni `.gemini` va `.claude` papkalariga joy-joyiga qo'yadi. Qo'lda hech narsa ko'chirish shart emas!
 
 ### 3. Holatni tekshirish:
-```powershell
+```cmd
 agent-sync status
 ```
 
@@ -47,7 +49,8 @@ agent-sync status
    ```powershell
    powershell -ExecutionPolicy Bypass -File C:\Users\Oybek\agent-sync-vault\install.ps1
    ```
-3. Terminalni qayta oching va sinxronizatsiyani boshlang:
-   ```powershell
+   *(Bu skript `agent-sync` ni ham PowerShell profiliga, ham tizim PATH o'zgaruvchisiga (CMD uchun) ulab beradi).*
+3. Terminalni (CMD yoki PowerShell) yangitdan oching va sinxronizatsiyani boshlang:
+   ```cmd
    agent-sync pull
    ```
