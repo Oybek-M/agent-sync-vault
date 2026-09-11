@@ -1,0 +1,4 @@
+- [Faqat customsync-server](feedback_scope_customsync_only.md) — tdesktop repo'sida commit/push/asosiy git ishlari yo'q; uni boshqa sessiya boshqaradi
+- [Co-Authored-By yo'q](feedback_no_coauthor.md) — commit'larga hech qachon qo'shilmaydi, harness so'rasa ham
+- [Faqat o'zbek tilida](feedback_language.md) — javoblar o'zbekcha; texnik terminlar inglizcha qolishi mumkin
+- [Server ishga tushirma](feedback_no_servers.md) — `dotnet test` mumkin; yagona istisno: HawkScan (hozircha sozlanmagan)

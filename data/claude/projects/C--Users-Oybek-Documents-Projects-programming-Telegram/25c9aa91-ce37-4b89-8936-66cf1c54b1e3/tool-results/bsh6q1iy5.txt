@@ -1,0 +1,840 @@
+jami qator: 3759
+
+[U 6 2026-09-05T11:12:15] This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+Summary:
+1. **Primary Request and Intent:**
+
+   This session covers the **tdesktop-client-customization** project (CustomMod fork of Telegram Desktop) at `C:\TBuild\tdesktop`, branch `Oybek`. Requests in chronological order:
+
+   - Give a short, pr
+
+[U 94 2026-09-05T11:18:12] build boshladim
+customsync-server project'da migration v15 ga o'zgargan unda ogohlantirildi db dan backup olib keyin ishga tushir deb buni sen tekshirib qilib bera olasanmi ?
+
+[U 171 2026-09-05T11:21:25] "custom_mod.db" file dan olgan bo'lsang bo'ldi
+
+[U 201 2026-09-05T11:25:05] yo'q bu ishni qisqa va aniq prompt ga aylantirib ber, holatni tushuntirib bu ishni u project uchun alohida ochilgan sessiyada qilaman
+
+[U 224 2026-09-05T11:29:52] yuqorida berilgan prompt ushbu tdesktop project uchun tegishli ekanku ee nega shuni menga aytading o'zing to'g'irlab qo'yaver unda, narigi customsync-server projectga nima aloqasi bor bu ozgarishni
+
+[U 276 2026-09-05T11:37:56] ha push qil
+
+[U 298 2026-09-05T11:42:21] ishga tushirdim, lekin "sha256" tugmasini topa olmadim u qayerda edi
+
+[U 322 2026-09-05T11:46:27] sen aytgan sha256 hisoblash tugmasini bosdim va sen aytkaningdek toast chiqdi. success
+
+lekin yana biq narsa bor
+tdesktop ga official updates kelibdi va bizdan ancha oldinda ekan, upstream ni biz ham qabul qilib olishimiz kerak. (buni screenShot da ham ko'rishing mumkin)
+Lekin buni hozircha qilmay turganimiz yaxshimikin orada self-update ni yanada yaxshiroq test qilib olamiz yoki API dan qabul qil
+
+[A 360 2026-09-05T11:48:59] sha256 muvaffaqiyatli — yaxshi.
+
+Savolingizda yashirin bir noto'g'ri taxmin bor: bu ikkisi **navbatda turgani yo'q**.
+
+## `-Api` yo'li build talab qilmaydi
+
+`publish.ps1 -Api` faqat **fayl qanday yuklanishini** o'zgartiradi. tdesktop manbasiga umuman tegmaydi — klient hamon o'sha mirror URL'idan (`current4` + paket) yuklaydi. Ya'ni uni sinash uchun na yangi build, na yangi versiya kerak. U hech narsani to'sib turmagan.
+
+Self-update'ning o'zi esa **allaqachon isbotlangan**: 2026-08-08 da to'liq sikl (v7.0.7 → v7.0.9, download + restart + apply) o'tgan, `release-staging\` prefiksi bug'i o'shanda topilib tuzatilgan (`HANDOFF.md` §0.1). Bu yerda ochiq xavf yo'q.
+
+## Upstream esa yagona **eskiradigan** ish
+
+Hozirgina fetch qildim:
+
+```
+upstream/dev  80158983db  2026-09-04
+orqada        443 commit
+teglar        v7.1.2 ... v7.1.5, v7.2.5, v7.2.6
+```
+
+Siz 7.1.1 dasiz, upstream'da **v7.2.6** ham chiqib bo'libdi (tekshiruvchi 7.2.5 ni ko'rsatgan). Oxirgi sync (v7.1.1) **670 commit** edi. Kutgan sari bu raqam faqat o'sadi va konflikt ehtimoli ham.
+
+## Tavsiya: sync'ni hozir qiling
+
+Sabab — sync API testini **to'smaydi, aksincha unga yuk beradi**:
+
+```
+1. upstream v7.2.6 → Oybek merge        (konfliktlar shu yerda)
+2. build                                 (~10 daqiqa)
+3. publish.ps1 -Api bilan 7.2.6 chiqarish  ← API testi AYNAN shu
+4. test nusxada self-update              ← uchidan-uchiga sinov
+```
+
+3-qadamda API yo'li chinakam yuk bilan sinaladi — sun'iy test paketi emas, haqiqiy reliz.
+
+[U 364 2026-09-05T11:59:54] buni qilishga tayyor tur o'zim aytganimda boshlaysan, ohirgi build dan keyin screenShot dagi kabi holat bo'lib qoldi ya'ni akam'ning chatida o'chirilgan xabarlar yangi paydo bo'lib qoldi menimcha ularning date larida chalkashlik mavjud. chunki bu xabarlar so'nggi 3 kunga tegishli emas va shu vaqt ichida hech nima o'chirilmagan. UserID: "1334067829". 
+Ushbu ishni tokenni tejagan holda tekshirib ko'
+
+[U 437 2026-09-07T06:48:01] Yaxshi ushbu project bo'yicha menga qisqa, aniq hisobot ber keyin tasklarga o'tamiz
+
+[A 453 2026-09-07T06:48:42] # tdesktop-customization — holat
+
+**Sana:** 2026-09-05 · **Branch:** `Oybek` · **Build:** ✅ o'tdi (16:30) · **Push kutayotgan:** 10 commit
+
+---
+
+## Bugun tugagan
+
+| Ish | Holat |
+|---|---|
+| **sha256 backfill** — 2611 fayl / 2.30 GB | ✅ kod + build + real sinov |
+| **Arxiv tabi** — 3 yig'iladigan bo'lim | ✅ sinovdan o'tdi |
+| **Hujjatlardagi DB yo'li** — `custom_mod.db` → haqiqiy nom | ✅ 10 fayl |
+| **DB backup'lar** — SQLite (v14) + PostgreSQL | ✅ olingan |
+| **Plan 06 Task 1–4** (server, Gemini) | ✅ mustaqil tekshirildi, 4 o'lik fayl o'chirildi |
+
+## Ochiq ishlar
+
+**🔴 A21 — soxta "o'chirilgan" yozuvlari** *(bugun aniqlandi)*
+35 chatda bir daqiqada 781 yozuv. Ildiz sabab topilmagan. Asosiy gipoteza: "xotirada yo'q" ni "o'chirilgan" deb hisoblash. Tozalash **taqiqlangan** — chinakam o'chirishlar shu jadvalda.
+📄 `specs/2026-09-05-a21-false-positive-deletions.md`
+
+**🟡 Upstream sync — 443 commit orqada**
+Siz 7.1.1 dasiz, upstream `v7.2.6` da. Oxirgi sync 670 commit edi. Yagona **eskiradigan** ish. Sizning ruxsatingizni kutmoqda.
+
+**🟡 Plan 06 Task 6** — web panel (server tomoni, boshqa sessiya)
+**🟡 Server test bo'shlig'i** — yarim yozilgan chunk uchun test yo'q
+**🟡 Reliz API** — hech qachon haqiqiy serverga qarshi ishlamagan; VPS'ga deploy qilinganmi — noma'lum
+
+## Kuzatuvdagi
+
+- `photo empty` — 3 ta, o'smayapti (tuzatish ishlayapti)
+- AntiDelete `false` sirli holati — takrorlanmadi
+- `chats` (761) / `storage` (539 → ~580) fayllarni bo'lish — kosmetik
+
+---
+
+## Tavsiya qilingan ta
+
+[U 457 2026-09-07T06:50:39] A21 dan boshlaymiz va sen aytganingdek ketma-ket qilamiz. Tokenni behudaga sarflama lekin buning uchun ish sifatiga ham salbiy ta'sir qilmasin
+
+[U 561 2026-09-07T07:14:07] ha boshla, lekin A va B ga qo'shib hozir C ni ham qilib keta olasanmi ?
+Agar qilish iloji bo'lsa buning uchun PROFESSIONAL PROMPT yozib ber, Gemini uchun
+
+[U 672 2026-09-07T09:48:38] build boshladim
+
+[U 682 2026-09-07T09:54:23] Build success:
+
+```
+========== Build: 55 succeeded, 0 failed, 1 up-to-date, 1 skipped ==========
+========== Build completed at 2:49 PM and took 07.553 seconds ==========
+```
+
+Ishga tushirdim yangi build'ni
+
+[U 702 2026-09-07T10:00:37] ochib ko'rdim, "yangi belgi" deb nimani aytganingni tushunmadim
+
+[U 711 2026-09-07T10:04:47] —— O'CHIRILDI —— qatori bor, lekin ⚠ yo'q
+
+[U 717 2026-09-07T10:04:59] [Request interrupted by user]
+
+[U 720 2026-09-07T10:05:52] ```
+🗑 [DELETED] — saved by Anti-Delete
+——————————
+—— O'CHIRILDI ——
+```
+
+
+yuqoridagi holati chiqmoqda lekin yangi belgi(qator) chiqmayapti menimcha bu muammosiz chunki to'g'ri o'chirilgan holatlarni topmoqda menimcha, hohlasang token ni tejab tekshirib ko'r
+
+[U 737 2026-09-07T10:13:09] hozirr C ni gemini ga beraman undan keyin A21 ni to'liq yopamiz so'ng upstream-sync ni boshlaymiz
+
+[U 757 2026-09-07T10:14:58] gemini'ga berdim, tugasa hisobotini yuboraman
+
+[U 768 2026-09-07T10:24:30] Tugatdi va uning hisoboti:
+
+```
+Hisobot: Task C — A21: Noaniq legacy yozuvlarni qo'lda biriktirish UI'si
+Vazifa to'liq amalga oshirildi va Oybek branchiga commit qilindi (7896c40ccf).
+
+1. O'zgartirilgan fayllar
+Telegram/SourceFiles/custom_db.h — AmbiguousLegacyPeer tuzilmasi, GetAmbiguousLegacyPeers() va AssignLegacyRows() deklaratsiyalari.
+Telegram/SourceFiles/custom_db.cpp — GetAmbiguousLegacyPe
+
+[U 805 2026-09-07T10:27:27] tuzatib qo'y, keyin build qilaman
+
+[U 821 2026-09-07T13:43:02] build ni endi uyga borib qilaman, hozir hamma narsani push qilib qo'y
+
+[A 852 2026-09-07T13:44:43] Hammasi push qilindi.
+
+```
+360287c42d..dcff74d0a1  Oybek -> Oybek
+```
+
+`tdesktop` endi `origin/Oybek` bilan bir xil. Boshqa sessiya oradan push qilib ulgurgan ekan, shuning uchun menikilar 1 ta commit bo'lib qoldi — lekin oldingi hammasi (A/B, C tuzatishi, hujjatlar) ichida.
+
+**Bugungi ish:**
+
+| Commit | Nima |
+|---|---|
+| `9fa32cc7c3` | A21-A (sxema v16) + B (UI belgisi) |
+| `7896c40ccf` | A21-C (Gemini — Ombor tabi UI'si) |
+| `1c6202bf5b` | C dagi kesh bayrog'i nuqsoni tuzatildi |
+| `dcff74d0a1` | A21 hujjati yopildi |
+
+`upstream` ga tegilmadi.
+
+---
+
+⚠️ **`customsync-server` push qilinmadi — `origin` remote sozlanmagan.** Working tree toza, lekin `c8279dd` (o'lik fayllar tozalash + PROGRESS.md) faqat lokalda turibdi. Bu eski masala, bugungi ish emas — remote qo'shishni xohlasangiz ayting.
+
+**Uyda build qilganingizda:**
+1. Ombor → 👤 Egasi noma'lum yozuvlar → **29 ta** peer chiqishi kerak
+2. Avval kichigida sinang — `281479796986935` (8 qator)
+3. `562952328991389` ga tegmang: u yolg'iz **6 253 qator** (56%) ushlab turibdi, guruh/kanal — o'ylab qaror qilish kerak
+
+Build natijasini yozing, bazani tekshiraman. Undan keyin **upstream sync** (443 commit, v7.2.6).
+
+[U 856 2026-09-07T13:59:55] Build success:
+
+```
+========== Build: 13 succeeded, 0 failed, 43 up-to-date, 1 skipped ==========
+========== Build completed at 6:55 PM and took 07:48.675 minutes ==========
+```
+
+[U 863 2026-09-07T14:02:08] ishga tushirdim, bazani tekshir
+
+[U 882 2026-09-07T14:24:28] C ni tekshirdim va meni o'ylashim bo'yicha to'g'ri ishladi.
+Buni screenShot larda ham ko'rishing mumkin.
+(1-screenShot bug haqida: customWindow dagi tab nomlari siqilib qolmoqda unga nimadir chora topish kerak, yon tomonga scroll qilinadigan qilib qo'ysa bo'ladimi yoki birorta usul ayt o'zing bu ui bug uchun)
+
+[U 917 2026-09-07T14:31:35] qil, keyin upstream sync'ni boshlaymiz(boshlashdan oldin ogohlantir)
+
+[U 976 2026-09-08T07:28:33] Tayyorman. commit+push qilib qo'y.
+Undan keyin UPSTREAM'ni merge qilishni boshla.
+Token va limitlarni iloji boricha tejab ishlat yoki bu ishni agarda Gemini qila olsa unga berishga nima deysan ?
+
+[A 1081 2026-09-08T07:35:01] Merge tayyor — worktree'da, **asosiy daraxtingizga tegilmagan**.
+
+## Natija
+
+```
+1f6af96735  Merge tag 'v7.2.6' into Oybek (443 commit)
+484 fayl, +29 497 / −4 063
+```
+
+**6 ta konflikt** — hammasi biz allaqachon tegilgan kodda:
+
+| Fayl | Qanday hal qilindi |
+|---|---|
+| `media_stories_stealth.cpp` | Upstream `onActivated` parametri qo'shgan — yangi imzo olindi, **ikkala Ghost Mode himoyasi saqlandi** |
+| `dedicated_file_loader.{h,cpp}` | ⚠️ pastga qarang |
+| `update_checker.cpp` | Upstream `tdhbcfeed` + canary qo'shgan — **ATAYLAB olinmadi**, ikkalasi ham rasmiy Telegram binarlarini olib kelardi, bizning imzoga mos kelmasdi |
+| `packer.cpp` | Upstream V2 imzolash global'lari + bizning izoh — ikkalasi ham |
+| `main_window.cpp` | `branding.json` sarlavhasi saqlandi + upstream `suffix` qo'shildi |
+| `workflows_disabled/canary*.yml` | Qabul qilindi — papka ataylab qayta nomlangan, ichidagi hech narsa ishlamaydi |
+
+**Eng muhim tekshiruv:** auto-merge fork hook'larini jimgina tushirib qoldirmaganini tasdiqladim —
+
+```
+CustomDB::         174 → 174        setDeletedLocally     13 → 13
+CustomSettings::   296 → 296        loadDeletedMessages   20 → 20
+CustomBranding::    11 → 11
+```
+
+Aynan siz xavotirlangan nuqson turi — yo'q.
+
+## ⚠️ Bir topilma
+
+Upstream **7.2.6 da maxfiy kanalni o'zi qo'llab-quvvatlaydigan** bo'libdi: `Location` endi `channelId` + `accessHash` oladi. Bu bizning `ResolveOwnChannel` hiylasidan yaxshiroq — u "sessiya kanalni allaqachon biladi" degan umidga tayanadi.
+
+Ko'
+
+[A 1106 2026-09-08T08:30:08] Yaxshi savol — bu hiyla haqiqatan ham nozik joy.
+
+## `ResolveOwnChannel` nima qilardi
+
+Bizning reliz kanalimiz **maxfiy**, username'i yo'q. Upstream'ning `ResolveChannel()` esa `contacts.resolveUsername` MTProto so'rovini yuboradi — unga username kerak. Bizda yo'q.
+
+MTProto bilan kanalga murojaat qilish uchun `InputChannel(channel_id, access_hash)` kerak. `access_hash` — bu **har foydalanuvchi uchun alohida** beriladigan kalit, kanalga kirish huquqi olganda serverdan keladi. Biz uni hech qayerda saqlamaganmiz.
+
+Shuning uchun hiyla shunday edi ([dedicated_file_loader.cpp:461](C:/TBuild/sync-wt/Telegram/SourceFiles/mtproto/dedicated_file_loader.cpp#L461)):
+
+```cpp
+constexpr auto kFeedChannelId = ChannelId(3924690533ULL);
+...
+const auto channel = strong->data().channelLoaded(kFeedChannelId);
+if (!channel) { fail(); return; }
+done(channel->inputChannel());
+```
+
+Ya'ni: **"sessiyaning lokal keshidan so'raymiz — bu kanalni allaqachon bilasanmi?"** Agar foydalanuvchi kanal a'zosi bo'lsa va dialoglar ro'yxati yuklangan bo'lsa, sessiyada kanal ham, uning `access_hash`i ham bor — o'shani qarzga olamiz.
+
+## Nega bu hiyla
+
+**1. Ishga tushish bilan poyga.** `channelLoaded()` — shunchaki kesh so'rovi. Ilova endi ochilganda, dialoglar hali kelmagan paytda u `null` qaytaradi → MTP yo'li **jimgina yiqiladi** va HTTP mirror'ga o'tadi. Ishlaydi, lekin MTP yo'li tuzilishiga ko'ra ishonchsiz.
+
+**2. A'zolik talab qiladi.** A'zo bo'lmagan foydalanuvchida doim `fail()`.
+
+**3. O'zimizga tegishli bo'lm
+
+[U 1110 2026-09-08T08:46:01] a'zolik cheklovi kerak emas, hammaga ochiq bo'lsin, yangilanishni faqatgina bizning customization ni ishlatayotgan odamgina ola-oladi ahir shunday emasmi ? bu customization qilingan ilovani faqatgina o'zim 3-4 kishiga beraman holos
+
+[U 1154 2026-09-08T09:10:14] agar hozir merge qilib doimiy holatda build qilsam to'liq build qilib 1.5-2 soat vaqt olmaydimi ? menimcha inkremental build bo'ladi shundaymi ?
+o'tkan safar ham mergeni build dan oldin qilgandik endi eslasam
+
+[A 1191 2026-09-08T09:12:49] Merge asosiy daraxtga tushdi, worktree tozalandi.
+
+```
+db593c5428  Merge sync-v726: upstream v7.2.6 + release channel port
+├─ 8ebbbcd4fe  feat(update): resolve the release channel by id
+└─ 1f6af96735  Merge tag 'v7.2.6' into Oybek (443 commit)
+```
+
+Konflikt bo'lmadi (boshqa sessiya sync fayllariga tegdi, men update/stealth/window fayllariga — kesishmadi). Fork hook'lari: `CustomDB::` 174, `CustomSettings::` 296, `setDeletedLocally` 13 — o'zgarmagan.
+
+**446 commit push kutmoqda** — build va sinovdan keyin push qilamiz, buzuq narsani GitHub'ga chiqarmaylik.
+
+---
+
+## Build
+
+`C:\TBuild\tdesktop` da, odatdagidek. Inkremental bo'ladi.
+
+Kutilishi mumkin bo'lgan xatolar:
+- **`.style` codegen** — 9 ta style fayli o'zgargan, generatsiya qayta ishlaydi
+- **Qt 6.11.2 ↔ 6.11.1** — env o'zgaruvchingiz 6.11.1 ni ushlab turishi kerak
+- **Upstream'ning yangi fayllari** — `sign_update.py`, `generate_update_keys.cmake`, `test_update_verify.cmake` qo'shildi; ular CMake'ga ulanган bo'lsa, upstream'ning V2 imzolash tizimi bizning `publish.ps1` bilan to'qnashishi mumkin. Build'da chiqsa aytasiz.
+
+Build'dan keyin ishga tushirib **`log.txt` dan `access_hash`** ni oling:
+
+```
+Update Info: feed channel access_hash = <raqam>
+```
+
+Yangilanish tekshiruvi o'tganda chiqadi (Tizim tabidagi "Hozir tekshirish" ni bossangiz ham). O'sha raqamni bersangiz — konstantaga qo'yaman, `ResolveOwnChannel` ni o'chiraman, va MTP yangilanish yo'li a'zolikdan butunlay xalos bo'ladi.
+
+Boshlang.
+
+[U 1195 2026-09-08T10:03:38] build boshladim va muammo:
+Output:
+
+```
+56>------ Build started: Project: ALL_BUILD, Configuration: Release x64 ------
+57>------ Skipped Build: Project: INSTALL, Configuration: Release x64 ------
+57>Project not selected to build for this solution configuration 
+========== Build: 51 succeeded, 5 failed, 0 up-to-date, 1 skipped ==========
+========== Build completed at 2:49 PM and took 34:32.670 minu
+
+[U 1206 2026-09-08T10:07:06] This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+Summary:
+1. **Primary Request and Intent:**
+
+   This session covers the **tdesktop-client-customization** project (CustomMod fork of Telegram Desktop) at `C:\TBuild\tdesktop`, branch `Oybek`. User requests in chronological order:
+
+   - (Continuing
+
+[A 1328 2026-09-08T10:10:03] `/MP6` lokal patch'ingiz saqlanib qolibdi — tegmadim.
+
+---
+
+## Xulosa
+
+Kodda xato yo'q edi. Ikkita sabab:
+
+**1. Submodule'lar eski commit'da qolgan** (asosiy sabab — 5 ta target'dagi xatolarning hammasi shundan)
+
+Merge submodule pointer'larini yangiladi, ishchi nusxa esa eski qoldi. 7 tasi: `lib_base`, `lib_lottie`, `lib_spellcheck`, `lib_tl`, `lib_ui`, `lib_webview`, `cmake`. `git submodule update --init --recursive` bajarildi — endi tekis.
+
+| Xato | Sabab |
+|---|---|
+| `fontsCacheFolder`, `Ui::Fixed`, `Icon::reset`, `IsWordSeparator(3 arg)` | `lib_ui` da API o'zgargan |
+| `ui_touch_forward.h`, `kinetic_scroller.h` | `lib_ui` dagi yangi fayllar |
+| `update_keys_data.h` | Telegram build to'xtagani uchun `Telegram_update_keys` target ulgurmagan — target o'zi mavjud, kaskad xato |
+
+**2. Packer — haqiqiy fork xatosi** (`db341e63fa`)
+
+7.2.6 da `packer.cpp` ga `#include "core/update_verify.h"` qo'shildi. Upstream o'zining `DESKTOP_APP_SPECIAL_TARGET` tarmog'ini yangiladi, lekin bizning alohida Packer tarmog'imiz (Packer.exe ni `/WX` siz olish uchun qo'shgan edik) e'tiborsiz qoldi. `update_verify.cpp/.h` + `target_include_directories` qo'shildi. Yangi bog'liqlik yo'q — faqat Qt va OpenSSL, ikkalasi ham allaqachon ulangan.
+
+---
+
+## Ogohlantirish — build vaqti
+
+Avval "inkremental bo'ladi" degandim. **Submodule'lar yangilangandan keyin bu endi to'g'ri emas**: `lib_ui`, `lib_base`, `lib_webview` va boshqalar to'liq qayta quriladi. O'lchovni submodule'lar eski holatida qilgan edim — bu 
+
+[U 1335 2026-09-08T10:54:20] Output:
+
+```
+58>Project not selected to build for this solution configuration 
+========== Build: 56 succeeded, 1 failed, 0 up-to-date, 1 skipped ==========
+========== Build completed at 3:53 PM and took 40:56.291 minutes ==========
+```
+
+Error:
+
+```
+Severity	Code	Description	Project	File	Line	Suppression State	Details
+Error	C2653	'QOperatingSystemVersion': is not a class or namespace name	Telegram	
+
+[A 1367 2026-09-08T10:55:16] Faqat shu bitta fayl edi. Tuzatildi — `f26d7141e6`.
+
+**Sabab:** `custom_tab_common.cpp` faqat `custom_tab_common.h` ni include qiladi, `QOperatingSystemVersion` esa ilgari `lib_ui` sarlavhalari orqali tranzitiv kelardi. 7.2.6 dagi `lib_ui` o'sha zanjirni uzdi. Aniq include qo'shildi.
+
+Xatolar ro'yxatidagi qolgan hammasi — `calls_group_call.h`, `webrtc_device_resolver.h`, `mtproto/facade.h`, `rpl has no member` — **IntelliSense shovqini** (`Error (active)`, E-prefiks). Ular kompilyatorniki emas, VS ning taxminiy tahlilchisiniki: PCH hali yangilanmagani uchun `rpl` ni ko'rmayapti. Build natijasiga ta'sir qilmaydi va rebuild'dan keyin o'zi yo'qoladi. Faqat `C`-prefiksli qatorlarga qarang.
+
+Bu safar tez bo'ladi — bitta `.cpp` + link. Yana urinib ko'ring.
+
+[U 1375 2026-09-08T11:16:08] Output:
+
+```
+15>Project not selected to build for this solution configuration 
+========== Build: 13 succeeded, 1 failed, 43 up-to-date, 1 skipped ==========
+========== Build completed at 4:05 PM and took 01:05.461 minutes ==========
+
+```
+
+Error:
+
+```
+Severity	Code	Description	Project	File	Line	Suppression State	Details
+Error (active)	E1835	attribute "nodiscard" does not apply here	Telegram	C:\TBui
+
+[A 1459 2026-09-08T11:18:47] `generate.stamp.depend` da ro'yxatda bor — ZERO_CHECK o'zi CMake'ni qayta ishga tushiradi, qo'lda hech nima kerak emas.
+
+---
+
+## Holat
+
+Kompilyatsiya **to'liq o'tdi** — bitta ham `C`-prefiksli kod xatosi qolmadi. Faqat link bosqichi uzildi.
+
+**Sabab:** `cmake/external/qt/package.cmake` Qt'ning `find_package(ZLIB)` iga `zlibstatic.lib` yo'lini beradi, lekin `prepare.py` pinlagan zlib (`e3dc0a8`, v1.3.2-85) bu faylni umuman yaratmaydi — u statik kutubxonani `libzs.lib` deb nomlaydi. Sizning `Libraries` da haqiqatan ham faqat `libzs.lib` / `libzsd.lib` bor, ikkalasi ham joyida.
+
+Bu qator upstream'da eskirgan va ilgari ham xato edi — shunchaki zarar qilmasdi, chunki `ZLIB::ZLIB` Telegram'ning link qatoriga chiqmasdi. 7.2.6 dagi Qt modullari uni chiqardi.
+
+**Tuzatish:** `package.cmake` dagi ikkala nom haqiqiy fayllarga o'zgartirildi.
+
+⚠️ Bu **submodule ichidagi lokal patch** — `/MP6` patchingiz kabi. Ya'ni endi ikkita lokal o'zgarish bor, ikkalasi ham `git submodule update` da yo'qoladi:
+
+| Fayl | O'zgarish |
+|---|---|
+| `cmake/options_win.cmake` | `/MP` → `/MP6` (RAM) |
+| `cmake/external/qt/package.cmake` | `zlibstatic` → `libzs` (yangi zlib nomi) |
+
+Bularni eslab qolishim uchun xotiraga yozib qo'yishimni istaysizmi?
+
+Hozircha — yana build qiling. Faqat link qoladi, bir necha daqiqa.
+
+[U 1466 2026-09-08T11:42:18] Output:
+
+```
+58>Project not selected to build for this solution configuration 
+========== Build: 57 succeeded, 0 failed, 0 up-to-date, 1 skipped ==========
+========== Build completed at 4:34 PM and took 09:30.171 minutes ==========
+```
+
+Error:
+
+```
+Severity	Code	Description	Project	File	Line	Suppression State	Details
+Error (active)	E1835	attribute "nodiscard" does not apply here	Telegram	C:\TBuild
+
+[A 1500 2026-09-08T11:44:03] Xotira yangilandi — endi keyingi upstream sync'da bu tuzoqlar qayta takrorlanmaydi.
+
+---
+
+## Yakuniy holat
+
+Upstream **v7.2.6 merge tugadi va build o'tdi.** To'rt urinishda uchta haqiqiy muammo topildi, hammasi tuzatildi:
+
+| # | Muammo | Tuzatish |
+|---|---|---|
+| 1 | Submodule'lar eski commit'da (7 ta) | `git submodule update --init --recursive` |
+| 2 | Packer 7.2.6 ning `update_verify` ini olmagan — bizning fork tarmog'imizdagi kamchilik | `db341e63fa` |
+| 3 | `QOperatingSystemVersion` tranzitiv include yo'qolgan | `f26d7141e6` |
+| 4 | `zlibstatic.lib` — upstream'ning eskirgan nomi | `cmake/` submodule patchi |
+
+**448 commit push kutmoqda**, hali yubormadim — qo'lda sinovdan keyin.
+
+---
+
+## Keyingi qadam
+
+Ilovani ishga tushiring va `log.txt` dan shu qatorni oling:
+
+```
+Update Info: feed channel access_hash = <raqam>
+```
+
+Yangilanish tekshiruvi o'tganda chiqadi. O'sha raqamni bersangiz:
+- `kFeedAccessHash` ga qo'yaman
+- `ResolveOwnChannel()` ni butunlay o'chiraman
+- Yangilanish yo'li kanal a'zoligiga bog'liq bo'lmay qoladi — ilovani bergan har kim yangilanish oladi
+
+Sinov paytida shularga ham e'tibor bering: **AntiDelete**, **Ombor tab'i** (A21-C ro'yxati), **Custom Window tab nomlari** (siqilish tuzatilgan edi), **Ghost Mode**, **branding**. Merge 443 upstream commit'ni olib keldi, shuning uchun fork hook'lari ishlayotganini bir bosib chiqish kerak.
+
+[U 1508 2026-09-09T09:32:19] yangi build ni ishga tushirdim lekin log.txt dan sen aytkan narsani topa olmadim
+
+[A 1597 2026-09-09T09:35:47] Log'ni izlashni to'xtataman — u endi ahamiyatsiz, chunki qidiruv paytida rejamdagi kamchilikni topdim.
+
+## Topilgan narsa
+
+`MtpChecker::start()` ([update_checker.cpp:1275](Telegram/SourceFiles/core/update_checker.cpp:1275)) **ham** `ResolveOwnChannel()` ni chaqiradi — yuklab olishdan oldin, kanal tarixini o'qish uchun:
+
+```cpp
+MTP::ResolveOwnChannel(&_mtp, [=](const MTPInputChannel &channel) {
+    _mtp.send(MTPmessages_GetHistory(MTP_inputPeerChannel(...)));
+}, [=] { fail(); });
+```
+
+Ya'ni `ResolveOwnChannel` ikki joyda: **tekshiruvda** va **yuklab olishda**. Men faqat ikkinchisini ko'chirgan edim.
+
+Demak `kFeedAccessHash` ni to'ldirsak ham, **tekshiruv qismi baribir a'zolikni talab qilib qolardi** — kanal sessiyaga yuklanmagan bo'lsa, `channelLoaded()` null qaytaradi va tekshiruv boshlanmasdan uziladi. Rejam siz qo'ygan maqsadga ("hammaga ochiq bo'lsin") olib bormasdi. Buni oldinroq ko'rishim kerak edi.
+
+Log yozilmagani ham shu bilan izohlanadi: `channelLoaded()` null qaytargan bo'lsa, LOG'gacha yetib bormaydi.
+
+## Upstream nima qiladi
+
+7.2.6 dagi canary kodi bu masalani ochiq yozib qo'ygan ([update_checker.cpp:1411](Telegram/SourceFiles/core/update_checker.cpp:1411)):
+
+> *"Membership is enrollment for the private canary channel, so it is located by numeric id and cached access hash on this session, never through a username resolve."*
+
+Ular ham **maxfiy kanal = a'zolik cheklovi** deb qabul qilgan. Ochiq tarqatish uchun esa alohida `CanaryPublic` yo'li bor va u **username orq
+
+[U 1705 2026-09-09T13:13:40] Push shart emas, 449 commit ni push qilib qo'y mos ravishda, keyin boshqa tasklarga o'tamiz agar bo'lsa va customsync-server project'da davom etaman men
+
+[A 1719 2026-09-09T13:14:31] Push tugadi: `817adfc11e..1ef536b901` → `origin/Oybek`, 0 qoldi.
+
+`m cmake` — bu sizning ikkita lokal submodule patchingiz (`/MP6` + zlib nomi). Ataylab commit qilinmagan, mashinaga xos.
+
+---
+
+## tdesktop bo'yicha qolgan ishlar
+
+**Darhol kerak:**
+- **Oxirgi commit (`1ef536b901`) hali build qilinmagan.** 3 ta fayl, kichik o'zgarish — qulay payt bo'lganda tekshirish kerak
+- **v7.2.6 merge'ining qo'lda sinovi** — 443 upstream commit tushdi, fork funksiyalarini (AntiDelete, Ombor, Ghost Mode, branding, tab'lar) bir bosib chiqish kerak
+
+**Ochiq masalalar (shoshilinch emas):**
+
+| # | Nima | Holat |
+|---|---|---|
+| A22 | Kuniga ~2 yozuv hali `account_id = 0` bilan yoziladi (0.2%), ehtimol startup'da `session.userId()` 0 qaytaradi | taklif qilingan, hali yozilmagan |
+| A21-C qoldig'i | 29 noaniq peer biriktirilmagan; `562952328991389` (6 253 qator) alohida qaror talab qiladi | ochiq |
+| — | `text_cache` (67%) va `media_index` (58%) da ham xuddi shu legacy `account_id` muammosi | past ustuvorlik, chatga chiqmaydi |
+| — | GitHub'ni VPS o'rniga (yoki yoniga) mirror qilish | siz aytsangiz tekshiraman |
+
+Shoshilinch hech nima yo'q — hammasi kutishi mumkin.
+
+customsync-server'da omad. Kerak bo'lsa shu yerda turibman.
+
+[U 1723 2026-09-10T07:00:46] screenShot da qandaydir xatolik ko'rinmayaptimi mabodo ?
+to'g'ri topding, so'nggi faollik ochiq ko'rinib turgan vaqtda bizning "faollik tarixi" oynamizda bu ko'rinmayapti yoki ishlashda nimadir muammo bo'lmoqda bu nimadan bo'lishi mumkin ? buni aniqlash kerak, to'g'ri men oldin bu user ni kuzatmayotgan edim bugun kuzatishni bosdim, chatidan chiqib qayta kirdim va shu holatni ko'rdim
+
+[U 1829 2026-09-10T07:19:52] A va B ni ham qil
+
+[U 1926 2026-09-10T18:07:48] yaxshi bu build'ni qilamiz lekin undan oldin bizda yana upstream da yangilanishlar bor, biz hozir 7.6.5-beta damiz va official da esa 7.2.7 kelibdi, buni merge qilib olishimiz kerak, so'ng yana build qilganimda 2 ta quyonni 1 ta uraman
+
+[A 1975 2026-09-10T18:10:12] Merge'dan **oldin** bilishingiz kerak bo'lgan narsa bor.
+
+7.2.7 da atigi 4 commit va bitta haqiqiy tuzatish (img-editor drag&drop) bor, lekin ular orasida **`rlottie` → `tlottie`** ko'chishi bor. Bu shunchaki nom o'zgarishi emas:
+
+| | 7.2.6 | 7.2.7 |
+|---|---|---|
+| Lottie kutubxonasi | `rlottie` — C++, repo ichida submodule | `tlottie` — **Rust**, `Libraries` da alohida quriladi |
+| Kerakli narsa | hech nima | **Rust toolchain 1.96.1** + cargo build |
+
+`cmake` submodule'dan `external/rlottie` **butunlay o'chirilgan**, o'rniga `external/tlottie` kelgan va u `Libraries/win64/tlottie/out/lib/tlottie.lib` ni talab qiladi. Zaxira yo'li yo'q.
+
+Sizning mashinangizda tekshirdim:
+
+```
+Libraries/win64/tlottie  -> yo'q
+ThirdParty/rust          -> yo'q
+```
+
+Ya'ni merge'dan keyin build **link bosqichida yiqiladi**, avval ikkita tayyorgarlik bosqichini o'tkazish kerak:
+
+1. **`rust`** — rustup minimal + `rust-src` + aarch64 target yuklab olinadi (~1 GB)
+2. **`tlottie`** — cargo bilan quriladi, lekin `-Z build-std=std,panic_abort` bilan, ya'ni **Rust standart kutubxonasi ham noldan kompilyatsiya qilinadi**. Bu 10–25 daqiqa va bir necha GB oraliq fayl
+
+Yana bir xavf: maqsad `x86_64-win7-windows-msvc` — Rust'ning Tier-3 maqsadi, `RUSTC_BOOTSTRAP=1` bilan barqaror toolchain'ga nightly imkoniyati majburlanadi. Upstream CI'da ishlaydi, lekin lokalda birinchi urinishda muammo berishi mumkin.
+
+Shuning uchun "2 ta quyon 1 ta o'q" bu safar unchalik oson emas.
+
+[A 2013 2026-09-10T18:17:03] Tayyor. `prepare.py` bosqich nomlarini argument sifatida qabul qiladi, ya'ni faqat kerakli ikkitasini qurish mumkin.
+
+**Visual Studio "x64 Native Tools Command Prompt"** da:
+
+```bash
+cd C:\TBuild\tdesktop\Telegram\build\prepare && python prepare.py rust tlottie
+```
+
+Nomlar berilganda kesh e'tiborga olinmaydi va aynan shu ikki bosqich quriladi — qolgan kutubxonalarga tegilmaydi.
+
+Kutilishi kerak bo'lgan narsalar:
+- **`rust`** — rustup yuklab oladi, ~1 GB, bir necha daqiqa
+- **`tlottie`** — cargo `-Z build-std` bilan Rust standart kutubxonasini ham noldan quradi, 10–25 daqiqa
+- Natija: `C:\TBuild\Libraries\win64\tlottie\out\lib\tlottie.lib` — build shuni izlaydi
+
+Agar `tlottie` bosqichi yiqilsa, xatoni yuboring — `x86_64-win7-windows-msvc` Tier-3 maqsad, birinchi urinishda muammo berishi mumkin.
+
+Tayyorgarlik o'tgach build qiling. Unda uchta narsa birga tekshiriladi: faollik snapshot'i, yangilanish yo'lidan Telegram kanalining olib tashlanishi, va 7.2.7.
+
+[U 2017 2026-09-10T18:21:29] ```
+**********************************************************************
+** Visual Studio 2026 Developer Command Prompt v18.9.2
+** Copyright (c) 2026 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+
+C:\Windows\System32>cd C:\TBuild\tdesktop\Telegram\build\prepare && python prepare.py rust tlottie
+Choo
+
+[U 2041 2026-09-10T18:23:02] bosdim, tlottie qurilmoqda
+
+[U 2053 2026-09-10T18:29:07] ```
+C:\TBuild\tdesktop\Telegram\build\prepare>dir C:\TBuild\Libraries\win64\tlottie\out\lib\tlottie.lib
+ Volume in drive C has no label.
+ Volume Serial Number is 0644-B79A
+
+ Directory of C:\TBuild\Libraries\win64\tlottie\out\lib
+
+09/10/26  11:24 PM         1,806,234 tlottie.lib
+               1 File(s)      1,806,234 bytes
+               0 Dir(s)  20,633,653,248 bytes free
+
+C:\TBuild\tdesktop\Tele
+
+[U 2064 2026-09-10T18:30:44] build boshladim
+
+[U 2072 2026-09-11T03:11:45] Output:
+
+```
+56>QWebpPlugin_init.cpp.obj : warning LNK4099: PDB 'vc140.pdb' was not found with 'QWebpPlugin_init.cpp.obj' or at 'C:\TBuild\tdesktop\out\Release\vc140.pdb'; linking object as if no debug info
+56>QJpegPlugin_init.cpp.obj : warning LNK4099: PDB 'vc140.pdb' was not found with 'QJpegPlugin_init.cpp.obj' or at 'C:\TBuild\tdesktop\out\Release\vc140.pdb'; linking object as if no debug info
+
+[A 2159 2026-09-11T03:16:19] Xotira yangilandi. Ish siz tomonda qoldi.
+
+## Nima bo'lgan
+
+**rlottie xatolari** — kodda muammo yo'q edi. CMake 4.2 + VS 2026 generatori endi **`Telegram.slnx`** (yangi format) yozadi, siz esa 2-avgustdan beri yangilanmay qolgan eski **`Telegram.sln`** ni ochib kelgansiz. Shu vaqtgacha bu sezilmagan, chunki eski `.sln` ko'rsatgan `.vcxproj` fayllari baribir yangilanib turardi. 7.2.7 da target birinchi marta **o'chirildi** va eski ro'yxat o'sha yo'q loyihani qurishga urindi.
+
+Eski fayl `Telegram.sln.stale-20260802` ga qayta nomlandi — endi adashib ochib bo'lmaydi. CMake konfiguratsiyasini ham qayta ishga tushirdim (kompilyatsiya emas, obyektlarga tegmadi).
+
+**LNK1102 out of memory** — boshqa loyihalar kompilyatsiya qilinayotgan paytda Telegram link'i boshlangan. Hozir hammasi kompilyatsiya qilingan, keyingi build'da **faqat link** qoladi.
+
+## Qiling
+
+1. Visual Studio'ni **yoping**
+2. Chrome'ni yoping (14 ta jarayon ochiq)
+3. **`C:\TBuild\tdesktop\out\Telegram.slnx`** ni oching
+4. Release + x64 → Telegram → **Build**
+
+Tez bo'lishi kerak.
+
+[U 2166 2026-09-11T07:15:23] Out:
+
+```
+========== Build: 55 succeeded, 1 failed, 0 up-to-date, 1 skipped ==========
+========== Build completed at 12:14 PM and took 07:22.364 minutes ==========
+```
+
+Err:
+
+```
+Severity	Code	Description	Project	File	Line	Suppression State	Details
+Error	LNK1180	insufficient disk space to complete link	Telegram	C:\TBuild\tdesktop\out\Release\Telegram.exe	1		
+```
+
+Afsuski yana joy yetarli bo'lmadi 
+
+[U 2231 2026-09-11T07:29:04] out:
+
+```
+14>C:\TBuild\Libraries\win64\qt_5.15.18\qtbase\src\3rdparty\sqlite\sqlite3.c(1,1): error C1083: Cannot open source file: 'C:\TBuild\Libraries\win64\qt_5.15.18\qtbase\src\3rdparty\sqlite\sqlite3.c': No such file or directory
+14>  (compiling source file '../../../Libraries/win64/qt_5.15.18/qtbase/src/3rdparty/sqlite/sqlite3.c')
+15>------ Skipped Build: Project: INSTALL, Configuration: Rele
+
+[U 2306 2026-09-11T08:24:37] Success:
+
+```
+========== Build: 56 succeeded, 0 failed, 0 up-to-date, 1 skipped ==========
+========== Build completed at 1:15 PM and took 40:56.234 minutes ==========
+```
+
+[A 2313 2026-09-11T08:25:13] Build o'tdi — 56 succeeded, 0 failed. Bu bitta build'da quyidagilar birga tekshirildi:
+
+- **v7.2.7** va `rlottie` → `tlottie` (Rust) almashuvi
+- Kuzatuv yoqilganda **joriy holatni yozish** + bufer 60 daqiqa
+- Yangilanish yo'lidan **Telegram kanalining olib tashlanishi**
+- Repo ichidagi **SQLite 3.51.3**
+
+## Qo'lda sinov
+
+Ilovani ishga tushirib, shu to'rttasini bosib ko'ring:
+
+1. **Baza ochiladimi.** Ombor tab'ida AntiDelete yozuvlari ko'rinishi kerak. Bu eng muhimi, chunki SQLite versiyasi o'zgardi. Muammo bo'lsa bazaga tegmay darhol ayting.
+2. **Animatsiyalar.** Animatsiyali stikerlar va emoji'lar chiqadimi — `tlottie` shu yerda ishlaydi.
+3. **Mavjuda'ning faollik tarixi.** Ishga tushgandan bir-ikki daqiqa o'tib 11:17 dagi haqiqiy last-seen ko'rinishi kerak. Ko'rinmasa, kuzatuvni o'chirib qayta yoqing — "joriy holat yozildi" toast'i va panelda 📌 chiqishi kerak.
+4. **Bufer muddati.** Faollik tab'ida 60 daqiqa belgilangan bo'lishi kerak.
+
+Ilova ochilgach aytsangiz, 1 va 4 ni o'zim bazadan va registrdan tekshirib beraman.
+
+Push qilinishi kerak bo'lgan hech narsa qolmadi — hammasi `origin/Oybek` da.
+
+[U 2322 2026-09-11T09:46:26] yangi build ni ishga tushirdim lekin u to'li freez bo'lib qoldi va oq blue bo'lib qotib qoldi, keyin taxminan 1 daqiqaga shunday turdi so'ng ishga tushdi lekin o'sha holatda ham undan foydalanadigan holatda emas edi, blue yoqolib freez bo'lib turdi. va yana o'sha oq blur bo'lib qoldi. so'ng men undan task-manager orqali force quit qilib chiqdim va yana ishga tushirdim lekin shunda ham ancha muammo
+
+[U 2362 2026-09-11T09:48:44] [Request interrupted by user]
+
+[U 2368 2026-09-11T09:49:15] yuqoridagi holat nega bunday bo'lganligini aniqlay olamizmi ?
+biznig so'nggi upstream'ni merge qilganimzidan keyin shunday bo'lib qoldi
+
+[A 2374 2026-09-11T09:50:10] Log 11:57 dagi — ya'ni oldingi build'niki, qotib qolgan ishga tushirishga tegishli emas. Lekin uning ichida juda muhim narsa bor:
+
+```
+Update Info: Starting loading '.../tupdates/td-update-win-x64-7002008'
+Update Info: Loading using HTTP from 'https://td.telegram.org/win-x64/td-update-win-x64-7002008'
+```
+
+Ilova **rasmiy Telegram serveridan** (`td.telegram.org`) 7.2.8 yangilanishini yuklab olyapti. Bu bizning VPS emas. Merge'dan keyin versiya 7.2.6/7.2.7 ga ko'tarilgani uchun rasmiy 7.2.8 "yangiroq" bo'lib qoldi va yangilanish ishga tushgan — ya'ni sizning CustomMod build'ingiz ustiga rasmiy Telegram binarlari yozilgan bo'lishi mumkin. Bu aynan "merge'dan keyin buzildi" tavsifiga mos keladi.
+
+Tasdiqlash uchun uch narsani parallel tekshiraman: yangilanish manzili qayerdan olinayotgani, `tupdates` da nima turgani, va haqiqatda ishga tushirilayotgan `Telegram.exe` qaysi va qachongi:
+
+[A 2384 2026-09-11T09:50:56] To'xtang — men noto'g'ri log'ni o'qigan ekanman, xulosamni tuzataman.
+
+Yorliqlar ko'rsatdi: sizning **CustomMod** ilovangiz `C:\Users\Oybek\Pictures\Release\Telegram.exe` da. `AppData\Roaming\Telegram Desktop\` esa — `unins000.exe` va 7.2.7.0 versiyasi bilan — **rasmiy Telegram'ning alohida o'rnatmasi**. Ya'ni men o'qigan log va `td.telegram.org` dan yangilanish yuklab olish — o'sha rasmiy ilovaning normal ishi, bizning muammoga aloqasi yo'q.
+
+Haqiqiy CustomMod papkasini tekshiraman:
+
+[A 2398 2026-09-11T09:51:43] Endi haqiqiy dalil bor. CustomMod log'ida (14:45–14:46) ikkita muhim narsa:
+
+```
+OpenGL: Force-disabled.
+Renderer: [Raster] (Window)
+```
+
+GPU tezlashtirish o'chirilgan, ilova **CPU bilan chizyapti** — oq ekran va qotib qolishning to'g'ridan-to'g'ri sababi shu bo'lishi mumkin. Rasmiy ilova esa o'sha mashinada ANGLE/OpenGL bilan muammosiz ishlayapti.
+
+Ikkinchisi — log oxiri `BOT_METHOD_INVALID` toshqini va `[BOTPROBE] messages.getDialogs -> FAIL`, hang ro'yxatga olingan 14:46:37 dan bir necha soniya oldin.
+
+To'rt yo'nalishni parallel tekshiraman:
+
+[A 2410 2026-09-11T09:52:48] Log 14:45:05 da boshlangan, oxirgi yozuv 14:46:05 — hang ro'yxatga olingan 14:46:37 dan oldin, ya'ni ilova o'sha yerda qotgan. Crash dump yo'q, demak bu **deadlock yoki asosiy oqimning bloklanishi**, halokat emas.
+
+Eng kuchli yo'nalish — rendering: GPU o'chirilgan (`Raster`), va merge aynan lottie dvigatelini (`rlottie` → Rust `tlottie`) almashtirgan. CPU chizish + yangi animatsiya dvigateli birga qotishni beradi. To'rt narsani parallel tekshiraman:
+
+[U 2429 2026-09-11T09:56:45] This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+Summary:
+1. Primary Request and Intent:
+
+   This session continues work on the **tdesktop-client-customization** project (CustomMod fork of Telegram Desktop) at `C:\TBuild\tdesktop`, branch `Oybek`. User requests in chronological order:
+
+   - Repo
+
+[A 2638 2026-09-11T10:06:24] Hech narsani hal qilmadim — faqat diagnostika qildim, kodga bitta ham o'zgarish kiritilmagan. Shuning uchun 7.2.8 ni hozir merge qilish = taxminga tayanish. Quyida nega, va aniq approach.
+
+## Yopilgan yo'nalishlar (dalil bilan)
+
+| Gumon | Dalil | Holat |
+|---|---|---|
+| Bot akkaunt / BOTPROBE tsikli | fail handler `listReceived=true` qilib tugatadi, qayta urinish yo'q ([apiwrap.cpp:1007](Telegram/SourceFiles/apiwrap.cpp:1007)) | ❌ shovqin |
+| CustomSync orkestratori | `syncEnabled` standarti **false**, registrda kalit yo'q → `start()` darhol qaytadi | ❌ ishlamagan |
+| AutoBackup zip | `ExportFullBackupAsync` — main thread'da emas | ❌ |
+| DB yozuv bo'roni | oxirgi `activity_history` yozuvi **14:42:50**, bo'shliq oynasida **0 qator** | ❌ |
+| Kesh qayta qurilishi | emoji keshi 05-18 dan beri o'zgarmagan | ❌ |
+| GPU crash-check | marker fayl yo'q → `LastCheckCrashed` false | ❌ |
+| Rasmiy Telegram yangilanishi | butunlay alohida o'rnatma | ❌ aloqasi yo'q |
+
+Bo'shliq davomida (14:45:09→14:46:05) Release papkasida yozilgan yagona fayllar: `log.txt`, `tdata/settingss`, bitta akkauntning `maps`. **Disk ishi yo'q, DB yozuvi yo'q, tarmoq javoblari esa kelib turgan** — demak main thread sof CPU/rendering tomonda qotgan.
+
+Timeline ham tuzatildi: ilova **ikki marta** ishga tushgan (~14:42 va 14:45 — zip fayllar buni tasdiqlaydi, log esa faqat oxirgisini saqlaydi). "Faqat tray da turgan" uchinchi urinish — rasmiy Telegram (14:52:59, PID 2064).
+
+## Aniqlangan, lekin hali sabab deb tasdiqlanm
+
+[U 2642 2026-09-11T10:11:29] Telegram_OLD.exe ni ishga tushirib ko'raman
+
+[U 2671 2026-09-11T10:12:43] ishga tushirdim: "*_OLD" ni odatiy holatga qaytardim va haqiqiy yangini esa ohiriga _NEW qo'shib uni ajratib qo'yib turdim va updater larida ham shunday qildim lekin kirganimd barcha account'lar chiqib ketgan bo'lib qoldi, bu nega unday bo'lgan bo'lishi mumkin ?
+
+[A 2675 2026-09-11T10:13:21] **Darhol ilovani yoping** — hozir u yozishda davom etsa tiklash imkoni yo'qoladi. Sababi deyarli aniq: bu **downgrade**. Yangi build (7.2.7) `tdata` ga o'z versiyasini yozib qo'ygan; eski build (7.2.6) o'sha ma'lumotni "mos kelmaydi" deb hisoblab, toza holatdan boshlaydi — natijada barcha akkauntlar chiqib ketgan ko'rinadi.
+
+Eng muhim savol — akkaunt kalitlari hali joyidami yoki eski build ularni qayta yozib yuborganmi. Darhol tekshiraman:
+
+[A 2711 2026-09-11T10:15:06] Rostini aytishim kerak: **akkaunt kalitlari qayta yozilgan** — `tdata/key_datas` mtime **15:10:48**, ya'ni yo'qolgan. Log buni aniq ko'rsatadi:
+
+```
+App Info: reading map...
+App Info: bad decrypt key, data not decrypted - incorrect password?
+App Error: could not decrypt map.
+```
+
+Sabab — **downgrade**. Eski build (7.2.6) yangi build (7.2.7) yozgan `tdata` ni o'qiy olmadi, keyin toza holatdan boshlab `key_datas` ni **ustiga yozdi** (15:08:55 dagi yozuvlar). Shundan keyin yangi build ham eski akkaunt fayllarini ocha olmaydi — kalit boshqa.
+
+Tiklash imkoniyatlarini tekshiraman:
+
+[A 2788 2026-09-11T10:19:10] Tasdiqlandi. `custom_peer_key.cpp:21` — `.accountId = qint64(session.userId().bare)`, ya'ni **Telegram user ID**. U server tomonda va doimiy: bir xil raqamga qayta login qilsangiz aynan o'sha ID qaytadi.
+
+Avval aybni o'z bo'ynimga olaman: `Telegram_OLD.exe` ni "eng arzon test" deb taklif qilганimda downgrade xavfi haqida ogohlantirmadim. Logout aynan shu tavsiyam sababli bo'ldi.
+
+## Siz so'ragan ma'lumotlar — hammasi joyida (hozir tekshirildi)
+
+| Narsa | Holat |
+|---|---|
+| `actioned_messages` (AntiDelete/AntiEdit xabarlar) | **47 597** qator |
+| `activity_history` | **120 087** qator |
+| `media_index` | **4 075** qator |
+| DB butunligi | `PRAGMA quick_check` → **ok** |
+| Saqlangan media fayllar | **4.3 GB, 3 614 fayl** (`customizationMainFolder\medias`) |
+| Include-List / whitelist | `activity_include` 17, `whitelist` 5 — butun |
+| CustomMod sozlamalari (registr) | tegilmagan |
+| Zaxira zip | 14:46:07, 62 MB DB ichida |
+
+Sabab shuki, bularning **hech biri `tdata` ichida emas** — hammasi `C:\Users\Oybek\Pictures\customizationMainFolder\` da. Yo'qolgan narsa faqat Telegram'ning lokal sessiya kalitlari.
+
+## Qayta login qilganda ko'rinadimi — ha
+
+Ikki mexanizm buni kafolatlaydi:
+1. `account_id` = Telegram user ID ([custom_peer_key.cpp:21](Telegram/SourceFiles/custom_peer_key.cpp:21)) — qayta login bilan o'zgarmaydi, demak 19 098 + 5 800 + 5 114 ... qatorlar o'z akkauntiga qayta bog'lanadi.
+2. `account_id = 0` bo'lgan **14 944** eski xabar va **2 103** media — `kAccountFilterSql 
+
+[U 2792 2026-09-11T10:32:17] ikkalasini ham qil
+
+yangi build'ni ishga tushirdim to'g'ri oq blue bo'lib to'liq freez bo'lmayapti lekin juda sekin va qotib-qotib ishlamoqda va oynadan-oynaga o'tishda ham qotib qolyapti. buni yana bir scan qilib aniqlsh kerak va fix qilish kerak
+
+[A 2822 2026-09-11T10:34:13] Ikki narsa e'tiborni tortdi: eski `Telegram_OLD.exe` ro'yxatda **umuman yo'q** (rename natijasi tasdiqlanmadi), va `activity_history` 120 087 → 119 748 ga tushgan (bu kutilgan — startup'dagi `PruneStaleActivityHistory` + compaction).
+
+Asosiy gumon aniqlandi: `loadDeletedMessages()` nafaqat chat ochilganda, balki [data_histories.cpp:1000](Telegram/SourceFiles/data/data_histories.cpp:1000) izohiga ko'ra **scroll paytida ham** chaqiriladi. Agar u har chaqiruvda sinxron SQL so'rov qilsa — aynan "chatdan chatga o'tishda qotish" shu bo'ladi. Bir-biridan mustaqil beshta dalilni so'rayman:
+
+[A 2910 2026-09-11T10:38:01] Memory tasdiqladi: **story fon blur↔shaffof** — bu 2026-08-14 dagi ro'yxatdagi **1-muammo, hal qilinmagan yagonasi**. Ya'ni merge regressiyasi emas. U shu vaqtgacha ko'rinmagan edi, chunki OpenGL o'chiq bo'lib `[Raster]` ishlayotgandi; endi QRhi/GPU yoqilgach blur yo'li qaytadi. (Memory 27 kunlik — kodda tasdiqlayman.)
+
+Va `readInboxTill` bug'i aniqlandi: bizning inject qilgan "O'CHIRILDI" elementlari `isRegular()==false`, shuning uchun o'qish belgisi qo'yilmaydi va log 64 marta xato yozadi — chat o'qilgan deb belgilanmay qoladi.
+
+Keyingi bosqich uchun bir-biriga bog'liq bo'lmagan beshta dalil:
+
+[A 2928 2026-09-11T10:38:52] Holat yaxshilanayotganini raqamlar ko'rsatdi: CPU 110 s → 120 s (2.9 daqiqada ~10 s ≈ bitta yadroning **6%**), RAM 842 → 858 MB da barqarorlashdi. Ya'ni umumiy sekinlik asosan qayta login'dan keyingi resync yuki edi va u tinchiyapti.
+
+Media/stories muammolari esa boshqa narsa: RHI overlay **upstream kodi** (commitlar upstream `[qrhi]` ishlari), va biz ilgari `[Raster]` da ishlaganimiz uchun bu yo'l umuman ishlamagan. Shuning uchun eng arzon yechim — RHI'ni o'chirib, eskidan ishlab kelgan ANGLE/D3D11 yo'liga qaytish. Buni tekshiraman:
+
+[A 3075 2026-09-11T10:45:56] `sender_id` barmoq izi hal qildi — **siz haqsiz, men xato edim.**
+
+Peer 7053823996, `account_id = 1334067829` deb yozilgan qatorlar:
+- chiquvchi (`is_out=1`), **`sender_id = 1474449522`** → **283 qator**
+- chiquvchi, `sender_id = 1334067829` → atigi 7 qator
+
+Peer 7815103103 da ham xuddi shunday: 127 qator `sender_id = 1474449522`, 4 qator 1334067829.
+
+Ya'ni bu xabarlarni **hozir kirgan akkauntingiz (1474449522) yozgan**, lekin ular boshqa akkaunt nomiga yozib qo'yilgan. Konventsiya ham buni tasdiqlaydi: normal holatda `is_out=1` da `sender_id = account_id` (1474449522|1474449522|200, 7815174989|7815174989|20). Anomaliya esa `1334067829|1474449522|**410**` — bu haqiqiy **account_id noto'g'ri biriktirilishi bug'i**.
+
+Eski Telegram exe haqida — tushunarli, Recycle Bin da ekan, demak rename bo'lmagani shundan.
+
+Zararning to'liq ko'lamini va yangi peer'ni aniqlayman:
+
+[U 3189 2026-09-11T13:14:55] Ilovani yopdim, A ni qil va B ni ehtiyotkorlik bilan amalga oshir, lekin sifat buzilmasin, tokenni hozircha tejamasdan ishlat, o'zim aytaman tejashingni
+
+[U 3400 2026-09-11T13:39:35] This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+Summary:
+Short status for the user: the data repair (A + B) is applied and independently verified. I'm now reading the code needed to fix the root causes so the problem doesn't come back.
+
+1. Primary Request and Intent:
+   - Earlier in the session
+
+[U 3669 2026-09-11T13:53:04] build qildim, chatlarni tekshirib ko'raman
+yuqoridagilarni barchasini hal qilamiz, navbatda turgan 2.5GB axlatni ham tozalab yuboraver hozir
+
+[U 3674 2026-09-11T13:53:19] build endi qilayapman
+
+[U 3726 2026-09-11T13:58:48] yaxshi docs ni ham mos ravishda yangilab qo'y bugungi bo'lgan barcha holatlarni ham aniq kiritib qo'y va so'nggida push ham qilib qo'y
+build cho'zilib ketdi

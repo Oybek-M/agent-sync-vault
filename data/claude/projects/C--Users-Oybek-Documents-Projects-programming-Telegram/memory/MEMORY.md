@@ -29,3 +29,5 @@
 - [Account Isolation v10](project_account_isolation_v10.md) — ✅ TUGALLANDI 2026-08-28. Multi-akkaunt DB izolyatsiyasi + arvoh yozuvlar tuzatildi (Akam: 218→15). activity_history ataylab filtrlanmaydi (§0.13).
 - [DB buzilishi 2026-08-27](project_db_corruption_20260827.md) — EnsureArchiveLayout begona WAL/SHM ni ko'chirib bazani buzgan; tuzatildi, 272k yozuv tiklandi. v10 migratsiyasi aybdor emas edi.
 - [tdesktop katta partiya — build kutilmoqda](project_a16_activity_gaps.md) — A17/A14/A18/A19/A20/UX-7tab kodda tayyor (2026-09-01). Sxema v13. Gemini diffini tekshirish usuli ham shu yerda.
+- [☠️ tdata downgrade xavfi](feedback_tdata_downgrade_hazard.md) — Eski build ni yangi tdata ustiga tushirish key_datas ni qayta yozadi va BARCHA akkauntlarni yo'qotadi (2026-09-11 da sodir bo'ldi).
+- [🔴 Akkauntlar aralashuvi 2026-09-11](project_account_misattribution_20260911.md) — Saqlangan xabarlar boshqa akkauntlarga yozilgan: DB qo'lda tuzatildi (6279 qator, undo bor), 5 ta ildiz sabab 14f5d0c0a8 da yopildi. Build+sinov O'TDI (3 chat tiklandi). 7.2.7 relizi to'xtatildi (VPS tekshirilmagan) — avval startdagi qotish va boshqa muammolar tuzatiladi. PAUZADA.
