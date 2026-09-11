@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+Name                                       SizeMB
+----                                       ------
+1605803d-8740-4d03-9958-475bdc02b55d.db     49.07
+673b3ebd-44a2-4a3a-8df9-b5185b981289.db     49.09
+fce6c504-62c7-4074-adc0-885863f051b5.db     33.44
+2f639650-873e-477e-a845-d592784f5019.jsonl  31.81
+2fb1abf1-6e8d-4e6d-98a1-7d2e31c7e23d.jsonl  25.27
+c2e2de8a-c7c4-4a64-a258-2bd25ec52d38.jsonl  27.02
+
+
+

@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+[OK] CMD uchun agent-sync.cmd yaratildi/yangilandi.
+[OK] agent-sync papkasi User PATH o'zgaruvchisiga muvaffaqiyatli qo'shildi (CMD uchun)!
+[OK] PowerShell profilida agent-sync funksiyasi yangilandi!
+
+-----------------------------------------------------------
+Tabriklaymiz! agent-sync endi ham PowerShell'da, ham CMD'da ishlaydi.
+Yangi ochilgan har qanday CMD yoki PowerShell oynasida shunchaki:
+   agent-sync status
+   agent-sync push
+   agent-sync pull
+deb yozishingiz mumkin!
+-----------------------------------------------------------
+
+

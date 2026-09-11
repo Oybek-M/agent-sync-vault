@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+C:\Users\Oybek\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\Oybek\AppData\Local\Programs\Python\Python311\;C:\Users\Oybek\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\Oybek\AppData\Local\Programs\Python\Python312\;C:\Users\Oybek\AppData\Local\Microsoft\WindowsApps;C:\Users\Oybek\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Oybek\.dotnet\tools;C:\ffmpeg\bin;C:\Users\Oybek\AppData\Local\Programs\Antigravity\bin;C:\Users\Oybek\AppData\Roaming\npm;C:\Users\Oybek\AppData\Local\Programs\Warp\bin;C:\Program Files\Go\bin;C:\Program Files (x86)\Nmap;C:\Program Files\CMake\bin;C:\Ngrok;C:\MinGW\bin;C:\Users\Oybek\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\Oybek\AppData\Local\Microsoft\WinGet\Packages\Google.PlatformTools_Microsoft.Winget.Source_8wekyb3d8bbwe\platform-tools;
+

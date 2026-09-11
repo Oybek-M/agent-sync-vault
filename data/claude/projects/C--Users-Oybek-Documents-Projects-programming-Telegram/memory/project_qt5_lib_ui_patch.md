@@ -75,7 +75,27 @@ Tozalash: VS ni yop, `out\.vs` ni o'chir, solution'ni qayta och.
 
 ## VS2026 da qo'lda build retsepti
 
-`C:\TBuild\tdesktop\out\Telegram.sln` → Release + x64 → Telegram
+🔴 **`Telegram.slnx` ni oching, `.sln` ni EMAS** (2026-09-11). CMake 4.2 +
+"Visual Studio 18 2026" generatori faqat `.slnx` yozadi. Eski `Telegram.sln`
+2026-08-02 da muzlab qolgan edi va target o'chirilganda (7.2.7: rlottie)
+o'sha loyihani qurishga urinib o'nlab C1083 berdi. U
+`Telegram.sln.stale-20260802` ga qayta nomlandi.
+
+7.2.7 dan boshlab `tlottie` (Rust) kerak -- `prepare.py rust tlottie`
+bilan quriladi, natija `Libraries\win64\tlottie\out\lib\tlottie.lib`.
+
+LNK1102 (out of memory) link paytida chiqsa: parallel kompilyatsiya +
+link xotira bosimi. Qayta build qiling (faqat link qoladi), Chrome'ni
+yoping. C: da kamida ~30 GB bo'sh joy bo'lsin: pagefile shu diskda va link
+paytida kengayadi -- 18 GB bo'sh bilan ham LNK1180 berdi (2026-09-11).
+Eski Qt5 (`qt_5.15.18` + `Qt-5.15.18`, 9.3 GB) o'sha kuni o'chirildi.
+OGOHLANTIRISH: CustomDB uchun `sqlite3.c` o'sha Qt5 manbasidan kompilyatsiya
+qilinar ekan (CMake keshida ko'rinmaydi, `Telegram/CMakeLists.txt` da). U
+`Telegram/ThirdParty/sqlite/` ga ko'chirildi (SQLite 3.51.3). Libraries
+ichidan biror narsani o'chirishdan oldin `grep -rn Libraries/win64
+Telegram/CMakeLists.txt` qiling. tde2e dagi sqlite yaramaydi (tdsqlite3_*).
+
+`C:\TBuild\tdesktop\out\Telegram.slnx` → Release + x64 → Telegram
 proyektiga o'ng tugma → **Build**. Rebuild/Clean QILMANG (3+ soat
 yo'qoladi). Debug konfiguratsiyasi ishlamaydi va kerak ham emas.
 

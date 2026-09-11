@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+
+--- AGENT-SYNC HOLATI ---
+Filial (Branch): main
+Remote URL:     Ulanmagan (Lokal)
+Antigravity saqlangan suhbatlar: 15 ta
+Claude saqlangan loyihalar:     8 ta
+Oxirgi saqlash:  0eec8bd - Test initial sync (3 minutes ago)
+-------------------------
+
+

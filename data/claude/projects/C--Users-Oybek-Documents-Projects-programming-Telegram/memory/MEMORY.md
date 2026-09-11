@@ -19,7 +19,7 @@
 - [Manual-Test Batch 2026-07-22](project_activity_history_manual_test_batch.md) — 6 yangi topilma (perf regression, offline-first, Include/Exclude UI, backup gap, pruning, crash-FIXED). Implement qilishdan avval user'dan ruxsat so'rash kerak.
 - [Build resource conflict](feedback_build_resource_conflict.md) — Build ishga tushirishdan oldin doim user'dan so'rash kerak, og'ir ilovalar bilan bir vaqtda ishlaydi.
 - [Upstream Sync v7.0.5](project_upstream_sync_v7_0_5.md) — 2026-07-24: 361 commit Oybek'ga merge qilindi (2 konflikt hal qilindi), swipe-fix tasdiqlandi. BUILD hali qilinmagan.
-- [🔴 Qt6 build muhiti](project_qt5_lib_ui_patch.md) — `QT` user env 6.11.1 bo'lishi SHART (VS uni meros qiladi, CMake keshni FORCE bilan qayta yozadi) + dnsapi.lib. Eski "Qt5 da qoling" yozuvi BEKOR.
+- [🔴 Qt6 build muhiti](project_qt5_lib_ui_patch.md) — `QT` user env 6.11.1 bo'lishi SHART (VS uni meros qiladi, CMake keshni FORCE bilan qayta yozadi) + dnsapi.lib + `Telegram.slnx` (sln EMAS) + tlottie (Rust). Eski "Qt5 da qoling" yozuvi BEKOR.
 - [Multi-Device Sync (5-app ekotizim)](project_multi_device_sync.md) — 2026-07-29: backend+webapp+tdesktop sync spec yozildi. Asosiy qarorlar: local-first, SQLite lokal/PostgreSQL serverda, WebSocket (SignalR emas), PBKDF2 (Argon2 emas), key-wrapping, peer HMAC.
 - [🔴 Qt6 build tugadi + 4 muammo](project_qt6_post_build_issues.md) — 2026-08-14: build MUVAFFAQIYATLI. Real sinovda 4 muammo (tartib 3-2-4-1); 3 va 2 hal, 4 va 1 qoldi. Tarqatish uchun versiya ko'tarish kerak.
 - [⚠️ Build daraxti C:\TBuild ga ko'chdi](project_build_tree_moved.md) — 2026-08-14: repo endi `C:\TBuild\tdesktop` (eski yo'ldagi bo'sh joy prepare.py ni buzardi). Eski yo'llar eskirgan.

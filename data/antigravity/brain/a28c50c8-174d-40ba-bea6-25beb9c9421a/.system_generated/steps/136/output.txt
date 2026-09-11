@@ -1,0 +1,25 @@
+
+The command exited with code 0.
+Output:
+
+Directory                                                                                                  SizeMB
+---------                                                                                                  ------
+data\claude                                                                                                269.47
+data\claude\projects                                                                                       252.27
+data\antigravity                                                                                           204.19
+data\antigravity\conversations                                                                             146.46
+data\claude\projects\C--Users-Oybek-Documents-Projects-programming-Telegram                                103.44
+data\claude\projects\C--Users-Oybek-Documents-Projects-programming-IBOS-iBOS-CRM                            59.26
+data\antigravity\brain                                                                                      57.73
+data\claude\projects\C--Users-Oybek-Documents-Projects-programming-DC-SmartCity                             41.06
+data\claude\projects\C--Users-Oybek-Documents-Projects-programming-StartUps-UFL                             26.03
+data\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d                                                 25.57
+data\claude\skills                                                                                          17.19
+data\claude\skills\playwright                                                                               16.82
+data\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5                                                 14.72
+data\antigravity\brain\673b3ebd-44a2-4a3a-8df9-b5185b981289                                                 12.45
+data\claude\projects\C--Users-Oybek-Documents-Projects-programming-StartUps-Shaharga-nazar-hokimga-project  11.71
+data\claude\projects\C--Users-Oybek-Documents-Projects-programming-Telegram-customsync-server                7.19
+
+
+

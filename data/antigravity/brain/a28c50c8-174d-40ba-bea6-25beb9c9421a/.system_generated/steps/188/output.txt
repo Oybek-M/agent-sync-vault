@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+install.ps1, agent-sync.cmd and README.md updated successfully.
+

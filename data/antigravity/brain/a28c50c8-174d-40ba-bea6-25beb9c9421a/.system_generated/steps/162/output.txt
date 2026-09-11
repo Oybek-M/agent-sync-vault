@@ -1,0 +1,5 @@
+
+The command exited with code 1.
+Output:
+GraphQL: Could not resolve to a Repository with the name 'Oybek-M/agent-sync-vault'. (repository)
+

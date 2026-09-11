@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+[main 2bd27ef] feat: add CMD support via agent-sync.cmd and PATH installation
+ 3 files changed, 49 insertions(+), 20 deletions(-)
+ create mode 100644 agent-sync.cmd
+To https://github.com/Oybek-M/agent-sync-vault.git
+   6a14d51..2bd27ef  main -> main
+

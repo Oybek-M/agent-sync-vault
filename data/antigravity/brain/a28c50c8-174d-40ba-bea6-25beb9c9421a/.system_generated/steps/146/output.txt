@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+�?: agent-sync PowerShell profiliga muvaffaqiyatli qo'shildi!
+
+Profil manzili: C:\Users\Oybek\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1
+Endi PowerShell terminalingizda istalgan joydan 'agent-sync' deb chaqirishingiz mumkin.
+O'zgarish darhol kuchga kirishi uchun yangi PowerShell oynasini oching yoki quyidagini yozing:
+  . $PROFILE
+
+

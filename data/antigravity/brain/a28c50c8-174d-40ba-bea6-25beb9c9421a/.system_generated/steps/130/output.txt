@@ -1,0 +1,55 @@
+
+The command exited with code 0.
+Output:
+<truncated 1 lines>
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/agents/playwright-test-generator.agent.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/agents/playwright-test-heal.prompt.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/agents/playwright-test-healer.agent.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/agents/playwright-test-plan.prompt.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/agents/playwright-test-planner.agent.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/cli/reportActions.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/cli/testActions.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/common/index.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/common/index.js.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/errorContext.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/globals.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/index.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/isomorphic.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/isomorphic.js.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/loader/loaderProcessEntry.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/loader/loaderProcessEntry.js.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/matchers/expect.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/matchers/expect.js.LICENSE', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/matchers/expect.js.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/mcp/test/browserBackend.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/mcp/test/generatorTools.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/mcp/test/plannerTools.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/mcp/test/seed.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/mcp/test/streams.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/mcp/test/testBackend.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/mcp/test/testContext.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/mcp/test/testTool.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/mcp/test/testTools.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/package.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/program.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/runner/index.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/runner/index.js.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/transform/babelBundle.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/transform/babelBundle.js.LICENSE', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/transform/babelBundle.js.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/transform/esmLoader.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/transform/esmLoader.js.LICENSE', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/transform/esmLoader.js.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/util.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/worker/workerProcessEntry.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/lib/worker/workerProcessEntry.js.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/test.d.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/test.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/test.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/types/test.d.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/claude/skills/playwright/node_modules/playwright/types/testReporter.d.ts', LF will be replaced by CRLF the next time Git touches it
+
+[MAHALLIY] Repozitoriy lokal saqlandi (remote 'origin' hali ulanmagan).
+Commit: Test initial sync
+

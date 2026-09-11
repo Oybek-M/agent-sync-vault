@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\Oybek\agent-sync-vault\data\antigravity\conversations\673b3ebd-44a2-4a3a-8df9-b5185b981289.db                 
+C:\Users\Oybek\agent-sync-vault\data\antigravity\conversations\1605803d-8740-4d03-9958-475bdc02b55d.db                 
+C:\Users\Oybek\agent-sync-vault\data\antigravity\conversations\fce6c504-62c7-4074-adc0-885863f051b5.db                 
+C:\Users\Oybek\agent-sync-vault\data\claude\projects\C--Users-Oybek-Documents-Projects-programming-IBOS-iBOS-CRM\2f6...
+C:\Users\Oybek\agent-sync-vault\data\claude\projects\C--Users-Oybek-Documents-Projects-programming-Telegram\c2e2de8a...
+C:\Users\Oybek\agent-sync-vault\data\claude\projects\C--Users-Oybek-Documents-Projects-programming-Telegram\2fb1abf1...
+
+
+
