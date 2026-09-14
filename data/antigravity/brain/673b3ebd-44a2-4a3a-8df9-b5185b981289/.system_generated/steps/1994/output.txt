@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+[2026.09.13 22:50:31] Launched version: 7002008, install beta: [FALSE], alpha: 0, debug mode: [FALSE]
+[2026.09.13 22:50:31] Executable dir: C:/Users/Oybek/AppData/Roaming/Telegram Desktop/, name: Telegram.exe
+[2026.09.13 22:50:31] Initial working dir: C:/Users/Oybek/AppData/Roaming/Telegram Desktop/
+[2026.09.13 22:50:31] Working dir: C:/Users/Oybek/AppData/Roaming/Telegram Desktop/
+[2026.09.13 22:50:31] Command line: C:\Users\Oybek\AppData\Roaming\Telegram Desktop\Telegram.exe -quit
+[2026.09.13 22:50:31] Executable path before check: C:/Users/Oybek/AppData/Roaming/Telegram Desktop/Telegram.exe
+[2026.09.13 22:50:31] Logs started
+[2026.09.13 22:50:31] Experimental: Unknown option 'send-large-photos'.
+[2026.09.13 22:50:31] WinRT Supported: [TRUE]
+[2026.09.13 22:50:31] App Info: Shortcut validated at "C:/Users/Oybek/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Telegram Desktop/Telegram.lnk"
+[2026.09.13 22:50:31] AppUserModelID: Telegram.TelegramDesktop
+[2026.09.13 22:50:31] Using DirectX compiler 'C:\Users\Oybek\AppData\Roaming\Telegram Desktop\modules\x64\d3d\d3dcompiler_47.dll'.
+[2026.09.13 22:50:31] Connecting local socket to Global\01d908a80b50f74184a4fb1bb13eed1b-{87A94AB0-E370-4cde-98D3-ACC110C5967D}...
+[2026.09.13 22:50:31] Socket connected, this is not the first application instance, sending show command...
+[2026.09.13 22:50:31] Show command written, waiting response...
+[2026.09.13 22:50:31] Show command response received, processId = 25796, windowId = 0, activating and quitting...
+

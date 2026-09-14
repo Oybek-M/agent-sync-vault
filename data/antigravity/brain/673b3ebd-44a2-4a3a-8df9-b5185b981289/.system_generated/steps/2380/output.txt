@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'PROGRESS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Api/Program.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Core/Interchange/CmxReader.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Core/Interchange/CmxWriter.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Data/Entities/MediaBlobEntity.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Data/SyncDbContext.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Services/MediaService.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Data/Entities/ArchiveRunEntity.cs', LF will be replaced by CRLF the next time Git touches it
+

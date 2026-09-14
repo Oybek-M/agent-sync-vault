@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+commit 46daed5fa300ed4d86b7e54c2b371ac6ed2a146c
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Sun Sep 13 00:40:27 2026 +0500
+
+    CustomMod sync: skip idle cycles without SQL (stage 3, client-only)
+    
+    - sync_state in-memory cache: GetState served from memory, SetState
+      skips identical values (pull_cursor was rewritten every cycle).
+    - Outbox row-count upper bound (ProbablyEmpty/ResyncRowCount):
+      pushPending no longer queries Pending() when the queue is empty.
+    - Orchestrator timer path skips the whole cycle when the WebSocket has
+      stayed connected since the last successful pull, no notified seq is
+      above pull_cursor, the queue is empty, and the last real cycle is
+      younger than 30 min. Sync-now and WS notifications are never skipped.
+    - Sparse log line for skipped cycles (first and every 20th).
+
+ Telegram/SourceFiles/custom_sync.cpp        |  84 ++++++++++++++++++++-
+ Telegram/SourceFiles/custom_sync.h          |  11 +++
+ Telegram/SourceFiles/custom_sync_client.cpp |  20 +++++
+ Telegram/SourceFiles/custom_sync_client.h   |   7 ++
+ Telegram/SourceFiles/custom_sync_outbox.cpp | 110 +++++++++++++++++++++++++++-
+ Telegram/SourceFiles/custom_sync_outbox.h   |   8 ++
+ 6 files changed, 236 insertions(+), 4 deletions(-)
+

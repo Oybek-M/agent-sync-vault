@@ -33,3 +33,23 @@ Subagent model  : haiku    (fon vazifalari, CLAUDE_CODE_SUBAGENT_MODEL)
 deploy-yordamchi: haiku    (mexanik server operatsiyalari)
 rejalashtiruvchi: opus     (murakkab arxitektura va dizayn qarorlari)
 ```
+
+## Kompyuterga bog'liq yo'llar (Laptop <-> PC)
+
+Foydalanuvchi ikki kompyuterda ishlaydi va agent xotirasi `agent-sync`
+(`Oybek-M/agent-sync-vault`) orqali ko'chadi. Shuning uchun xotira,
+hujjat yoki promptdagi mutlaq yo'l boshqa kompyuterniki bo'lishi mumkin.
+
+1. Sessiya boshida `hostname` ni aniqlang.
+2. Loyihada yo'llar jadvali bo'lsa (Telegram/tdesktop-customization:
+   `<tdesktop>\docs\MACHINES.md`) — yo'llarni FAQAT o'sha jadvaldagi shu
+   kompyuter qatoridan oling. `<tdesktop>` ni topish: `C:\TBuild\tdesktop`
+   yoki `D:\Oybek\Telegram\tdesktop` dan qaysi biri mavjud bo'lsa; ikkalasi
+   ham bo'lmasa `custom_db.cpp` bor repo'ni qidiring.
+3. Yo'lni ishlatishdan oldin mavjudligini tekshiring. Topilmasa — taxmin
+   qilmang: qidiring, topganingizni jadvalga yozing yoki foydalanuvchidan
+   so'rang.
+4. Loyiha xotira papkasi bo'sh bo'lsa (sessiya boshqa yo'ldan ochilgan),
+   `~\.claude\projects\` ichidan shu loyihaning boshqa kompyuterdagi
+   papkasini topib `memory\` ni nusxalang (mavjud fayllar ustiga yozmay) va
+   foydalanuvchiga ayting.

@@ -1,0 +1,44 @@
+
+The command exited with code 0.
+Output:
+[2026.09.13 22:44:16] RPC Error: request 1307 got fail with code 400, error WEBFILE_NOT_AVAILABLE
+[2026.09.13 22:44:16] RPC Error: request 1306 got fail with code 400, error WEBFILE_NOT_AVAILABLE
+[2026.09.13 22:44:16] RPC Error: request 1304 got fail with code 400, error WEBFILE_NOT_AVAILABLE
+[2026.09.13 22:44:16] RPC Error: request 1308 got fail with code 400, error WEBFILE_NOT_AVAILABLE
+[2026.09.13 22:44:33] Audio Info: recreating audio device and reattaching the tracks
+[2026.09.13 22:44:36] Audio Info: Closing audio playback device.
+[2026.09.13 22:44:38] Audio Info: recreating audio device and reattaching the tracks
+[2026.09.13 22:44:40] Audio Info: Closing audio playback device.
+[2026.09.13 22:44:51] QRhi: backing store primed for window
+[2026.09.13 22:44:52] Export Info: Destroy top bar by controller removal.
+[2026.09.13 22:44:53] Audio Info: recreating audio device and reattaching the tracks
+[2026.09.13 22:44:53] Update Error: could not get current version 203
+[2026.09.13 22:45:08] Audio Info: Closing audio playback device.
+[2026.09.13 22:45:45] Audio Info: recreating audio device and reattaching the tracks
+[2026.09.13 22:45:52] Audio Info: Closing audio playback device.
+[2026.09.13 22:48:41] Audio Info: recreating audio device and reattaching the tracks
+[2026.09.13 22:48:56] Audio Info: Closing audio playback device.
+[2026.09.13 22:49:34] Lang Info: Up to date.
+[2026.09.13 22:51:33] RPC Error: request 1570 got fail with code 400, error PEER_ID_INVALID
+[2026.09.13 22:51:33] RPC Error: request 1571 got fail with code 400, error PEER_ID_INVALID
+[2026.09.13 22:51:47] QRhi: backing store primed for window
+[2026.09.13 22:51:47] Export Info: Destroy top bar by controller removal.
+[2026.09.13 22:52:01] Config Error: No 'Date' header received.
+[2026.09.13 22:52:03] RPC Error: request 1600 got fail with code 400, error PEER_ID_INVALID
+[2026.09.13 22:52:03] RPC Error: request 1601 got fail with code 400, error PEER_ID_INVALID
+[2026.09.13 22:52:09] Lang Info: Up to date.
+[2026.09.13 22:52:11] Config Error: No 'Date' header received.
+[2026.09.13 22:52:28] RPC Error: request 1653 got fail with code 400, error PEER_ID_INVALID
+[2026.09.13 22:52:28] RPC Error: request 1656 got fail with code 400, error USER_NOT_PARTICIPANT
+[2026.09.13 22:52:33] RPC Error: request 1680 got fail with code 400, error PEER_ID_INVALID
+[2026.09.13 22:52:33] RPC Error: request 1681 got fail with code 400, error PEER_ID_INVALID
+[2026.09.13 22:58:18] Lang Info: Up to date.
+[2026.09.13 23:00:03] API Warning: not loaded minimal channel applied.
+[2026.09.13 23:00:06] CustomMod Maintenance: AutoBackup took 2864 ms
+[2026.09.13 23:00:07] API Warning: not loaded minimal channel applied.
+[2026.09.13 23:00:07] RPC Error: request 1747 got fail with code 400, error CHANNEL_INVALID
+[2026.09.13 23:00:07] RPC Error: request 1749 got fail with code 400, error CHANNEL_INVALID
+[2026.09.13 23:00:07] RPC Error: request 1748 got fail with code 400, error CHANNEL_INVALID
+[2026.09.13 23:00:48] API Warning: not loaded minimal channel applied.
+[2026.09.13 23:03:13] History::unknownMessageDeleted. Peer ID: 2506701825, Message ID: 24603.
+

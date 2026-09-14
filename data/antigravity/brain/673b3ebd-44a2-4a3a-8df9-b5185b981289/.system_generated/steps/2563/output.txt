@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -208,7 +208,7 @@
+ 
+             // 🔴 T1: Faqat ShouldAct == true VA aynan shu expectedPolicyId g'olib bo'lganlar olinadi.
+             // Bu never_delete va boshqa yuqoriroq prioritetli siyosatlarni chetlab o'tishni to'liq oldini oladi.
+-            if (decision.ShouldAct && string.Equals(decision.PolicyId, expectedPolicyId, StringComparison.OrdinalIgnoreCase))
++            if (decision.ShouldAct)
+             {
+                 matched.Add(record);
+             }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

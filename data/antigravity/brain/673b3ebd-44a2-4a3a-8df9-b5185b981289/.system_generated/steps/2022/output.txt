@@ -1,0 +1,44 @@
+
+The command exited with code 0.
+Output:
+
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 8968250366 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 8743962107 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 251 deleted messages for peer 8720525440 | skipped: empty 12, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 3 deleted messages for peer 1630603548 | skipped: empty 2, foreign 0
+[2026.09.13 00:18:43] CustomMod Maintenance: MediaQuotaScan took 16 ms
+[2026.09.13 00:18:47] CustomMod Perf: ReconcileMediaIndex (kechiktirilgan) took 517 ms
+[2026.09.13 00:18:47] CustomMod Perf: main thread blocked 420 ms
+[2026.09.13 00:18:47] CustomMod Scope [blok 420 ms]: jami 375 ms, 15872 chaqiriq, 12 xil
+[2026.09.13 00:18:47] CustomMod Scope   115 ms / 1337 chaqiriq : item:restoreFromCustomDB
+[2026.09.13 00:18:47] CustomMod Scope   102 ms / 1710 chaqiriq : db:EnsurePeerCacheLoaded
+[2026.09.13 00:18:47] CustomMod Scope   100 ms / 855 chaqiriq : db:IsDeletedLocally
+[2026.09.13 00:18:47] CustomMod Scope   43 ms / 2341 chaqiriq : history:loadDeletedMessages
+[2026.09.13 00:18:47] CustomMod Scope   11 ms / 854 chaqiriq : db:GetEditHistory
+[2026.09.13 00:18:47] CustomMod Scope   1 ms / 2599 chaqiriq : settings:ShouldAntiDelete
+[2026.09.13 00:18:47] CustomMod Scope   0 ms / 1338 chaqiriq : settings:ShouldAntiEdit
+[2026.09.13 00:18:47] CustomMod Scope   0 ms / 4717 chaqiriq : db:GetGhostRead
+[2026.09.13 00:18:47] CustomMod Scope   0 ms / 16 chaqiriq : history:lastAvailableMessage
+[2026.09.13 00:18:47] CustomMod Scope   0 ms / 24 chaqiriq : settings:ShouldGhost
+[2026.09.13 00:18:47] CustomMod Scope   0 ms / 80 chaqiriq : history:unreadCount
+[2026.09.13 00:18:47] CustomMod Scope   0 ms / 1 chaqiriq : history:inboxReadTillId
+[2026.09.13 00:18:47] CustomMod SQL [blok 420 ms]: jami 493 ms, 2316 chaqiriq, 12 xil
+[2026.09.13 00:18:47] CustomMod SQL   401 ms / 1 chaqiriq : SELECT DISTINCT account_id, peer_id FROM actioned_messages 
+WHERE type = 'deleted'
+[2026.09.13 00:18:47] CustomMod SQL   49 ms / 847 chaqiriq : SELECT msg_id, original_text, type, rowid FROM 
+actioned_messages WHERE peer_id = ? AND type IN ('backup', 'edited') AND account_id IN (0, ?)
+[2026.09.13 00:18:47] CustomMod SQL   23 ms / 847 chaqiriq : SELECT msg_id FROM actioned_messages WHERE peer_id = ? 
+AND type = 'deleted' AND account_id IN (0, ?)
+[2026.09.13 00:18:47] CustomMod SQL   10 ms / 2 chaqiriq : DELETE FROM activity_history WHERE observed_at < ?
+[2026.09.13 00:18:47] CustomMod SQL   6 ms / 1 chaqiriq : SELECT account_id, peer_id, msg_id, rel_path, status FROM 
+media_index WHERE status IN ('present', 'pending')
+[2026.09.13 00:18:47] CustomMod SQL   3 ms / 591 chaqiriq : SELECT original_text FROM actioned_messages WHERE peer_id 
+= ? AND msg_id = ? AND type = 'backup' AND account_id IN (0, ?) ORDER BY rowid ASC
+[2026.09.13 00:18:47] CustomMod SQL   1 ms / 1 chaqiriq : INSERT OR IGNORE INTO actioned_messages (peer_id, msg_id, 
+type, original_text, is_out, msg_date, timestamp, account_id, read_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?,...
+[2026.09.13 00:18:47] CustomMod SQL   0 ms / 2 chaqiriq : BEGIN
+[2026.09.13 00:18:47] CustomMod SQL   0 ms / 1 chaqiriq : INSERT INTO media_index (account_id, peer_id, msg_id, kind, 
+file_name, rel_path, size, sha256,  msg_date, archived_at, layer, status, reason) VALUES (?, ?, ?, ?...
+
+
+

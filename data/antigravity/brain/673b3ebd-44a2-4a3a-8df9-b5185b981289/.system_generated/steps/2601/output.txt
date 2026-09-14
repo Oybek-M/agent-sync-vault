@@ -1,0 +1,60 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -255,12 +255,48 @@
+         // 🔴 K3 tuzatish: Keyset sahifalash (received_at, seq).
+         // Eng eski nomzodlar never_delete yoki boshqa siyosatga tegishli bo'lsa ham,
+         // undan yangiroq yaroqli yozuvlar och qolib ketmaydi (starvation yo'q).
+-        var candidates = await query
+-            .OrderBy(r => r.ReceivedAt)
+-            .ThenBy(r => r.Seq)
+-            .Take(limit)
+-            .ToListAsync(ct);
+-        return await FilterMatchedRecordsAsync(candidates, resolved.PolicyId, evalCtx, ct);
++        const int MaxScanLimit = 50_000;
++        int pageSize = Math.Clamp(limit, 100, 1000);
++        int totalScanned = 0;
++        var matched = new List<RecordEntity>();
++
++        DateTime? cursorReceivedAt = null;
++        long? cursorSeq = null;
++
++        while (matched.Count < limit && totalScanned < MaxScanLimit)
++        {
++            int fetchCount = Math.Min(pageSize, MaxScanLimit - totalScanned);
++            IQueryable<RecordEntity> pageQuery = query;
++            if (cursorReceivedAt.HasValue && cursorSeq.HasValue)
++            {
++                var cr = cursorReceivedAt.Value;
++                var cs = cursorSeq.Value;
++                pageQuery = pageQuery.Where(r => r.ReceivedAt > cr || (r.ReceivedAt == cr && r.Seq > cs));
++            }
++
++            var page = await pageQuery
++                .OrderBy(r => r.ReceivedAt)
++                .ThenBy(r => r.Seq)
++                .Take(fetchCount)
++                .ToListAsync(ct);
++
++            if (page.Count == 0)
++                break;
++
++            totalScanned += page.Count;
++            cursorReceivedAt = page[^1].ReceivedAt;
++            cursorSeq = page[^1].Seq;
++
++            var pageMatched = await FilterMatchedRecordsAsync(page, resolved.PolicyId, evalCtx, ct);
++            foreach (var m in pageMatched)
++            {
++                matched.Add(m);
++                if (matched.Count >= limit)
++                    break;
++            }
++        }
++
++        return matched;
+     }
+ 
+     public async Task<PurgePreview> PreviewAsync(
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

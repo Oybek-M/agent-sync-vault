@@ -1,0 +1,114 @@
+
+The command exited with code 1.
+Output:
+error: pathspec 'records' did not match any file(s) known to git
+error: pathspec 'to' did not match any file(s) known to git
+error: pathspec 'preserve' did not match any file(s) known to git
+error: pathspec 'sync' did not match any file(s) known to git
+error: pathspec 'invariants.
+-' did not match any file(s) known to git
+error: pathspec 'Deletes' did not match any file(s) known to git
+error: pathspec 'exact' did not match any file(s) known to git
+error: pathspec 'archived' did not match any file(s) known to git
+error: pathspec 'versions' did not match any file(s) known to git
+error: pathspec 'via' did not match any file(s) known to git
+error: pathspec '(record_id,' did not match any file(s) known to git
+error: pathspec 'observed_at,' did not match any file(s) known to git
+error: pathspec 'device_id)
+' did not match any file(s) known to git
+error: pathspec 'to' did not match any file(s) known to git
+error: pathspec 'prevent' did not match any file(s) known to git
+error: pathspec 'race' did not match any file(s) known to git
+error: pathspec 'conditions' did not match any file(s) known to git
+error: pathspec 'where' did not match any file(s) known to git
+error: pathspec 'a' did not match any file(s) known to git
+error: pathspec 'push' did not match any file(s) known to git
+error: pathspec 'supersedes' did not match any file(s) known to git
+error: pathspec 'records' did not match any file(s) known to git
+error: pathspec 'between' did not match any file(s) known to git
+error: pathspec 'read
+' did not match any file(s) known to git
+error: pathspec 'and' did not match any file(s) known to git
+error: pathspec 'delete.
+-' did not match any file(s) known to git
+error: pathspec 'Manages' did not match any file(s) known to git
+error: pathspec 'orphaned' did not match any file(s) known to git
+error: pathspec 'media' did not match any file(s) known to git
+error: pathspec 'safely:' did not match any file(s) known to git
+error: pathspec 'marks' did not match any file(s) known to git
+error: pathspec 'orphaned_at' did not match any file(s) known to git
+error: pathspec 'only' did not match any file(s) known to git
+error: pathspec 'for' did not match any file(s) known to git
+error: pathspec 'blobs' did not match any file(s) known to git
+error: pathspec 'linked' did not match any file(s) known to git
+error: pathspec 'to
+' did not match any file(s) known to git
+error: pathspec 'actually' did not match any file(s) known to git
+error: pathspec 'deleted' did not match any file(s) known to git
+error: pathspec 'records;' did not match any file(s) known to git
+error: pathspec 'purges' did not match any file(s) known to git
+error: pathspec 'blobs' did not match any file(s) known to git
+error: pathspec 'only' did not match any file(s) known to git
+error: pathspec 'after' did not match any file(s) known to git
+error: pathspec 'a' did not match any file(s) known to git
+error: pathspec '24-hour' did not match any file(s) known to git
+error: pathspec 'quarantine;
+' did not match any file(s) known to git
+error: pathspec 'clears' did not match any file(s) known to git
+error: pathspec 'orphaned_at' did not match any file(s) known to git
+error: pathspec 'if' did not match any file(s) known to git
+error: pathspec 'ExistsAsync' did not match any file(s) known to git
+error: pathspec 'is' did not match any file(s) known to git
+error: pathspec 'called;' did not match any file(s) known to git
+error: pathspec 'deletes' did not match any file(s) known to git
+error: pathspec 'files' did not match any file(s) known to git
+error: pathspec 'from' did not match any file(s) known to git
+error: pathspec 'disk' did not match any file(s) known to git
+error: pathspec 'strictly
+' did not match any file(s) known to git
+error: pathspec 'after' did not match any file(s) known to git
+error: pathspec 'database' did not match any file(s) known to git
+error: pathspec 'transaction' did not match any file(s) known to git
+error: pathspec 'commits.
+-' did not match any file(s) known to git
+error: pathspec 'Builds' did not match any file(s) known to git
+error: pathspec 'archives' did not match any file(s) known to git
+error: pathspec 'to' did not match any file(s) known to git
+error: pathspec 'temporary' did not match any file(s) known to git
+error: pathspec 'disk' did not match any file(s) known to git
+error: pathspec 'files,' did not match any file(s) known to git
+error: pathspec 'verifies' did not match any file(s) known to git
+error: pathspec 'with' did not match any file(s) known to git
+error: pathspec 'CmxReader' did not match any file(s) known to git
+error: pathspec 'and' did not match any file(s) known to git
+error: pathspec 'checks
+' did not match any file(s) known to git
+error: pathspec 'SHA-256' did not match any file(s) known to git
+error: pathspec 'against' did not match any file(s) known to git
+error: pathspec 'targets' did not match any file(s) known to git
+error: pathspec 'before' did not match any file(s) known to git
+error: pathspec 'performing' did not match any file(s) known to git
+error: pathspec 'any' did not match any file(s) known to git
+error: pathspec 'deletions.
+-' did not match any file(s) known to git
+error: pathspec 'Defers' did not match any file(s) known to git
+error: pathspec 'deletions' did not match any file(s) known to git
+error: pathspec 'for' did not match any file(s) known to git
+error: pathspec 'targets' did not match any file(s) known to git
+error: pathspec 'requiring' did not match any file(s) known to git
+error: pathspec 'explicit' did not match any file(s) known to git
+error: pathspec 'confirmation' did not match any file(s) known to git
+error: pathspec 'until' did not match any file(s) known to git
+error: pathspec 'ConfirmAsync.
+-' did not match any file(s) known to git
+error: pathspec 'Adds' did not match any file(s) known to git
+error: pathspec '11' did not match any file(s) known to git
+error: pathspec 'comprehensive' did not match any file(s) known to git
+error: pathspec 'safety' did not match any file(s) known to git
+error: pathspec 'in' did not match any file(s) known to git
+error: pathspec 'PurgeSafetyTests' did not match any file(s) known to git
+error: pathspec 'covering' did not match any file(s) known to git
+error: pathspec 'all' did not match any file(s) known to git
+error: pathspec 'failure' did not match any file(s) known to git
+error: pathspec 'modes.' did not match any file(s) known to git
+

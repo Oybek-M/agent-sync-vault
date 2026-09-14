@@ -1,0 +1,85 @@
+
+The command exited with code 0.
+Output:
+<truncated 20 lines>
+[2026.09.13 00:17:12] Media Info: Type Camera, default: \\?\usb#vid_13d3&pid_5458&mi_00#7&139903b1&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\global, list: { "USB2.0 HD UVC WebCam" <\\?\usb#vid_13d3&pid_5458&mi_00#7&139903b1&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\global>, "OBS Virtual Camera" <OBS Virtual Camera> }, full list refresh: true
+[2026.09.13 00:17:12] App Info: reading settings...
+[2026.09.13 00:17:12] App Info: reading encrypted settings...
+[2026.09.13 00:17:12] Lang Info: Loaded cached, keys: 10993
+[2026.09.13 00:17:12] Font: from ':/gui/fonts/OpenSans-Italic.ttf' loaded 'Open Sans'
+[2026.09.13 00:17:12] Font: from ':/gui/fonts/OpenSans-Regular.ttf' loaded 'Open Sans'
+[2026.09.13 00:17:12] Font: from ':/gui/fonts/OpenSans-SemiBold.ttf' loaded 'Open Sans'
+[2026.09.13 00:17:12] Font: from ':/gui/fonts/OpenSans-SemiBold.ttf' loaded 'Open Sans Semibold'
+[2026.09.13 00:17:12] Font: from ':/gui/fonts/OpenSans-SemiBoldItalic.ttf' loaded 'Open Sans'
+[2026.09.13 00:17:12] Font: from ':/gui/fonts/OpenSans-SemiBoldItalic.ttf' loaded 'Open Sans Semibold'
+[2026.09.13 00:17:12] Font: from ':/gui/fonts/Vazirmatn-UI-NL-Regular.ttf' loaded 'Vazirmatn UI NL'
+[2026.09.13 00:17:12] Font: from ':/gui/fonts/Vazirmatn-UI-NL-SemiBold.ttf' loaded 'Vazirmatn UI NL'
+[2026.09.13 00:17:12] Font: from ':/gui/fonts/Vazirmatn-UI-NL-SemiBold.ttf' loaded 'Vazirmatn UI NL SemiBold'
+[2026.09.13 00:17:12] OpenAL Logging Level: (not set)
+[2026.09.13 00:17:12] RHI: Probe backend=D3D11 device=NVIDIA GeForce RTX 3050 Ti Laptop GPU compute=yes.
+[2026.09.13 00:17:12] QRhi: backing store primed for window
+[2026.09.13 00:17:13] App Info: reading accounts info...
+[2026.09.13 00:17:13] App Info: reading encrypted info...
+[2026.09.13 00:17:13] App Info: reading map...
+[2026.09.13 00:17:13] App Info: reading encrypted map...
+[2026.09.13 00:17:13] App Info: reading encrypted user settings...
+[2026.09.13 00:17:13] App Info: encrypted user settings read.
+[2026.09.13 00:17:13] App Info: reading encrypted mtp data...
+[2026.09.13 00:17:13] MTP Info: read keys, current: 4, to destroy: 0
+[2026.09.13 00:17:13] Map read time: 19
+[2026.09.13 00:17:13] App Info: reading encrypted mtp config...
+[2026.09.13 00:17:13] App Info: reading map...
+[2026.09.13 00:17:13] App Info: reading encrypted map...
+[2026.09.13 00:17:13] App Info: reading encrypted user settings...
+[2026.09.13 00:17:13] App Info: encrypted user settings read.
+[2026.09.13 00:17:13] App Info: reading encrypted mtp data...
+[2026.09.13 00:17:13] MTP Info: read keys, current: 4, to destroy: 0
+[2026.09.13 00:17:13] Map read time: 22
+[2026.09.13 00:17:13] App Info: reading encrypted mtp config...
+[2026.09.13 00:17:13] Export Info: Destroy top bar by controller removal.
+[2026.09.13 00:17:13] Renderer: [QRhi] (Window)
+[2026.09.13 00:17:13] QRhi: backing store primed for window
+[2026.09.13 00:17:13] QRhi: SurfaceRhi created
+[2026.09.13 00:17:13] CustomMod Perf: main thread blocked 1453 ms
+[2026.09.13 00:17:13] CustomMod Scope [blok 1453 ms]: jami 0 ms, 2 chaqiriq, 1 xil
+[2026.09.13 00:17:13] CustomMod Scope   0 ms / 2 chaqiriq : history:loadDeletedMessages
+[2026.09.13 00:17:13] CustomMod SQL [blok 1453 ms]: jami 31 ms, 15 chaqiriq, 15 xil
+[2026.09.13 00:17:13] CustomMod SQL   31 ms / 1 chaqiriq : SELECT COALESCE(SUM(size), 0) FROM media_index WHERE status = 'present'
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : CREATE INDEX IF NOT EXISTS idx_tc_cached_at ON text_cache(cached_at)
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : PRAGMA temp_store=MEMORY
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : PRAGMA journal_mode=WAL
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : SELECT version FROM schema_version WHERE rowid = 1
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : CREATE INDEX IF NOT EXISTS idx_activity_history_peer ON activity_history(peer_id, observed_at DESC)
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : PRAGMA synchronous=NORMAL
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : CREATE TABLE IF NOT EXISTS activity_history (id INTEGER PRIMARY KEY AUTOINCREMENT, peer_id TEXT NOT NULL, field TEXT NOT NULL, old_value TEXT, new_value TEXT, o...
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : CREATE TABLE IF NOT EXISTS actioned_messages (id INTEGER PRIMARY KEY AUTOINCREMENT, peer_id TEXT, msg_id INTEGER, type TEXT, original_text TEXT, new_text TEXT, ...
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : PRAGMA cache_size=-8000
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : PRAGMA mmap_size=33554432
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : CREATE TABLE IF NOT EXISTS text_cache (peer_id TEXT, msg_id INTEGER, text TEXT, is_out INTEGER DEFAULT 0, msg_date INTEGER DEFAULT 0, cached_at INTEGER, PRIMARY...
+[2026.09.13 00:17:16] Lang Info: Up to date.
+[2026.09.13 00:17:16] API Warning: not loaded minimal channel applied.
+[2026.09.13 00:17:16] API Warning: not loaded minimal channel applied.
+[2026.09.13 00:17:17] CustomMod: injected 15 deleted messages for peer 6700270485 | skipped: empty 1, foreign 0
+[2026.09.13 00:17:17] CustomMod Perf: RestoreDeletedChats took 403 ms
+[2026.09.13 00:17:19] RPC Error: request 133 got fail with code 400, error WEBFILE_NOT_AVAILABLE
+[2026.09.13 00:17:20] API Error: Unknown message in the end of a slice.
+[2026.09.13 00:17:20] API Warning: not loaded minimal channel applied.
+[2026.09.13 00:17:20] RPC Error: request 173 got fail with code 400, error COMMUNITY_ID_INVALID
+[2026.09.13 00:17:20] API Error: Unknown message in the end of a slice.
+[2026.09.13 00:17:20] API Error: Unknown message in the end of a slice.
+[2026.09.13 00:17:20] RPC Error: request 174 got fail with code 400, error WEBFILE_NOT_AVAILABLE
+[2026.09.13 00:17:21] API Warning: not loaded minimal channel applied.
+[2026.09.13 00:17:21] API Warning: not loaded minimal channel applied.
+[2026.09.13 00:17:21] API Warning: not loaded minimal channel applied.
+[2026.09.13 00:17:21] API Warning: not loaded minimal community applied.
+[2026.09.13 00:17:21] RPC Error: request 189 got fail with code 400, error WEBFILE_NOT_AVAILABLE
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 8574667763 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 8219561573 | skipped: empty 1, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 19 deleted messages for peer 5022666035 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 6309306083 | skipped: empty 13, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 241 deleted messages for peer 7815103103 | skipped: empty 6, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 5126355820 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 7227168281 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 6 deleted messages for peer 5977530626 | skipped: empty 4, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 6997313888 | skipped: empty 0, foreign 0
+

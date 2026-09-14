@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+ce9a032 Implement two-phase safe purge service with strict safety invariants
+093066b docs: record plan 04 tasks 1-3 and the agreed order in progress
+338ce0c fix: keep staged-archive deletion inside the directory that is listed
+146e58d feat: add archive target seam and manual download target with traversal guards
+88b635d fix: protect never_delete records regardless of the policy age window
+

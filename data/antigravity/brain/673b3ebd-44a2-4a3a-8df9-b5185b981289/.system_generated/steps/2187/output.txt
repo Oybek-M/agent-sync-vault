@@ -1,0 +1,15 @@
+
+The command exited with code 1.
+Output:
+<string>:1: SyntaxWarning: "\;" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\;"? A raw string is also an option.
+Traceback (most recent call last):
+<unknown>:2: SyntaxWarning: "\;" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\;"? A raw string is also an option.
+<unknown>:1: SyntaxWarning: "\;" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\;"? A raw string is also an option.
+  File "<string>", line 1, in <module>
+    import psycopg2; conn = psycopg2.connect('host=localhost port=5432 dbname=customsync user=customsync password=hJ66v9e6BZgHHdbanCQgUGaM9wG9bVB3'); cur = conn.cursor(); cur.execute('SELECT migration_id FROM " __EFMigrationsHistory\;');
+                                                                                                                                                                           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.SyntaxError: unterminated quoted identifier at or near "" __EFMigrationsHistory\;"
+LINE 1: SELECT migration_id FROM " __EFMigrationsHistory\;
+                                 ^
+
+

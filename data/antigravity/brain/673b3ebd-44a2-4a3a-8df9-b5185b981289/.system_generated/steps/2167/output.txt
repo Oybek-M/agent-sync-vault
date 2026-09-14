@@ -1,0 +1,25 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\Interchange\CmxReader.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -13,6 +13,13 @@
+ 
+     public const int SupportedFormatVersion = 1;
+ 
++    public static Task<(
++        CmxManifest Manifest,
++        IReadOnlyList<SyncRecord> Records,
++        IReadOnlyDictionary<string, byte[]> Media)> ReadAsync(
++            Stream input, CancellationToken ct = default)
++        => ReadAsync(input, readMedia: true, ct);
++
+     public static async Task<(
+         CmxManifest Manifest,
+         IReadOnlyList<SyncRecord> Records,
+@@ -19,4 +19,4 @@
+-            Stream input, bool readMedia = true, CancellationToken ct = default)
++            Stream input, bool readMedia, CancellationToken ct = default)
+     {
+         using var zip = new ZipArchive(input, ZipArchiveMode.Read, leaveOpen: true);
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

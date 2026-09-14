@@ -1,0 +1,54 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -925,13 +925,13 @@
+             UpdatedAt = DateTime.UtcNow
+         };
+ 
+-        // Yaroqli peer uchun o'chirish siyosati (OlderThanDays = 30)
++        // Umumiy activity o'chirish siyosati (OlderThanDays = 30, PeerHash = null)
+         var purgePolicy = new RetentionPolicyEntity
+         {
+             PolicyId = "pol_eligible_" + Guid.NewGuid().ToString("N")[..8],
+-            Name = "Purge Eligible",
+-            Enabled = true,
+-            PeerHash = peerEligible,
++            Name = "Purge Eligible Activity",
++            Enabled = true,
++            Kind = "activity",
+             OlderThanDays = 30,
+             Action = RetentionActions.DeleteOnly,
+             Priority = 10,
+@@ -946,14 +946,22 @@
+         var auditService = new AuditService(db);
+         var purge = new PurgeService(db, settingsService, mediaService, auditService, []);
+ 
+-        // limit = 5 (eng eski 6 ta nomzod protected peer'ga tegishli)
+-        var result = await purge.ExecuteAsync(purgePolicy.PolicyId, limit: 5);
+-
+-        Assert.True(result.Success);
+-        Assert.Equal(1, result.DeletedCount);
+-
+-        var eligibleExists = await db.Records.AnyAsync(r => r.RecordId == eligibleRecord.RecordId);
+-        Assert.False(eligibleExists, "K3: Keyset pagination tufayli yaroqli yozuv topilib o'chirilishi shart!");
++        try
++        {
++            // limit = 5 (eng eski 6 ta nomzod protected peer'ga tegishli)
++            var result = await purge.ExecuteAsync(purgePolicy.PolicyId, limit: 5);
++
++            Assert.True(result.Success);
++            Assert.Equal(1, result.DeletedCount);
++
++            var eligibleExists = await db.Records.AnyAsync(r => r.RecordId == eligibleRecord.RecordId);
++            Assert.False(eligibleExists, "K3: Keyset pagination tufayli yaroqli yozuv topilib o'chirilishi shart!");
++        }
++        finally
++        {
++            db.RetentionPolicies.RemoveRange(protectPolicy, purgePolicy);
++            await db.SaveChangesAsync();
++        }
+     }
+ 
+     [Fact]
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

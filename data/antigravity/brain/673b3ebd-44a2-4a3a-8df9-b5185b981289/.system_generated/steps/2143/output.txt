@@ -1,0 +1,42 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\Interchange\CmxWriter.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -45,5 +45,36 @@
+             await stream.WriteAsync(content, ct);
+         }
+     }
++
++    public static async Task WriteAsync(
++        Stream output,
++        CmxManifest manifest,
++        IReadOnlyList<SyncRecord> records,
++        IReadOnlyDictionary<string, string> mediaFiles,
++        CancellationToken ct = default)
++    {
++        using var zip = new ZipArchive(output, ZipArchiveMode.Create, leaveOpen: true);
++
++        var manifestEntry = zip.CreateEntry("manifest.json");
++        await using (var stream = manifestEntry.Open())
++            await JsonSerializer.SerializeAsync(stream, manifest, Json, ct);
++
++        var recordsEntry = zip.CreateEntry("records.jsonl");
++        await using (var stream = recordsEntry.Open())
++        await using (var writer = new StreamWriter(stream, Encoding.UTF8))
++        {
++            foreach (var record in records)
++                await writer.WriteLineAsync(JsonSerializer.Serialize(record, Json));
++        }
++
++        foreach (var (hash, filePath) in mediaFiles)
++        {
++            if (!File.Exists(filePath)) continue;
++            var entry = zip.CreateEntry($"media/{hash}");
++            await using var entryStream = entry.Open();
++            await using var fileStream = new FileStream(filePath, FileMode.Open, FileAccess.Read, FileShare.Read, 4096, useAsync: true);
++            await fileStream.CopyToAsync(entryStream, ct);
++        }
++    }
+ }
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

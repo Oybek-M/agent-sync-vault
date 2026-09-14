@@ -1,0 +1,57 @@
+
+The command exited with code 1.
+Output:
+<truncated 82 lines>
+   at CustomSync.Services.Storage.PurgeService.ExecuteAsync(String policyId, IArchiveTarget target, Int32 limit, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs:line 264
+   at CustomSync.Tests.PurgeSafetyTests.Test6_Manual_target_requires_confirmation_deletes_only_after_confirm_rejects_if_altered() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 715
+   at CustomSync.Tests.PurgeSafetyTests.Test6_Manual_target_requires_confirmation_deletes_only_after_confirm_rejects_if_altered() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 749
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.PurgeSafetyTests.Records_are_deleted_only_after_verified_archive [7 ms]
+  Error Message:
+   System.Collections.Generic.KeyNotFoundException : Noma'lum sozlama: retention.min_days
+  Stack Trace:
+     at CustomSync.Services.SettingsService.GetStringAsync(String key, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\SettingsService.cs:line 124
+   at CustomSync.Services.SettingsService.GetIntAsync(String key, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\SettingsService.cs:line 128
+   at CustomSync.Services.Storage.PurgeService.GetMatchedRecordsAsync(ResolvedPolicy resolved, DateTime now, Int32 limit, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs:line 180
+   at CustomSync.Services.Storage.PurgeService.ExecuteAsync(String policyId, IArchiveTarget target, Int32 limit, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs:line 264
+   at CustomSync.Tests.PurgeSafetyTests.Records_are_deleted_only_after_verified_archive() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 384
+   at CustomSync.Tests.PurgeSafetyTests.Records_are_deleted_only_after_verified_archive() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 392
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.PurgeSafetyTests.Test5_Orphaned_blob_not_deleted_immediately_deleted_only_after_24h_and_exists_clears_flag [12 ms]
+  Error Message:
+   System.Collections.Generic.KeyNotFoundException : Noma'lum sozlama: retention.min_days
+  Stack Trace:
+     at CustomSync.Services.SettingsService.GetStringAsync(String key, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\SettingsService.cs:line 124
+   at CustomSync.Services.SettingsService.GetIntAsync(String key, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\SettingsService.cs:line 128
+   at CustomSync.Services.Storage.PurgeService.GetMatchedRecordsAsync(ResolvedPolicy resolved, DateTime now, Int32 limit, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs:line 180
+   at CustomSync.Services.Storage.PurgeService.ExecuteAsync(String policyId, IArchiveTarget target, Int32 limit, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs:line 264
+   at CustomSync.Tests.PurgeSafetyTests.Test5_Orphaned_blob_not_deleted_immediately_deleted_only_after_24h_and_exists_clears_flag() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 658
+   at CustomSync.Tests.PurgeSafetyTests.Test5_Orphaned_blob_not_deleted_immediately_deleted_only_after_24h_and_exists_clears_flag() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 678
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:02.27]     CustomSync.Tests.PurgeSafetyTests.Test7_Upload_with_wrong_sha256_aborts_purge_without_deleting [FAIL]
+[xUnit.net 00:00:02.28]     CustomSync.Tests.PurgeSafetyTests.Dry_run_never_deletes_anything [FAIL]
+  Failed CustomSync.Tests.PurgeSafetyTests.Test7_Upload_with_wrong_sha256_aborts_purge_without_deleting [10 ms]
+  Error Message:
+   System.Collections.Generic.KeyNotFoundException : Noma'lum sozlama: retention.min_days
+  Stack Trace:
+     at CustomSync.Services.SettingsService.GetStringAsync(String key, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\SettingsService.cs:line 124
+   at CustomSync.Services.SettingsService.GetIntAsync(String key, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\SettingsService.cs:line 128
+   at CustomSync.Services.Storage.PurgeService.GetMatchedRecordsAsync(ResolvedPolicy resolved, DateTime now, Int32 limit, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs:line 180
+   at CustomSync.Services.Storage.PurgeService.ExecuteAsync(String policyId, IArchiveTarget target, Int32 limit, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs:line 264
+   at CustomSync.Tests.PurgeSafetyTests.Test7_Upload_with_wrong_sha256_aborts_purge_without_deleting() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 784
+   at CustomSync.Tests.PurgeSafetyTests.Test7_Upload_with_wrong_sha256_aborts_purge_without_deleting() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 792
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.PurgeSafetyTests.Dry_run_never_deletes_anything [10 ms]
+  Error Message:
+   System.Collections.Generic.KeyNotFoundException : Noma'lum sozlama: retention.min_days
+  Stack Trace:
+     at CustomSync.Services.SettingsService.GetStringAsync(String key, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\SettingsService.cs:line 124
+   at CustomSync.Services.SettingsService.GetIntAsync(String key, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\SettingsService.cs:line 128
+   at CustomSync.Services.Storage.PurgeService.GetMatchedRecordsAsync(ResolvedPolicy resolved, DateTime now, Int32 limit, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs:line 180
+   at CustomSync.Services.Storage.PurgeService.PreviewAsync(String policyId, Int32 limit, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs:line 220
+   at CustomSync.Tests.PurgeSafetyTests.Dry_run_never_deletes_anything() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 344
+   at CustomSync.Tests.PurgeSafetyTests.Dry_run_never_deletes_anything() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 350
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:    10, Passed:     1, Skipped:     0, Total:    11, Duration: 279 ms - CustomSync.Tests.dll (net8.0)
+

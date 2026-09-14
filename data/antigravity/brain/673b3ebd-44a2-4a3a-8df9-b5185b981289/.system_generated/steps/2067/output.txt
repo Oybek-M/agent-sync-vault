@@ -1,0 +1,6 @@
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\InterchangeTests.cs","LineNumber":62,"LineContent":"        await CmxWriter.WriteAsync(stream, new CmxManifest"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\InterchangeTests.cs","LineNumber":103,"LineContent":"        await CmxWriter.WriteAsync(stream, new CmxManifest"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\InterchangeTests.cs","LineNumber":173,"LineContent":"        await CmxWriter.WriteAsync(stream, new CmxManifest"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\InterchangeTests.cs","LineNumber":198,"LineContent":"        await CmxWriter.WriteAsync(stream, new CmxManifest"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\src\\CustomSync.Core\\Interchange\\CmxWriter.cs","LineNumber":13,"LineContent":"public static class CmxWriter"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\src\\CustomSync.Api\\Endpoints\\InterchangeEndpoints.cs","LineNumber":105,"LineContent":"            await CmxWriter.WriteAsync(output, new CmxManifest"}

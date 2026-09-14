@@ -1,0 +1,91 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -900,26 +900,34 @@
+     public async Task Test_K3_Candidate_starvation_keyset_skips_protected_and_deletes_eligible()
+     {
+         await using var db = _fixture.CreateContext();
+-        var peerProtected = Guid.NewGuid().ToString("N");
+-        var peerEligible = Guid.NewGuid().ToString("N");
+-
+-        // 6 ta himoyalangan eski yozuv (received_at: 70 kun oldin)
++        var peerK3 = Guid.NewGuid().ToString("N");
++        var mediaRoot = Path.Combine(_tempDir, "media");
++
++        // 6 ta himoyalangan eski yozuv (received_at: 70 kun oldin) - bular media'ga ega
+         var protectedRecords = Enumerable.Range(0, 6)
+-            .Select(i => MakeRecord(peerProtected, daysAgo: 70))
++            .Select(i => MakeRecord(peerK3, daysAgo: 70))
+             .ToList();
+         db.Records.AddRange(protectedRecords);
+ 
+-        // 1 ta yaroqli yangiroq yozuv (received_at: 50 kun oldin)
+-        var eligibleRecord = MakeRecord(peerEligible, daysAgo: 50);
++        foreach (var pr in protectedRecords)
++        {
++            var (blob, _) = MakeMediaBlob(mediaRoot, DateTime.UtcNow.AddDays(-70));
++            db.MediaBlobs.Add(blob);
++            db.RecordMedia.Add(new RecordMediaEntity { RecordId = pr.RecordId, Hash = blob.Hash });
++        }
++
++        // 1 ta yaroqli yangiroq yozuv (received_at: 50 kun oldin) - media'siz
++        var eligibleRecord = MakeRecord(peerK3, daysAgo: 50);
+         db.Records.Add(eligibleRecord);
+ 
+-        // Himoyalangan peer uchun never_delete
++        // Media'li yozuvlar uchun never_delete (priority 100)
+         var protectPolicy = new RetentionPolicyEntity
+         {
+             PolicyId = "pol_protect_" + Guid.NewGuid().ToString("N")[..8],
+-            Name = "Protect VIP",
+-            Enabled = true,
+-            PeerHash = peerProtected,
++            Name = "Protect Media on Peer",
++            Enabled = true,
++            PeerHash = peerK3,
++            MediaOnly = true,
+             Action = RetentionActions.NeverDelete,
+             Priority = 100,
+             UpdatedAt = DateTime.UtcNow
+@@ -926,11 +926,11 @@
+ 
+-        // Umumiy activity o'chirish siyosati (OlderThanDays = 30, PeerHash = null)
++        // Shu peer'dagi barcha 30 kundan oshgan yozuvlarni o'chirish siyosati (priority 10)
+         var purgePolicy = new RetentionPolicyEntity
+         {
+             PolicyId = "pol_eligible_" + Guid.NewGuid().ToString("N")[..8],
+-            Name = "Purge Eligible Activity",
+-            Enabled = true,
+-            Kind = "activity",
++            Name = "Purge Older on Peer",
++            Enabled = true,
++            PeerHash = peerK3,
+             OlderThanDays = 30,
+             Action = RetentionActions.DeleteOnly,
+             Priority = 10,
+@@ -939,15 +939,14 @@
+         db.RetentionPolicies.AddRange(protectPolicy, purgePolicy);
+         await db.SaveChangesAsync();
+ 
+-        var mediaRoot = Path.Combine(_tempDir, "media");
+-        var mediaService = new MediaService(db, mediaRoot);
+-        var settingsService = new SettingsService(db);
+-        var auditService = new AuditService(db);
+-        var purge = new PurgeService(db, settingsService, mediaService, auditService, []);
+-
+-        try
+-        {
+-            // limit = 5 (eng eski 6 ta nomzod protected peer'ga tegishli)
++        var mediaService = new MediaService(db, mediaRoot);
++        var settingsService = new SettingsService(db);
++        var auditService = new AuditService(db);
++        var purge = new PurgeService(db, settingsService, mediaService, auditService, []);
++
++        try
++        {
++            // limit = 5 (eng eski 6 ta nomzod protected media'ga tegishli)
+             var result = await purge.ExecuteAsync(purgePolicy.PolicyId, limit: 5);
+ 
+             Assert.True(result.Success);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

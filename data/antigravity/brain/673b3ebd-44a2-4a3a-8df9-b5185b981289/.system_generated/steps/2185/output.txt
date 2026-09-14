@@ -1,0 +1,14 @@
+
+The command exited with code 1.
+Output:
+media_blobs columns: ['uploaded_at', 'nonce', 'orphaned_at', 'size', 'storage_path', 'hash', 'uploaded_by_device_id']
+Traceback (most recent call last):
+  File "C:\Users\Oybek\.gemini\antigravity\brain\673b3ebd-44a2-4a3a-8df9-b5185b981289\scratch\inspect_db.py", line 9, in <module>
+    cur.execute('SELECT "MigrationId" FROM "__EFMigrationsHistory";')
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: column "MigrationId" does not exist
+LINE 1: SELECT "MigrationId" FROM "__EFMigrationsHistory";
+               ^
+HINT:  Perhaps you meant to reference the column "__EFMigrationsHistory.migration_id".
+
+

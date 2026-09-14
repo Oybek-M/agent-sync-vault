@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Entity Framework Core .NET Command-line Tools
+9.0.1
+

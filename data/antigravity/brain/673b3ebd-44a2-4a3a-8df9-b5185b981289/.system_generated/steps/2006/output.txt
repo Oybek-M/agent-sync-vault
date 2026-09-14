@@ -1,0 +1,29 @@
+
+The command exited with code 0.
+Output:
+commit 06da91da3556ff8bce364b900f727469c346ac8a
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Sun Sep 13 00:23:07 2026 +0500
+
+    perf: global texnik xizmat bir marta va to'liq fon oqimida
+    
+    00:17 dagi build o'lchovi ikkita kichik ortiqchalikni ko'rsatdi:
+    
+    1. ReconcileMediaIndex hali asosiy oqimda edi -- 90-soniyada 517 ms ish
+       va 420 ms blok. Endi Maintenance navbati orqali fon oqimida. Oqim
+       xavfsizligi amalda tasdiqlangan: ImportFullBackup va
+       ImportMediaArchive uni allaqachon crl::async ichidan chaqiradi,
+       tanasida UI chaqiruvi yo'q.
+    
+    2. Compaction har akkaunt uchun qaytadan ishlardi (427 + 238 ms), garchi
+       media_index ham, activity_history ham akkaunt bo'yicha ajratilmagan
+       bo'lsa ham. Endi global texnik xizmat jarayon davomida bir marta.
+       Birinchi Session 90 soniya ichida yopilsa bayroq qo'yilmaydi va ishni
+       keyingi Session bajaradi (call_delayed guard'i this).
+    
+    RestoreDeletedChats ataylab har Session uchun qoldi -- u akkauntga
+    tegishli ish.
+
+ Telegram/SourceFiles/main/main_session.cpp | 30 +++++++++++++++++++++---------
+ 1 file changed, 21 insertions(+), 9 deletions(-)
+

@@ -1,0 +1,10 @@
+
+The command exited with code 1.
+Output:
+
+FullName                                LastWriteTime       Length
+--------                                -------------       ------
+C:\Users\Oybek\Pictures\Release\log.txt 9/13/26 11:03:13 PM  64772
+
+
+

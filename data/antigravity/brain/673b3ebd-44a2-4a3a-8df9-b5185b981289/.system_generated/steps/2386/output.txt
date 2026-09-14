@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+[Oybek 7e9add8] Implement two-phase safe purge service with strict safety invariants
+ 13 files changed, 2753 insertions(+), 13 deletions(-)
+ create mode 100644 src/CustomSync.Data/Entities/ArchiveRunEntity.cs
+ create mode 100644 src/CustomSync.Data/Migrations/20260913182035_AddArchiveRunsAndOrphanedMedia.Designer.cs
+ create mode 100644 src/CustomSync.Data/Migrations/20260913182035_AddArchiveRunsAndOrphanedMedia.cs
+ create mode 100644 src/CustomSync.Services/Storage/PurgeService.cs
+ create mode 100644 tests/CustomSync.Tests/PurgeSafetyTests.cs
+

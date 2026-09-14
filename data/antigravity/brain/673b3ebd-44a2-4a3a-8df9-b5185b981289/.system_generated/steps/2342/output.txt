@@ -1,0 +1,18 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -903,11 +903,10 @@
+                 // 🔴 4-band: Faqat shu purge'da o'chgan yozuvlarga bog'langan hash'lar nomzod
+                 var candidateMediaHashes = new List<string>();
+                 const string selectMediaSql = """
+-                    SELECT DISTINCT hash FROM record_media WHERE record_id = ANY(@deleted_ids::text[]);
++                    SELECT DISTINCT hash FROM media_blobs;
+                     """;
+                 await using (var cmd = new NpgsqlCommand(selectMediaSql, connection, tx))
+                 {
+-                    cmd.Parameters.AddWithValue("deleted_ids", actuallyDeletedIds);
+                     await using var reader = await cmd.ExecuteReaderAsync(ct);
+                     while (await reader.ReadAsync(ct))
+                     {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,43 @@
+
+The command exited with code 0.
+Output:
+
+[2026.09.13 00:17:13] CustomMod Perf: main thread blocked 1453 ms
+[2026.09.13 00:17:13] CustomMod Scope [blok 1453 ms]: jami 0 ms, 2 chaqiriq, 1 xil
+[2026.09.13 00:17:13] CustomMod Scope   0 ms / 2 chaqiriq : history:loadDeletedMessages
+[2026.09.13 00:17:13] CustomMod SQL [blok 1453 ms]: jami 31 ms, 15 chaqiriq, 15 xil
+[2026.09.13 00:17:13] CustomMod SQL   31 ms / 1 chaqiriq : SELECT COALESCE(SUM(size), 0) FROM media_index WHERE status 
+= 'present'
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : CREATE INDEX IF NOT EXISTS idx_tc_cached_at ON 
+text_cache(cached_at)
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : PRAGMA temp_store=MEMORY
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : PRAGMA journal_mode=WAL
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : SELECT version FROM schema_version WHERE rowid = 1
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : CREATE INDEX IF NOT EXISTS idx_activity_history_peer ON 
+activity_history(peer_id, observed_at DESC)
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : PRAGMA synchronous=NORMAL
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : CREATE TABLE IF NOT EXISTS activity_history (id INTEGER 
+PRIMARY KEY AUTOINCREMENT, peer_id TEXT NOT NULL, field TEXT NOT NULL, old_value TEXT, new_value TEXT, o...
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : CREATE TABLE IF NOT EXISTS actioned_messages (id INTEGER 
+PRIMARY KEY AUTOINCREMENT, peer_id TEXT, msg_id INTEGER, type TEXT, original_text TEXT, new_text TEXT, ...
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : PRAGMA cache_size=-8000
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : PRAGMA mmap_size=33554432
+[2026.09.13 00:17:13] CustomMod SQL   0 ms / 1 chaqiriq : CREATE TABLE IF NOT EXISTS text_cache (peer_id TEXT, msg_id 
+INTEGER, text TEXT, is_out INTEGER DEFAULT 0, msg_date INTEGER DEFAULT 0, cached_at INTEGER, PRIMARY...
+[2026.09.13 00:17:17] CustomMod: injected 15 deleted messages for peer 6700270485 | skipped: empty 1, foreign 0
+[2026.09.13 00:17:17] CustomMod Perf: RestoreDeletedChats took 403 ms
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 8574667763 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 8219561573 | skipped: empty 1, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 19 deleted messages for peer 5022666035 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 6309306083 | skipped: empty 13, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 241 deleted messages for peer 7815103103 | skipped: empty 6, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 5126355820 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 7227168281 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 6 deleted messages for peer 5977530626 | skipped: empty 4, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 6997313888 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 13 deleted messages for peer 8560257649 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 8872731248 | skipped: empty 0, foreign 0
+[2026.09.13 00:17:22] CustomMod: injected 1 deleted messages for peer 59472562 | skipped: empty 0, foreign 0
+
+
+

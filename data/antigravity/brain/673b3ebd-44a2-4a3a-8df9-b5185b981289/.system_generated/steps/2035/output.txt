@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\Oybek\.claude\projects\C--Users-Oybek-Documents-Projects-programming-Telegram-customsync-server               
+C:\Users\Oybek\.claude\projects\C--Users-Oybek-Documents-Projects-programming-Telegram-customsync-server\memory\feed...
+C:\Users\Oybek\.ssh\customsync-release                                                                                 
+C:\Users\Oybek\.ssh\customsync-release.pub                                                                             
+C:\Users\Oybek\agent-sync-vault\data\claude\projects\C--Users-Oybek-Documents-Projects-programming-Telegram-customsy...
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server                                               
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server-2026-09-07.bundle                             
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\CustomSync.sln                                
+
+
+

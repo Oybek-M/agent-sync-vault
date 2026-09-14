@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+At line:1 char:21
++ git add PROGRESS.md && git commit --amend --no-edit
++                     ~~
+The token '&&' is not a valid statement separator in this version.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : InvalidEndOfLine
+ 
+

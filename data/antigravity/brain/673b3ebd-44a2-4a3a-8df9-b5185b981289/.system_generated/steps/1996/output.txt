@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                                     LastWriteTime          Length
+--------                                                     -------------          ------
+C:\Users\Oybek\AppData\Roaming\Telegram Desktop\Telegram.exe 9/11/26 02:53:51 PM 218736168
+
+
+

@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Host=localhost;Port=5432;Database=customsync;Username=customsync;Password=hJ66v9e6BZgHHdbanCQgUGaM9wG9bVB3
+

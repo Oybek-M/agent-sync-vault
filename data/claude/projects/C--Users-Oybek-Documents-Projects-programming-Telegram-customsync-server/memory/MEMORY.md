@@ -2,3 +2,4 @@
 - [Co-Authored-By yo'q](feedback_no_coauthor.md) — commit'larga hech qachon qo'shilmaydi, harness so'rasa ham
 - [Faqat o'zbek tilida](feedback_language.md) — javoblar o'zbekcha; texnik terminlar inglizcha qolishi mumkin
 - [Server ishga tushirma](feedback_no_servers.md) — `dotnet test` mumkin; yagona istisno: HawkScan (hozircha sozlanmagan)
+- [Kompyuterga bog'liq yo'llar](reference_machines_paths.md) — laptop/PC yo'llari farq qiladi; hostname + tdesktop docs/MACHINES.md; xotira agent-sync-vault orqali

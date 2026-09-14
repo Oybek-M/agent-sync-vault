@@ -1,0 +1,38 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -186,7 +186,15 @@
+             .Where(p => p.Enabled)
+             .ToListAsync(ct);
+ 
+-        var minDays = await _settings.GetIntAsync("retention.min_days", ct);
++        var minDays = 30;
++        try
++        {
++            minDays = await _settings.GetIntAsync("retention.min_days", ct);
++        }
++        catch (KeyNotFoundException)
++        {
++            minDays = 30;
++        }
+         if (minDays <= 0) minDays = 30;
+ 
+         var settingsDays = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+@@ -193,6 +193,13 @@
+         {
+-            var d = await _settings.GetIntAsync($"retention.{k}_days", ct);
+-            if (d > 0) settingsDays[$"retention.{k}_days"] = d;
++            try
++            {
++                var d = await _settings.GetIntAsync($"retention.{k}_days", ct);
++                if (d > 0) settingsDays[$"retention.{k}_days"] = d;
++            }
++            catch (KeyNotFoundException)
++            {
++                // Standart sozlama hali mavjud bo'lmasa o'tkazib yuboramiz
++            }
+         }
+ 
+         // 🔴 QOIDA 1: HAR BIR nomzod RetentionEvaluator.Evaluate dan o'tkaziladi
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,29 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(16,73): error CS1503: Argument 2: cannot convert from 'System.Threading.CancellationToken' to 'bool' [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(16,14): error CS8130: Cannot infer the type of implicitly-typed deconstruction variable 'manifest'. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(16,24): error CS8130: Cannot infer the type of implicitly-typed deconstruction variable 'records'. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(16,33): error CS8130: Cannot infer the type of implicitly-typed deconstruction variable 'blobs'. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(20,23): error CS8130: Cannot infer the type of implicitly-typed deconstruction variable 'hash'. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(20,29): error CS8130: Cannot infer the type of implicitly-typed deconstruction variable 'content'. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs(659,21): error CS0103: The name 'ArchiveLocation' does not exist in the current context [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+
+Build FAILED.
+
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(16,73): error CS1503: Argument 2: cannot convert from 'System.Threading.CancellationToken' to 'bool' [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(16,14): error CS8130: Cannot infer the type of implicitly-typed deconstruction variable 'manifest'. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(16,24): error CS8130: Cannot infer the type of implicitly-typed deconstruction variable 'records'. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(16,33): error CS8130: Cannot infer the type of implicitly-typed deconstruction variable 'blobs'. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(20,23): error CS8130: Cannot infer the type of implicitly-typed deconstruction variable 'hash'. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\InterchangeService.cs(20,29): error CS8130: Cannot infer the type of implicitly-typed deconstruction variable 'content'. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\PurgeService.cs(659,21): error CS0103: The name 'ArchiveLocation' does not exist in the current context [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+    0 Warning(s)
+    7 Error(s)
+
+Time Elapsed 00:00:04.13
+

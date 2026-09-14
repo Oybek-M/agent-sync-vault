@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+commit 7e9add8079db03b38ccfcc3b0b2d65437eda73ea
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Sun Sep 13 23:45:09 2026 +0500
+
+    Implement two-phase safe purge service with strict safety invariants
+    
+    Plan 04 Task 6: Implement two-phase safe purge mechanism to prevent
+    silent data loss, unverified data destruction, and premature blob removal.
+    
+    - Evaluates candidates per-record using RetentionEvaluator.Evaluate to preserve
+      never_delete protection and respect policy precedence.
+    - Strictly excludes kind = 'tombstone' records to preserve sync invariants.
+    - Deletes exact archived versions via (record_id, observed_at, device_id)
+      to prevent race conditions where a push supersedes records between read
+      and delete.
+    - Manages orphaned media safely: marks orphaned_at only for blobs linked to
+      actually deleted records; purges blobs only after a 24-hour quarantine;
+      clears orphaned_at if ExistsAsync is called; deletes files from disk strictly
+      after database transaction commits.
+    - Builds archives to temporary disk files, verifies with CmxReader and checks
+      SHA-256 against targets before performing any deletions.
+    - Defers deletions for targets requiring explicit confirmation until ConfirmAsync.
+    - Adds 11 comprehensive safety tests in PurgeSafetyTests covering all failure modes.
+

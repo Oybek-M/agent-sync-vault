@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 432.44         44.38 FileSystem    C:\                                                TBuild\tdesktop
+
+
+

@@ -1,0 +1,5 @@
+Found 4 results
+PullResponse.cs
+PushOutcome.cs
+RecordKind.cs
+SyncRecord.cs

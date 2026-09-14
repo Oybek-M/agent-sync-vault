@@ -1,0 +1,25 @@
+
+The command exited with code 0.
+Output:
+commit 388d6f43b9d99a71b062dd5a6ee6ba8199a59a92
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Mon Sep 14 00:36:21 2026 +0500
+
+    fix(storage): address Plan 04 Task 6 review findings (K1-K3, T1-T3)
+    
+    - K1: Re-evaluate retention policies against current DB state in ConfirmAsync
+      via FilterMatchedRecordsAsync to ensure newly added never_delete or modified
+      policies protect records during prolonged confirmation windows.
+    - K2: Eliminate race condition in orphan media sweeping by combining check
+      and delete into an atomic DELETE ... NOT EXISTS query under a short
+      LOCK TABLE record_media IN SHARE MODE transaction in SweepOrphanedMediaAsync.
+    - K3: Prevent candidate starvation in PurgeService by keyset pagination
+      (received_at, seq) scanning up to MaxScanLimit to find eligible records.
+    - T1: Add unit test verifying that policy resolution priorities prevent
+      lower-priority policies from deleting records won by higher-priority ones.
+    - T2: Add unit test verifying that archived CMX files contain all referenced
+      media blobs with matching bytes, nonces, and sizes, and properly report MissingMedia.
+    - T3: Extract VerifyArchiveRecordCount and add unit test validating count mismatch detection.
+    - Add stream seek fallback, atomic run status updates, failure status recording,
+      and test isolation cleanup in finally blocks.
+

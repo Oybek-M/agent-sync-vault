@@ -1,0 +1,5 @@
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\DeviceAuthTests.cs","LineNumber":16,"LineContent":"        await settings.EnsureDefaultsAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\SettingsServiceTests.cs","LineNumber":20,"LineContent":"        await service.EnsureDefaultsAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\SettingsServiceTests.cs","LineNumber":31,"LineContent":"        await service.EnsureDefaultsAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\SettingsServiceTests.cs","LineNumber":57,"LineContent":"        await service.EnsureDefaultsAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\SettingsServiceTests.cs","LineNumber":74,"LineContent":"        await service.EnsureDefaultsAsync();"}

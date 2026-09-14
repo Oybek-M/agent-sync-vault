@@ -1,0 +1,1 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\application.cpp","LineNumber":355,"LineContent":"\t\t\tLOG((\"CustomMod Perf: main thread blocked %1 ms\").arg(late));"}

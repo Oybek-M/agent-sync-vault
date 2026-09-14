@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+4758c6ea4d docs: mark plan A2 implemented (46daed5fa3), awaiting build
+46daed5fa3 CustomMod sync: skip idle cycles without SQL (stage 3, client-only)
+8aeb876832 docs: 2026-09-13 stabil holat belgisi, build/sinov jadvali va peak performance rejasi
+06da91da35 perf: global texnik xizmat bir marta va to'liq fon oqimida
+d054d03a7b docs: 2-bosqich natijasi -- navbat bajarildi, tranzaksiya 4-bosqichga ko'chdi
+7ee739b265 perf: fon texnik xizmati uchun yagona ketma-ket navbat (2-bosqich)
+852d7d6f37 docs: startdagi qotish tashxisi, tuzatishlar va sync izolyatsiyasi rejasi
+f143015a1d perf(sync): WebSocket xabarnomasi start oynasini chetlab o'tmasin + bo'sh interval
+009d3c7a21 perf: qolgan 2 xavfli qism ham yopildi -- sync birinchi sikli va checkpoint
+d689e15b8d perf: qolgan texnik xizmat ishlari ham start oynasidan chiqarildi
+

@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+applied migrations: ['20260826114427_InitialSchema', '20260827090832_AddAuthorizationRoles', '20260827105132_AddAuditActorDeviceId', '20260828113126_AddTombstoneTarget', '20260828120258_AddTombstoneTargetIndex', '20260828122635_AddMediaUploadedByDevice', '20260903120339_AddReleases', '20260910070021_AddRetentionPolicies', '20260913182035_AddArchiveRunsAndOrphanedMedia']
+archive_runs exists: [('archive_runs',)]
+

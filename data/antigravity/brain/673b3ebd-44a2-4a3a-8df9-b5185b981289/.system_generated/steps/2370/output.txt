@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is up to date with 'origin/Oybek'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   src/CustomSync.Api/Program.cs
+	modified:   src/CustomSync.Core/Interchange/CmxReader.cs
+	modified:   src/CustomSync.Core/Interchange/CmxWriter.cs
+	modified:   src/CustomSync.Data/Entities/MediaBlobEntity.cs
+	modified:   src/CustomSync.Data/Migrations/SyncDbContextModelSnapshot.cs
+	modified:   src/CustomSync.Data/SyncDbContext.cs
+	modified:   src/CustomSync.Services/MediaService.cs
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	src/CustomSync.Data/Entities/ArchiveRunEntity.cs
+	src/CustomSync.Data/Migrations/20260913182035_AddArchiveRunsAndOrphanedMedia.Designer.cs
+	src/CustomSync.Data/Migrations/20260913182035_AddArchiveRunsAndOrphanedMedia.cs
+	src/CustomSync.Services/Storage/PurgeService.cs
+	tests/CustomSync.Tests/PurgeSafetyTests.cs
+
+no changes added to commit (use "git add" and/or "git commit -a")
+

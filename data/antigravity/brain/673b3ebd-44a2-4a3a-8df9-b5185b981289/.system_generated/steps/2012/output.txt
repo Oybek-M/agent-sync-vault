@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+   Id ProcessName Path                                         StartTime          
+   -- ----------- ----                                         ---------          
+20488 Telegram    C:\Users\Oybek\Pictures\Release\Telegram.exe 9/13/26 12:17:12 AM
+
+
+

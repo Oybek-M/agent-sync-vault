@@ -1,0 +1,36 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\Interchange\CmxReader.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -17,7 +17,7 @@
+         CmxManifest Manifest,
+         IReadOnlyList<SyncRecord> Records,
+         IReadOnlyDictionary<string, byte[]> Media)> ReadAsync(
+-            Stream input, CancellationToken ct = default)
++            Stream input, bool readMedia = true, CancellationToken ct = default)
+     {
+         using var zip = new ZipArchive(input, ZipArchiveMode.Read, leaveOpen: true);
+ 
+@@ -49,12 +49,15 @@
+         }
+ 
+         var media = new Dictionary<string, byte[]>();
+-        foreach (var entry in zip.Entries.Where(e => e.FullName.StartsWith("media/")))
+-        {
+-            await using var stream = entry.Open();
+-            using var buffer = new MemoryStream();
+-            await stream.CopyToAsync(buffer, ct);
+-            media[entry.Name] = buffer.ToArray();
++        if (readMedia)
++        {
++            foreach (var entry in zip.Entries.Where(e => e.FullName.StartsWith("media/")))
++            {
++                await using var stream = entry.Open();
++                using var buffer = new MemoryStream();
++                await stream.CopyToAsync(buffer, ct);
++                media[entry.Name] = buffer.ToArray();
++            }
+         }
+ 
+         return (manifest, records, media);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

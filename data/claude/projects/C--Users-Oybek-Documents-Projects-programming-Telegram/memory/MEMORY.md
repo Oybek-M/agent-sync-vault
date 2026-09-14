@@ -25,10 +25,12 @@
 - [⚠️ Build daraxti C:\TBuild ga ko'chdi](project_build_tree_moved.md) — 2026-08-14: repo endi `C:\TBuild\tdesktop` (eski yo'ldagi bo'sh joy prepare.py ni buzardi). Eski yo'llar eskirgan.
 - [AntiDelete matn xabar bug (A13)](project_antidelete_text_bug.md) — KRITIK, 2026-08-13: shaxsiy chatda matnli xabar o'chirilganda AntiDelete saqlab qololmadi. Investigatsiya hali BOSHLANMAGAN, root cause noma'lum.
 - [Media backup + eksport v3](project_media_backup_export.md) — 2026-08-15: 14 vazifa kodi tayyor, 11 LOKAL commit (push yo'q), build+sinov qoldi. 3 ta haqiqiy xato yo'l-yo'lakay tuzatildi.
-- [Loyiha yo'nalishlari holati](project_track_status.md) — A=tdesktop build kutmoqda, C=customsync-server FAOL (01b Task 6 keyingi). Always-on capture (TDLib) = plan 05, hali qurilmagan.
+- [Loyiha yo'nalishlari holati](project_track_status.md) — 09-14: tdesktop keyingisi A5 (peak perf reja); customsync-server keyingisi plan 04 Task 7
 - [Account Isolation v10](project_account_isolation_v10.md) — ✅ TUGALLANDI 2026-08-28. Multi-akkaunt DB izolyatsiyasi + arvoh yozuvlar tuzatildi (Akam: 218→15). activity_history ataylab filtrlanmaydi (§0.13).
 - [DB buzilishi 2026-08-27](project_db_corruption_20260827.md) — EnsureArchiveLayout begona WAL/SHM ni ko'chirib bazani buzgan; tuzatildi, 272k yozuv tiklandi. v10 migratsiyasi aybdor emas edi.
 - [tdesktop katta partiya — build kutilmoqda](project_a16_activity_gaps.md) — A17/A14/A18/A19/A20/UX-7tab kodda tayyor (2026-09-01). Sxema v13. Gemini diffini tekshirish usuli ham shu yerda.
 - [☠️ tdata downgrade xavfi](feedback_tdata_downgrade_hazard.md) — Eski build ni yangi tdata ustiga tushirish key_datas ni qayta yozadi va BARCHA akkauntlarni yo'qotadi (2026-09-11 da sodir bo'ldi).
 - [🔴 Akkauntlar aralashuvi 2026-09-11](project_account_misattribution_20260911.md) — Saqlangan xabarlar boshqa akkauntlarga yozilgan: DB qo'lda tuzatildi (6279 qator, undo bor), 5 ta ildiz sabab 14f5d0c0a8 da yopildi. Build+sinov O'TDI (3 chat tiklandi). 7.2.7 relizi to'xtatildi (VPS tekshirilmagan) — avval startdagi qotish va boshqa muammolar tuzatiladi. PAUZADA.
-- [✅ Startdagi qotish 2026-09-12](project_startup_freeze_20260912.md) — ~69 s -> ~1.9 s. Sabab so'rovlarda emas, bitta SQLite ulanishidagi raqobatda edi (374 ms lik so'rov 37 927 ms bo'lgan). Avto-zaxira har startda ishlardi.
+- [✅ Startdagi qotish 2026-09-12](project_startup_freeze_20260912.md) — ~69 s -> ~1.5 s. Sabab: bitta SQLite ulanishidagi raqobat (avto-zaxira har startda). Stabil tag custommod-stable-20260913; keyingi reja plans/2026-09-13-peak-performance-and-stability-plan.md.
+- [Sessiya har loyiha uchun](feedback_session_per_project.md) — 09-15 dan har loyiha FAQAT o'z sessiyasida (09-14 dagi birgalikdagi istisno yopildi)
+- [Kompyuterlar va yo'llar](reference_machines_paths.md) — laptop/PC; avval hostname, yo'llar <tdesktop>/docs/MACHINES.md dan (xotiradagi yo'llar laptop'niki)
