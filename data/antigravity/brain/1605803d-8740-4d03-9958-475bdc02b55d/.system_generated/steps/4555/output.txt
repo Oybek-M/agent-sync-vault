@@ -1,0 +1,15 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdAuthenticator.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -81,8 +81,7 @@
+                 return "closed";
+ 
+             case "WaitRegistration":
+-                // BROKEN for break d: accept waitRegistration instead of refusing
+-                return "registration_accepted";
++                throw new InvalidOperationException("Registration is not supported: this flow never creates a new account.");
+ 
+             default:
+                 throw new InvalidOperationException($"Unsupported authorization state: '{typeStr}'. Cannot proceed.");
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

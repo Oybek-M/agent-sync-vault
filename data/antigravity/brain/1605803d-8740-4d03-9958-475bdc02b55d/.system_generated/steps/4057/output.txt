@@ -1,0 +1,18 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4055
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4055.log
+Log output:
+<truncated 112 lines>
+customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 377
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.ArchiveJobTests.Test9_Manual_target_over_two_days_stages_once_and_skips_day_two [19 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Services.Storage.ArchiveJobRunner.RunOnceAsync(DateTime nowUtc, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs:line 27
+   at CustomSync.Tests.ArchiveJobTests.Test9_Manual_target_over_two_days_stages_once_and_skips_day_two() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 606
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:    12, Passed:     1, Skipped:     0, Total:    13, Duration: 273 ms - CustomSync.Tests.dll (net8.0)
+
+Last progress: 12s ago

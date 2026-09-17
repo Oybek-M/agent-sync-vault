@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+d26af0cd8f docs(custommod): document B1, B2 measurements and B3 ActivityCacheLoad timing
+ee4b9ec9dc feat(tools): add safe standalone cleanup script for legacy account_id = 0 rows (B2)
+837ce8f234 fix(custommod): safe readInboxTill handling for injected deleted messages (B1)
+6fdc05c80d docs: A6 prompti (readInboxTill, legacy account_id=0, ActivityCacheLoad)
+

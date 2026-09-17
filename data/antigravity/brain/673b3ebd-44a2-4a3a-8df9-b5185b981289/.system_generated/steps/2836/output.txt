@@ -1,0 +1,12 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\sandbox.cpp","LineNumber":284,"LineContent":"\t\tconst auto value = qEnvironmentVariable(name);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\sandbox.cpp","LineNumber":360,"LineContent":"\tif (qEnvironmentVariableIsSet(\"XDG_ACTIVATION_TOKEN\")) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\test\\test_agent.cpp","LineNumber":34,"LineContent":"\tconst auto value = qEnvironmentVariable(\"TDESKTOP_TEST_SCALE\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\test\\test_runner.cpp","LineNumber":51,"LineContent":"\tconst auto value = qEnvironmentVariable(\"TDESKTOP_TEST_WATCHDOG\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\test\\test_log.cpp","LineNumber":74,"LineContent":"\t\tconst auto value = qEnvironmentVariable(\"TDESKTOP_TEST_EVIDENCE_DIR\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\platform\\linux\\specific_linux.cpp","LineNumber":468,"LineContent":"\tstatic const auto DisabledByEnv = !qEnvironmentVariableIsEmpty("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\platform\\linux\\specific_linux.cpp","LineNumber":594,"LineContent":"\t\t\t+ qEnvironmentVariable(\"SNAP_INSTANCE_NAME\")"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\platform\\linux\\specific_linux.cpp","LineNumber":731,"LineContent":"\t\t\treturn qEnvironmentVariable(\"FLATPAK_ID\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\platform\\linux\\specific_linux.cpp","LineNumber":735,"LineContent":"\t\t\treturn qEnvironmentVariable(\"SNAP_INSTANCE_NAME\")"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\platform\\linux\\specific_linux.cpp","LineNumber":750,"LineContent":"\tif (!qEnvironmentVariableIsSet(\"XDG_ACTIVATION_TOKEN\")"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\platform\\linux\\specific_linux.cpp","LineNumber":751,"LineContent":"\t\t\u0026\u0026 qEnvironmentVariableIsSet(\"DESKTOP_STARTUP_ID\")) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\platform\\linux\\specific_linux.cpp","LineNumber":854,"LineContent":"\t\t? u\"snap.%1.\"_q.arg(qEnvironmentVariable(\"SNAP_INSTANCE_NAME\"))"}

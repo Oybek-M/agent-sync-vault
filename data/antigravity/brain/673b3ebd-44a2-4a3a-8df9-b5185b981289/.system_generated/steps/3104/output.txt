@@ -1,0 +1,10 @@
+
+The command exited with code 1.
+Output:
+=== 1. actioned_messages by type where account_id = 0 ===
+Traceback (most recent call last):
+  File "C:\Users\Oybek\.gemini\antigravity\brain\673b3ebd-44a2-4a3a-8df9-b5185b981289\scratch\analyze_legacy.py", line 17, in <module>
+    min_date = datetime.fromtimestamp(min_ts).strftime('%Y-%m-%d %H:%M:%S') if min_ts else 'None'
+               ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: argument must be int or float, not str
+

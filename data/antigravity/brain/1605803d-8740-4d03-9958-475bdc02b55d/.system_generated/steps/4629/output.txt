@@ -1,0 +1,34 @@
+
+The command exited with code 0.
+Output:
+commit 02c3a9dc2df2c98623b3c5b12187e6854f76d088
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Thu Sep 17 07:21:54 2026 +0500
+
+    Implement Plan 05 Task 2: TDLib authenticator, preflight checks, and log redaction
+    
+    Add TdAuthenticator state machine, CapturePreflight system checks, and TdRedactor credential sanitizer.
+    
+    - Implement TdAuthenticator driving updateAuthorizationState for waitTdlibParameters (with use_secret_chats=false, message database caching), waitPhoneNumber, waitCode, and waitPassword.
+    - Support both interactive (--login) console mode and non-interactive headless mode, refusing unauthorized sessions with instructions to run --login on the VPS.
+    - Reject waitRegistration (account creation disallowed) and unknown/future states loudly naming the state.
+    - Add CapturePreflight verifying native library loadability, ApiId/ApiHash presence without leaking secrets, and database/files directories write permissions.
+    - Implement TdRedactor scrubbing sensitive values (api_hash, phone_number, code, password, recovery_code, email_address, authentication_code) while preserving JSON keys and nested structure.
+    - Add CaptureAuthTests, CapturePreflightTests, and CaptureRedactionTests verified against deliberate breaks.
+    - Update PROGRESS.md with Plan 05 Task 1-2 details and required owner setup steps.
+
+commit 2fca499bc1372eb3d85e7fdd2e8ba93839204689
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Wed Sep 16 23:13:58 2026 +0500
+
+    Implement Plan 05 Task 1: TDLib interop and TdClient request correlation
+    
+    Add CustomSync.Capture worker service project, direct TDLib C-API P/Invoke interop, and client request-response correlation.
+    
+    - Create CustomSync.Capture targeting net8.0 worker with Microsoft.Data.Sqlite 8.0.* and CustomSync.Core reference.
+    - Configure TdJsonInterop with NativeLibrary.SetDllImportResolver to resolve tdjson dynamically from configured Telegram:TdJsonPath or system path without requiring build-time native binaries.
+    - Marshal strings using explicit UTF-8 allocation and immediate PtrToStringUTF8 copy to ensure thread safety and avoid text corruption.
+    - Implement ITdTransport abstraction and TdClient correlating outgoing requests via @extra over a dedicated single receive thread.
+    - Handle request timeouts with immediate pending dictionary cleanup to prevent unbounded memory growth, and translate TDLib errors into TdException.
+    - Add CaptureClientTests covering concurrency, update dispatching, error translation, timeout cleanup, and disposal idempotency.
+

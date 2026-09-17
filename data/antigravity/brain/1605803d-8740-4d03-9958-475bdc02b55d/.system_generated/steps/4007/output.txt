@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+Updated AuditTests.cs
+Updated KeyWrapTests.cs
+Updated HealthTests.cs
+Updated AuthorizationTests.cs
+Updated NotifyTests.cs
+Updated InterchangeTests.cs
+Updated SyncEndpointsTests.cs
+Updated MediaEndpointsTests.cs
+Updated DeviceEndpointsTests.cs
+Updated StatsTests.cs
+Updated ReleaseUploadTests.cs
+

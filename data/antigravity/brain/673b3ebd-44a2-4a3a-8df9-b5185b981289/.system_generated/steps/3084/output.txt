@@ -1,0 +1,5 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_saved_sublist.h","LineNumber":150,"LineContent":"\tvoid setUnreadCount(std::optional\u003cint\u003e count);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_replies_list.h","LineNumber":104,"LineContent":"\tvoid setUnreadCount(std::optional\u003cint\u003e count);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.h","LineNumber":240,"LineContent":"\tvoid setUnreadCount(int newUnreadCount);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\ui\\widgets\\chat_filters_tabs_slider.h","LineNumber":40,"LineContent":"\tvoid setUnreadCount(int index, int unreadCount, bool muted);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\ui\\controls\\jump_down_button.h","LineNumber":18,"LineContent":"\tvoid setUnreadCount(int unreadCount);"}

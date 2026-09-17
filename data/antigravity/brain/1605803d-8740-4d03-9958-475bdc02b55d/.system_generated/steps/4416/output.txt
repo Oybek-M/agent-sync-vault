@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+The template "Worker Service" was created successfully.
+
+Processing post-creation actions...
+Restoring C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj:
+  Determining projects to restore...
+  Restored C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj (in 2.94 sec).
+Restore succeeded.
+
+
+

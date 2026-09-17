@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Reference `..\..\src\CustomSync.Capture\CustomSync.Capture.csproj` added to the project.
+

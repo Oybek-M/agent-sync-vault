@@ -1,0 +1,34 @@
+
+The command exited with code 0.
+Output:
+Telegram/SourceFiles/custom_db.cpp:61:// Kod nuqtalari (PerfScope) uchun alohida registr: nom -> chaqiriq + vaqt.
+Telegram/SourceFiles/custom_db.cpp:867:void PerfNote(const char *name, qint64 ns) {
+Telegram/SourceFiles/custom_db.cpp:1139:    PerfScope perf("db:GetOriginalTextBeforeEdit");
+Telegram/SourceFiles/custom_db.cpp:1600:    PerfScope perf("db:GetEditHistory");
+Telegram/SourceFiles/custom_db.h:32:void PerfNote(const char *name, qint64 ns);
+Telegram/SourceFiles/custom_db.h:55:// Yoqilmagan bo'lsa: sqlite3_trace_v2 o'rnatilmaydi, PerfScope taymer
+Telegram/SourceFiles/custom_db.h:66:struct PerfScope {
+Telegram/SourceFiles/custom_db.h:67:	explicit PerfScope(const char *name) : _name(name) {
+Telegram/SourceFiles/custom_db.h:72:	~PerfScope() {
+Telegram/SourceFiles/custom_db.h:74:			PerfNote(_name, _timer.nsecsElapsed());
+Telegram/SourceFiles/custom_db.h:77:	PerfScope(const PerfScope &) = delete;
+Telegram/SourceFiles/custom_db.h:78:	PerfScope &operator=(const PerfScope &) = delete;
+docs/MEMORY.md:400:| T43 | (2026-09-12) Startda ~30-37 soniyalik qotish, oyna "not responding" | Sabab so'rovlarda emas, RAQOBATDA: avto-zaxira HAR startda +5 s da ishlab, 62 MB bazani nusxalardi (`RecentBackupExists()` yo'q edi). Bo'sh mashinada 374 ms lik so'rov ilovada 37 927 ms bo'lgan. Zaxira start+3 daq va 24 soatda bir; `ReconcileMediaIndex`/`CompactActivityHistory`/MediaQuota skaneri start+90 s; sync birinchi sikli +90 s; `wal_checkpoint` PASSIVE. Natija ~69 s -> ~1.9 s. Topilishi: `sqlite3_trace_v2` profayler + `CustomDB::PerfScope`. Commitlar `7c8479b441`..`f143015a1d`; `superpowers/specs/2026-09-12-startup-freeze-diagnosis.md` |
+docs/superpowers/PROJECTS.md:32:(`PerfScope`, SQL profayler) issiq yo'llardan olish -> build -> start
+docs/superpowers/PROJECTS.md:89:`sqlite3_trace_v2` SQL profayleri + `CustomDB::PerfScope` nuqta registri,
+docs/superpowers/PROJECTS.md:120:**🟡 Tozalash:** o'lchov kodi (profayler + `PerfScope`) hali kodda va har
+docs/superpowers/plans/2026-09-13-peak-performance-and-stability-plan.md:119:- [ ] SQL profayler (`sqlite3_trace_v2`) va `PerfScope` registri har
+docs/superpowers/plans/2026-09-13-peak-performance-and-stability-plan.md:121:      `PerfScope` larni olib tashlash (`history.cpp`, `history_item.cpp`,
+docs/superpowers/plans/A5-A4plus-prompt.md:110:- `CustomDB::PerfScope` (RAII, `custom_db.h` ~53) har chaqiriqda
+docs/superpowers/plans/A5-A4plus-prompt.md:111:  `PerfNote` -> `QMutexLocker(&gProfMutex)` + `QHash` yangilash. 09-12
+docs/superpowers/plans/A5-A4plus-prompt.md:120:    LOKAL `struct PerfScope` (statik hisoblagich + har 200-chaqiriqda LOG)
+docs/superpowers/plans/A5-A4plus-prompt.md:135:   - `PerfScope` konstruktor/destruktori taymer ham ishga tushirmaydi,
+docs/superpowers/plans/A5-A4plus-prompt.md:139:2. **Eng issiq yo'llardagi `PerfScope` larni butunlay olib tashlang:**
+docs/superpowers/plans/A5-A4plus-prompt.md:143:   `struct PerfScope` (+ uning `QElapsedTimer` include'i endi kerak
+docs/superpowers/plans/A5-A4plus-prompt.md:156:- `git grep -n "PerfScope\|PerfNote"` natijasini hisobotga qo'ying va
+docs/superpowers/plans/A5-A4plus-prompt.md:179:  yo'li va sababi, commit'lar, qolgan `PerfScope` ro'yxati, kutilgan log.
+docs/superpowers/specs/2026-09-12-startup-freeze-diagnosis.md:61:2. **Nuqta registri** — `CustomDB::PerfScope` / `PerfNote`. Nomlangan kod
+docs/superpowers/specs/2026-09-12-startup-freeze-diagnosis.md:348:O'lchov kodi (**SQL profayler + `PerfScope` registri**) hali kodda va
+docs/superpowers/specs/2026-09-12-startup-freeze-diagnosis.md:351:(`gProfile`, `gScopes`, `DumpSqlProfile`, `PerfNote`), `custom_db.h`
+docs/superpowers/specs/2026-09-12-startup-freeze-diagnosis.md:352:(`PerfScope`), `core/application.cpp` (watchdog dumpi),
+

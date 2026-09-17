@@ -1,0 +1,1 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":3772,"LineContent":"HistoryItem *History::lastServerMessage() const {"}

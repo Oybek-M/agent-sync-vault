@@ -1,0 +1,32 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\PROGRESS.md. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -227,11 +227,21 @@
+   tmpfs (RAM); deploy'da staging diskiga ko'chirishni o'ylang.
+ - `SweepOrphanedMediaAsync` public — Task 7 uni purge'dan mustaqil
+   chaqirishi kerak (aks holda karantindagi bloblar faqat mos yozuv
+-  topilgan run'da tozalanadi).
+-
+----
+-
+-## 2. 🔴 KEYINGI QADAM — plan 05
++  ### Plan 05 — Always-on capture service 🟡 JARAYONDA (2/10)
++
++| Task | Commit | Natija | Tekshiruvda topilgan va tuzatilgan |
++|---|---|---|---|
++| 1 — TDLib interop va TdClient | `2fca499` | `CustomSync.Capture` worker service, `TdJsonInterop`, `NativeLibrary.SetDllImportResolver`, `ITdTransport`, `TdClient` (@extra correlation, timeout cleanup, TDLib error handling); 5 test | Native library mavjud bo'lmaganda ham build/test o'tishi ta'minlandi; timeout'da pending so'rovlar tozalanadi |
++| 2 — Autentifikatsiya, preflight va redaction | (hozirgi) | `TdAuthenticator` (interaktiv va xizmat rejimlari), `CapturePreflight`, `TdRedactor` (maxfiy ma'lumotlarni yashirish); 10 test (jami 15 ta capture testi, 184 umumiy test) | 1) `waitRegistration` va notanish holatlarda xatolik bilan to'xtash; 2) `use_secret_chats = false`; 3) maxfiy qiymatlarni loglarda hech qachon chiqarmaslik; 4) 7 ta ataylab buzish (a–g) tekshirildi |
++
++> ⚠️ **Muhim eslatma:** Capture xizmati egasi (owner) quyidagilarni bajarmaguncha VPS'da ishlay olmaydi:
++> 1) `libtdjson.so` kutubxonasini taqdim etish (prebuilt package, VPS'da build, yoki Docker orqali);
++> 2) `api_id` va `api_hash` ni `appsettings.Production.json` ga kiritish;
++> 3) VPS konsolida bir martalik `dotnet run --project src/CustomSync.Capture -- --login` orqali autentifikatsiyadan o'tish.
++
++---
++
++## 2. 🔴 KEYINGI QADAM — plan 05 Task 3 (MessageCache)
+ 
+ ### Kelishilgan tartib (2026-09-09)
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

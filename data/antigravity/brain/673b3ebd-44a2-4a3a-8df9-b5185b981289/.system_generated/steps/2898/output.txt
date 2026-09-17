@@ -1,0 +1,53 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_db.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -312,26 +312,27 @@
+ 
+     gInitialized = true;
+ 
+-    // T43/diag: SQL profayler. Har bir bajarilgan so'rovning sarflagan vaqti
+-    // so'rov matni bo'yicha yig'iladi; qotish tugashi bilan (stall watchdog)
+-    // eng qimmat so'rovlar log'ga chiqadi. Taxmin qilmaslik uchun kerak --
+-    // kesh tuzatishlari qotishni olib tashlamagach, aybdorni SHU ko'rsatadi.
+-    sqlite3_trace_v2(gDb, SQLITE_TRACE_PROFILE, [](
+-            unsigned type,
+-            void *ctx,
+-            void *stmt,
+-            void *elapsed) -> int {
+-        Q_UNUSED(ctx);
+-        if (type != SQLITE_TRACE_PROFILE || !stmt || !elapsed) return 0;
+-        const auto ns = *static_cast<sqlite3_int64*>(elapsed);
+-        const char *sql = sqlite3_sql(static_cast<sqlite3_stmt*>(stmt));
+-        if (!sql) return 0;
+-        QMutexLocker locker(&gProfMutex);
+-        auto &entry = gProfile[QString::fromUtf8(sql)];
+-        entry.calls += 1;
+-        entry.totalNs += ns;
+-        return 0;
+-    }, nullptr);
++    // T43/diag: SQL profayler faqat CUSTOMMOD_PROFILE=1 bo'lganda o'rnatiladi.
++    // Har bir bajarilgan so'rovning sarflagan vaqti so'rov matni bo'yicha yig'iladi;
++    // qotish tugashi bilan (stall watchdog) eng qimmat so'rovlar log'ga chiqadi.
++    if (ProfilingEnabled()) {
++        sqlite3_trace_v2(gDb, SQLITE_TRACE_PROFILE, [](
++                unsigned type,
++                void *ctx,
++                void *stmt,
++                void *elapsed) -> int {
++            Q_UNUSED(ctx);
++            if (type != SQLITE_TRACE_PROFILE || !stmt || !elapsed) return 0;
++            const auto ns = *static_cast<sqlite3_int64*>(elapsed);
++            const char *sql = sqlite3_sql(static_cast<sqlite3_stmt*>(stmt));
++            if (!sql) return 0;
++            QMutexLocker locker(&gProfMutex);
++            auto &entry = gProfile[QString::fromUtf8(sql)];
++            entry.calls += 1;
++            entry.totalNs += ns;
++            return 0;
++        }, nullptr);
++    }
+ 
+     // Performance pragmas:
+     // WAL mode: readers don't block writers and vice versa.
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

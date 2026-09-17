@@ -1,0 +1,27 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\history\history.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -2638,7 +2638,6 @@
+ }
+ 
+ MsgId History::inboxReadTillId() const {
+-	CustomDB::PerfScope perf("history:inboxReadTillId");
+ 	MsgId result = _inboxReadBefore.value_or(1) - 1;
+ 	if (CustomSettings::GhostMode()) {
+ 		qint64 ghostRead = CustomDB::GetGhostRead(CustomDB::Key(session(), peer->id));
+@@ -2653,7 +2653,6 @@
+ }
+ 
+ HistoryItem *History::lastAvailableMessage() const {
+-	CustomDB::PerfScope perf("history:lastAvailableMessage");
+ 	const_cast<History*>(this)->loadDeletedMessages();
+ 	return isEmpty() ? nullptr : blocks.back()->messages.back()->data().get();
+ }
+@@ -2660,5 +2660,4 @@
+ int History::unreadCount() const {
+-	CustomDB::PerfScope perf("history:unreadCount");
+ 	if (CustomSettings::GhostMode()) {
+ 		if (_ghostReadTillId > 0 && _ghostReadTillId >= _topMessageId.bare) {
+ 			return 0;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

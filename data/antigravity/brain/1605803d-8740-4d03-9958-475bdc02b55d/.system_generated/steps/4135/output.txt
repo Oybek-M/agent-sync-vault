@@ -1,0 +1,13 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -176,6 +176,7 @@
+         var manualTarget = new ManualDownloadTarget(_stagingDir);
+         services.AddSingleton(manualTarget);
+         services.AddSingleton<IArchiveTarget>(manualTarget);
++        services.AddScoped<IArchiveTarget>(sp => new PoisoningTarget(sp));
+ 
+         if (extraTargets != null)
+         {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

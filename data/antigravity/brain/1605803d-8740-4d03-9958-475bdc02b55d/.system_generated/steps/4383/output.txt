@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'src/CustomSync.Services/Storage/RetentionPolicy.cs', LF will be replaced by CRLF the next time Git touches it
+diff --git a/src/CustomSync.Services/Storage/RetentionPolicy.cs b/src/CustomSync.Services/Storage/RetentionPolicy.cs
+index be3f37c..5ccc34a 100644
+--- a/src/CustomSync.Services/Storage/RetentionPolicy.cs
++++ b/src/CustomSync.Services/Storage/RetentionPolicy.cs
+@@ -236,6 +236,9 @@ public static class RetentionEvaluator
+ 
+ public static class RetentionPolicy
+ {
++    public static string? GetValidationError(RetentionPolicyEntity policy, int minDays) =>
++        policy.GetValidationError(minDays);
++
+     public static RetentionDecision Evaluate(
+         RetentionCandidate candidate,
+         IReadOnlyList<RetentionPolicyEntity> policies,
+

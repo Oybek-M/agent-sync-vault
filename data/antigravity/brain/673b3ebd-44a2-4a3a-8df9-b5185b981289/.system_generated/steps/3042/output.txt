@@ -1,0 +1,20 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_inner_widget.cpp","LineNumber":1482,"LineContent":"\t\t\tsession().data().histories().readInboxTill(readTill);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_inner_widget.cpp","LineNumber":4322,"LineContent":"\t\t\t\tsession().data().histories().readInboxTill(item);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_inner_widget.cpp","LineNumber":4444,"LineContent":"\tsession().data().histories().readInboxTill(view-\u003edata());"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_inner_widget.cpp","LineNumber":6934,"LineContent":"\t\tsession().data().histories().readInboxTill(item);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\test\\test_history_fixtures.h","LineNumber":62,"LineContent":"// Histories::readInboxTill(history, tillId) asserts IsServerMsgId(tillId), as"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\test\\test_history_fixtures.h","LineNumber":64,"LineContent":"// Histories::readInboxTill(item) reaches that assert for any isRegular()"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\view\\history_view_chat_section.cpp","LineNumber":5160,"LineContent":"\t\tsession().data().histories().readInboxTill(item);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.h","LineNumber":66,"LineContent":"\tvoid readInboxTill(not_null\u003cHistoryItem*\u003e item);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.h","LineNumber":67,"LineContent":"\tvoid readInboxTill(not_null\u003cHistory*\u003e history, MsgId tillId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.h","LineNumber":199,"LineContent":"\tvoid readInboxTill(not_null\u003cHistory*\u003e history, MsgId tillId, bool force);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":190,"LineContent":"\t\treadInboxTill(history, last ? last-\u003eid : 0);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":196,"LineContent":"\t\t\treadInboxTill(history, lastId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":200,"LineContent":"\t\t\treadInboxTill(history, 0);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":211,"LineContent":"\t\treadInboxTill(history, last ? last-\u003eid : 0);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":215,"LineContent":"void Histories::readInboxTill(not_null\u003cHistoryItem*\u003e item) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":250,"LineContent":"\treadInboxTill(history, item-\u003eid);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":253,"LineContent":"void Histories::readInboxTill(not_null\u003cHistory*\u003e history, MsgId tillId) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":254,"LineContent":"\treadInboxTill(history, tillId, false);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":257,"LineContent":"void Histories::readInboxTill("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":355,"LineContent":"\t\treadInboxTill(item-\u003ehistory(), item-\u003eid, true);"}

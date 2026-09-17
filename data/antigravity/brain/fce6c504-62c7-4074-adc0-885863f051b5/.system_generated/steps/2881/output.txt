@@ -1,0 +1,40 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+
+    mServiceState={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=250, duplexMode()=1, 
+mCellBandwidths=[], mOperatorAlphaLong=<MASKED>, mOperatorAlphaShort=<MASKED>, 
+isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), 
+mCssIndicator=unsupported, mNetworkId=<MASKED>, mSystemId=<MASKED>, mCdmaRoamingIndicator=-1, 
+mCdmaDefaultRoamingIndicator=-1, VoiceRegType=0, Snap=0, MobileData=IN_SERVICE, MobileDataRoamingType=home, 
+MobileDataRat=LTE_CA, OptRadioTech=0, PsOnly=false, FemtocellInd=0, SprDisplayRoam=false, mIsEmergencyOnly=false, 
+isUsingCarrierAggregation=true, mArfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS 
+transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 
+emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=1******53 mPci=153 
+mTac=2***3 mEarfcn=250 mBands=[] mBandwidth=2147483647 mMcc=434 mMnc=05 mAlphaLong=Ucell mAlphaShort=Ucell 
+mAdditionalPlmns={} mCsgInfo=null} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false 
+mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=**** rRplmn=43405 
+isUsingCarrierAggregation=false}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME 
+roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] 
+cellIdentity=CellIdentityLte:{ mCi=1******53 mPci=153 mTac=2***3 mEarfcn=250 mBands=[] mBandwidth=2147483647 mMcc=434 
+mMnc=05 mAlphaLong=Ucell mAlphaShort=Ucell mAdditionalPlmns={} mCsgInfo=null} voiceSpecificInfo=null 
+dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 4 isDcNrRestricted = false 
+isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 3 mEmcBearerSupport = 3 } 
+nrState=**** rRplmn=43405 isUsingCarrierAggregation=true}], mNrFrequencyRange=0, mOperatorAlphaLongRaw=<MASKED>, 
+mOperatorAlphaShortRaw=<MASKED>, mIsDataRoamingFromRegistration=false, mIsIwlanPreferred=false}
+    mDataConnectionState=2
+    mServiceState={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=0, 
+duplexMode()=0, mCellBandwidths=[], mOperatorAlphaLong=<MASKED>, mOperatorAlphaShort=<MASKED>, 
+isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), 
+getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=<MASKED>, mSystemId=<MASKED>, 
+mCdmaRoamingIndicator=0, mCdmaDefaultRoamingIndicator=0, VoiceRegType=0, Snap=0, MobileData=OUT_OF_SERVICE, 
+MobileDataRoamingType=home, MobileDataRat=Unknown, OptRadioTech=0, PsOnly=false, FemtocellInd=0, SprDisplayRoam=false, 
+mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mArfcnRsrpBoost=0, mNetworkRegistrationInfos=[], 
+mNrFrequencyRange=0, mOperatorAlphaLongRaw=<MASKED>, mOperatorAlphaShortRaw=<MASKED>, 
+mIsDataRoamingFromRegistration=false, mIsIwlanPreferred=false}
+    mDataConnectionState=0
+
+
+

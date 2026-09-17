@@ -1,0 +1,22 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_updates.cpp","LineNumber":1002,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_updates.cpp","LineNumber":1029,"LineContent":"\tconst bool shouldTrigger = CustomSettings::GhostMode()"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_updates.cpp","LineNumber":1041,"LineContent":"\t\t\tconst auto isOffline = CustomSettings::GhostMode() ? true : !isOnline;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_updates.cpp","LineNumber":1088,"LineContent":"\t} else if (isOnline || CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_updates.cpp","LineNumber":1404,"LineContent":"\t\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_send_progress.cpp","LineNumber":61,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_send_progress.cpp","LineNumber":117,"LineContent":"\tif (skipRequest(key) || CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_send_progress.cpp","LineNumber":142,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_settings.h","LineNumber":86,"LineContent":"inline bool GhostMode() { return Get().ghostMode; }"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\media\\stories\\media_stories_stealth.cpp","LineNumber":336,"LineContent":"\t\t\t} else if (!now.premium \u0026\u0026 !CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\media\\stories\\media_stories_stealth.cpp","LineNumber":390,"LineContent":"\tif (!CustomSettings::GhostMode()"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\media\\stories\\media_stories_stealth.cpp","LineNumber":394,"LineContent":"\tif (!CustomSettings::GhostMode() \u0026\u0026 !peer-\u003eisUser()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2520,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2542,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2642,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2661,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2670,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2679,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2694,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":3222,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":4014,"LineContent":"\tif (CustomSettings::GhostMode()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":4168,"LineContent":"\tif (CustomSettings::GhostMode()) {"}

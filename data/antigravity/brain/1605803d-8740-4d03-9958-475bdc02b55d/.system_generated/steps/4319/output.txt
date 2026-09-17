@@ -1,0 +1,1 @@
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":483,"LineContent":"            PolicyId = \"pol_A_\" + Guid.NewGuid().ToString(\"N\")[..6],"}

@@ -1,0 +1,50 @@
+
+The command exited with code 0.
+Output:
+Starting Safe Debloat...
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+Disabled [com.samsung.android.bixby.agent]: Package com.samsung.android.bixby.agent new state: disabled-user
+Disabled [com.samsung.android.bixby.service]: Package com.samsung.android.bixby.service new state: disabled-user
+Disabled [com.samsung.android.bixby.wakeup]: Package com.samsung.android.bixby.wakeup new state: disabled-user
+Disabled [com.samsung.android.app.spage]: Package com.samsung.android.app.spage new state: disabled-user
+Disabled [com.samsung.android.app.settings.bixby]: Package com.samsung.android.app.settings.bixby new state: disabled-user
+Disabled [com.samsung.systemui.bixby2]: Package com.samsung.systemui.bixby2 new state: disabled-user
+Disabled [com.samsung.android.visionintelligence]: Package com.samsung.android.visionintelligence new state: disabled-user
+Disabled [com.samsung.android.bixbyvision.framework]: Package com.samsung.android.bixbyvision.framework new state: disabled-user
+Disabled [com.facebook.katana]: Package com.facebook.katana new state: disabled-user
+Disabled [com.facebook.system]: Package com.facebook.system new state: disabled-user
+Disabled [com.facebook.appmanager]: Package com.facebook.appmanager new state: disabled-user
+Disabled [com.facebook.services]: Package com.facebook.services new state: disabled-user
+Disabled [com.microsoft.skydrive]: Package com.microsoft.skydrive new state: disabled-user
+Disabled [com.microsoft.appmanager]: Package com.microsoft.appmanager new state: disabled-user
+Disabled [com.linkedin.android]: Package com.linkedin.android new state: disabled-user
+Disabled [com.sec.android.diagmonagent]: Package com.sec.android.diagmonagent new state: disabled-user
+Disabled [com.samsung.android.rubin.app]: Package com.samsung.android.rubin.app new state: disabled-user
+Disabled [com.samsung.android.ipsgeofence]: Package com.samsung.android.ipsgeofence new state: disabled-user
+Disabled [com.samsung.android.fmm]: Package com.samsung.android.fmm new state: disabled-user
+Disabled [com.samsung.android.beaconmanager]: Package com.samsung.android.beaconmanager new state: disabled-user
+Disabled [com.samsung.android.allshare.service.fileshare]: Package com.samsung.android.allshare.service.fileshare new state: disabled-user
+Disabled [com.samsung.android.allshare.service.mediashare]: Package com.samsung.android.allshare.service.mediashare new state: disabled-user
+Disabled [com.samsung.android.easysetup]: Package com.samsung.android.easysetup new state: disabled-user
+Disabled [com.samsung.android.mdecservice]: Package com.samsung.android.mdecservice new state: disabled-user
+Disabled [com.samsung.android.mdx]: Package com.samsung.android.mdx new state: disabled-user
+Disabled [com.samsung.android.mdx.kit]: Package com.samsung.android.mdx.kit new state: disabled-user
+Disabled [com.samsung.android.mdx.quickboard]: Package com.samsung.android.mdx.quickboard new state: disabled-user
+Disabled [com.samsung.android.aremoji]: Package com.samsung.android.aremoji new state: disabled-user
+Disabled [com.samsung.android.arzone]: Package com.samsung.android.arzone new state: disabled-user
+Disabled [com.samsung.android.livestickers]: Package com.samsung.android.livestickers new state: disabled-user
+Disabled [com.samsung.android.stickercenter]: Package com.samsung.android.stickercenter new state: disabled-user
+Disabled [com.samsung.android.app.camera.sticker.facearavatar.preload]: Package com.samsung.android.app.camera.sticker.facearavatar.preload new state: disabled-user
+Disabled [com.samsung.android.kidsinstaller]: Package com.samsung.android.kidsinstaller new state: disabled-user
+Disabled [com.samsung.android.ardrawing]: Package com.samsung.android.ardrawing new state: disabled-user
+Disabled [com.samsung.android.game.gos]: Package com.samsung.android.game.gos new state: disabled-user
+Disabled [com.samsung.android.game.gametools]: Package com.samsung.android.game.gametools new state: disabled-user
+Disabled [com.samsung.android.game.gamehome]: Package com.samsung.android.game.gamehome new state: disabled-user
+Disabled [com.samsung.android.authfw]: Package com.samsung.android.authfw new state: disabled-user
+Disabled [com.samsung.android.spayfw]: Package com.samsung.android.spayfw new state: disabled-user
+Disabled [com.samsung.android.tapack.authfw]: Package com.samsung.android.tapack.authfw new state: disabled-user
+Disabled [com.sec.android.desktopmode.uiservice]: Package com.sec.android.desktopmode.uiservice new state: disabled-user
+Disabled [com.sec.android.app.dexonpc]: Package com.sec.android.app.dexonpc new state: disabled-user
+Successfully disabled 42 packages.
+

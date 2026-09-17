@@ -1,0 +1,3 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_archive.cpp","LineNumber":614,"LineContent":"\tconst auto peers = CustomDB::GetPeersWithDeletedMessages(qint64(session-\u003euserId().bare));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":239,"LineContent":"[[nodiscard]] QVector\u003cQString\u003e GetPeersWithDeletedMessages(qint64 accountId);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1861,"LineContent":"QVector\u003cQString\u003e GetPeersWithDeletedMessages(qint64 accountId) {"}

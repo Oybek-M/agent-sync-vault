@@ -1,0 +1,10 @@
+{"name":"CustomSync.Capture.csproj", "sizeBytes":"618"}
+{"name":"Program.cs", "sizeBytes":"171"}
+{"name":"Properties", "isDir":true}
+{"name":"Worker.cs", "sizeBytes":"618"}
+{"name":"appsettings.Development.json", "sizeBytes":"137"}
+{"name":"appsettings.json", "sizeBytes":"137"}
+{"name":"bin", "isDir":true}
+{"name":"obj", "isDir":true}
+
+Summary: This directory contains 3 subdirectories and 5 files.

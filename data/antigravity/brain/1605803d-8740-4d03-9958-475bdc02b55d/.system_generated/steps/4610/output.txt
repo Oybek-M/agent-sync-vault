@@ -1,0 +1,15 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\PROGRESS.md. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -496,6 +496,9 @@
+ 16. **`ArchiveJobRunner` va `ArchiveJobService` ajratilishi** — taymerli BackgroundService unit testlar uchun mos emas, alohida testlanadigan runner va sof `ArchiveSchedule` ga ajratildi.
+ 17. **`storage.disk_capacity_mb` (bayt emas)** — int 2 GiB da overflow bo'lmasligi uchun MB da olindi.
+ 18. **`CustomSyncWebApplicationFactory`** — integratsiya testlarida `ArchiveJobService` tasodifan ishlab test bazasiga ta'sir qilmasligi uchun test xostidan chiqarildi.
++19. **`ITdTransport` ajratilishi** — P/Invoke'ni to'g'ridan-to'g'ri chaqirish o'rniga transport interfeysi qo'yildi; bu barcha TDLib klient va autentifikatsiya testlarini native `libtdjson`siz va tarmoqsiz ishonchli yurgizish imkonini berdi.
++20. **`NativeLibrary.SetDllImportResolver`** — `Telegram:TdJsonPath` orqali native kutubxona joylashuvini ixtiyoriy papkadan yoki muhitdan yuklash imkoniyati yaratildi.
++21. **`TdRedactor` orqali maxfiy ma'lumotlarni yashirish** — loglarga `api_hash`, `phone_number`, `code`, `password` va h.k. chiqib ketishining oldini olish uchun yagona tozalovchi kiritildi.
+ 
+ ---
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

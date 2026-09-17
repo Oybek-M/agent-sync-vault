@@ -1,0 +1,38 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdClient.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -132,26 +132,12 @@
+         using var doc = JsonDocument.Parse(raw);
+         var root = doc.RootElement;
+ 
+-        if (root.TryGetProperty("@extra", out var extraProp))
+-        {
+-            var extra = extraProp.ValueKind == JsonValueKind.String
+-                ? extraProp.GetString()
+-                : extraProp.GetRawText();
+-
+-            if (!string.IsNullOrEmpty(extra) && _pendingRequests.TryRemove(extra, out var pending))
+-            {
+-                if (root.TryGetProperty("@type", out var typeProp) && typeProp.GetString() == "error")
+-                {
+-                    int code = root.TryGetProperty("code", out var codeProp) ? codeProp.GetInt32() : 500;
+-                    string msg = root.TryGetProperty("message", out var msgProp) ? msgProp.GetString() ?? "Unknown TDLib error" : "Unknown TDLib error";
+-                    pending.Tcs.TrySetException(new TdException(code, msg));
+-                }
+-                else
+-                {
+-                    pending.Tcs.TrySetResult(raw);
+-                }
+-                return;
+-            }
++        // BROKEN for break a: drop @extra correlation and hand to first waiter
++        var firstKey = _pendingRequests.Keys.FirstOrDefault();
++        if (firstKey != null && _pendingRequests.TryRemove(firstKey, out var pending))
++        {
++            pending.Tcs.TrySetResult(raw);
++            return;
+         }
+ 
+         // Without matching @extra, it is an update
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

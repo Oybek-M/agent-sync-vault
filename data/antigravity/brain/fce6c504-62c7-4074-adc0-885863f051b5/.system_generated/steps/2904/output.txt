@@ -1,0 +1,19 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2902
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2902.log
+Log output:
+<truncated 1 lines>
+rting Category B Debloat...
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+Disabled [com.samsung.android.forest]: Package com.samsung.android.forest new state: disabled-user
+Disabled [com.samsung.android.lool]: Package com.samsung.android.lool new state: disabled-user
+Disabled [com.samsung.android.scloud]: Package com.samsung.android.scloud new state: disabled-user
+Disabled [com.samsung.android.dynamiclock]: Package com.samsung.android.dynamiclock new state: disabled-user
+Disabled [com.sec.android.easyMover.Agent]: Package com.sec.android.easyMover.Agent new state: disabled-user
+Disabled [com.samsung.android.app.routines]: Package com.samsung.android.app.routines new state: disabled-user
+Disabled [com.samsung.android.app.sharelive]: Package com.samsung.android.app.sharelive new state: disabled-user
+Disabled [com.samsung.android.aware.service]: Package com.samsung.android.aware.service new state: disabled-user
+Successfully disabled 8 Category B packages.
+
+Last progress: 22s ago

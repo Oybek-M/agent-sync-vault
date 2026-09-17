@@ -1,0 +1,21 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4185
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4185.log
+Log output:
+<truncated 11 lines>
+lease wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:05.04]     CustomSync.Tests.ArchiveJobTests.Test4_Dry_run_previews_and_audits_without_deleting [FAIL]
+  Failed CustomSync.Tests.ArchiveJobTests.Test4_Dry_run_previews_and_audits_without_deleting [1 s]
+  Error Message:
+   Assert.True() Failure
+Expected: True
+Actual:   False
+  Stack Trace:
+     at CustomSync.Tests.ArchiveJobTests.Test4_Dry_run_previews_and_audits_without_deleting() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 373
+   at CustomSync.Tests.ArchiveJobTests.Test4_Dry_run_previews_and_audits_without_deleting() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 381
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     0, Skipped:     0, Total:     1, Duration: < 1 ms - CustomSync.Tests.dll (net8.0)
+
+Last progress: 1s ago

@@ -1,0 +1,22 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":53,"LineContent":"struct PerfScope {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":54,"LineContent":"\texplicit PerfScope(const char *name) : _name(name) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":57,"LineContent":"\t~PerfScope() {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":60,"LineContent":"\tPerfScope(const PerfScope \u0026) = delete;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":61,"LineContent":"\tPerfScope \u0026operator=(const PerfScope \u0026) = delete;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":61,"LineContent":"// Kod nuqtalari (PerfScope) uchun alohida registr: nom -\u003e chaqiriq + vaqt."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1036,"LineContent":"    PerfScope perf(\"db:EnsurePeerCacheLoaded\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1110,"LineContent":"    PerfScope perf(\"db:IsDeletedLocally\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1118,"LineContent":"    PerfScope perf(\"db:GetOriginalTextBeforeEdit\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1203,"LineContent":"    PerfScope perf(\"db:GetGhostRead\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":1580,"LineContent":"    PerfScope perf(\"db:GetEditHistory\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_settings.cpp","LineNumber":941,"LineContent":"    CustomDB::PerfScope perf(\"settings:ShouldAntiDelete\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_settings.cpp","LineNumber":949,"LineContent":"    CustomDB::PerfScope perf(\"settings:ShouldAntiEdit\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_settings.cpp","LineNumber":957,"LineContent":"    CustomDB::PerfScope perf(\"settings:ShouldGhost\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_item.cpp","LineNumber":3359,"LineContent":"\tCustomDB::PerfScope perf(\"item:restoreFromCustomDB\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2221,"LineContent":"\tCustomDB::PerfScope perf(\"history:loadDeletedMessages\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2234,"LineContent":"\tstruct PerfScope {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2236,"LineContent":"\t\tPerfScope() { timer.start(); }"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2237,"LineContent":"\t\t~PerfScope() {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2663,"LineContent":"\tCustomDB::PerfScope perf(\"history:inboxReadTillId\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2679,"LineContent":"\tCustomDB::PerfScope perf(\"history:lastAvailableMessage\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2685,"LineContent":"\tCustomDB::PerfScope perf(\"history:unreadCount\");"}

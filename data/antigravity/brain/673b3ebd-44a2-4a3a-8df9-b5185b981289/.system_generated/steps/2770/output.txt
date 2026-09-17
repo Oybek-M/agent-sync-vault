@@ -1,0 +1,5 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":114,"LineContent":"constexpr int kCurrentSchemaVersion = 16;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":118,"LineContent":"// E19: Run any pending schema migrations up to kCurrentSchemaVersion."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":262,"LineContent":"    if (version \u003e= kCurrentSchemaVersion) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":415,"LineContent":"    if (version \u003e= kCurrentSchemaVersion) return;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":833,"LineContent":"            sqlite3_bind_int(stmt, 1, kCurrentSchemaVersion);"}

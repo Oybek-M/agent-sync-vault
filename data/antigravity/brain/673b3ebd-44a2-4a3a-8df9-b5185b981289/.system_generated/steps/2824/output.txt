@@ -1,0 +1,2 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":14,"LineContent":"#include \u003cQtCore/QElapsedTimer\u003e"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2235,"LineContent":"\t\tQElapsedTimer timer;"}

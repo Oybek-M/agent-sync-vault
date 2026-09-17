@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Reference `..\CustomSync.Core\CustomSync.Core.csproj` added to the project.
+

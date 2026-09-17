@@ -1,0 +1,34 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\data\data_histories.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -215,6 +215,7 @@
+ void Histories::readInboxTill(not_null<HistoryItem*> item) {
+ 	const auto history = item->history();
+ 	if (!item->isRegular()) {
++		const auto wasDeletedLocally = item->isDeletedLocally();
+ 		readClientSideMessage(item);
+ 		auto view = item->mainView();
+ 		if (!view) {
+@@ -241,6 +241,20 @@
+ 			}
+ 		}
+ 		if (!item->isRegular()) {
++			// CUSTOM: o'chirilgan (AntiDelete orqali tiklangan) xabarlar serverda
++			// mavjud emas va ularda isRegular() == false bo'ladi. Agar chatda
++			// undan oldingi birorta ham server xabari bo'lmasa (masalan butun
++			// chat o'chirilgan bo'lsa), bu kutilgan holat -- logga xato yozilmaydi,
++			// serverga yangi so'rov yuborilmaydi va mahalliy o'qilmagan holati
++			// (unread count / mark) xavfsiz tozalanadi.
++			if (wasDeletedLocally || item->isDeletedLocally()) {
++				if (history->unreadMark() || history->unreadCount() > 0) {
++					history->setUnreadMark(false);
++					history->setUnreadCount(0);
++					history->updateChatListEntry();
++				}
++				return;
++			}
+ 			LOG(("App Error: "
+ 				"Can't read history till unknown local message."));
+ 			return;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

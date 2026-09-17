@@ -1,0 +1,51 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\apiwrap.cpp","LineNumber":244,"LineContent":"\tcrl::on_main(session, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\apiwrap.cpp","LineNumber":1403,"LineContent":"\t\tcrl::on_main([=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\apiwrap.cpp","LineNumber":1407,"LineContent":"\t\tcrl::on_main([=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\apiwrap.cpp","LineNumber":1416,"LineContent":"\t\tcrl::on_main([=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\apiwrap.cpp","LineNumber":3022,"LineContent":"\t\t\tauto done = [=] { crl::on_main(_session, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\apiwrap.cpp","LineNumber":3037,"LineContent":"\t\t\t\t[=] { crl::on_main(_session, [=] { local().writeFavedStickers(); }); });"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\apiwrap.cpp","LineNumber":3044,"LineContent":"\t\t\t\t[=] { crl::on_main(_session, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\apiwrap.cpp","LineNumber":3053,"LineContent":"\t\t\t[=] { crl::on_main(_session, [=] { local().writeSavedGifs(); }); });"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_authorizations.cpp","LineNumber":101,"LineContent":"\tcrl::on_main(\u0026api-\u003esession(), [=] { removeExpiredUnreviewed(); });"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\emoji_keywords.cpp","LineNumber":373,"LineContent":"\t\tcrl::on_main(["}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\emoji_keywords.cpp","LineNumber":447,"LineContent":"\t\t\tcrl::on_main(["}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\emoji_keywords.cpp","LineNumber":503,"LineContent":"\tcrl::on_main(\u0026_guard, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\emoji_keywords.cpp","LineNumber":534,"LineContent":"\t\tcrl::on_main(\u0026_api-\u003esession(), crl::guard(\u0026_guard, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_chat_filters.cpp","LineNumber":144,"LineContent":"\tcrl::on_main(base::make_weak(this), [this] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_box_controller.cpp","LineNumber":251,"LineContent":"\tcrl::on_main(window, [=, peer = row-\u003epeer()] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_box_controller.cpp","LineNumber":625,"LineContent":"\tcrl::on_main(window, [=, peer = row-\u003epeer()] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1111,"LineContent":"\t\tcrl::on_main(weak, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1156,"LineContent":"\t\t\tcrl::on_main(weak, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1161,"LineContent":"\t\t\tcrl::on_main(weak, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1169,"LineContent":"\t\t\tcrl::on_main(weak, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1178,"LineContent":"\t\t\tcrl::on_main(weak, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1186,"LineContent":"\t\t\tcrl::on_main(weak, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1265,"LineContent":"\t\tcrl::on_main(weak, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1525,"LineContent":"\t\t\t\tcrl::on_main("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1638,"LineContent":"\t\tcrl::on_main(weak, [=] { setState(finalState); });"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1646,"LineContent":"\tcrl::on_main(this, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_call.cpp","LineNumber":1652,"LineContent":"\tcrl::on_main(this, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\emoji_sets_manager.cpp","LineNumber":191,"LineContent":"\t\t\tcrl::on_main(weak, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_emoji_fingerprint.cpp","LineNumber":625,"LineContent":"\t\t\tcrl::on_main(widget, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_emoji_fingerprint.cpp","LineNumber":632,"LineContent":"\t\t\tcrl::on_main(widget, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_instance.cpp","LineNumber":101,"LineContent":"\tcrl::on_main(call, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_instance.cpp","LineNumber":110,"LineContent":"\tcrl::on_main(call, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_instance.cpp","LineNumber":148,"LineContent":"\tcrl::on_main(call, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_instance.cpp","LineNumber":154,"LineContent":"\tcrl::on_main(call, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_instance.cpp","LineNumber":642,"LineContent":"\t\tcrl::on_main(weak, [raw, weak] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_instance.cpp","LineNumber":982,"LineContent":"\t\tauto callback = [=] { crl::on_main(onSuccess); };"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_instance.cpp","LineNumber":999,"LineContent":"\t\t\t\tcrl::on_main(onSuccess);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\application.cpp","LineNumber":780,"LineContent":"\t\tcrl::on_main([images = loader.releaseImages()]{"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\application.cpp","LineNumber":1127,"LineContent":"\t\tcrl::on_main(weak, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\application.cpp","LineNumber":1692,"LineContent":"\tcrl::on_main(window, [=] { closeWindow(window); });"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_panel.cpp","LineNumber":357,"LineContent":"\t\tcrl::on_main(this, [=] { updateControlsGeometry(); });"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_panel.cpp","LineNumber":1623,"LineContent":"\t\t\tcrl::on_main(button, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\calls\\calls_panel.cpp","LineNumber":1630,"LineContent":"\t\t\tcrl::on_main(button, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_editing.cpp","LineNumber":140,"LineContent":"\tcrl::on_main(session, [=] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\spellchecker_common.cpp","LineNumber":205,"LineContent":"\tcrl::on_main([] {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\spellchecker_common.cpp","LineNumber":360,"LineContent":"\t\tcrl::on_main([=] { fail(); });"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\spellchecker_common.cpp","LineNumber":367,"LineContent":"\tcrl::on_main(_destroyCallback);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\stickers_emoji_pack.cpp","LineNumber":197,"LineContent":"\t\t\tcrl::on_main(weak, ["}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\chat_helpers\\stickers_emoji_pack.cpp","LineNumber":292,"LineContent":"\t\tcrl::on_main(weak, [=, data = std::move(cached)]() mutable {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_invite_links.cpp","LineNumber":342,"LineContent":"\t\tcrl::on_main(\u0026peer-\u003esession(), done);"}
+(...501 more results not shown)

@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'tools/maintenance/cleanup_legacy_account_zero.py', LF will be replaced by CRLF the next time Git touches it
+[Oybek ee4b9ec9dc] feat(tools): add safe standalone cleanup script for legacy account_id = 0 rows (B2)
+ 1 file changed, 337 insertions(+)
+ create mode 100644 tools/maintenance/cleanup_legacy_account_zero.py
+

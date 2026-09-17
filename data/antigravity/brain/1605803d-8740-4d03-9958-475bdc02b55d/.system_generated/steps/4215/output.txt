@@ -1,0 +1,27 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+  CustomSync.Api -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\bin\Debug\net8.0\CustomSync.Api.dll
+  CustomSync.Tests -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll
+Test run for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:03.13]     CustomSync.Tests.ArchiveJobTests.Test11_Cancellation_token_aborts_policy_loop_and_propagates [FAIL]
+  Failed CustomSync.Tests.ArchiveJobTests.Test11_Cancellation_token_aborts_policy_loop_and_propagates [1 s]
+  Error Message:
+   Assert.Empty() Failure: Collection was not empty
+Collection: [AuditLogEntity { Action = "archive_job.policy_failed", ActorDeviceId = null, At = 2026-09-16T11:22:44.4544680Z, Detail = "{\"policyId\":\"pol_cancel_A_1a2870\",\"exception\"···, DeviceId = null, ··· }, AuditLogEntity { Action = "archive_job.policy_failed", ActorDeviceId = null, At = 2026-09-16T11:22:44.4641690Z, Detail = "{\"policyId\":\"pol_cancel_B_2067de\",\"exception\"···, DeviceId = null, ··· }, AuditLogEntity { Action = "archive_job.policy_failed", ActorDeviceId = null, At = 2026-09-16T11:22:44.4695150Z, Detail = "{\"policyId\":\"retention.activity_days\",\"except"···, DeviceId = null, ··· }]
+  Stack Trace:
+     at CustomSync.Tests.ArchiveJobTests.Test11_Cancellation_token_aborts_policy_loop_and_propagates() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 805
+   at CustomSync.Tests.ArchiveJobTests.Test11_Cancellation_token_aborts_policy_loop_and_propagates() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 806
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     0, Skipped:     0, Total:     1, Duration: < 1 ms - CustomSync.Tests.dll (net8.0)
+

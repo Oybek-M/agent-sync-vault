@@ -1,0 +1,12 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs(179,13): error CS0103: The name 'recordCount' does not exist in the current context [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs(180,13): error CS0103: The name 'recordBytes' does not exist in the current context [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs(181,13): error CS0103: The name 'mediaCount' does not exist in the current context [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs(182,13): error CS0103: The name 'mediaBytes' does not exist in the current context [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+

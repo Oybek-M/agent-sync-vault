@@ -1,0 +1,203 @@
+
+The command exited with code 0.
+Output:
+<truncated 69 lines>
+ }
+ 
+ void DumpSqlProfile(const QString &reason) {
++    if (!ProfilingEnabled()) return;
++
+     QHash<QString, ProfileEntry> scopes;
+     {
+         QMutexLocker locker(&gProfMutex);
+@@ -937,6 +941,8 @@ void DumpSqlProfile(const QString &reason) {
+ }
+ 
+ void ResetSqlProfile() {
++    if (!ProfilingEnabled()) return;
++
+     QMutexLocker locker(&gProfMutex);
+     gScopes.clear();
+     gProfile.clear();
+@@ -1050,7 +1056,6 @@ static void EnsurePeersWithDeletedLoaded() {
+ // already loaded. Called lazily from the read/write sites below instead of
+ // eagerly for the whole archive at startup (see LoadRestoreCache()).
+ static void EnsurePeerCacheLoaded(const PeerKey &key) {
+-    PerfScope perf("db:EnsurePeerCacheLoaded");
+     {
+         QMutexLocker locker(&gCacheMutex);
+         if (gLoadedPeers.contains(key)) return;
+@@ -1124,7 +1129,6 @@ static void EnsurePeerCacheLoaded(const PeerKey &key) {
+ // ---------------------------------------------------------------------------
+ 
+ bool IsDeletedLocally(const PeerKey &key, long long msgId) {
+-    PerfScope perf("db:IsDeletedLocally");
+     EnsurePeerCacheLoaded(key);
+     QMutexLocker locker(&gCacheMutex);
+     const auto it = gDeletedCache.constFind(key);
+@@ -1217,7 +1221,6 @@ void SaveGhostRead(const PeerKey &key, long long msgId) {
+ }
+ 
+ long long GetGhostRead(const PeerKey &key) {
+-    PerfScope perf("db:GetGhostRead");
+     EnsureGhostReadsLoaded();
+     QMutexLocker locker(&gCacheMutex);
+     // Eski SQL "account_id IN (0, ?)" edi va qaysi qator birinchi kelishi
+diff --git a/Telegram/SourceFiles/custom_db.h b/Telegram/SourceFiles/custom_db.h
+index a0e48acba4..e78fc4e0c2 100644
+--- a/Telegram/SourceFiles/custom_db.h
++++ b/Telegram/SourceFiles/custom_db.h
+@@ -48,14 +48,31 @@ void Enqueue(const char *name, std::function<void()> work);
+ 
+ } // namespace Maintenance
+ 
++// Profiling yoqilganligini tekshiradi (jarayonda bir marta o'qiladi).
++// CUSTOMMOD_PROFILE=1 muhit o'zgaruvchisi (environment variable) bilan yoqiladi:
++//   PowerShell: $env:CUSTOMMOD_PROFILE="1"; .\Telegram.exe
++//   CMD:        set CUSTOMMOD_PROFILE=1 && Telegram.exe
++// Yoqilmagan bo'lsa: sqlite3_trace_v2 o'rnatilmaydi, PerfScope taymer
++// ishlatmaydi va mutex olmaydi, DumpSqlProfile hech narsa chiqarmaydi.
++[[nodiscard]] inline bool ProfilingEnabled() {
++	static const auto enabled = (qEnvironmentVariableIntValue("CUSTOMMOD_PROFILE") == 1);
++	return enabled;
++}
++
+ // RAII: blok tugaganda o'z narxini registrga yozadi. Nom STATIK matn
+ // bo'lishi shart (literal) -- registr uni nusxalamaydi.
++// Profiling yoqilmagan bo'lsa (standart) bitta bool tekshiruvi bilan
++// darhol qaytadi -- taymer ishlamaydi, mutex olinmaydi.
+ struct PerfScope {
+ 	explicit PerfScope(const char *name) : _name(name) {
+-		_timer.start();
++		if (ProfilingEnabled()) {
++			_timer.start();
++		}
+ 	}
+ 	~PerfScope() {
+-		PerfNote(_name, _timer.nsecsElapsed());
++		if (ProfilingEnabled()) {
++			PerfNote(_name, _timer.nsecsElapsed());
++		}
+ 	}
+ 	PerfScope(const PerfScope &) = delete;
+ 	PerfScope &operator=(const PerfScope &) = delete;
+diff --git a/Telegram/SourceFiles/custom_settings.cpp b/Telegram/SourceFiles/custom_settings.cpp
+index 06d7d6e062..9f70ba6da7 100644
+--- a/Telegram/SourceFiles/custom_settings.cpp
++++ b/Telegram/SourceFiles/custom_settings.cpp
+@@ -938,7 +938,6 @@ void SetBlocklistCategory(PeerType type, bool enabled) {
+ // Priority: Blocklist (false) > Whitelist (true) > Global flag
+ 
+ bool ShouldAntiDelete(const QString &peerId) {
+-    CustomDB::PerfScope perf("settings:ShouldAntiDelete");
+     if (!gInitialized) Init();
+     if (!peerId.isEmpty() && IsInBlocklist(peerId)) return false;
+     if (!peerId.isEmpty() && IsInWhitelist(peerId)) return true;
+@@ -946,7 +945,6 @@ bool ShouldAntiDelete(const QString &peerId) {
+ }
+ 
+ bool ShouldAntiEdit(const QString &peerId) {
+-    CustomDB::PerfScope perf("settings:ShouldAntiEdit");
+     if (!gInitialized) Init();
+     if (!peerId.isEmpty() && IsInBlocklist(peerId)) return false;
+     if (!peerId.isEmpty() && IsInWhitelist(peerId)) return true;
+@@ -954,7 +952,6 @@ bool ShouldAntiEdit(const QString &peerId) {
+ }
+ 
+ bool ShouldGhost(const QString &peerId) {
+-    CustomDB::PerfScope perf("settings:ShouldGhost");
+     if (!gInitialized) Init();
+     if (!peerId.isEmpty() && IsInBlocklist(peerId)) return false;
+     if (!peerId.isEmpty() && IsInWhitelist(peerId)) return true;
+diff --git a/Telegram/SourceFiles/history/history.cpp b/Telegram/SourceFiles/history/history.cpp
+index a0457328cc..16f2910b61 100644
+--- a/Telegram/SourceFiles/history/history.cpp
++++ b/Telegram/SourceFiles/history/history.cpp
+@@ -11,7 +11,6 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ #include "custom_db.h"
+ #include "custom_peer_key.h"
+ #include "custom_settings.h"
+-#include <QtCore/QElapsedTimer>
+ #include <QtCore/QFile>
+ #include <QtCore/QTextStream>
+ #include <QtCore/QDateTime>
+@@ -2218,7 +2217,6 @@ std::optional<int> History::countStillUnreadLocal(MsgId readTillId) const {
+ }
+ 
+ void History::loadDeletedMessages() {
+-	CustomDB::PerfScope perf("history:loadDeletedMessages");
+ 	// CUSTOM A13: ilgari `if (isEmpty()) return;` edi — bu butun chat
+ 	// o'chirilganda (blocks bo'sh) saqlangan xabarlarni ham ko'rsatmasdi.
+ 	// Aslida himoya kerak bo'lgan yagona holat — konstruktor paytidagi
+@@ -2227,26 +2225,6 @@ void History::loadDeletedMessages() {
+ 	// bo'sh tarixni o'zi to'g'ri hal qiladi (addNewToBack).
+ 	if (!_deletedInjectionReady) return;
+ 
+-	// CUSTOM 2026-09-12: bu funksiya scroll, o'qish va start hodisalarida
+-	// juda ko'p chaqiriladi. Har chaqiruv arzon bo'lsa ham yig'indisi
+-	// startdagi qotishni tushuntirishi mumkin, shuning uchun umumiy
+-	// hisobni yuritamiz (log faqat sekin chaqiruvda yoki har 200 da).
+-	struct PerfScope {
+-		QElapsedTimer timer;
+-		PerfScope() { timer.start(); }
+-		~PerfScope() {
+-			static auto totalMs = qint64(0);
+-			static auto calls = 0;
+-			const auto ms = timer.elapsed();
+-			totalMs += ms;
+-			++calls;
+-			if (ms >= 100 || (calls % 200) == 0) {
+-				LOG(("CustomMod Perf: loadDeletedMessages call %1 took "
+-					"%2 ms, total %3 ms").arg(calls).arg(ms).arg(totalMs));
+-			}
+-		}
+-	} perfScope;
+-
+ 	const auto key = CustomDB::Key(session(), peer->id);
+ 	if (!CustomSettings::ShouldAntiDelete(key.peerId)) return;
+ 	auto deleted = CustomDB::GetDeletedMessages(key);
+@@ -2660,7 +2638,6 @@ bool History::inboxReadTillKnown() const {
+ }
+ 
+ MsgId History::inboxReadTillId() const {
+-	CustomDB::PerfScope perf("history:inboxReadTillId");
+ 	MsgId result = _inboxReadBefore.value_or(1) - 1;
+ 	if (CustomSettings::GhostMode()) {
+ 		qint64 ghostRead = CustomDB::GetGhostRead(CustomDB::Key(session(), peer->id));
+@@ -2676,13 +2653,11 @@ MsgId History::outboxReadTillId() const {
+ }
+ 
+ HistoryItem *History::lastAvailableMessage() const {
+-	CustomDB::PerfScope perf("history:lastAvailableMessage");
+ 	const_cast<History*>(this)->loadDeletedMessages();
+ 	return isEmpty() ? nullptr : blocks.back()->messages.back()->data().get();
+ }
+ 
+ int History::unreadCount() const {
+-	CustomDB::PerfScope perf("history:unreadCount");
+ 	if (CustomSettings::GhostMode()) {
+ 		if (_ghostReadTillId > 0 && _ghostReadTillId >= _topMessageId.bare) {
+ 			return 0;
+diff --git a/Telegram/SourceFiles/history/history_item.cpp b/Telegram/SourceFiles/history/history_item.cpp
+index 79ca8f690a..0595da67d1 100644
+--- a/Telegram/SourceFiles/history/history_item.cpp
++++ b/Telegram/SourceFiles/history/history_item.cpp
+@@ -3352,11 +3352,6 @@ bool HistoryItem::hasNoForwardsFlag() const {
+ }
+ 
+ void HistoryItem::restoreFromCustomDB() {
+-	// T43/diag: bu funksiya HAR BIR xabar qurilishida chaqiriladi, ya'ni
+-	// chaqiriqlar soni startda nechta HistoryItem yaratilganini ham
+-	// ko'rsatadi -- upstream merge'idan keyin qotish kuchayganini shu
+-	// raqam tasdiqlaydi yoki rad etadi.
+-	CustomDB::PerfScope perf("item:restoreFromCustomDB");
+ 	const auto key = CustomDB::Key(this);
+ 	const auto peerId = key.peerId;
+ 	const long long msgId = id.bare;
+diff --git a/cmake b/cmake
+--- a/cmake
++++ b/cmake
+@@ -1 +1 @@
+-Subproject commit 5e21e7ac353138128145ec4419c0666dc9959347
++Subproject commit 5e21e7ac353138128145ec4419c0666dc9959347-dirty
+

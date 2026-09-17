@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+QUERY PLAN
+`--SEARCH actioned_messages USING COVERING INDEX idx_am_type_acc_peer (type=?)
+

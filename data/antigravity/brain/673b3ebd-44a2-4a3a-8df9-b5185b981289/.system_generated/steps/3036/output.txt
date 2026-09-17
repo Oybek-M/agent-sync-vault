@@ -1,0 +1,51 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_sending.cpp","LineNumber":92,"LineContent":"\t\t\u0026\u0026 !IsServerMsgId(action.replyTo.messageId.msg)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\core\\local_url_handlers.cpp","LineNumber":784,"LineContent":"\tif (!channelId || (msgId \u0026\u0026 !IsServerMsgId(msgId))) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_updates.cpp","LineNumber":1613,"LineContent":"\t\tif (!IsServerMsgId(d.vid().v)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\dialogs\\dialogs_inner_widget.cpp","LineNumber":3468,"LineContent":"\tif (IsServerMsgId(-row.fullId.msg)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\dialogs\\dialogs_inner_widget.cpp","LineNumber":5804,"LineContent":"\t\tif (IsServerMsgId(chosen.message.fullId.msg)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\boxes\\translate_box.cpp","LineNumber":438,"LineContent":"\tif (IsServerMsgId(msgId) \u0026\u0026 state-\u003eprovider-\u003esupportsMessageId()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_download_manager.cpp","LineNumber":845,"LineContent":"\t\t} else if (!owner.message(id.itemId) \u0026\u0026 IsServerMsgId(msgId)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\window\\window_saved_windows.cpp","LineNumber":300,"LineContent":"\t\t.msgId = IsServerMsgId(msgId) ? msgId : MsgId(),"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_history_messages.cpp","LineNumber":107,"LineContent":"\tconst auto candidateServer = IsServerMsgId(candidate.msg);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_history_messages.cpp","LineNumber":108,"LineContent":"\tconst auto targetServer = IsServerMsgId(target.fullId.msg);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_history_messages.cpp","LineNumber":210,"LineContent":"\t\t\t\t\t|| IsServerMsgId(checkId)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_history_messages.cpp","LineNumber":268,"LineContent":"\t\tif (IsServerMsgId(aroundId.fullId.msg)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_history_messages.cpp","LineNumber":346,"LineContent":"\tExpects(IsServerMsgId(aroundId) || (aroundId == 0));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":261,"LineContent":"\tExpects(IsServerMsgId(tillId) || (!tillId \u0026\u0026 !force));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\components\\sponsored_messages.cpp","LineNumber":538,"LineContent":"\tif (IsServerMsgId(fullId.msg) || !fullId) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_msg_id.h","LineNumber":130,"LineContent":"[[nodiscard]] constexpr inline bool IsServerMsgId(MsgId id) noexcept {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\components\\scheduled_messages.cpp","LineNumber":28,"LineContent":"\tExpects(IsServerMsgId(id));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\components\\scheduled_messages.cpp","LineNumber":404,"LineContent":"\tif (j != end(list.itemById) || !IsServerMsgId(id)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\components\\scheduled_messages.cpp","LineNumber":576,"LineContent":"\tif (!IsServerMsgId(id)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_saved_sublist.cpp","LineNumber":674,"LineContent":"\tif (!IsServerMsgId(tillId)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_saved_sublist.cpp","LineNumber":882,"LineContent":"\t\t\t\t\t|| IsServerMsgId(checkId)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_replies_list.cpp","LineNumber":264,"LineContent":"\t\t\t\t\t|| IsServerMsgId(checkId)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_replies_list.cpp","LineNumber":972,"LineContent":"\tif (!IsServerMsgId(tillId)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\business\\data_shortcut_messages.cpp","LineNumber":28,"LineContent":"\tExpects(IsServerMsgId(id));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\business\\data_shortcut_messages.cpp","LineNumber":401,"LineContent":"\tif (j != end(list.itemById) || !IsServerMsgId(id)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\business\\data_shortcut_messages.cpp","LineNumber":686,"LineContent":"\tif (!IsServerMsgId(id)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_sparse_ids.cpp","LineNumber":129,"LineContent":"\tif (IsServerMsgId(id)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_sparse_ids.cpp","LineNumber":384,"LineContent":"\tExpects(IsServerMsgId(key.universalId)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_sparse_ids.cpp","LineNumber":386,"LineContent":"\t\t|| (IsServerMsgId(ServerMaxMsgId + key.universalId) \u0026\u0026 key.migratedPeerId != 0));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\storage\\localimageloader.cpp","LineNumber":530,"LineContent":"\t\t|| IsServerMsgId(_to.replaceMediaOf));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_shared_media.cpp","LineNumber":103,"LineContent":"\tExpects(IsServerMsgId(key.messageId) || (key.messageId == 0));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_search_controller.cpp","LineNumber":421,"LineContent":"\tExpects(IsServerMsgId(aroundId) || (aroundId == 0));"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_sparse_ids.h","LineNumber":133,"LineContent":"\t\treturn IsServerMsgId(_key.universalId)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_sparse_ids.h","LineNumber":137,"LineContent":"\t\treturn IsServerMsgId(ServerMaxMsgId + _key.universalId)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_session.cpp","LineNumber":2162,"LineContent":"\t\tif (IsServerMsgId(wasId)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_session.cpp","LineNumber":2171,"LineContent":"\t\tif (IsServerMsgId(nowId) \u0026\u0026 !item-\u003eisLocal()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_session.cpp","LineNumber":3245,"LineContent":"\tif (!peerIsChannel(peerId) \u0026\u0026 IsServerMsgId(itemId) \u0026\u0026 !item-\u003eisLocal()) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_session.cpp","LineNumber":3661,"LineContent":"\tif (!peerIsChannel(peerId) \u0026\u0026 IsServerMsgId(itemId)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_session.cpp","LineNumber":3746,"LineContent":"\tif (!IsServerMsgId(itemId)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_session.cpp","LineNumber":6396,"LineContent":"\tif (!IsServerMsgId(id)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\test\\test_history_fixtures.h","LineNumber":41,"LineContent":"// registered as a client-side message, and IsServerMsgId rejects too, so the"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\test\\test_history_fixtures.h","LineNumber":62,"LineContent":"// Histories::readInboxTill(history, tillId) asserts IsServerMsgId(tillId), as"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\test\\test_history_fixtures.cpp","LineNumber":39,"LineContent":"\t\t\t.arg(IsServerMsgId(item-\u003eid) ? 1 : 0)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\test\\test_messages.cpp","LineNumber":140,"LineContent":"\t\t|| !IsServerMsgId(change.newId.msg)) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\test\\test_messages.cpp","LineNumber":207,"LineContent":"\t\t? (IsServerMsgId(probe.candidate.id.msg) ? 1 : 0)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\lang\\translate_provider.cpp","LineNumber":55,"LineContent":"\t\t.msgId = IsServerMsgId(msgId) ? msgId.bare : 0,"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\mainwidget.cpp","LineNumber":1462,"LineContent":"\tif ((IsServerMsgId(showAtMsgId) || Data::IsScheduledMsgId(showAtMsgId))"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\mainwidget.cpp","LineNumber":2208,"LineContent":"\t\t\t\t\t.msgId = (IsServerMsgId(chat-\u003ehighlightId())"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\mainwidget.cpp","LineNumber":2263,"LineContent":"\t\t\t\t.msgId = (IsServerMsgId(entry.fullId.msg)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_item_helpers.cpp","LineNumber":556,"LineContent":"\tif (!IsServerMsgId(msgId)) {"}
+(...23 more results not shown)

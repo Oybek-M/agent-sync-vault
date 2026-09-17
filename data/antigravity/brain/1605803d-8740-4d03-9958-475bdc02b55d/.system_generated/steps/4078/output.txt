@@ -1,0 +1,15 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\RetentionPolicy.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -236,6 +236,9 @@
+ 
+ public static class RetentionPolicy
+ {
++    public static string? GetValidationError(RetentionPolicyEntity policy, int minDays) =>
++        policy.GetValidationError(minDays);
++
+     public static RetentionDecision Evaluate(
+         RetentionCandidate candidate,
+         IReadOnlyList<RetentionPolicyEntity> policies,
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

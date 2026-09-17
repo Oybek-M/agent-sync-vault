@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+WITHOUT index: 110.17 ms (runs: [133.5, 102.4, 104.8, 102.5, 107.5]) rows returned: 252
+CREATE INDEX time: 64.51 ms
+WITH index: 0.47 ms (runs: [0.8, 0.5, 0.5, 0.3, 0.3]) rows returned: 252
+Pre-migration backup copy time (62MB): 43.79 ms
+

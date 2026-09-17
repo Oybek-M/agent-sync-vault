@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+CREATE TABLE actioned_messages (id INTEGER PRIMARY KEY AUTOINCREMENT, peer_id TEXT, msg_id INTEGER, type TEXT, original_text TEXT, new_text TEXT, media_path TEXT, is_out INTEGER DEFAULT 0, msg_date INTEGER DEFAULT 0, timestamp TEXT, notes TEXT DEFAULT '', sender_id TEXT DEFAULT '', is_media INTEGER DEFAULT 0, account_id INTEGER NOT NULL DEFAULT 0, read_at INTEGER NOT NULL DEFAULT 0);
+CREATE INDEX idx_am_peer_type ON actioned_messages(peer_id, type);
+CREATE INDEX idx_am_peer_msg ON actioned_messages(peer_id, msg_id);
+CREATE INDEX idx_am_timestamp ON actioned_messages(timestamp DESC);
+CREATE INDEX idx_am_acc_peer_msg ON actioned_messages(account_id, peer_id, msg_id);
+

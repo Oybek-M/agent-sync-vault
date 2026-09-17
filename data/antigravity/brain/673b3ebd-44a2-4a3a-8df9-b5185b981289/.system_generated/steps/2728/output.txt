@@ -1,0 +1,33 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\.gemini\antigravity\brain\673b3ebd-44a2-4a3a-8df9-b5185b981289\scratch\db_test
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/15/26   5:11 PM       62713856 actioned_messages.db                                                 
+-a----           9/15/26  10:20 AM          32768 actioned_messages.db-shm                                             
+-a----           9/15/26   5:10 PM        1046512 actioned_messages.db-wal                                             
+-a----           8/26/26   4:30 PM       62713856 actioned_messages.db.bak-20260826-163059                             
+-a----           8/28/26   5:13 PM       62713856 actioned_messages.db.manual-20260828-171341.bak                      
+-a----            9/2/26  10:25 AM       62713856 actioned_messages.db.photo-cleanup-20260902-102556.bak               
+-a----           9/11/26   6:19 PM       62713856 actioned_messages.db.pre-account-merge-20260911-181903.bak           
+-a----           9/11/26   6:19 PM          32768 actioned_messages.db.pre-account-merge-20260911-181903.bak-shm       
+-a----           9/11/26   6:19 PM              0 actioned_messages.db.pre-account-merge-20260911-181903.bak-wal       
+-a----           8/28/26  11:49 AM       62713856 actioned_messages.db.prebuild-20260828-114950.bak                    
+-a----           8/29/26   3:37 PM       62713856 actioned_messages.db.premigrate-v10-20260829-153839.bak              
+-a----           8/30/26   2:41 PM       62713856 actioned_messages.db.premigrate-v11-20260830-144322.bak              
+-a----            9/1/26   1:41 AM       62713856 actioned_messages.db.premigrate-v12-20260901-014516.bak              
+-a----            9/5/26   4:00 PM       62713856 actioned_messages.db.premigrate-v13-20260905-160535.bak              
+-a----            9/7/26   2:50 PM       62713856 actioned_messages.db.premigrate-v14-20260907-145414.bak              
+-a----            9/5/26   4:19 PM       62713856 actioned_messages.db.premigrate-v15-manual-20260905-161948.bak       
+-a----           8/27/26   4:37 PM       62713856 actioned_messages.db.premigrate-v9-20260827-185720.bak               
+-a----           8/29/26   4:15 PM       62713856 actioned_messages.db.storybackfill-20260829-161542.bak               
+-a----           8/30/26   3:14 PM       62713856 actioned_messages.db.storyrefill-20260830-151445.bak                 
+-a----            9/1/26   2:05 AM       62713856 actioned_messages.db.zulayxo-import-20260901-020542.bak              
+
+
+

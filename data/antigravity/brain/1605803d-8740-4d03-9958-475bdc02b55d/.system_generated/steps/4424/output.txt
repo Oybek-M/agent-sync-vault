@@ -1,0 +1,53 @@
+
+The command exited with code 0.
+Output:
+  Determining projects to restore...
+  Writing C:\Users\Oybek\AppData\Local\Temp\tmplxsii5.tmp
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Microsoft.Data.Sqlite' into project 'C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj'.
+info : Restoring packages for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj...
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite/index.json 530ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite/8.0.31/microsoft.data.sqlite.8.0.31.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite/8.0.31/microsoft.data.sqlite.8.0.31.nupkg 191ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite.core/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.bundle_e_sqlite3/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite.core/index.json 315ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite.core/8.0.31/microsoft.data.sqlite.core.8.0.31.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite.core/8.0.31/microsoft.data.sqlite.core.8.0.31.nupkg 256ms
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.bundle_e_sqlite3/index.json 618ms
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.bundle_e_sqlite3/2.1.12/sqlitepclraw.bundle_e_sqlite3.2.1.12.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.bundle_e_sqlite3/2.1.12/sqlitepclraw.bundle_e_sqlite3.2.1.12.nupkg 113ms
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.core/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.core/index.json 364ms
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.core/2.1.12/sqlitepclraw.core.2.1.12.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.core/2.1.12/sqlitepclraw.core.2.1.12.nupkg 234ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.memory/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/system.memory/index.json 273ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.memory/4.5.3/system.memory.4.5.3.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/system.memory/4.5.3/system.memory.4.5.3.nupkg 122ms
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.provider.e_sqlite3/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.lib.e_sqlite3/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.lib.e_sqlite3/index.json 295ms
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.lib.e_sqlite3/2.1.12/sqlitepclraw.lib.e_sqlite3.2.1.12.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.lib.e_sqlite3/2.1.12/sqlitepclraw.lib.e_sqlite3.2.1.12.nupkg 112ms
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.provider.e_sqlite3/index.json 683ms
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.provider.e_sqlite3/2.1.12/sqlitepclraw.provider.e_sqlite3.2.1.12.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.provider.e_sqlite3/2.1.12/sqlitepclraw.provider.e_sqlite3.2.1.12.nupkg 240ms
+info : Installed Microsoft.Data.Sqlite 8.0.31 from https://api.nuget.org/v3/index.json to C:\Users\Oybek\.nuget\packages\microsoft.data.sqlite\8.0.31 with content hash WBM+0lBcUKeItKCAdBuTariYoV2tAICxE4FSzFDxlZXx9mO1YSr9NBD7vX2tYrKCHKOhpdwVJPa7fMD6zVHDjw==.
+info : Installed SQLitePCLRaw.core 2.1.12 from https://api.nuget.org/v3/index.json to C:\Users\Oybek\.nuget\packages\sqlitepclraw.core\2.1.12 with content hash ETpNw9DY3ckWLgRRAeCHj+GKOuPi61aeczkXhgHexUvqoZBAYg8RYESE2J7O1M7+o6QbdSEZwrw9bfqztUVWXg==.
+info : Installed SQLitePCLRaw.provider.e_sqlite3 2.1.12 from https://api.nuget.org/v3/index.json to C:\Users\Oybek\.nuget\packages\sqlitepclraw.provider.e_sqlite3\2.1.12 with content hash W3oH4XIfCzFrgUSDKHhN6N+dgzA5YHOR2VxX8GB6Qy7CyrJJgxPEG8NirgYWlPQC5P2jz2knSsexWu4tDUL33g==.
+info : Installed SQLitePCLRaw.bundle_e_sqlite3 2.1.12 from https://api.nuget.org/v3/index.json to C:\Users\Oybek\.nuget\packages\sqlitepclraw.bundle_e_sqlite3\2.1.12 with content hash mAgscpQMLw5/nfA1Q5oJVAT29yROUo1ifZGbbTpx/lwZpSxMUGoYbKfmvdm8oXER+RzxqBmmQzeBEVKfeHv2nw==.
+info : Installed Microsoft.Data.Sqlite.Core 8.0.31 from https://api.nuget.org/v3/index.json to C:\Users\Oybek\.nuget\packages\microsoft.data.sqlite.core\8.0.31 with content hash o6muD6VLO/Et5Cmi5UGSvj5cwjTpc26/OP6z96+4aK4YhCmKlSHkFTEKCiR/JzDDI6E/qrkfEt9ybu9J0tiKrQ==.
+info : Installed SQLitePCLRaw.lib.e_sqlite3 2.1.12 from https://api.nuget.org/v3/index.json to C:\Users\Oybek\.nuget\packages\sqlitepclraw.lib.e_sqlite3\2.1.12 with content hash fWi8Dbknuhgg72fWinIdjXVaqO1hHL4YBBwVLnr7e1c9TAZwJ0QE38j9syW1hwx6HaqEVTwI+O07WPdZn8Rp0w==.
+info : Installed System.Memory 4.5.3 from https://api.nuget.org/v3/index.json to C:\Users\Oybek\.nuget\packages\system.memory\4.5.3 with content hash 3oDzvc/zzetpTKWMShs1AADwZjQ/36HnsufHRPcOjyRAAMLDlu2iD33MBI2opxnezcVUtXyqDXXjoFMOU9c7SA==.
+info :   CACHE https://api.nuget.org/v3/vulnerabilities/index.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.09.09.23.26.42/vulnerability.base.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.09.09.23.26.42/2026.09.16.17.27.35/vulnerability.update.json
+info : Package 'Microsoft.Data.Sqlite' is compatible with all the specified frameworks in project 'C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj'.
+info : PackageReference for package 'Microsoft.Data.Sqlite' version '8.0.*' added to file 'C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj'.
+info : Generating MSBuild file C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\obj\CustomSync.Capture.csproj.nuget.g.targets.
+info : Writing assets file to disk. Path: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\obj\project.assets.json
+log  : Restored C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj (in 16.65 sec).
+

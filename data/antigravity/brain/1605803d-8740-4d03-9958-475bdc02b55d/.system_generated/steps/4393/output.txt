@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+[Oybek 95673b0] Implement Plan 04 Task 7: scheduled archive jobs, dry-run, and disk thresholds
+ 28 files changed, 2450 insertions(+), 54 deletions(-)
+ create mode 100644 src/CustomSync.Data/Entities/ArchiveJobRunEntity.cs
+ create mode 100644 src/CustomSync.Data/Migrations/20260915120700_AddArchiveJobRuns.Designer.cs
+ create mode 100644 src/CustomSync.Data/Migrations/20260915120700_AddArchiveJobRuns.cs
+ create mode 100644 src/CustomSync.Services/Storage/ArchiveJobRunner.cs
+ create mode 100644 src/CustomSync.Services/Storage/ArchiveJobService.cs
+ create mode 100644 src/CustomSync.Services/Storage/ArchiveSchedule.cs
+ create mode 100644 src/CustomSync.Services/Storage/IDiskProbe.cs
+ create mode 100644 tests/CustomSync.Tests/ArchiveJobTests.cs
+ create mode 100644 tests/CustomSync.Tests/Fixtures/CustomSyncWebApplicationFactory.cs
+

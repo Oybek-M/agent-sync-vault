@@ -1,0 +1,49 @@
+
+The command exited with code 0.
+Output:
+
+
+ghostMode                       : true
+spoofMobile                     : true
+bypassRestrictions              : true
+antiDelete                      : true
+antiEdit                        : true
+offlineDb                       : true
+WindowGeometry                  : {64, 0, 66, 0...}
+storyAnonymousView              : true
+spoofDeviceType                 : 1
+spoofDeviceModel                : iPhone 17 Pro Max
+spoofSystemVersion              : iOS 26.6
+activityHistoryTrackAllContacts : false
+mutualContactShowInChatList     : true
+mutualContactChatListEmoji      : 🤝
+mutualContactContactsListEmoji  : 🤝
+mutualContactProfileEmoji       : 🤝
+mutualContactMembersListEmoji   : 🤝
+upstreamLastCheckedAt           : 1789471260
+upstreamCheckIntervalMinutes    : 60
+upstreamCheckEnabled            : true
+mediaBackupMaxFileMb            : 10
+mediaBackupQuotaGb              : 1
+mediaExportIncludeAll           : false
+mediaExportPeers                : 562952781246744,562953144316870,562953797044372,620565940,562952911579514,8404725216,
+                                  8720525440,7914239676,7053823996,8600793421,101532810,6513454592,5977530626,648019583
+                                  3,7132185584,5631101362,7855131771,7815103103,1155076760,8760703258,7502520673,967421
+                                  134
+mediaBackupQuotaMb              : 10240
+archiveRootPath                 : C:/Users/Oybek/Pictures/customizationMainFolder
+storyMediaBackupEnabled         : true
+upstreamLastKnownVersion        : 7.2.8
+upstreamEtag                    : W/"03bca2f4d4fcd769f5c2914dcb91eb7c21c11e2c5a0aa2ebf319c4a67fa463a8"
+activityBufferMinutes           : 60
+activityBufferBumpedTo60        : true
+PSPath                          : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\CustomMod\TelegramDesk
+                                  top
+PSParentPath                    : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\CustomMod
+PSChildName                     : TelegramDesktop
+PSDrive                         : HKCU
+PSProvider                      : Microsoft.PowerShell.Core\Registry
+
+
+
+

@@ -1,0 +1,10 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\window\\window_peer_menu.cpp","LineNumber":737,"LineContent":"\t\t\tpeer-\u003eowner().histories().changeDialogUnreadMark(history, true);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\view\\history_view_chat_section.cpp","LineNumber":4312,"LineContent":"\t\t\tsession().data().histories().changeDialogUnreadMark("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\view\\history_view_chat_section.cpp","LineNumber":4318,"LineContent":"\t\t\tsession().data().histories().changeDialogUnreadMark("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2132,"LineContent":"\t\towner().histories().changeDialogUnreadMark(this, false);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.h","LineNumber":78,"LineContent":"\tvoid changeDialogUnreadMark(not_null\u003cHistory*\u003e history, bool unread);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":525,"LineContent":"void Histories::changeDialogUnreadMark("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\window\\window_chat_preview.cpp","LineNumber":83,"LineContent":"\t\t\t\t\t\thistory-\u003eowner().histories().changeDialogUnreadMark("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_widget.cpp","LineNumber":3444,"LineContent":"\t\t\tsession().data().histories().changeDialogUnreadMark("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_widget.cpp","LineNumber":3449,"LineContent":"\t\t\tsession().data().histories().changeDialogUnreadMark("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\dialogs\\dialogs_quick_action.cpp","LineNumber":147,"LineContent":"\t\t\tpeer-\u003eowner().histories().changeDialogUnreadMark(history, true);"}

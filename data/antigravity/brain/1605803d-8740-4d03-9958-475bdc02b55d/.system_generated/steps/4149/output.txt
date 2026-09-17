@@ -1,0 +1,19 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4145
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4145.log
+Log output:
+<truncated 13 lines>
+Unit.net 00:00:03.12]     CustomSync.Tests.ArchiveJobTests.Test8_Poisoned_context_database_failure_does_not_prevent_next_policy [FAIL]
+  Failed CustomSync.Tests.ArchiveJobTests.Test8_Poisoned_context_database_failure_does_not_prevent_next_policy [1 s]
+  Error Message:
+   Assert.False() Failure
+Expected: False
+Actual:   True
+  Stack Trace:
+     at CustomSync.Tests.ArchiveJobTests.Test8_Poisoned_context_database_failure_does_not_prevent_next_policy() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 601
+   at CustomSync.Tests.ArchiveJobTests.Test8_Poisoned_context_database_failure_does_not_prevent_next_policy() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 602
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     0, Skipped:     0, Total:     1, Duration: < 1 ms - CustomSync.Tests.dll (net8.0)
+
+Last progress: 22s ago

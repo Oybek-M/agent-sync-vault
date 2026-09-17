@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+origin	https://github.com/Oybek-M/tdesktop.git (fetch)
+origin	https://github.com/Oybek-M/tdesktop.git (push)
+saidjon	https://github.com/CppRwbDev/tdesktop.git (fetch)
+saidjon	https://github.com/CppRwbDev/tdesktop.git (push)
+upstream	https://github.com/telegramdesktop/tdesktop.git (fetch)
+upstream	https://github.com/telegramdesktop/tdesktop.git (push)
+

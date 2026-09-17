@@ -1,0 +1,42 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -125,32 +125,14 @@
+         var startedAt = nowUtc;
+         logger?.LogInformation("Archive job started for date {RunDate}", runDate);
+ 
+-        // 2. Kunlik qatorni atomar band qilish (atomic day claim)
+-        using var claimScope = scopeFactory.CreateScope();
+-        var db = claimScope.ServiceProvider.GetRequiredService<SyncDbContext>();
+-        var connection = (NpgsqlConnection)db.Database.GetDbConnection();
+-        if (connection.State != System.Data.ConnectionState.Open)
+-        {
+-            await connection.OpenAsync(ct);
+-        }
+-
+-        int affectedRows;
+-        var claimSql = "INSERT INTO archive_job_runs (run_date, started_at, status) VALUES (@runDate, @startedAt, 'running') ON CONFLICT (run_date) DO NOTHING;";
+-
+-        await using (var cmd = new NpgsqlCommand(claimSql, connection))
+-        {
+-            cmd.Parameters.AddWithValue("runDate", runDate);
+-            cmd.Parameters.AddWithValue("startedAt", startedAt);
+-            affectedRows = await cmd.ExecuteNonQueryAsync(ct);
+-        }
+-
+-        if (affectedRows == 0)
+-        {
+-            // Boshqa instance bugungi kunni allaqachon olgan
++        if (_lastRunDate == runDate)
++        {
+             return ArchiveJobReport.Skipped(runDate, "already_claimed");
+         }
++        _lastRunDate = runDate;
+ 
+         // 3. jobs_enabled sozlamasini tekshirish
++        using var claimScope = scopeFactory.CreateScope();
+         var settingsService = claimScope.ServiceProvider.GetRequiredService<SettingsService>();
+         bool jobsEnabled = false;
+         try { jobsEnabled = await settingsService.GetBoolAsync("storage.jobs_enabled", ct); }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

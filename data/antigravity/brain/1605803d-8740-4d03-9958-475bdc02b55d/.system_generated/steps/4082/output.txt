@@ -1,0 +1,22 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4080
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4080.log
+Log output:
+<truncated 30 lines>
+stomSync.Tests\ArchiveJobTests.cs:line 270
+   at CustomSync.Tests.ArchiveJobTests.Test3_Jobs_enabled_false_skips_purge_but_evaluates_thresholds() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 276
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.ArchiveJobTests.Test5_Real_run_delete_only_implicit_activity_retention [83 ms]
+  Error Message:
+   Assert.Equal() Failure: Strings differ
+           ↓ (pos 0)
+Expected: "completed"
+Actual:   "failed"
+           ↑ (pos 0)
+  Stack Trace:
+     at CustomSync.Tests.ArchiveJobTests.Test5_Real_run_delete_only_implicit_activity_retention() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 378
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     3, Passed:    10, Skipped:     0, Total:    13, Duration: 845 ms - CustomSync.Tests.dll (net8.0)
+
+Last progress: 13s ago

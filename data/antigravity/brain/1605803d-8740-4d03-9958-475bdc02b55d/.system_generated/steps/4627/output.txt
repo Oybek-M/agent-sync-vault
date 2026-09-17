@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+[Oybek 02c3a9d] Implement Plan 05 Task 2: TDLib authenticator, preflight checks, and log redaction
+ 10 files changed, 806 insertions(+), 7 deletions(-)
+ create mode 100644 src/CustomSync.Capture/Preflight/CapturePreflight.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/IConsolePrompt.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/TdAuthenticator.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/TdRedactor.cs
+ create mode 100644 tests/CustomSync.Tests/CaptureAuthTests.cs
+ create mode 100644 tests/CustomSync.Tests/CapturePreflightTests.cs
+ create mode 100644 tests/CustomSync.Tests/CaptureRedactionTests.cs
+

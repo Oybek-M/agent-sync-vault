@@ -1,0 +1,100 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -721,6 +721,20 @@
+         }
+     }
+ 
++    public class CancellingUploadTarget(CancellationTokenSource cts) : IArchiveTarget
++    {
++        public string TargetId => "cancelling_upload";
++        public string DisplayName => "Cancelling Target";
++        public bool RequiresExplicitConfirmation => false;
++        public Task<bool> HealthCheckAsync(CancellationToken ct = default) => Task.FromResult(true);
++        public Task<ArchiveUploadResult> UploadAsync(string archiveName, Stream content, CancellationToken ct = default)
++        {
++            cts.Cancel();
++            throw new OperationCanceledException(cts.Token);
++        }
++        public Task<Stream?> DownloadAsync(string location, CancellationToken ct = default) => Task.FromResult<Stream?>(null);
++    }
++
+     // 11. Cancellation during policy loop
+     [Fact]
+     public async Task Test11_Cancellation_token_aborts_policy_loop_and_propagates()
+@@ -727,15 +727,53 @@
+         await ResetStateAsync();
+-        var (_, scopeFactory, _) = BuildServices();
+-        using var scope = scopeFactory.CreateScope();
+-        var settings = scope.ServiceProvider.GetRequiredService<SettingsService>();
+-        await settings.EnsureDefaultsAsync();
+-        await settings.SetAsync("storage.jobs_enabled", "true");
+-
+-        var now = new DateTime(2026, 9, 25, 4, 0, 0, DateTimeKind.Utc);
+-        var runner = scope.ServiceProvider.GetRequiredService<ArchiveJobRunner>();
++        var peerA = Guid.NewGuid().ToString("N");
++        var peerB = Guid.NewGuid().ToString("N");
++        var recordA = MakeRecord(peerA, kind: "activity", daysAgo: 60);
++        var recordB = MakeRecord(peerB, kind: "activity", daysAgo: 60);
+ 
+         using var cts = new CancellationTokenSource();
+-        cts.Cancel();
++        var cancellingTarget = new CancellingUploadTarget(cts);
++
++        var policyA = new RetentionPolicyEntity
++        {
++            PolicyId = "pol_cancel_A_" + Guid.NewGuid().ToString("N")[..6],
++            Name = "Cancelling Policy A",
++            Enabled = true,
++            PeerHash = peerA,
++            OlderThanDays = 30,
++            Action = RetentionActions.ArchiveThenDelete,
++            TargetId = cancellingTarget.TargetId,
++            Priority = 60,
++            UpdatedAt = DateTime.UtcNow
++        };
++
++        var policyB = new RetentionPolicyEntity
++        {
++            PolicyId = "pol_cancel_B_" + Guid.NewGuid().ToString("N")[..6],
++            Name = "Policy B",
++            Enabled = true,
++            PeerHash = peerB,
++            OlderThanDays = 30,
++            Action = RetentionActions.DeleteOnly,
++            Priority = 40,
++            UpdatedAt = DateTime.UtcNow
++        };
++
++        await using (var db = _fixture.CreateContext())
++        {
++            db.Records.AddRange(recordA, recordB);
++            db.RetentionPolicies.AddRange(policyA, policyB);
++            await db.SaveChangesAsync();
++        }
++
++        var (_, scopeFactory, _) = BuildServices(extraTargets: [cancellingTarget]);
++        using var scope = scopeFactory.CreateScope();
++        var settings = scope.ServiceProvider.GetRequiredService<SettingsService>();
++        await settings.EnsureDefaultsAsync();
++        await settings.SetAsync("storage.jobs_enabled", "true");
++        await settings.SetAsync("storage.jobs_dry_run", "false");
++
++        var now = new DateTime(2026, 9, 25, 4, 0, 0, DateTimeKind.Utc);
++        var runner = scope.ServiceProvider.GetRequiredService<ArchiveJobRunner>();
+ 
+         await Assert.ThrowsAnyAsync<OperationCanceledException>(async () =>
+         {
+@@ -742,4 +742,10 @@
+         });
++
++        // Later policy B was not run
++        await using (var db = _fixture.CreateContext())
++        {
++            Assert.True(await db.Records.AnyAsync(r => r.RecordId == recordB.RecordId));
++        }
+     }
+ 
+     // 12. Thresholds with fake probe
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

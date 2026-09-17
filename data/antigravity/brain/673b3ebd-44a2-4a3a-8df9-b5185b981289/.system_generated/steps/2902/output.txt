@@ -1,0 +1,13 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_db.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1056,7 +1056,6 @@
+ // already loaded. Called lazily from the read/write sites below instead of
+ // eagerly for the whole archive at startup (see LoadRestoreCache()).
+ static void EnsurePeerCacheLoaded(const PeerKey &key) {
+-    PerfScope perf("db:EnsurePeerCacheLoaded");
+     {
+         QMutexLocker locker(&gCacheMutex);
+         if (gLoadedPeers.contains(key)) return;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

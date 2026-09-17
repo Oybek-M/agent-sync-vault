@@ -1,0 +1,24 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\StatsService.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -147,16 +147,8 @@
+     public async Task<StorageSummary> SummaryAsync(
+         long? diskCapacityBytes = null, CancellationToken ct = default)
+     {
+-        var recordCount = await db.Records.LongCountAsync(ct);
+-        var recordBytes = recordCount == 0
+-            ? 0L
+-            : await db.Records.SumAsync(r => (long)r.PayloadSize, ct);
+-        var mediaCount  = await db.MediaBlobs.LongCountAsync(ct);
+-        var mediaBytes  = mediaCount == 0
+-            ? 0L
+-            : await db.MediaBlobs.SumAsync(m => m.Size, ct);
+-
+-        var totalBytes = recordBytes + mediaBytes;
++        var stats = await GetStorageCountsAndBytesAsync(ct);
++        var totalBytes = stats.RecordBytes + stats.MediaBytes;
+         var growth = await DailyGrowthAsync(ct);
+ 
+         int? daysUntilFull = null;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

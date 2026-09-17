@@ -1,0 +1,49 @@
+
+The command exited with code 1.
+Output:
+=== Schema: actioned_messages ===
+(0, 'id', 'INTEGER', 0, None, 1)
+(1, 'peer_id', 'TEXT', 0, None, 0)
+(2, 'msg_id', 'INTEGER', 0, None, 0)
+(3, 'type', 'TEXT', 0, None, 0)
+(4, 'original_text', 'TEXT', 0, None, 0)
+(5, 'new_text', 'TEXT', 0, None, 0)
+(6, 'media_path', 'TEXT', 0, None, 0)
+(7, 'is_out', 'INTEGER', 0, '0', 0)
+(8, 'msg_date', 'INTEGER', 0, '0', 0)
+(9, 'timestamp', 'TEXT', 0, None, 0)
+(10, 'notes', 'TEXT', 0, "''", 0)
+(11, 'sender_id', 'TEXT', 0, "''", 0)
+(12, 'is_media', 'INTEGER', 0, '0', 0)
+(13, 'account_id', 'INTEGER', 1, '0', 0)
+(14, 'read_at', 'INTEGER', 1, '0', 0)
+
+=== Sample row from actioned_messages where account_id = 0 ===
+(222, 378838, '101532810', 0, 'backup', '2026-05-18T19:01:48')
+(165618, 384411, '101532810', 0, 'deleted', '2026-06-19T17:48:55')
+(1125, 111216, '1024042048', 0, 'backup', '2026-05-18T19:01:54')
+
+=== 1. actioned_messages by type where account_id = 0 ===
+Type 'backup': 14110 rows, 983 peers, min_ts=2026-05-18T19:01:46 (2026-05-18T19:01:46), max_ts=2026-08-27T16:28:59 (2026-08-27T16:28:59)
+Type 'deleted': 833 rows, 156 peers, min_ts=2026-05-18T19:03:05 (2026-05-18T19:03:05), max_ts=2026-09-07T15:53:18 (2026-09-07T15:53:18)
+Type 'edited': 1 rows, 1 peers, min_ts=2026-07-18T22:03:14 (2026-07-18T22:03:14), max_ts=2026-07-18T22:03:14 (2026-07-18T22:03:14)
+
+=== 2. Total distinct peers with account_id = 0 across actioned_messages ===
+Distinct peers in actioned_messages (account_id=0): 1072
+
+=== 3. What accounts exist in DB (account_id != 0)? ===
+Accounts in actioned_messages: [(1334067829, 2295), (1474449522, 29349), (5451532124, 672), (6059877171, 490), (6532114959, 70), (6607303857, 505), (6700270485, 614), (6764614067, 2), (7662199735, 10), (7815174989, 2715)]
+
+=== 4. Peer attribution analysis for actioned_messages ===
+Total legacy peers in actioned_messages: 1072
+  -> Single non-zero owner (ATTRIBUTABLE): 18 peers, 120 rows
+  -> Multiple non-zero owners (CONFLICT/AMBIGUOUS): 30 peers, 11173 rows
+  -> Only account_id=0 exists (NO EVIDENCE in actioned_messages): 1024 peers, 3651 rows
+
+=== 5. text_cache analysis ===
+Traceback (most recent call last):
+  File "C:\Users\Oybek\.gemini\antigravity\brain\673b3ebd-44a2-4a3a-8df9-b5185b981289\scratch\analyze_legacy.py", line 85, in <module>
+    cur.execute("SELECT COUNT(*), COUNT(DISTINCT peer_id), MIN(timestamp), MAX(timestamp) FROM text_cache WHERE account_id = 0")
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: timestamp
+

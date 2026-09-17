@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Total Category A candidate packages installed: 42
+Generated debloat_execute.ps1 and rollback.ps1 successfully.
+

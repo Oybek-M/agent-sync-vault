@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\debloat_execute.ps1. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -43,7 +43,7 @@
+     "com.samsung.android.spayfw", # Samsung Pay Framework (ishlamaydi)
+     "com.samsung.android.tapack.authfw", # TA Pack Auth FW
+     "com.sec.android.desktopmode.uiservice", # Desktop Mode UI servisi
+-    "com.sec.android.app.dexonpc", # DeX on PC xizmati
++    "com.sec.android.app.dexonpc" # DeX on PC xizmati
+ )
+ 
+ Write-Host "Starting Safe Debloat..." -ForegroundColor Cyan
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

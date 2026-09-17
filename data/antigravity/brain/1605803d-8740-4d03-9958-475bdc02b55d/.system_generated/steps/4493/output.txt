@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Tdlib/ITdClient.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Tdlib/ITdTransport.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Tdlib/NativeTdTransport.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Tdlib/TdClient.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Tdlib/TdException.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Tdlib/TdJsonInterop.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/CustomSync.Tests/CaptureClientTests.cs', LF will be replaced by CRLF the next time Git touches it
+

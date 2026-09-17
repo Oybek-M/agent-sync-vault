@@ -67,3 +67,27 @@ Birinchi urinishdagi valyuta va balans nomutanosibligi to'liq bartaraf etildi. B
 1. Telefonda asl Note 10+ bazasi: `/sdcard/note10_money_android_orig.sqlite`
 2. Telefonda mukammal birlashgan baza: `/sdcard/money_android_perfect.sqlite`
 3. Kompyuterda: `scratch\note10_money_android.sqlite` va `scratch\money_android_perfect.sqlite`
+
+---
+
+## 4. Galaxy Note 10+ 5G Tizimini Xavfsiz Tozalash (Safe Debloat) Natijalari
+
+Jami **50 ta** (A toifadan 42 ta + B toifadan 8 ta) keraksiz Samsung/Google/Facebook/Microsoft bloatware, telemetriya va og'ir fon paketlari xavfsiz `pm disable-user --user 0` rejimida to'liq to'xtatildi.
+
+### O'chirilgan B toifa paketlari (8 ta):
+1. `com.samsung.android.forest` — Digital Wellbeing (Raqamli salomatlik doimiy monitoringi)
+2. `com.samsung.android.lool` — Samsung Device Care (Qurilma parvarishi fon servisi)
+3. `com.samsung.android.scloud` — Samsung Cloud
+4. `com.samsung.android.dynamiclock` — Dynamic Lockscreen (Dinamik qulf ekrani foni)
+5. `com.sec.android.easyMover.Agent` — Smart Switch Agent
+6. `com.samsung.android.app.routines` — Bixby Routines
+7. `com.samsung.android.app.sharelive` — Quick Share
+8. `com.samsung.android.aware.service` — Quick Share Aware Service
+
+### Asosiy Natijalar:
+* **RAM va Swap Xotira:** Fonda ishlovchi anonim xotira deyarli **600 MB ga kamaydi**, Swap xotiradan qariyb **300 MB bo'shatildi**.
+* **Tarmoq va Modem:** Ucell LTE tarmog'i, RIL va IMEI Certificate Patch (`IMEI Status: OK`) 100% buzilmasdan saqlandi.
+* **USB Tethering:** Noutbukning telefondan olinayotgan internet aloqasi bir soniya ham uzilmadi.
+* **GOS (Game Optimizing Service):** Exynos protsessorni sekinlashtiruvchi Samsung xizmati o'chirildi.
+* **S-Pen, Kamera va Xavfsiz jild:** Barcha asosiy apparat funksiyalari to'liq faol holatda.
+* **Rollback kafolati:** Har qanday vaqtda barcha paketlarni bitta buyruq bilan qayta yoqish uchun `scratch/rollback.ps1` va `scratch/rollback_b.ps1` skriptlari saqlandi.

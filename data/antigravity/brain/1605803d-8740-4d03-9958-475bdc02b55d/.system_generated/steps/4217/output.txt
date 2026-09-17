@@ -1,0 +1,14 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4215
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4215.log
+Log output:
+<truncated 17 lines>
+d = null, At = 2026-09-16T11:22:44.4641690Z, Detail = "{\"policyId\":\"pol_cancel_B_2067de\",\"exception\"···, DeviceId = null, ··· }, AuditLogEntity { Action = "archive_job.policy_failed", ActorDeviceId = null, At = 2026-09-16T11:22:44.4695150Z, Detail = "{\"policyId\":\"retention.activity_days\",\"except"···, DeviceId = null, ··· }]
+  Stack Trace:
+     at CustomSync.Tests.ArchiveJobTests.Test11_Cancellation_token_aborts_policy_loop_and_propagates() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 805
+   at CustomSync.Tests.ArchiveJobTests.Test11_Cancellation_token_aborts_policy_loop_and_propagates() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 806
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     0, Skipped:     0, Total:     1, Duration: < 1 ms - CustomSync.Tests.dll (net8.0)
+
+Last progress: 4s ago

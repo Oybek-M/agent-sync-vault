@@ -1,0 +1,13 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4424
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4424.log
+Log output:
+<truncated 44 lines>
+2026.09.09.23.26.42/2026.09.16.17.27.35/vulnerability.update.json
+info : Package 'Microsoft.Data.Sqlite' is compatible with all the specified frameworks in project 'C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj'.
+info : PackageReference for package 'Microsoft.Data.Sqlite' version '8.0.*' added to file 'C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj'.
+info : Generating MSBuild file C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\obj\CustomSync.Capture.csproj.nuget.g.targets.
+info : Writing assets file to disk. Path: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\obj\project.assets.json
+log  : Restored C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj (in 16.65 sec).
+
+Last progress: 1m12s ago

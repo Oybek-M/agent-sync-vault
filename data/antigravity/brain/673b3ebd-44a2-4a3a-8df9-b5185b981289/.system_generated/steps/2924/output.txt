@@ -1,0 +1,40 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\history\history.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -2217,7 +2217,6 @@
+ }
+ 
+ void History::loadDeletedMessages() {
+-	CustomDB::PerfScope perf("history:loadDeletedMessages");
+ 	// CUSTOM A13: ilgari `if (isEmpty()) return;` edi — bu butun chat
+ 	// o'chirilganda (blocks bo'sh) saqlangan xabarlarni ham ko'rsatmasdi.
+ 	// Aslida himoya kerak bo'lgan yagona holat — konstruktor paytidagi
+@@ -2225,26 +2225,6 @@
+ 	// bo'sh tarixni o'zi to'g'ri hal qiladi (addNewToBack).
+ 	if (!_deletedInjectionReady) return;
+ 
+-	// CUSTOM 2026-09-12: bu funksiya scroll, o'qish va start hodisalarida
+-	// juda ko'p chaqiriladi. Har chaqiruv arzon bo'lsa ham yig'indisi
+-	// startdagi qotishni tushuntirishi mumkin, shuning uchun umumiy
+-	// hisobni yuritamiz (log faqat sekin chaqiruvda yoki har 200 da).
+-	struct PerfScope {
+-		QElapsedTimer timer;
+-		PerfScope() { timer.start(); }
+-		~PerfScope() {
+-			static auto totalMs = qint64(0);
+-			static auto calls = 0;
+-			const auto ms = timer.elapsed();
+-			totalMs += ms;
+-			++calls;
+-			if (ms >= 100 || (calls % 200) == 0) {
+-				LOG(("CustomMod Perf: loadDeletedMessages call %1 took "
+-					"%2 ms, total %3 ms").arg(calls).arg(ms).arg(totalMs));
+-			}
+-		}
+-	} perfScope;
+-
+ 	const auto key = CustomDB::Key(session(), peer->id);
+ 	if (!CustomSettings::ShouldAntiDelete(key.peerId)) return;
+ 	auto deleted = CustomDB::GetDeletedMessages(key);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

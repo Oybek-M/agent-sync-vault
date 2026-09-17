@@ -1,0 +1,23 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4577
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4577.log
+Log output:
+<truncated 9 lines>
+nc.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:01.35]     CustomSync.Tests.CaptureAuthTests.Test10_Non_interactive_start_with_unauthorized_session_does_not_prompt_and_names_login [FAIL]
+  Failed CustomSync.Tests.CaptureAuthTests.Test10_Non_interactive_start_with_unauthorized_session_does_not_prompt_and_names_login [1 s]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 0
+Actual:   1
+  Stack Trace:
+     at CustomSync.Tests.CaptureAuthTests.Test10_Non_interactive_start_with_unauthorized_session_does_not_prompt_and_names_login() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureAuthTests.cs:line 165
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     0, Skipped:     0, Total:     1, Duration: < 1 ms - CustomSync.Tests.dll (net8.0)
+
+Last progress: 20s ago

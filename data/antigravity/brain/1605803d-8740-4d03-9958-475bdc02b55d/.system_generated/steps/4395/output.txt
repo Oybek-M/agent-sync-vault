@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+commit 95673b0547179d354713836c77e33788b0a9279e
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Wed Sep 16 22:09:27 2026 +0500
+
+    Implement Plan 04 Task 7: scheduled archive jobs, dry-run, and disk thresholds
+    
+    Implement scheduled retention jobs with failure isolation, atomic day claim, and disk usage thresholds.
+    
+    - Split pure scheduling logic (ArchiveSchedule), disk probe abstraction (IDiskProbe + SystemDiskProbe), testable runner (ArchiveJobRunner), and thin BackgroundService (ArchiveJobService).
+    - Introduce archive_job_runs table and EF Core migration with atomic day claim (INSERT ... ON CONFLICT DO NOTHING) to prevent double execution across restarts and instances.
+    - Support runtime settings (storage.jobs_enabled, storage.jobs_dry_run, storage.disk_capacity_mb, etc.) re-read every cycle without requiring server restart.
+    - Execute policies deterministically in fresh IServiceScopes per policy, isolating database errors and preserving subsequent policies.
+    - Propagate cancellation cleanly without logging cancelled executions as policy failures.
+    - Guard manual targets with pending_confirmation skips to prevent duplicate daily stagings.
+    - Add CustomSyncWebApplicationFactory fixture removing ArchiveJobService from test hosts to prevent flakiness in endpoint tests.
+    - Deduplicate storage aggregation in StatsService via GetStorageCountsAndBytesAsync.
+    - Add 13 comprehensive tests in ArchiveJobTests covering all requirements and verified against 6 deliberate breaks (a-f).
+

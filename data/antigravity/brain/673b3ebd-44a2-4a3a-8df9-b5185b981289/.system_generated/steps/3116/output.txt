@@ -1,0 +1,56 @@
+
+The command exited with code 0.
+Output:
+=================================================================
+=== 1. ACTIONED_MESSAGES ANALYSIS (account_id = 0) ===
+=================================================================
+Type 'backup': 14110 rows, 983 peers, min_ts=2026-05-18T19:01:46 (2026-05-18T19:01:46), max_ts=2026-08-27T16:28:59 (2026-08-27T16:28:59)
+Type 'deleted': 833 rows, 156 peers, min_ts=2026-05-18T19:03:05 (2026-05-18T19:03:05), max_ts=2026-09-07T15:53:18 (2026-09-07T15:53:18)
+Type 'edited': 1 rows, 1 peers, min_ts=2026-07-18T22:03:14 (2026-07-18T22:03:14), max_ts=2026-07-18T22:03:14 (2026-07-18T22:03:14)
+Total distinct peers in actioned_messages with account_id=0: 1072
+
+Accounts existing in actioned_messages (account_id != 0):
+  account_id 1334067829: 2295 rows
+  account_id 1474449522: 29349 rows
+  account_id 5451532124: 672 rows
+  account_id 6059877171: 490 rows
+  account_id 6532114959: 70 rows
+  account_id 6607303857: 505 rows
+  account_id 6700270485: 614 rows
+  account_id 6764614067: 2 rows
+  account_id 7662199735: 10 rows
+  account_id 7815174989: 2715 rows
+
+Peer Attribution (actioned_messages self-evidence):
+  -> Single non-zero owner (ATTRIBUTABLE): 18 peers, 120 rows
+  -> Multiple non-zero owners (CONFLICT/AMBIGUOUS): 30 peers, 11173 rows
+  -> Only account_id=0 exists (NO EVIDENCE in actioned_messages): 1024 peers, 3651 rows
+
+Cross-Table Evidence for zero_only_peers:
+  -> Attributable via text_cache/activity_history: 70 peers, 490 rows
+  -> Conflicting across tables: 15 peers
+  -> Still completely zero across ALL tables: 939 peers
+
+TOTAL RESOLVABLE in actioned_messages: 88 peers, 610 / 14944 rows (4.08%)
+
+=================================================================
+=== 2. TEXT_CACHE ANALYSIS (account_id = 0) ===
+=================================================================
+text_cache account_id=0: 8449 rows, 233 peers, min_cached_at=1786532123 (2026-08-12 15:55:23), max_cached_at=1787743581 (2026-08-26 16:26:21)
+
+=================================================================
+=== 3. MEDIA_INDEX ANALYSIS (account_id = 0) ===
+=================================================================
+media_index account_id=0: 2104 rows, 345 peers, min=1736004388 (2025-01-04 20:26:28), max=1789024747 (2026-09-10 12:19:07)
+
+=================================================================
+=== 4. ACTIVITY_HISTORY ANALYSIS (account_id = 0) ===
+=================================================================
+activity_history account_id=0: 52791 rows, 751 peers, min=1786988161 (2026-08-17 22:36:01), max=1787741273 (2026-08-26 15:47:53)
+
+=================================================================
+=== 5. DELETED MESSAGES SPECIFIC ATTRIBUTION ===
+=================================================================
+Deleted rows with account_id=0: 833 rows, 156 peers
+Deleted rows resolvable: 29 / 156 peers, 142 / 833 rows
+

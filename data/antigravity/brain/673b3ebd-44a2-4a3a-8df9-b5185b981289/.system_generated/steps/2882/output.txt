@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+[Oybek c27bdccb60] perf(startup): move RestoreDeletedChats DB query and PruneStaleActivityHistory to background
+ 2 files changed, 79 insertions(+), 61 deletions(-)
+

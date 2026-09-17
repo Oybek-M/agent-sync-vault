@@ -1,0 +1,1 @@
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\.gitignore","LineNumber":488,"LineContent":"src/CustomSync.Api/appsettings.Development.json"}

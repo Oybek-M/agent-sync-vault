@@ -1,0 +1,3 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":32,"LineContent":"void PerfNote(const char *name, qint64 ns);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":58,"LineContent":"\t\tPerfNote(_name, _timer.nsecsElapsed());"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":848,"LineContent":"void PerfNote(const char *name, qint64 ns) {"}

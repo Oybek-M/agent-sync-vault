@@ -1,0 +1,4 @@
+{"name":"publish", "isDir":true}
+{"name":"sync-selftest", "isDir":true}
+
+Summary: This directory contains 2 subdirectories and 0 files.

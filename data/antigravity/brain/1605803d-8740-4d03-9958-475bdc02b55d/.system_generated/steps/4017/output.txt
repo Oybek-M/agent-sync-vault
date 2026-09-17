@@ -1,0 +1,21 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  Restored C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj (in 2.9 sec).
+  Restored C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\CustomSync.Api.csproj (in 2.9 sec).
+  Restored C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CustomSync.Tests.csproj (in 3.53 sec).
+  2 of 5 projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs(18,26): warning CS9113: Parameter 'scopeFactory' is unread. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs(19,16): warning CS9113: Parameter 'diskProbe' is unread. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs(20,21): warning CS9113: Parameter 'configuration' is unread. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs(21,32): warning CS9113: Parameter 'logger' is unread. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobService.cs(8,26): warning CS9113: Parameter 'scopeFactory' is unread. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobService.cs(9,32): warning CS9113: Parameter 'logger' is unread. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+  CustomSync.Api -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\bin\Debug\net8.0\CustomSync.Api.dll
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\MediaEndpointsTests.cs(25,20): error CS0266: Cannot implicitly convert type 'Microsoft.AspNetCore.Mvc.Testing.WebApplicationFactory<Program>' to 'CustomSync.Tests.Fixtures.CustomSyncWebApplicationFactory'. An explicit conversion exists (are you missing a cast?) [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CustomSync.Tests.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ReleaseUploadTests.cs(24,20): error CS0266: Cannot implicitly convert type 'Microsoft.AspNetCore.Mvc.Testing.WebApplicationFactory<Program>' to 'CustomSync.Tests.Fixtures.CustomSyncWebApplicationFactory'. An explicit conversion exists (are you missing a cast?) [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CustomSync.Tests.csproj]
+

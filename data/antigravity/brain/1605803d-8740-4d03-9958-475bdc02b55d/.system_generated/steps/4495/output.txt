@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+[Oybek 2fca499] Implement Plan 05 Task 1: TDLib interop and TdClient request correlation
+ 16 files changed, 623 insertions(+)
+ create mode 100644 src/CustomSync.Capture/CustomSync.Capture.csproj
+ create mode 100644 src/CustomSync.Capture/Program.cs
+ create mode 100644 src/CustomSync.Capture/Properties/launchSettings.json
+ create mode 100644 src/CustomSync.Capture/Tdlib/ITdClient.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/ITdTransport.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/NativeTdTransport.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/TdClient.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/TdException.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/TdJsonInterop.cs
+ create mode 100644 src/CustomSync.Capture/Worker.cs
+ create mode 100644 src/CustomSync.Capture/appsettings.Development.json
+ create mode 100644 src/CustomSync.Capture/appsettings.json
+ create mode 100644 tests/CustomSync.Tests/CaptureClientTests.cs
+

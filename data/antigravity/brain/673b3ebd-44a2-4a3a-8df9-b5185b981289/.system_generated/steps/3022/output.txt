@@ -1,0 +1,1 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_item.cpp","LineNumber":4519,"LineContent":"bool HistoryItem::isRegular() const {"}

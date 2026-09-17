@@ -1,0 +1,9 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\api\\api_updates.cpp","LineNumber":1890,"LineContent":"\t\t\t\thistory-\u003esetUnreadMark(data.is_unread());"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":528,"LineContent":"\thistory-\u003esetUnreadMark(unread);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_histories.cpp","LineNumber":545,"LineContent":"\tsublist-\u003esetUnreadMark(unread);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_saved_sublist.h","LineNumber":68,"LineContent":"\tvoid setUnreadMark(bool unread);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_saved_sublist.cpp","LineNumber":545,"LineContent":"void SavedSublist::setUnreadMark(bool unread) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\data\\data_saved_sublist.cpp","LineNumber":789,"LineContent":"\tsetUnreadMark(data.is_unread_mark());"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2737,"LineContent":"void History::setUnreadMark(bool unread) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":3870,"LineContent":"\tsetUnreadMark(data.is_unread_mark());"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.h","LineNumber":241,"LineContent":"\tvoid setUnreadMark(bool unread);"}

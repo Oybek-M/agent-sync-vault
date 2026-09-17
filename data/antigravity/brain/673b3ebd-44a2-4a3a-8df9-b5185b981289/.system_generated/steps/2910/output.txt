@@ -1,0 +1,29 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_settings.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -938,7 +938,6 @@
+ // Priority: Blocklist (false) > Whitelist (true) > Global flag
+ 
+ bool ShouldAntiDelete(const QString &peerId) {
+-    CustomDB::PerfScope perf("settings:ShouldAntiDelete");
+     if (!gInitialized) Init();
+     if (!peerId.isEmpty() && IsInBlocklist(peerId)) return false;
+     if (!peerId.isEmpty() && IsInWhitelist(peerId)) return true;
+@@ -945,7 +945,6 @@
+ }
+ 
+ bool ShouldAntiEdit(const QString &peerId) {
+-    CustomDB::PerfScope perf("settings:ShouldAntiEdit");
+     if (!gInitialized) Init();
+     if (!peerId.isEmpty() && IsInBlocklist(peerId)) return false;
+     if (!peerId.isEmpty() && IsInWhitelist(peerId)) return true;
+@@ -952,7 +952,6 @@
+ }
+ 
+ bool ShouldGhost(const QString &peerId) {
+-    CustomDB::PerfScope perf("settings:ShouldGhost");
+     if (!gInitialized) Init();
+     if (!peerId.isEmpty() && IsInBlocklist(peerId)) return false;
+     if (!peerId.isEmpty() && IsInWhitelist(peerId)) return true;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

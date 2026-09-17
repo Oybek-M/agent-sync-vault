@@ -1,0 +1,30 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -134,11 +134,21 @@
+             await connection.OpenAsync(ct);
+         }
+ 
+-        if (_lastRunDate == runDate)
+-        {
++        int affectedRows;
++        var claimSql = "INSERT INTO archive_job_runs (run_date, started_at, status) VALUES (@runDate, @startedAt, 'running') ON CONFLICT (run_date) DO NOTHING;";
++
++        await using (var cmd = new NpgsqlCommand(claimSql, connection))
++        {
++            cmd.Parameters.AddWithValue("runDate", runDate);
++            cmd.Parameters.AddWithValue("startedAt", startedAt);
++            affectedRows = await cmd.ExecuteNonQueryAsync(ct);
++        }
++
++        if (affectedRows == 0)
++        {
++            // Boshqa instance bugungi kunni allaqachon olgan
+             return ArchiveJobReport.Skipped(runDate, "already_claimed");
+         }
+-        _lastRunDate = runDate;
+ 
+         // 3. jobs_enabled sozlamasini tekshirish
+         var settingsService = claimScope.ServiceProvider.GetRequiredService<SettingsService>();
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

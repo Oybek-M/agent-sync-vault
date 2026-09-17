@@ -1,0 +1,34 @@
+The following changes were made by the replace_file_content tool to: C:\TBuild\tdesktop\Telegram\SourceFiles\custom_db.cpp. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -863,8 +863,9 @@
+ 
+ // T43/diag: oxirgi dump'dan beri to'plangan SQL narxini log'ga chiqaradi va
+ // hisoblagichlarni nollaydi, shunda har bir qotish o'z narxini ko'rsatadi.
++// Profiling o'chiq bo'lsa (standart) hech narsa qilmaydi.
+ void PerfNote(const char *name, qint64 ns) {
+-    if (!name) return;
++    if (!name || !ProfilingEnabled()) return;
+     QMutexLocker locker(&gProfMutex);
+     auto &entry = gScopes[QString::fromLatin1(name)];
+     entry.calls += 1;
+@@ -917,6 +917,8 @@
+ }
+ 
+ void DumpSqlProfile(const QString &reason) {
++    if (!ProfilingEnabled()) return;
++
+     QHash<QString, ProfileEntry> scopes;
+     {
+         QMutexLocker locker(&gProfMutex);
+@@ -936,6 +936,8 @@
+ }
+ 
+ void ResetSqlProfile() {
++    if (!ProfilingEnabled()) return;
++
+     QMutexLocker locker(&gProfMutex);
+     gScopes.clear();
+     gProfile.clear();
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

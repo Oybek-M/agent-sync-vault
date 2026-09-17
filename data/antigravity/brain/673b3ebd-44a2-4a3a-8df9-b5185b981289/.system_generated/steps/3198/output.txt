@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+To https://github.com/Oybek-M/tdesktop.git
+   6fdc05c80d..d26af0cd8f  Oybek -> Oybek
+

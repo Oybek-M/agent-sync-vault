@@ -1,0 +1,13 @@
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":50,"LineContent":"    private async Task ResetStateAsync()"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":246,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":273,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":315,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":388,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":427,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":473,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":546,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":609,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":678,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":742,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":813,"LineContent":"        await ResetStateAsync();"}
+{"File":"C:\\Users\\Oybek\\Documents\\Projects programming\\Telegram\\customsync-server\\tests\\CustomSync.Tests\\ArchiveJobTests.cs","LineNumber":885,"LineContent":"        await ResetStateAsync();"}

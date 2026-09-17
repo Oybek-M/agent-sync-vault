@@ -1,0 +1,17 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2871
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2871.log
+Log output:
+<truncated 37 lines>
+bled [com.samsung.android.ardrawing]: Package com.samsung.android.ardrawing new state: disabled-user
+Disabled [com.samsung.android.game.gos]: Package com.samsung.android.game.gos new state: disabled-user
+Disabled [com.samsung.android.game.gametools]: Package com.samsung.android.game.gametools new state: disabled-user
+Disabled [com.samsung.android.game.gamehome]: Package com.samsung.android.game.gamehome new state: disabled-user
+Disabled [com.samsung.android.authfw]: Package com.samsung.android.authfw new state: disabled-user
+Disabled [com.samsung.android.spayfw]: Package com.samsung.android.spayfw new state: disabled-user
+Disabled [com.samsung.android.tapack.authfw]: Package com.samsung.android.tapack.authfw new state: disabled-user
+Disabled [com.sec.android.desktopmode.uiservice]: Package com.sec.android.desktopmode.uiservice new state: disabled-user
+Disabled [com.sec.android.app.dexonpc]: Package com.sec.android.app.dexonpc new state: disabled-user
+Successfully disabled 42 packages.
+
+Last progress: 23s ago

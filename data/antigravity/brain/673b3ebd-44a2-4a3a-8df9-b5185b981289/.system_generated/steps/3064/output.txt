@@ -1,0 +1,6 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_item.h","LineNumber":488,"LineContent":"\t[[nodiscard]] bool isDeletedLocally() const { return _isDeletedLocally; } // ANTI-DELETE"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_item.h","LineNumber":491,"LineContent":"\tvoid markDeletedLocallyFromDB() { _isDeletedLocally = true; } // ANTI-DELETE"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_item.h","LineNumber":837,"LineContent":"\tbool _isDeletedLocally = false; // ANTI-DELETE"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_item.cpp","LineNumber":3363,"LineContent":"\t\t_isDeletedLocally = true;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_item.cpp","LineNumber":3378,"LineContent":"\tif (::CustomSettings::ShouldAntiEdit(peerId) \u0026\u0026 !_isDeletedLocally) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history_item.cpp","LineNumber":3415,"LineContent":"\t_isDeletedLocally = true;"}

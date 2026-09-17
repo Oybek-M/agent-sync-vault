@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'Telegram/SourceFiles/custom_archive.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Telegram/SourceFiles/main/main_session.cpp', LF will be replaced by CRLF the next time Git touches it
+

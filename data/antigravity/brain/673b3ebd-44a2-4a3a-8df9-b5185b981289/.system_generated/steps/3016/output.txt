@@ -1,0 +1,7 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":103,"LineContent":"[[nodiscard]] HistoryItemCommonFields WithLocalFlag("}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":902,"LineContent":"\t\tmakeMessage(WithLocalFlag(std::move(fields)), text, media),"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":910,"LineContent":"\t\tmakeMessage(WithLocalFlag(std::move(fields)), forwardOriginal),"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":919,"LineContent":"\t\tmakeMessage(WithLocalFlag(std::move(fields)), document, caption),"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":928,"LineContent":"\t\tmakeMessage(WithLocalFlag(std::move(fields)), photo, caption),"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":936,"LineContent":"\t\tmakeMessage(WithLocalFlag(std::move(fields)), game),"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2468,"LineContent":"\t\t\tWithLocalFlag(HistoryItemCommonFields{"}

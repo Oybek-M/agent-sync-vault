@@ -1,0 +1,30 @@
+
+The command exited with code 0.
+Output:
+
+  C:\Users\Oybek\Pictures\Release\log.txt:234:[2026.09.16 22:12:46] Export Info: Destroy top bar by controller removal.
+  C:\Users\Oybek\Pictures\Release\log.txt:235:[2026.09.16 22:12:54] RPC Error: request 1631 got fail with code 400, 
+error CHANNEL_PRIVATE
+> C:\Users\Oybek\Pictures\Release\log.txt:236:[2026.09.16 22:13:09] App Error: Can't read history till unknown local 
+message.
+> C:\Users\Oybek\Pictures\Release\log.txt:237:[2026.09.16 22:13:09] App Error: Can't read history till unknown local 
+message.
+> C:\Users\Oybek\Pictures\Release\log.txt:238:[2026.09.16 22:13:09] App Error: Can't read history till unknown local 
+message.
+> C:\Users\Oybek\Pictures\Release\log.txt:239:[2026.09.16 22:13:09] App Error: Can't read history till unknown local 
+message.
+> C:\Users\Oybek\Pictures\Release\log.txt:240:[2026.09.16 22:13:09] App Error: Can't read history till unknown local 
+message.
+> C:\Users\Oybek\Pictures\Release\log.txt:241:[2026.09.16 22:13:09] App Error: Can't read history till unknown local 
+message.
+> C:\Users\Oybek\Pictures\Release\log.txt:242:[2026.09.16 22:13:09] App Error: Can't read history till unknown local 
+message.
+> C:\Users\Oybek\Pictures\Release\log.txt:243:[2026.09.16 22:13:09] App Error: Can't read history till unknown local 
+message.
+> C:\Users\Oybek\Pictures\Release\log.txt:244:[2026.09.16 22:13:09] App Error: Can't read history till unknown local 
+message.
+> C:\Users\Oybek\Pictures\Release\log.txt:245:[2026.09.16 22:13:09] App Error: Can't read history till unknown local 
+message.
+
+
+

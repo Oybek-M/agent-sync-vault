@@ -1,0 +1,34 @@
+
+The command exited with code 0.
+Output:
+[2026.09.16 22:10:11] RPC Error: request 1552 got fail with code 400, error USER_NOT_PARTICIPANT
+[2026.09.16 22:10:11] RPC Error: request 1558 got fail with code 400, error STICKERSET_INVALID
+[2026.09.16 22:10:12] RPC Error: request 1566 got fail with code 400, error WEBFILE_NOT_AVAILABLE
+[2026.09.16 22:12:46] Export Info: Destroy top bar by controller removal.
+[2026.09.16 22:12:54] RPC Error: request 1631 got fail with code 400, error CHANNEL_PRIVATE
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:09] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+[2026.09.16 22:13:11] App Error: Can't read history till unknown local message.
+

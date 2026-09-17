@@ -1,0 +1,43 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is up to date with 'origin/Oybek'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   PROGRESS.md
+	modified:   src/CustomSync.Api/Program.cs
+	modified:   src/CustomSync.Data/Migrations/SyncDbContextModelSnapshot.cs
+	modified:   src/CustomSync.Data/SyncDbContext.cs
+	modified:   src/CustomSync.Services/CustomSync.Services.csproj
+	modified:   src/CustomSync.Services/SettingsService.cs
+	modified:   src/CustomSync.Services/StatsService.cs
+	modified:   src/CustomSync.Services/Storage/RetentionPolicy.cs
+	modified:   tests/CustomSync.Tests/AuditTests.cs
+	modified:   tests/CustomSync.Tests/AuthorizationTests.cs
+	modified:   tests/CustomSync.Tests/DeviceEndpointsTests.cs
+	modified:   tests/CustomSync.Tests/HealthTests.cs
+	modified:   tests/CustomSync.Tests/InterchangeTests.cs
+	modified:   tests/CustomSync.Tests/KeyWrapTests.cs
+	modified:   tests/CustomSync.Tests/MediaEndpointsTests.cs
+	modified:   tests/CustomSync.Tests/NotifyTests.cs
+	modified:   tests/CustomSync.Tests/ReleaseUploadTests.cs
+	modified:   tests/CustomSync.Tests/StatsTests.cs
+	modified:   tests/CustomSync.Tests/SyncEndpointsTests.cs
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	src/CustomSync.Data/Entities/ArchiveJobRunEntity.cs
+	src/CustomSync.Data/Migrations/20260915120700_AddArchiveJobRuns.Designer.cs
+	src/CustomSync.Data/Migrations/20260915120700_AddArchiveJobRuns.cs
+	src/CustomSync.Services/Storage/ArchiveJobRunner.cs
+	src/CustomSync.Services/Storage/ArchiveJobService.cs
+	src/CustomSync.Services/Storage/ArchiveSchedule.cs
+	src/CustomSync.Services/Storage/IDiskProbe.cs
+	tests/CustomSync.Tests/ArchiveJobTests.cs
+	tests/CustomSync.Tests/Fixtures/CustomSyncWebApplicationFactory.cs
+
+no changes added to commit (use "git add" and/or "git commit -a")
+

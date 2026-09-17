@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+
+
+Days              : 0
+Hours             : 0
+Minutes           : 0
+Seconds           : 0
+Milliseconds      : 146
+Ticks             : 1467400
+TotalDays         : 1.69837962962963E-06
+TotalHours        : 4.07611111111111E-05
+TotalMinutes      : 0.00244566666666667
+TotalSeconds      : 0.14674
+TotalMilliseconds : 146.74
+
+
+
+

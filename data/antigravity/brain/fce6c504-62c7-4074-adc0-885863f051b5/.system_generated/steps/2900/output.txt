@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+Total Category B packages installed: 8
+  [CAT B] com.samsung.android.forest: Samsung Digital Wellbeing (Raqamli salomatlik monitoringi)
+  [CAT B] com.samsung.android.lool: Samsung Device Care (Qurilma parvarishi)
+  [CAT B] com.samsung.android.scloud: Samsung Cloud (Samsung bulut xizmati)
+  [CAT B] com.samsung.android.dynamiclock: Samsung Dynamic Lockscreen (Dinamik qulf ekrani fonlari)
+  [CAT B] com.sec.android.easyMover.Agent: Samsung Smart Switch Agent (Ma'lumot ko'chirish xizmati)
+  [CAT B] com.samsung.android.app.routines: Bixby Routines (Ssenariylar va avtomatlashtirish)
+  [CAT B] com.samsung.android.app.sharelive: Quick Share (Tezkor ulashish)
+  [CAT B] com.samsung.android.aware.service: Quick Share Aware Service (Atrofdagi qurilmalarni sezish)
+Generated debloat_b_execute.ps1 and rollback_b.ps1 successfully.
+

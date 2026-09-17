@@ -1,0 +1,33 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -100,18 +100,17 @@
+         public string DisplayName => "Poisoning Target";
+         public bool RequiresExplicitConfirmation => false;
+         public Task<bool> HealthCheckAsync(CancellationToken ct = default) => Task.FromResult(true);
+-        public Task<ArchiveUploadResult> UploadAsync(string archiveName, Stream content, CancellationToken ct = default)
++        public async Task<ArchiveUploadResult> UploadAsync(string archiveName, Stream content, CancellationToken ct = default)
+         {
+             var db = sp.GetRequiredService<SyncDbContext>();
+-            db.ServerSettings.Add(new ServerSettingEntity
+-            {
+-                Key = "poison_" + Guid.NewGuid().ToString("N"),
+-                Value = null!,
+-                ValueType = "string",
+-                Category = null!,
+-                Description = null!
+-            });
+-            throw new InvalidOperationException("Simulated upload failure that poisons context");
++            var conn = (Npgsql.NpgsqlConnection)db.Database.GetDbConnection();
++            if (conn.State != System.Data.ConnectionState.Open)
++            {
++                await conn.OpenAsync(ct);
++            }
++            // Leave an open transaction on the connection
++            await conn.BeginTransactionAsync(ct);
++            throw new InvalidOperationException("Simulated upload failure that leaves transaction open");
+         }
+         public Task<Stream?> DownloadAsync(string location, CancellationToken ct = default) => Task.FromResult<Stream?>(null);
+     }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

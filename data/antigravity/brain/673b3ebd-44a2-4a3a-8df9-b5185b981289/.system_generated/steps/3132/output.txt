@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+Total rows in activity_history: 55249
+Returned rows: 926
+Cold run time: 157.33 ms
+Warm runs (10 iterations):
+  Average: 132.30 ms
+  Min:     116.13 ms
+  Max:     188.11 ms
+

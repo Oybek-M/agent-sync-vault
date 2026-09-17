@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\PROGRESS.md. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -214,7 +214,7 @@
+ |---|---|---|
+ | 1, 2, 3 | ✅ | yuqoridagi jadval |
+ | 6 — ikki fazali o'chirish | ✅ | diskni to'lishdan saqlaydigan xavfsiz ikki fazali purge mexanizmi |
+-| **7 — rejalashtirilgan ishlar** | 🟡 **prompt tayyor** (`docs/04-task7-prompt.md`, `6ecc8ce`) — Gemini implement qiladi, keyin Claude mustaqil tekshiradi | usiz retention o'z-o'zidan hech qachon ishga tushmaydi |
++| **7 — rejalashtirilgan ishlar** | ✅ | ArchiveSchedule, ArchiveJobRunner, ArchiveJobService, archive_job_runs jadvali, 13 test (jami 165 ta test) |
+ | 4 — S3 / SFTP target | ⏸ keyinga | xavfsizlik qo'shmaydi, faqat manzil. Task 3 seam'i tufayli o'chirish oqimiga tegmasdan keyin qo'shiladi |
+ | 5 — Telegram bot target | ⏸ keyinga | xuddi shu sabab |
+ | 8 — Web UI | → plan 03 | Task 1-3 dagi kabi |
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

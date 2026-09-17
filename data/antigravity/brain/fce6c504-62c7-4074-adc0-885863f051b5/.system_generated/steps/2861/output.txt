@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+At C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\scratch\debloat_execute.ps1:46 char:35
++     "com.sec.android.app.dexonpc", # DeX on PC xizmati
++                                   ~
+Missing expression after ','.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterToken
+ 
+

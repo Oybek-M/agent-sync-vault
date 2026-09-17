@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+Distinct peers count: 753 (fetched in 53.13 ms)
+Per-peer execution for all 753 peers: 155.38 ms, collected: 926 items
+

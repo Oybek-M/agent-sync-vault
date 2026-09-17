@@ -1,0 +1,34 @@
+
+The command exited with code 0.
+Output:
+============================================================
+  Legacy account_id = 0 Tozalash Skripti (CustomMod DB)
+============================================================
+Baza yo'li: C:\Users\Oybek\.gemini\antigravity\brain\673b3ebd-44a2-4a3a-8df9-b5185b981289\scratch\db_test\actioned_messages.db
+
+--- Boshlang'ich holat (account_id = 0 qatorlar) ---
+  actioned_messages   :  14944 /  51666 ( 28.9%)
+  text_cache          :   8449 /  15535 ( 54.4%)
+  activity_history    :  52791 /  55249 ( 95.6%)
+  media_index         :   2104 /   4282 ( 49.1%)
+
+[*] Peer'lar bo'yicha egalik tahlil qilinmoqda...
+  Jami legacy peer'lar     : 1807
+  -> Aniq egasi topildi    : 161 peer (yangilanadi)
+  -> Bir nechta akkaunt    : 60 peer (KONFLIKT - tegilmaydi)
+  -> Hech qanday dalil yo'q: 1586 peer (NO EVIDENCE - tegilmaydi)
+
+[*] Rejim: SIMULYATSIYA (DRY-RUN)
+
+--- Yakuniy natija ---
+Jadval               | Oldin (acc=0) | Yangilandi | Qoldi (acc=0)
+-----------------------------------------------------------------
+actioned_messages    |         14944 |        485 |         14459
+text_cache           |          8449 |       3517 |          4932
+activity_history     |         52791 |      12429 |         40362
+media_index          |          2104 |        704 |          1400
+
+============================================================
+Jami yangilangan qatorlar: 17135
+============================================================
+

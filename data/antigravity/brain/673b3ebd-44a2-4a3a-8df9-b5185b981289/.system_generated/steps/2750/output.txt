@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 9
+    cur.execute('SELECT DISTINCT account_id, peer_id FROM actioned_messages WHERE type = " deleted\').fetchall()
+                ^
+SyntaxError: unterminated string literal (detected at line 9); perhaps you escaped the end quote?
+

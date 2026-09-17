@@ -1,0 +1,53 @@
+
+The command exited with code 0.
+Output:
+Total installed packages: 508
+
+--- Category A: Safe to disable (33 packages) ---
+  [SAFE] com.facebook.appmanager
+  [SAFE] com.facebook.katana
+  [SAFE] com.facebook.services
+  [SAFE] com.facebook.system
+  [SAFE] com.linkedin.android
+  [SAFE] com.microsoft.appmanager
+  [SAFE] com.microsoft.skydrive
+  [SAFE] com.samsung.android.allshare.service.fileshare
+  [SAFE] com.samsung.android.app.spage
+  [SAFE] com.samsung.android.aremoji
+  [SAFE] com.samsung.android.arzone
+  [SAFE] com.samsung.android.authfw
+  [SAFE] com.samsung.android.beaconmanager
+  [SAFE] com.samsung.android.bixby.agent
+  [SAFE] com.samsung.android.bixby.service
+  [SAFE] com.samsung.android.bixby.wakeup
+  [SAFE] com.samsung.android.easysetup
+  [SAFE] com.samsung.android.fmm
+  [SAFE] com.samsung.android.game.gamehome
+  [SAFE] com.samsung.android.game.gametools
+  [SAFE] com.samsung.android.game.gos
+  [SAFE] com.samsung.android.ipsgeofence
+  [SAFE] com.samsung.android.kidsinstaller
+  [SAFE] com.samsung.android.livestickers
+  [SAFE] com.samsung.android.mdx
+  [SAFE] com.samsung.android.mdx.kit
+  [SAFE] com.samsung.android.mdx.quickboard
+  [SAFE] com.samsung.android.rubin.app
+  [SAFE] com.samsung.android.spayfw
+  [SAFE] com.samsung.android.stickercenter
+  [SAFE] com.samsung.android.visionintelligence
+  [SAFE] com.sec.android.desktopmode.uiservice
+  [SAFE] com.sec.android.diagmonagent
+
+--- Category B: Caution / Optional (8 packages) ---
+  [CAUTION] com.samsung.android.app.routines
+  [CAUTION] com.samsung.android.app.sharelive
+  [CAUTION] com.samsung.android.aware.service
+  [CAUTION] com.samsung.android.dynamiclock
+  [CAUTION] com.samsung.android.forest
+  [CAUTION] com.samsung.android.lool
+  [CAUTION] com.samsung.android.scloud
+  [CAUTION] com.sec.android.easyMover.Agent
+
+--- Category C: Protected / Untouched (467 packages) ---
+  Total protected packages: 467
+

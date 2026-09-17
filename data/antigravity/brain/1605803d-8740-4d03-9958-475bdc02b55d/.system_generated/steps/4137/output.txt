@@ -1,0 +1,23 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -550,7 +550,7 @@
+         var recordA = MakeRecord(peerA, kind: "activity", daysAgo: 60);
+         var recordB = MakeRecord(peerB, kind: "activity", daysAgo: 60);
+ 
+-        // Policy A points to a non-existent target, causing an InvalidOperationException in PurgeService
++        // Policy A uses PoisoningTarget which corrupts context before failing
+         var policyA = new RetentionPolicyEntity
+         {
+             PolicyId = "pol_fail_" + Guid.NewGuid().ToString("N")[..6],
+@@ -558,7 +558,7 @@
+             PeerHash = peerA,
+             OlderThanDays = 30,
+             Action = RetentionActions.ArchiveThenDelete,
+-            TargetId = "non_existent_target_123",
++            TargetId = "poisoning_target",
+             Priority = 60,
+             UpdatedAt = DateTime.UtcNow
+         };
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+Tables in DB: ['schema_version', 'actioned_messages', 'sqlite_sequence', 'activity_history', 'text_cache', 'media_index', 'ghost_reads', 'sync_outbox', 'sync_state', 'sync_record_map']
+Table 'actioned_messages': account_id=0 has 14944 / 51666 rows.
+Table 'activity_history': account_id=0 has 52791 / 55249 rows.
+Table 'text_cache': account_id=0 has 8449 / 16661 rows.
+Table 'media_index': account_id=0 has 2104 / 4420 rows.
+Table 'ghost_reads': account_id=0 has 0 / 0 rows.
+Table 'sync_outbox': account_id=0 has 0 / 0 rows.
+Table 'sync_record_map': account_id=0 has 0 / 0 rows.
+

@@ -1,0 +1,29 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -126,6 +126,15 @@
+         var startedAt = nowUtc;
+         logger?.LogInformation("Archive job started for date {RunDate}", runDate);
+ 
++        // 2. Kunlik qatorni atomar band qilish (atomic day claim) - BROKEN: replaced with in-memory _lastRunDate
++        using var claimScope = scopeFactory.CreateScope();
++        var db = claimScope.ServiceProvider.GetRequiredService<SyncDbContext>();
++        var connection = (NpgsqlConnection)db.Database.GetDbConnection();
++        if (connection.State != System.Data.ConnectionState.Open)
++        {
++            await connection.OpenAsync(ct);
++        }
++
+         if (_lastRunDate == runDate)
+         {
+             return ArchiveJobReport.Skipped(runDate, "already_claimed");
+@@ -132,7 +132,6 @@
+         _lastRunDate = runDate;
+ 
+         // 3. jobs_enabled sozlamasini tekshirish
+-        using var claimScope = scopeFactory.CreateScope();
+         var settingsService = claimScope.ServiceProvider.GetRequiredService<SettingsService>();
+         bool jobsEnabled = false;
+         try { jobsEnabled = await settingsService.GetBoolAsync("storage.jobs_enabled", ct); }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

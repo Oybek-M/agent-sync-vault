@@ -1,0 +1,41 @@
+
+The command exited with code 0.
+Output:
+=== Schema: text_cache ===
+(0, 'account_id', 'INTEGER', 1, '0', 1)
+(1, 'peer_id', 'TEXT', 0, None, 2)
+(2, 'msg_id', 'INTEGER', 0, None, 3)
+(3, 'text', 'TEXT', 0, None, 0)
+(4, 'is_out', 'INTEGER', 0, '0', 0)
+(5, 'msg_date', 'INTEGER', 0, '0', 0)
+(6, 'cached_at', 'INTEGER', 0, None, 0)
+(7, 'sender_id', 'TEXT', 0, "''", 0)
+(8, 'is_media', 'INTEGER', 0, '0', 0)
+(9, 'is_archived', 'INTEGER', 0, '0', 0)
+Sample row: (0, '1002216513', 395518, 'Assalomu alaykum', 0, 1787206535, 1787206534, '1002216513', 0, 1)
+=== Schema: media_index ===
+(0, 'account_id', 'INTEGER', 1, '0', 1)
+(1, 'peer_id', 'TEXT', 1, None, 2)
+(2, 'msg_id', 'INTEGER', 1, None, 3)
+(3, 'kind', 'TEXT', 1, None, 0)
+(4, 'file_name', 'TEXT', 0, None, 0)
+(5, 'rel_path', 'TEXT', 0, None, 0)
+(6, 'size', 'INTEGER', 1, '0', 0)
+(7, 'sha256', 'TEXT', 0, None, 0)
+(8, 'msg_date', 'INTEGER', 0, None, 0)
+(9, 'archived_at', 'INTEGER', 0, None, 0)
+(10, 'layer', 'TEXT', 0, None, 0)
+(11, 'status', 'TEXT', 1, None, 0)
+(12, 'reason', 'TEXT', 0, None, 0)
+Sample row: (0, '0', -9208378418677107972, 'video', 'doc_2025-09-09_21-59-27.mp4', 'medias/videos/doc_2025-09-09_21-59-27.mp4', 1888366, '', 0, 1757437172, 'scan', 'present', 'backfill')
+=== Schema: activity_history ===
+(0, 'id', 'INTEGER', 0, None, 1)
+(1, 'peer_id', 'TEXT', 1, None, 0)
+(2, 'field', 'TEXT', 1, None, 0)
+(3, 'old_value', 'TEXT', 0, None, 0)
+(4, 'new_value', 'TEXT', 0, None, 0)
+(5, 'observed_at', 'INTEGER', 1, None, 0)
+(6, 'account_id', 'INTEGER', 1, '0', 0)
+(7, 'source', 'TEXT', 1, "'observed'", 0)
+Sample row: (298546, '7289943562', 'status', 'online:1786985661', 'offline:1786987733', 1786988161, 0, 'observed')
+

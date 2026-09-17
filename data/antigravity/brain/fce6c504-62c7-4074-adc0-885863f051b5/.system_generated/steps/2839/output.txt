@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+Total installed packages: 0
+
+--- Category A: Safe to disable (0 packages) ---
+
+--- Category B: Caution / Optional (0 packages) ---
+
+--- Category C: Protected / Untouched (0 packages) ---
+  Total protected packages: 0
+

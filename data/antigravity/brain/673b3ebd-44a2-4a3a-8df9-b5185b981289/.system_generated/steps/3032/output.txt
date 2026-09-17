@@ -1,0 +1,9 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":1751,"LineContent":"\t_clientSideMessages.emplace(item);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":1756,"LineContent":"\tconst auto removed = _clientSideMessages.remove(item);"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":1763,"LineContent":"\treturn _clientSideMessages;"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":1768,"LineContent":"\t\t_clientSideMessages"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":2142,"LineContent":"\tfor (const auto \u0026item : _clientSideMessages) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":4624,"LineContent":"\tfor (const auto \u0026item : _clientSideMessages) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":4821,"LineContent":"\t\tlocal.reserve(_clientSideMessages.size());"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.cpp","LineNumber":4822,"LineContent":"\t\tfor (const auto \u0026item : _clientSideMessages) {"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\history\\history.h","LineNumber":697,"LineContent":"\tbase::flat_set\u003cnot_null\u003cHistoryItem*\u003e\u003e _clientSideMessages;"}

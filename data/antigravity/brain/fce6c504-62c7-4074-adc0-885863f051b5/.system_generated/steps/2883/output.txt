@@ -1,0 +1,21 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2881
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2881.log
+Log output:
+<truncated 23 lines>
+mingFromRegistration=false, mIsIwlanPreferred=false}
+    mDataConnectionState=2
+    mServiceState={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=0, 
+duplexMode()=0, mCellBandwidths=[], mOperatorAlphaLong=<MASKED>, mOperatorAlphaShort=<MASKED>, 
+isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), 
+getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=<MASKED>, mSystemId=<MASKED>, 
+mCdmaRoamingIndicator=0, mCdmaDefaultRoamingIndicator=0, VoiceRegType=0, Snap=0, MobileData=OUT_OF_SERVICE, 
+MobileDataRoamingType=home, MobileDataRat=Unknown, OptRadioTech=0, PsOnly=false, FemtocellInd=0, SprDisplayRoam=false, 
+mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mArfcnRsrpBoost=0, mNetworkRegistrationInfos=[], 
+mNrFrequencyRange=0, mOperatorAlphaLongRaw=<MASKED>, mOperatorAlphaShortRaw=<MASKED>, 
+mIsDataRoamingFromRegistration=false, mIsIwlanPreferred=false}
+    mDataConnectionState=0
+
+
+
+Last progress: 29s ago

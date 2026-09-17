@@ -1,0 +1,51 @@
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history_box.cpp","LineNumber":1,"LineContent":"#include \"custom_activity_history_box.h\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history_box.cpp","LineNumber":3,"LineContent":"#include \"custom_activity_history.h\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history_box.cpp","LineNumber":56,"LineContent":"// Nom sxemasi custom_activity_history.cpp dagi MaybeBackupUserpic() bilan"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.h","LineNumber":21,"LineContent":"// CustomDB::activity_history jadvaliga yozadi. Obuna session bilan bir xil"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.h","LineNumber":25,"LineContent":"// Xom Data::LastseenStatus qiymatini activity_history uchun ixcham matn"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.h","LineNumber":31,"LineContent":"// History Viewer Box (custom_activity_history_box.cpp, later task) shu"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_activity_history.cpp","LineNumber":1,"LineContent":"#include \"custom_activity_history.h\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync_client.cpp","LineNumber":626,"LineContent":"                \"SELECT id, field FROM activity_history WHERE peer_id = ? AND observed_at = ?\","}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":126,"LineContent":"// v11 (A16 §1): activity_history ga source ustuni"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":613,"LineContent":"    qint64 id = 0;         // activity_history.id — o'chirish uchun kerak"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":639,"LineContent":"// Akkaunt bo'yicha filtrlanmaydi (activity_history akkauntlar aro birlashgan)."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.h","LineNumber":683,"LineContent":"// Delete activity_history entries older than |days| days."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":387,"LineContent":"    // (see custom_activity_history.cpp for the capture logic)."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":388,"LineContent":"    execSql(\"CREATE TABLE IF NOT EXISTS activity_history (\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":395,"LineContent":"    execSql(\"CREATE INDEX IF NOT EXISTS idx_activity_history_peer \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":396,"LineContent":"            \"ON activity_history(peer_id, observed_at DESC)\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":508,"LineContent":"    // v7 → v8: activity_history uchun ikkita YETISHMAYOTGAN indeks."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":517,"LineContent":"    // Mavjud idx_activity_history_peer (peer_id, observed_at DESC) faqat"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":527,"LineContent":"                \"ON activity_history(observed_at)\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":529,"LineContent":"                \"ON activity_history(peer_id, field, id)\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":639,"LineContent":"        // activity_history: ustun PROVENANCE uchun qo'shiladi, lekin"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":643,"LineContent":"        execSql(\"ALTER TABLE activity_history  ADD COLUMN account_id INTEGER NOT NULL DEFAULT 0\");"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":699,"LineContent":"    // v10 → v11: activity_history ga source ustuni (A16 §1)."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":705,"LineContent":"        execSql(\"ALTER TABLE activity_history \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":719,"LineContent":"            \"INSERT INTO activity_history \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":724,"LineContent":"            \"FROM activity_history s \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":729,"LineContent":"            \"    SELECT 1 FROM activity_history x \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3565,"LineContent":"        // activity_history rows are immutable point-in-time records (like"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3572,"LineContent":"            \"INSERT INTO main.activity_history \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3575,"LineContent":"            \"FROM import_db.activity_history imp \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3577,"LineContent":"            \"  SELECT 1 FROM main.activity_history cur \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3836,"LineContent":"// above, applied to the activity_history table."}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3878,"LineContent":"            \"INSERT INTO activity_history \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3925,"LineContent":"            \"SELECT 1 FROM activity_history \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3940,"LineContent":"// Delete activity_history entries older than |days| days. Same pattern as"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3952,"LineContent":"            \"DELETE FROM activity_history WHERE observed_at \u003c ?\","}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":3997,"LineContent":"                \"    FROM activity_history) \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4054,"LineContent":"                \"SELECT COUNT(*) FROM activity_history\", -1, \u0026st, nullptr)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4074,"LineContent":"                \"SELECT DISTINCT peer_id FROM activity_history \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4107,"LineContent":"            \"DELETE FROM activity_history WHERE id IN (SELECT id FROM (\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4110,"LineContent":"            \"  FROM activity_history\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4161,"LineContent":"                \"SELECT COUNT(*) FROM activity_history\", -1, \u0026st, nullptr)"}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4231,"LineContent":"          \"FROM activity_history WHERE peer_id = ? \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4235,"LineContent":"          \"FROM activity_history WHERE peer_id = ? \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4268,"LineContent":"            \"DELETE FROM activity_history WHERE id = ? AND source != 'observed'\","}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4295,"LineContent":"                \"SELECT peer_id, field, observed_at FROM activity_history WHERE id = ?\","}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4310,"LineContent":"            \"DELETE FROM activity_history WHERE id = ?\","}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_db.cpp","LineNumber":4330,"LineContent":"                        \"SELECT new_value, observed_at FROM activity_history \""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_tab_activity.cpp","LineNumber":3,"LineContent":"#include \"custom_activity_history.h\""}
+{"File":"C:\\TBuild\\tdesktop\\Telegram\\SourceFiles\\custom_sync_payload.cpp","LineNumber":104,"LineContent":"    // DIQQAT: account_id bo'yicha filtr QO'YILMAYDI -- activity_history"}
+(...6 more results not shown)

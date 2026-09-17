@@ -1,0 +1,10 @@
+
+The command exited with code 1.
+Output:
+============================================================
+  Legacy account_id = 0 Tozalash Skripti (CustomMod DB)
+============================================================
+Baza yo'li: C:\Users\Oybek\.gemini\antigravity\brain\673b3ebd-44a2-4a3a-8df9-b5185b981289\scratch\db_test\actioned_messages.db
+[!] XATO: Telegram.exe hozirda ishlab turibdi!
+    Bazaga yozishdan oldin Telegram'ni butunlay yoping.
+

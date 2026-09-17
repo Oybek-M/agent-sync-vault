@@ -1,0 +1,10 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs(32,32): warning CS9113: Parameter 'logger' is unread. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs(255,51): error CS0117: 'RetentionPolicy' does not contain a definition for 'GetValidationError' [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+

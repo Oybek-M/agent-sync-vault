@@ -1,0 +1,22 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\TBuild\tdesktop\tools
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----           9/16/26  11:32 PM                maintenance                                                          
+
+
+    Directory: C:\TBuild\tdesktop\tools\maintenance
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/16/26  11:32 PM          12985 cleanup_legacy_account_zero.py                                       
+
+
+

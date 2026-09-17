@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+[Oybek 6eb4b30075] perf(profiling): guard profiling behind CUSTOMMOD_PROFILE flag and remove hot-path PerfScopes
+ 5 files changed, 46 insertions(+), 59 deletions(-)
+

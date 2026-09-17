@@ -1,0 +1,48 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage\ArchiveJobRunner.cs(32,32): warning CS9113: Parameter 'logger' is unread. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\CustomSync.Services.csproj]
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+  CustomSync.Api -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\bin\Debug\net8.0\CustomSync.Api.dll
+  CustomSync.Tests -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll
+Test run for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:03.10]     CustomSync.Tests.ArchiveJobTests.Test7_Isolation_target_exception_does_not_abort_subsequent_policies [FAIL]
+  Failed CustomSync.Tests.ArchiveJobTests.Test7_Isolation_target_exception_does_not_abort_subsequent_policies [1 s]
+  Error Message:
+   Assert.Contains() Failure: Filter not matched in collection
+Collection: []
+  Stack Trace:
+     at CustomSync.Tests.ArchiveJobTests.Test7_Isolation_target_exception_does_not_abort_subsequent_policies() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 502
+   at CustomSync.Tests.ArchiveJobTests.Test7_Isolation_target_exception_does_not_abort_subsequent_policies() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 503
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:03.65]     CustomSync.Tests.ArchiveJobTests.Test3_Jobs_enabled_false_skips_purge_but_evaluates_thresholds [FAIL]
+[xUnit.net 00:00:03.79]     CustomSync.Tests.ArchiveJobTests.Test5_Real_run_delete_only_implicit_activity_retention [FAIL]
+  Failed CustomSync.Tests.ArchiveJobTests.Test3_Jobs_enabled_false_skips_purge_but_evaluates_thresholds [38 ms]
+  Error Message:
+   Assert.Empty() Failure: Collection was not empty
+Collection: [ArchiveRunEntity { ArchiveLocation = null, DeletedCount = 0, Error = "Target exception: Simulated fatal target connectio"···, FinishedAt = 2026-09-15T12:38:49.8178190Z, FreedBytes = 0, ··· }, ArchiveRunEntity { ArchiveLocation = null, DeletedCount = 1, Error = null, FinishedAt = 2026-09-15T12:38:49.8754630Z, FreedBytes = 256, ··· }, ArchiveRunEntity { ArchiveLocation = null, DeletedCount = 1, Error = null, FinishedAt = 2026-09-15T12:38:50.1133460Z, FreedBytes = 256, ··· }, ArchiveRunEntity { ArchiveLocation = null, DeletedCount = 5, Error = null, FinishedAt = 2026-09-15T12:38:50.1694380Z, FreedBytes = 1280, ··· }, ArchiveRunEntity { ArchiveLocation = null, DeletedCount = 5, Error = null, FinishedAt = 2026-09-15T12:38:50.1774700Z, FreedBytes = 1280, ··· }, ···]
+  Stack Trace:
+     at CustomSync.Tests.ArchiveJobTests.Test3_Jobs_enabled_false_skips_purge_but_evaluates_thresholds() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 270
+   at CustomSync.Tests.ArchiveJobTests.Test3_Jobs_enabled_false_skips_purge_but_evaluates_thresholds() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 276
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.ArchiveJobTests.Test5_Real_run_delete_only_implicit_activity_retention [83 ms]
+  Error Message:
+   Assert.Equal() Failure: Strings differ
+           ↓ (pos 0)
+Expected: "completed"
+Actual:   "failed"
+           ↑ (pos 0)
+  Stack Trace:
+     at CustomSync.Tests.ArchiveJobTests.Test5_Real_run_delete_only_implicit_activity_retention() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\ArchiveJobTests.cs:line 378
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     3, Passed:    10, Skipped:     0, Total:    13, Duration: 845 ms - CustomSync.Tests.dll (net8.0)
+
