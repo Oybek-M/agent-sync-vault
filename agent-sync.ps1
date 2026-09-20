@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
     Agent-Sync: Antigravity (Gemini) va Claude Desktop/CLI agentlarining chat xotirasini
     kompyuterlar o'rtasida xavfsiz sinxronizatsiya qilish vositasi.
@@ -192,7 +192,7 @@ function Invoke-Push {
                             $skipped++
                         }
                     }
-                    $merged | ConvertTo-Json -Depth 20 | Set-Content $McpOAuthFile -Encoding UTF8
+                    [System.IO.File]::WriteAllText($McpOAuthFile, ($merged | ConvertTo-Json -Depth 20), (New-Object System.Text.UTF8Encoding($false)))
                     Write-Host "     MCP OAuth: $real ta haqiqiy token, $skipped ta avtorizatsiyasiz" -ForegroundColor DarkGray
                 }
             } catch {
@@ -326,7 +326,7 @@ function Invoke-Pull {
                 if ($local.PSObject.Properties.Name -notcontains 'mcpOAuth') {
                     $local | Add-Member -NotePropertyName 'mcpOAuth' -NotePropertyValue ([PSCustomObject]@{}) -Force
                 }
-                $added = 0; $kept = 0
+                $added = 0; $kept = 0; $new = 0
                 foreach ($entry in $incoming.PSObject.Properties) {
                     $localEntry = $local.mcpOAuth.PSObject.Properties[$entry.Name]
                     if (Test-RealMcpToken $entry.Value) {
@@ -336,13 +336,20 @@ function Invoke-Pull {
                     } elseif ($null -eq $localEntry) {
                         # Bo'sh qolip, mahalliyda yo'q - server ro'yxati uchun qo'shamiz
                         $local.mcpOAuth | Add-Member -NotePropertyName $entry.Name -NotePropertyValue $entry.Value -Force
+                        $new++
                     } else {
                         # Bo'sh qolip, mahalliyda yozuv bor - MAHALLIYNI SAQLAYMIZ
                         $kept++
                     }
                 }
-                $local | ConvertTo-Json -Depth 20 | Set-Content $CredFile -Encoding UTF8
-                Write-Host "     MCP OAuth: $added ta token qabul qilindi, $kept ta mahalliy saqlandi - login tegilmadi" -ForegroundColor DarkGray
+                if (($added + $new) -gt 0) {
+                    # MUHIM: BOM'siz yozish shart. Claude JSON'ni Node bilan o'qiydi,
+                    # Node esa boshidagi BOM'dan yiqiladi va login yo'qoladi.
+                    [System.IO.File]::WriteAllText($CredFile, ($local | ConvertTo-Json -Depth 20), (New-Object System.Text.UTF8Encoding($false)))
+                    Write-Host "     MCP OAuth: $added ta token, $new ta yangi server qo'shildi, $kept ta mahalliy saqlandi - login tegilmadi" -ForegroundColor DarkGray
+                } else {
+                    Write-Host "     MCP OAuth: yangilanish yo'q ($kept ta mahalliy saqlandi) - fayl tegilmadi" -ForegroundColor DarkGray
+                }
             } catch {
                 Write-Warning "[OGOHLANTIRISH] MCP tokenlarini qo'shib bo'lmadi: $($_.Exception.Message)"
                 Write-Warning "               Zaxira: $CredFile.bak"
