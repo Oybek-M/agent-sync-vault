@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "plugins": {
+    "typescript-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\typescript-lsp\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-06T10:09:58.844Z",
+        "lastUpdated": "2026-03-06T10:09:58.844Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "pyright-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\pyright-lsp\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-06T10:10:10.720Z",
+        "lastUpdated": "2026-03-06T10:10:10.720Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "csharp-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\csharp-lsp\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-06T10:10:15.432Z",
+        "lastUpdated": "2026-03-06T10:10:15.432Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "clangd-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\clangd-lsp\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-06T10:10:21.515Z",
+        "lastUpdated": "2026-03-06T10:10:21.515Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "commit-commands@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\commit-commands\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-03-06T10:10:39.387Z",
+        "lastUpdated": "2026-04-02T07:35:58.549Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "security-guidance@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\security-guidance\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-03-06T10:10:58.729Z",
+        "lastUpdated": "2026-04-02T07:35:58.544Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "feature-dev@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\feature-dev\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-03-06T10:12:24.482Z",
+        "lastUpdated": "2026-04-02T07:35:58.557Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "skill-creator@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\skill-creator\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-03-06T10:12:36.372Z",
+        "lastUpdated": "2026-04-02T07:35:58.584Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "pr-review-toolkit@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\pr-review-toolkit\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-03-06T10:12:46.355Z",
+        "lastUpdated": "2026-04-02T07:35:58.565Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "code-simplifier@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\code-simplifier\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-06T10:12:57.283Z",
+        "lastUpdated": "2026-03-06T10:12:57.283Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\frontend-design\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-03-06T10:13:10.752Z",
+        "lastUpdated": "2026-04-02T07:35:58.547Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\code-review\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-03-06T10:13:55.597Z",
+        "lastUpdated": "2026-04-02T07:35:58.552Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "claude-code-setup@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\claude-code-setup\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-06T10:14:04.526Z",
+        "lastUpdated": "2026-03-06T10:14:04.526Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "playground@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\playground\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-03-06T10:14:15.369Z",
+        "lastUpdated": "2026-04-02T07:35:58.568Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "github@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\github\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-03-06T10:14:24.267Z",
+        "lastUpdated": "2026-04-02T07:35:58.509Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "atlassian@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\atlassian\\385c1469c567",
+        "version": "385c1469c567",
+        "installedAt": "2026-03-06T10:14:36.084Z",
+        "lastUpdated": "2026-04-02T07:36:19.386Z",
+        "gitCommitSha": "5fa435362b2c2a1de6199e5373757854663df530"
+      }
+    ],
+    "firebase@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\firebase\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-03-06T10:14:39.076Z",
+        "lastUpdated": "2026-04-02T07:35:58.512Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "figma@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\figma\\2.0.7",
+        "version": "2.0.7",
+        "installedAt": "2026-03-06T10:14:44.752Z",
+        "lastUpdated": "2026-04-02T07:36:18.684Z",
+        "gitCommitSha": "46a7d1bec64e0fd016eea6a66eda8ac34b44c491"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Oybek\\.claude\\plugins\\cache\\claude-plugins-official\\superpowers\\5.0.7",
+        "version": "5.0.7",
+        "installedAt": "2026-03-06T10:14:58.507Z",
+        "lastUpdated": "2026-04-02T07:36:19.146Z",
+        "gitCommitSha": "e4a2375cb705ca5800f0833528ce36a3faf9017a"
+      }
+    ]
+  }
+}

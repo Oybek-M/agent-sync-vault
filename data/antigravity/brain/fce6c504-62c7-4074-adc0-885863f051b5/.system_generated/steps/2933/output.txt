@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+Package com.samsung.android.lool installed for user: 0
+Package com.samsung.android.lool new state: enabled
+Package com.samsung.android.sm.devicesecurity installed for user: 0
+Package com.samsung.android.sm.devicesecurity new state: enabled
+Package com.samsung.android.forest installed for user: 0
+Package com.samsung.android.forest new state: enabled
+Package com.samsung.android.sm.policy installed for user: 0
+Package com.samsung.android.sm.policy new state: enabled
+Success
+

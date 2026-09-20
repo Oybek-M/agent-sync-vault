@@ -1,0 +1,34 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2923
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2923.log
+Log output:
+<truncated 50 lines>
+ork
+package:com.fast.free.unblock.secure.vpn
+package:com.facebook.katana
+package:com.samsung.android.game.gos
+package:com.samsung.android.forest
+package:com.samsung.android.app.camera.sticker.facearavatar.preload
+package:com.samsung.android.beaconmanager
+package:uz.egov.oneId
+package:com.samsung.android.stickercenter
+package:com.facebook.system
+package:com.samsung.android.fmm
+package:com.samsung.android.mdx
+package:com.samsung.android.bixby.wakeup
+package:com.samsung.android.scloud
+package:com.samsung.android.app.sharelive
+package:com.samsung.android.spayfw
+package:com.linkedin.android
+package:com.samsung.android.lool
+package:com.samsung.android.app.spage
+package:com.sec.android.emergencylauncher
+package:com.samsung.android.visionintelligence
+package:com.samsung.android.livestickers
+package:com.torg.torg
+package:com.facebook.appmanager
+package:com.adobe.lrmobile
+package:com.samsung.android.allshare.service.mediashare
+package:com.samsung.android.tapack.authfw
+
+Last progress: 7s ago

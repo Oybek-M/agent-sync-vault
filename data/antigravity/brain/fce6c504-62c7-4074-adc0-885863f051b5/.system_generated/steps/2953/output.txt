@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+
+        8135ca5 com.samsung.android.lool/com.samsung.android.sm.ui.FinderActivity filter 316e87a
+        8135ca5 com.samsung.android.lool/com.samsung.android.sm.ui.FinderActivity filter 3f2582b
+        14ed488 com.samsung.android.lool/com.samsung.android.sm.ui.DefaultActivity filter c821e21
+        b232a0f com.samsung.android.lool/com.samsung.android.sm.ui.ScoreBoardBixbyActivity filter b63aa9c
+
+
+

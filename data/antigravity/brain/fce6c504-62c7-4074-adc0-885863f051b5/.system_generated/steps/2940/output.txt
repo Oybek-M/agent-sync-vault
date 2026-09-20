@@ -1,0 +1,10 @@
+Task: fce6c504-62c7-4074-adc0-885863f051b5/task-2938
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\fce6c504-62c7-4074-adc0-885863f051b5\.system_generated\tasks\task-2938.log
+Log output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+Starting: Intent { act=android.settings.DEVICE_CARE_SETTINGS }
+Error: Activity not started, unable to resolve Intent { act=android.settings.DEVICE_CARE_SETTINGS flg=0x10000000 }
+
+Last progress: 7s ago

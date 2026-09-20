@@ -1,0 +1,1205 @@
+﻿{
+    "plugin:atlassian:atlassian|1eb778bd626fb68d":  {
+                                                        "serverName":  "plugin:atlassian:atlassian",
+                                                        "serverUrl":  "https://mcp.atlassian.com/v1/mcp",
+                                                        "accessToken":  "",
+                                                        "expiresAt":  0,
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://mcp.atlassian.com/",
+                                                                               "authorizationServerMetadata":  {
+                                                                                                                   "issuer":  "https://cf.mcp.atlassian.com",
+                                                                                                                   "authorization_endpoint":  "https://mcp.atlassian.com/v1/authorize",
+                                                                                                                   "token_endpoint":  "https://cf.mcp.atlassian.com/v1/token",
+                                                                                                                   "registration_endpoint":  "https://cf.mcp.atlassian.com/v1/register",
+                                                                                                                   "response_types_supported":  [
+                                                                                                                                                    "code"
+                                                                                                                                                ],
+                                                                                                                   "response_modes_supported":  [
+                                                                                                                                                    "query"
+                                                                                                                                                ],
+                                                                                                                   "grant_types_supported":  [
+                                                                                                                                                 "authorization_code",
+                                                                                                                                                 "refresh_token"
+                                                                                                                                             ],
+                                                                                                                   "token_endpoint_auth_methods_supported":  [
+                                                                                                                                                                 "client_secret_basic",
+                                                                                                                                                                 "client_secret_post",
+                                                                                                                                                                 "none"
+                                                                                                                                                             ],
+                                                                                                                   "revocation_endpoint":  "https://cf.mcp.atlassian.com/v1/token",
+                                                                                                                   "code_challenge_methods_supported":  [
+                                                                                                                                                            "plain",
+                                                                                                                                                            "S256"
+                                                                                                                                                        ]
+                                                                                                               }
+                                                                           },
+                                                        "clientId":  "NjebZ6TIKqn9mpCT",
+                                                        "issuer":  "https://cf.mcp.atlassian.com",
+                                                        "redirectUri":  "http://localhost:3118/callback"
+                                                    },
+    "plugin:figma:figma|d39d3b6252bc1ac5":  {
+                                                "serverName":  "plugin:figma:figma",
+                                                "serverUrl":  "https://mcp.figma.com/mcp",
+                                                "accessToken":  "",
+                                                "expiresAt":  0,
+                                                "discoveryState":  {
+                                                                       "authorizationServerUrl":  "https://api.figma.com",
+                                                                       "resourceMetadataUrl":  "https://mcp.figma.com/.well-known/oauth-protected-resource",
+                                                                       "resourceMetadata":  {
+                                                                                                "resource":  "https://mcp.figma.com/mcp",
+                                                                                                "authorization_servers":  [
+                                                                                                                              "https://api.figma.com"
+                                                                                                                          ],
+                                                                                                "scopes_supported":  [
+                                                                                                                         "mcp:connect"
+                                                                                                                     ],
+                                                                                                "bearer_methods_supported":  [
+                                                                                                                                 "header"
+                                                                                                                             ],
+                                                                                                "resource_name":  "Figma MCP",
+                                                                                                "resource_documentation":  "https://developers.figma.com/docs/figma-mcp-server/"
+                                                                                            },
+                                                                       "authorizationServerMetadata":  {
+                                                                                                           "issuer":  "https://api.figma.com",
+                                                                                                           "authorization_endpoint":  "https://www.figma.com/oauth/mcp",
+                                                                                                           "token_endpoint":  "https://api.figma.com/v1/oauth/token",
+                                                                                                           "registration_endpoint":  "https://api.figma.com/v1/oauth/mcp/register",
+                                                                                                           "scopes_supported":  [
+                                                                                                                                    "mcp:connect"
+                                                                                                                                ],
+                                                                                                           "response_types_supported":  [
+                                                                                                                                            "code"
+                                                                                                                                        ],
+                                                                                                           "grant_types_supported":  [
+                                                                                                                                         "authorization_code",
+                                                                                                                                         "refresh_token"
+                                                                                                                                     ],
+                                                                                                           "code_challenge_methods_supported":  [
+                                                                                                                                                    "S256"
+                                                                                                                                                ],
+                                                                                                           "require_state_parameter":  true
+                                                                                                       }
+                                                                   },
+                                                "clientId":  "F1QHUAsS4abyxJ8vR1zFH3",
+                                                "clientSecret":  "oMJOPR7B4k5Fr5GMP5EsuNQESdSYJh",
+                                                "stepUpScope":  "mcp:connect",
+                                                "issuer":  "https://api.figma.com",
+                                                "redirectUri":  "http://localhost:3118/callback"
+                                            },
+    "plugin:customer-support:guru|d058c4565691e3d1":  {
+                                                          "serverName":  "plugin:customer-support:guru",
+                                                          "serverUrl":  "https://mcp.api.getguru.com/mcp",
+                                                          "accessToken":  "",
+                                                          "discoveryState":  {
+                                                                                 "authorizationServerUrl":  "https://mcp.api.getguru.com",
+                                                                                 "resourceMetadataUrl":  "https://mcp.api.getguru.com/.well-known/oauth-protected-resource/mcp",
+                                                                                 "oauthMetadataFound":  true
+                                                                             },
+                                                          "clientId":  "fcd1f38a-5684-4101-bdf0-af58836f8777",
+                                                          "clientSecret":  "d1ca8de60a9d4927b7c8a12a6b38fe95f650566ab34b44968775a35414a1ee6e",
+                                                          "redirectUri":  "http://localhost:3118/callback"
+                                                      },
+    "plugin:customer-support:hubspot|a176346ef1a9a807":  {
+                                                             "serverName":  "plugin:customer-support:hubspot",
+                                                             "serverUrl":  "https://mcp.hubspot.com/anthropic",
+                                                             "accessToken":  "",
+                                                             "discoveryState":  {
+                                                                                    "authorizationServerUrl":  "https://mcp.hubspot.com",
+                                                                                    "resourceMetadataUrl":  "https://mcp.hubspot.com/.well-known/oauth-protected-resource",
+                                                                                    "oauthMetadataFound":  true
+                                                                                }
+                                                         },
+    "plugin:engineering:datadog|5b14dc2a4c2d4fea":  {
+                                                        "serverName":  "plugin:engineering:datadog",
+                                                        "serverUrl":  "https://mcp.datadoghq.com/api/unstable/mcp-server/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://mcp.datadoghq.com/v1/mcp",
+                                                                               "oauthMetadataFound":  true
+                                                                           }
+                                                    },
+    "plugin:engineering:pagerduty|aeaae7717d191ee8":  {
+                                                          "serverName":  "plugin:engineering:pagerduty",
+                                                          "serverUrl":  "https://mcp.pagerduty.com/mcp",
+                                                          "accessToken":  "",
+                                                          "discoveryState":  {
+                                                                                 "authorizationServerUrl":  "https://mcp.pagerduty.com/",
+                                                                                 "resourceMetadataUrl":  "https://mcp.pagerduty.com/.well-known/oauth-protected-resource/mcp",
+                                                                                 "oauthMetadataFound":  true
+                                                                             }
+                                                      },
+    "plugin:sales:zoominfo|ecba06c1876e39b6":  {
+                                                   "serverName":  "plugin:sales:zoominfo",
+                                                   "serverUrl":  "https://mcp.zoominfo.com/mcp",
+                                                   "accessToken":  "",
+                                                   "discoveryState":  {
+                                                                          "authorizationServerUrl":  "https://mcp.zoominfo.com",
+                                                                          "resourceMetadataUrl":  "https://mcp.zoominfo.com/.well-known/oauth-protected-resource",
+                                                                          "oauthMetadataFound":  true
+                                                                      }
+                                               },
+    "plugin:sales:clay|7ed73c92c7f62e7e":  {
+                                               "serverName":  "plugin:sales:clay",
+                                               "serverUrl":  "https://api.clay.com/v3/mcp",
+                                               "accessToken":  "",
+                                               "discoveryState":  {
+                                                                      "authorizationServerUrl":  "https://api.clay.com",
+                                                                      "resourceMetadataUrl":  "https://api.clay.com/.well-known/oauth-protected-resource/v3/mcp",
+                                                                      "oauthMetadataFound":  true
+                                                                  },
+                                               "clientId":  "cci_0tjaeixTp9AT2GUnuJA",
+                                               "redirectUri":  "http://localhost:3118/callback"
+                                           },
+    "plugin:product-management:amplitude|c175e33bda90af27":  {
+                                                                 "serverName":  "plugin:product-management:amplitude",
+                                                                 "serverUrl":  "https://mcp.amplitude.com/mcp",
+                                                                 "accessToken":  "",
+                                                                 "discoveryState":  {
+                                                                                        "authorizationServerUrl":  "https://mcp.amplitude.com",
+                                                                                        "resourceMetadataUrl":  "https://mcp.amplitude.com/.well-known/oauth-protected-resource",
+                                                                                        "oauthMetadataFound":  true
+                                                                                    },
+                                                                 "clientId":  "401ee9d5-e2e7-43df-bb49-24d2ebc4c3c8",
+                                                                 "redirectUri":  "http://localhost:3118/callback"
+                                                             },
+    "plugin:finance:bigquery|7725a4f9a81a9ca5":  {
+                                                     "serverName":  "plugin:finance:bigquery",
+                                                     "serverUrl":  "https://bigquery.googleapis.com/mcp",
+                                                     "accessToken":  "",
+                                                     "discoveryState":  {
+                                                                            "authorizationServerUrl":  "https://accounts.google.com/",
+                                                                            "resourceMetadataUrl":  "https://bigquery.googleapis.com/.well-known/oauth-protected-resource/mcp",
+                                                                            "oauthMetadataFound":  true
+                                                                        }
+                                                 },
+    "plugin:legal:box|bf484ecac00e5f75":  {
+                                              "serverName":  "plugin:legal:box",
+                                              "serverUrl":  "https://mcp.box.com",
+                                              "accessToken":  "",
+                                              "discoveryState":  {
+                                                                     "authorizationServerUrl":  "https://api.box.com/",
+                                                                     "resourceMetadataUrl":  "https://mcp.box.com/.well-known/oauth-protected-resource",
+                                                                     "oauthMetadataFound":  true
+                                                                 }
+                                          },
+    "plugin:sales:apollo|2013d73a4367d09e":  {
+                                                 "serverName":  "plugin:sales:apollo",
+                                                 "serverUrl":  "https://mcp.apollo.io/mcp",
+                                                 "accessToken":  "",
+                                                 "discoveryState":  {
+                                                                        "authorizationServerUrl":  "https://mcp.apollo.io",
+                                                                        "resourceMetadataUrl":  "https://mcp.apollo.io/.well-known/oauth-protected-resource",
+                                                                        "oauthMetadataFound":  true
+                                                                    },
+                                                 "clientId":  "3EYw0lAscj_JAx1rViH7h90uEpor--nD9DeyjIRs0fY",
+                                                 "redirectUri":  "http://localhost:3118/callback"
+                                             },
+    "plugin:productivity:asana|71ef7e5a38eea4f1":  {
+                                                       "serverName":  "plugin:productivity:asana",
+                                                       "serverUrl":  "https://mcp.asana.com/v2/mcp",
+                                                       "accessToken":  "",
+                                                       "discoveryState":  {
+                                                                              "authorizationServerUrl":  "https://app.asana.com",
+                                                                              "resourceMetadataUrl":  "https://mcp.asana.com/.well-known/oauth-protected-resource/v2",
+                                                                              "oauthMetadataFound":  true
+                                                                          }
+                                                   },
+    "plugin:sales:close|ae00d60c87cacecb":  {
+                                                "serverName":  "plugin:sales:close",
+                                                "serverUrl":  "https://mcp.close.com/mcp",
+                                                "accessToken":  "",
+                                                "discoveryState":  {
+                                                                       "authorizationServerUrl":  "https://api.close.com/",
+                                                                       "resourceMetadataUrl":  "https://mcp.close.com/.well-known/oauth-protected-resource",
+                                                                       "oauthMetadataFound":  true
+                                                                   },
+                                                "clientId":  "oa2client_16gioAijFftxpQZFMPVptZ",
+                                                "redirectUri":  "http://localhost:3118/callback"
+                                            },
+    "plugin:sales:outreach|10cb212112bb6d2c":  {
+                                                   "serverName":  "plugin:sales:outreach",
+                                                   "serverUrl":  "https://api.outreach.io/mcp/",
+                                                   "accessToken":  "",
+                                                   "discoveryState":  {
+                                                                          "authorizationServerUrl":  "https://api.outreach.io",
+                                                                          "resourceMetadataUrl":  "https://api.outreach.io/.well-known/oauth-protected-resource",
+                                                                          "oauthMetadataFound":  true
+                                                                      },
+                                                   "clientId":  "mcp~0b06eea2647451d5479650bdfd11c135c475a1e696ac5ad6791f2c7e",
+                                                   "clientSecret":  "848266746e76d765ee792a777b69c308",
+                                                   "redirectUri":  "http://localhost:3118/callback"
+                                               },
+    "plugin:data:hex|c2f4a797051eebec":  {
+                                             "serverName":  "plugin:data:hex",
+                                             "serverUrl":  "https://app.hex.tech/mcp",
+                                             "accessToken":  "",
+                                             "discoveryState":  {
+                                                                    "authorizationServerUrl":  "https://auth.app.hex.tech",
+                                                                    "resourceMetadataUrl":  "https://app.hex.tech/.well-known/oauth-protected-resource",
+                                                                    "oauthMetadataFound":  true
+                                                                },
+                                             "clientId":  "client_01KZ8FDXSCNE6TQ58X3G758THH",
+                                             "redirectUri":  "http://localhost:3118/callback"
+                                         },
+    "plugin:data:definite|0d82a148a0955d48":  {
+                                                  "serverName":  "plugin:data:definite",
+                                                  "serverUrl":  "https://api.definite.app/v3/mcp/http",
+                                                  "accessToken":  "",
+                                                  "discoveryState":  {
+                                                                         "authorizationServerUrl":  "https://api.definite.app",
+                                                                         "resourceMetadataUrl":  "https://api.definite.app/.well-known/oauth-protected-resource",
+                                                                         "oauthMetadataFound":  true
+                                                                     }
+                                              },
+    "plugin:marketing:supermetrics|5ee54a6fa9a772d7":  {
+                                                           "serverName":  "plugin:marketing:supermetrics",
+                                                           "serverUrl":  "https://mcp.supermetrics.com/mcp",
+                                                           "accessToken":  "",
+                                                           "discoveryState":  {
+                                                                                  "authorizationServerUrl":  "https://api.supermetrics.com",
+                                                                                  "resourceMetadataUrl":  "https://mcp.supermetrics.com/.well-known/oauth-protected-resource",
+                                                                                  "oauthMetadataFound":  true
+                                                                              },
+                                                           "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                           "redirectUri":  "http://localhost:3118/callback"
+                                                       },
+    "plugin:productivity:linear|638130d5ab3558f4":  {
+                                                        "serverName":  "plugin:productivity:linear",
+                                                        "serverUrl":  "https://mcp.linear.app/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://mcp.linear.app",
+                                                                               "resourceMetadataUrl":  "https://mcp.linear.app/.well-known/oauth-protected-resource/mcp",
+                                                                               "oauthMetadataFound":  true
+                                                                           },
+                                                        "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                        "redirectUri":  "http://localhost:3118/callback"
+                                                    },
+    "plugin:productivity:notion|eac663db915250e7":  {
+                                                        "serverName":  "plugin:productivity:notion",
+                                                        "serverUrl":  "https://mcp.notion.com/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://mcp.notion.com",
+                                                                               "resourceMetadataUrl":  "https://mcp.notion.com/.well-known/oauth-protected-resource/mcp",
+                                                                               "oauthMetadataFound":  true
+                                                                           },
+                                                        "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                        "redirectUri":  "http://localhost:3118/callback"
+                                                    },
+    "plugin:product-management:amplitude-eu|6d3d506dff460952":  {
+                                                                    "serverName":  "plugin:product-management:amplitude-eu",
+                                                                    "serverUrl":  "https://mcp.eu.amplitude.com/mcp",
+                                                                    "accessToken":  "",
+                                                                    "discoveryState":  {
+                                                                                           "authorizationServerUrl":  "https://mcp.eu.amplitude.com",
+                                                                                           "resourceMetadataUrl":  "https://mcp.eu.amplitude.com/.well-known/oauth-protected-resource",
+                                                                                           "oauthMetadataFound":  true
+                                                                                       },
+                                                                    "clientId":  "5ffde0f4-e7bd-4fcb-b71a-29ef074201ba",
+                                                                    "redirectUri":  "http://localhost:3118/callback"
+                                                                },
+    "plugin:marketing:canva|e6773fb3e2ba8fc0":  {
+                                                    "serverName":  "plugin:marketing:canva",
+                                                    "serverUrl":  "https://mcp.canva.com/mcp",
+                                                    "accessToken":  "",
+                                                    "discoveryState":  {
+                                                                           "authorizationServerUrl":  "https://mcp.canva.com",
+                                                                           "resourceMetadataUrl":  "https://mcp.canva.com/.well-known/oauth-protected-resource/mcp",
+                                                                           "oauthMetadataFound":  true
+                                                                       },
+                                                    "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                    "redirectUri":  "http://localhost:3118/callback"
+                                                },
+    "plugin:customer-support:intercom|51f5eb6147df6f63":  {
+                                                              "serverName":  "plugin:customer-support:intercom",
+                                                              "serverUrl":  "https://mcp.intercom.com/mcp",
+                                                              "accessToken":  "",
+                                                              "discoveryState":  {
+                                                                                     "authorizationServerUrl":  "https://mcp.intercom.com/",
+                                                                                     "oauthMetadataFound":  true
+                                                                                 },
+                                                              "clientId":  "xNu6YKMGn98eXCgG",
+                                                              "redirectUri":  "http://localhost:3118/callback"
+                                                          },
+    "plugin:marketing:ahrefs|92b1a6aa3734c885":  {
+                                                     "serverName":  "plugin:marketing:ahrefs",
+                                                     "serverUrl":  "https://api.ahrefs.com/mcp/mcp",
+                                                     "accessToken":  "",
+                                                     "discoveryState":  {
+                                                                            "authorizationServerUrl":  "https://api.ahrefs.com/",
+                                                                            "resourceMetadataUrl":  "https://api.ahrefs.com/.well-known/oauth-protected-resource",
+                                                                            "oauthMetadataFound":  true
+                                                                        },
+                                                     "clientId":  "5vSAEeD8dlxkXB5bH2PHKw==",
+                                                     "redirectUri":  "http://localhost:3118/callback"
+                                                 },
+    "plugin:marketing:klaviyo|802946b484e2b2ec":  {
+                                                      "serverName":  "plugin:marketing:klaviyo",
+                                                      "serverUrl":  "https://mcp.klaviyo.com/mcp",
+                                                      "accessToken":  "",
+                                                      "discoveryState":  {
+                                                                             "authorizationServerUrl":  "https://mcp.klaviyo.com",
+                                                                             "oauthMetadataFound":  true
+                                                                         },
+                                                      "clientId":  "P6ioW208wKmum1A4",
+                                                      "redirectUri":  "http://localhost:3118/callback"
+                                                  },
+    "plugin:productivity:monday|0ea45a91be0a3df8":  {
+                                                        "serverName":  "plugin:productivity:monday",
+                                                        "serverUrl":  "https://mcp.monday.com/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://auth.monday.com/mcp",
+                                                                               "resourceMetadataUrl":  "https://mcp.monday.com/.well-known/oauth-protected-resource/mcp",
+                                                                               "oauthMetadataFound":  true
+                                                                           },
+                                                        "clientId":  "dcr_8dc2bf4770f9ce3b4727f3235d540a6e",
+                                                        "clientSecret":  "47ebdf58a1afd7a73dc0a994f7ecb23c",
+                                                        "redirectUri":  "http://localhost:3118/callback"
+                                                    },
+    "plugin:product-management:pendo|3cb5b056809e7877":  {
+                                                             "serverName":  "plugin:product-management:pendo",
+                                                             "serverUrl":  "https://app.pendo.io/mcp/v0/shttp",
+                                                             "accessToken":  "",
+                                                             "discoveryState":  {
+                                                                                    "authorizationServerUrl":  "https://app.pendo.io",
+                                                                                    "resourceMetadataUrl":  "https://app.pendo.io/.well-known/oauth-protected-resource/mcp/v0/shttp",
+                                                                                    "oauthMetadataFound":  true
+                                                                                },
+                                                             "clientId":  "3473e762-20e1-4540-8983-44bd3637c63d",
+                                                             "redirectUri":  "http://localhost:3118/callback"
+                                                         },
+    "plugin:legal:egnyte|114cdb2e71d87528":  {
+                                                 "serverName":  "plugin:legal:egnyte",
+                                                 "serverUrl":  "https://mcp-server.egnyte.com/mcp",
+                                                 "accessToken":  "",
+                                                 "discoveryState":  {
+                                                                        "authorizationServerUrl":  "https://mcp-oauth.egnyte.com/egnyte-connect",
+                                                                        "resourceMetadataUrl":  "https://mcp-server.egnyte.com/.well-known/oauth-protected-resource",
+                                                                        "oauthMetadataFound":  true
+                                                                    },
+                                                 "clientId":  "96324aca-234a-45c6-bd2b-fb93ffb1a448",
+                                                 "clientSecret":  "3d4da107-4b4a-4dec-bffd-093f00645548",
+                                                 "redirectUri":  "http://localhost:3118/callback"
+                                             },
+    "plugin:marketing:similarweb|1c861eb11c98d159":  {
+                                                         "serverName":  "plugin:marketing:similarweb",
+                                                         "serverUrl":  "https://mcp.similarweb.com",
+                                                         "accessToken":  "",
+                                                         "discoveryState":  {
+                                                                                "authorizationServerUrl":  "https://mcp-auth.similarweb.com",
+                                                                                "oauthMetadataFound":  true
+                                                                            }
+                                                     },
+    "plugin:product-management:similarweb|d683ca701069a8b6":  {
+                                                                  "serverName":  "plugin:product-management:similarweb",
+                                                                  "serverUrl":  "https://mcp.similarweb.com/mcp",
+                                                                  "accessToken":  "",
+                                                                  "discoveryState":  {
+                                                                                         "authorizationServerUrl":  "https://mcp-auth.similarweb.com",
+                                                                                         "oauthMetadataFound":  true
+                                                                                     }
+                                                              },
+    "plugin:product-management:figma|d39d3b6252bc1ac5":  {
+                                                             "serverName":  "plugin:product-management:figma",
+                                                             "serverUrl":  "https://mcp.figma.com/mcp",
+                                                             "accessToken":  "",
+                                                             "discoveryState":  {
+                                                                                    "authorizationServerUrl":  "https://api.figma.com",
+                                                                                    "resourceMetadataUrl":  "https://mcp.figma.com/.well-known/oauth-protected-resource",
+                                                                                    "oauthMetadataFound":  true
+                                                                                },
+                                                             "clientId":  "Zs9wtb3pVBXxCf3A74BhaO",
+                                                             "clientSecret":  "JTYhTMhzbOYpEfc0l1b5086SExJKefjfCaR9PUMq",
+                                                             "redirectUri":  "http://localhost:3118/callback"
+                                                         },
+    "plugin:legal:slack|38801a7d845718b3":  {
+                                                "serverName":  "plugin:legal:slack",
+                                                "serverUrl":  "https://mcp.slack.com/mcp",
+                                                "accessToken":  "",
+                                                "discoveryState":  {
+                                                                       "authorizationServerUrl":  "https://mcp.slack.com",
+                                                                       "resourceMetadataUrl":  "https://mcp.slack.com/.well-known/oauth-protected-resource",
+                                                                       "oauthMetadataFound":  true
+                                                                   }
+                                            },
+    "plugin:product-management:fireflies|397fec7bd18be286":  {
+                                                                 "serverName":  "plugin:product-management:fireflies",
+                                                                 "serverUrl":  "https://api.fireflies.ai/mcp",
+                                                                 "accessToken":  "",
+                                                                 "discoveryState":  {
+                                                                                        "authorizationServerUrl":  "https://api.fireflies.ai/",
+                                                                                        "resourceMetadataUrl":  "https://api.fireflies.ai/.well-known/oauth-protected-resource/mcp",
+                                                                                        "oauthMetadataFound":  true
+                                                                                    },
+                                                                 "clientId":  "b02b2f67-18aa-4312-aa2c-976cbc90facd",
+                                                                 "redirectUri":  "http://localhost:3118/callback"
+                                                             },
+    "plugin:productivity:clickup|3e12002ef2b26de4":  {
+                                                         "serverName":  "plugin:productivity:clickup",
+                                                         "serverUrl":  "https://mcp.clickup.com/mcp",
+                                                         "accessToken":  "",
+                                                         "discoveryState":  {
+                                                                                "authorizationServerUrl":  "https://mcp.clickup.com",
+                                                                                "resourceMetadataUrl":  "https://mcp.clickup.com/.well-known/oauth-protected-resource/mcp",
+                                                                                "oauthMetadataFound":  true
+                                                                            },
+                                                         "clientId":  "mcp-client-ftqB5mQ7Zx2QwvGD",
+                                                         "redirectUri":  "http://localhost:3118/callback"
+                                                     },
+    "plugin:figma:figma|3cd030064c4b9f62":  {
+                                                "serverName":  "plugin:figma:figma",
+                                                "serverUrl":  "https://mcp.figma.com/mcp",
+                                                "accessToken":  "",
+                                                "discoveryState":  {
+                                                                       "authorizationServerUrl":  "https://api.figma.com",
+                                                                       "resourceMetadataUrl":  "https://mcp.figma.com/.well-known/oauth-protected-resource",
+                                                                       "oauthMetadataFound":  true
+                                                                   },
+                                                "clientId":  "bvbScFN90AsOlhbDITHT09",
+                                                "clientSecret":  "fRMT2uoE2xN0VClEu2Zl04sXlr89sDBKkxLieOxi",
+                                                "issuer":  "https://api.figma.com",
+                                                "redirectUri":  "http://localhost:3118/callback"
+                                            },
+    "plugin:figma:figma|2e8d0be4381965aa":  {
+                                                "serverName":  "plugin:figma:figma",
+                                                "serverUrl":  "https://mcp.figma.com/mcp",
+                                                "accessToken":  "",
+                                                "discoveryState":  {
+                                                                       "authorizationServerUrl":  "https://api.figma.com",
+                                                                       "resourceMetadataUrl":  "https://mcp.figma.com/.well-known/oauth-protected-resource",
+                                                                       "oauthMetadataFound":  true
+                                                                   },
+                                                "clientId":  "ONaW8Jy7RUf8PdiRqZmFMm",
+                                                "clientSecret":  "J8wTJYCy9ByyRTEz6ukT3yBEn06BNMeAlOfsWJgG",
+                                                "issuer":  "https://api.figma.com",
+                                                "redirectUri":  "http://localhost:3118/callback"
+                                            },
+    "plugin:small-business:canva|e6773fb3e2ba8fc0":  {
+                                                         "serverName":  "plugin:small-business:canva",
+                                                         "serverUrl":  "https://mcp.canva.com/mcp",
+                                                         "accessToken":  "",
+                                                         "discoveryState":  {
+                                                                                "authorizationServerUrl":  "https://mcp.canva.com",
+                                                                                "resourceMetadataUrl":  "https://mcp.canva.com/.well-known/oauth-protected-resource/mcp",
+                                                                                "oauthMetadataFound":  true
+                                                                            },
+                                                         "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                         "issuer":  "https://mcp.canva.com",
+                                                         "redirectUri":  "http://localhost:3118/callback"
+                                                     },
+    "plugin:grafana-cloud-mcp:grafana-cloud|1431f82cde1c1e25":  {
+                                                                    "serverName":  "plugin:grafana-cloud-mcp:grafana-cloud",
+                                                                    "serverUrl":  "https://mcp.grafana.com/mcp",
+                                                                    "accessToken":  "",
+                                                                    "discoveryState":  {
+                                                                                           "authorizationServerUrl":  "https://mcp.grafana.com/mcp",
+                                                                                           "resourceMetadataUrl":  "https://mcp.grafana.com/.well-known/oauth-protected-resource/mcp",
+                                                                                           "oauthMetadataFound":  true
+                                                                                       },
+                                                                    "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                                    "issuer":  "https://mcp.grafana.com/mcp",
+                                                                    "redirectUri":  "http://localhost:3118/callback"
+                                                                },
+    "plugin:small-business:paypal|47e5c244b5ffe359":  {
+                                                          "serverName":  "plugin:small-business:paypal",
+                                                          "serverUrl":  "https://mcp.paypal.com/sse",
+                                                          "accessToken":  "",
+                                                          "discoveryState":  {
+                                                                                 "authorizationServerUrl":  "https://mcp.paypal.com",
+                                                                                 "resourceMetadataUrl":  "https://mcp.paypal.com/.well-known/oauth-protected-resource/sse",
+                                                                                 "oauthMetadataFound":  true
+                                                                             },
+                                                          "clientId":  "Mt0DO7aMoJlryUjy",
+                                                          "issuer":  "https://mcp.paypal.com",
+                                                          "redirectUri":  "http://localhost:3118/callback"
+                                                      },
+    "plugin:adspirer-ads-agent:adspirer|2469386ba3d53c9b":  {
+                                                                "serverName":  "plugin:adspirer-ads-agent:adspirer",
+                                                                "serverUrl":  "https://mcp.adspirer.com/mcp",
+                                                                "accessToken":  "",
+                                                                "discoveryState":  {
+                                                                                       "authorizationServerUrl":  "https://mcp.adspirer.com",
+                                                                                       "oauthMetadataFound":  true
+                                                                                   },
+                                                                "clientId":  "cli-claude-code-Icaral9qBhsU1vUJsZqB5A",
+                                                                "issuer":  "https://mcp.adspirer.com",
+                                                                "redirectUri":  "http://localhost:3118/callback"
+                                                            },
+    "plugin:small-business:hubspot|a176346ef1a9a807":  {
+                                                           "serverName":  "plugin:small-business:hubspot",
+                                                           "serverUrl":  "https://mcp.hubspot.com/anthropic",
+                                                           "accessToken":  "",
+                                                           "discoveryState":  {
+                                                                                  "authorizationServerUrl":  "https://mcp.hubspot.com",
+                                                                                  "resourceMetadataUrl":  "https://mcp.hubspot.com/.well-known/oauth-protected-resource",
+                                                                                  "oauthMetadataFound":  true
+                                                                              }
+                                                       },
+    "plugin:prisma:Prisma-Remote|b17fe0db321ab6b0":  {
+                                                         "serverName":  "plugin:prisma:Prisma-Remote",
+                                                         "serverUrl":  "https://mcp.prisma.io/mcp",
+                                                         "accessToken":  "",
+                                                         "discoveryState":  {
+                                                                                "authorizationServerUrl":  "https://auth.prisma.io",
+                                                                                "resourceMetadataUrl":  "https://mcp.prisma.io/.well-known/oauth-protected-resource/mcp",
+                                                                                "oauthMetadataFound":  true
+                                                                            },
+                                                         "clientId":  "eyJhbGciOiJSUzI1NiIsInR5cCI6ImRjcitqd3QiLCJraWQiOiJUa0hEN1ltOUNaQ2xESHYwazEyTEFhWjk4NTdGOE16dWxYTXJBMFpqbWVrIn0.eyJqdGkiOiJtdXcxNndzc3I0ZTlwMWxwMXBtOWN1b2siLCJyZWRpcmVjdF91cmlzIjpbImh0dHA6Ly9sb2NhbGhvc3Q6MzExOC9jYWxsYmFjayJdLCJjbGllbnRfbmFtZSI6IkNsYXVkZSBDb2RlIChwbHVnaW46cHJpc21hOlByaXNtYS1SZW1vdGUpIiwic2VjcmV0X2hhc2giOiIiLCJ0b2tlbl9lbmRwb2ludF9hdXRoX21ldGhvZCI6Im5vbmUiLCJpc3MiOiJodHRwczovL2F1dGgucHJpc21hLmlvIiwiaWF0IjoxNzg4NjI0NjQxLCJleHAiOjE3OTEyMTY2NDF9.rFoZLD1bVgWzDYoSjMFWGsjyQmfl5_XJi6lauRPGQZixIxyOIRtznbOW0dmmmWqgcE3_nCnlhpmtcdMgxwMH6KyYfYzAIFw5-00I8HScGwjY_VwLaH-ISBbsd0P5dhHM_j4ddWy1Ibikj-ogoT2KubGBT1uMGyNcQfGj295tTkWD8zLNdeOQCbum7K5XIBKxXN3D6suTDiWIEctLcvfrGveiIDbYgmmlkoSSfuQgvVi619oNyN246mawMxMZSzCeR3PXz2nudursWGS7tgx3oP6vlp-MxiZUa9EimBuWewocEZhqOjktoHKGcPZljBh_RJ1hYerW13DzErjxXlr-vw",
+                                                         "issuer":  "https://auth.prisma.io",
+                                                         "redirectUri":  "http://localhost:3118/callback"
+                                                     },
+    "plugin:vanta:vanta-eu|5428f8d0fd5905ef":  {
+                                                   "serverName":  "plugin:vanta:vanta-eu",
+                                                   "serverUrl":  "https://mcp.eu.vanta.com/mcp",
+                                                   "accessToken":  "",
+                                                   "discoveryState":  {
+                                                                          "authorizationServerUrl":  "https://api.vanta.com/mcp",
+                                                                          "resourceMetadataUrl":  "https://mcp.eu.vanta.com/.well-known/oauth-protected-resource",
+                                                                          "oauthMetadataFound":  true
+                                                                      },
+                                                   "clientId":  "vci_f467d308bb7a2c9d7f05d0a4a7587f41fe44ab8f6ea54f2d",
+                                                   "issuer":  "https://api.vanta.com/mcp",
+                                                   "redirectUri":  "http://localhost:3118/callback"
+                                               },
+    "plugin:valtown:valtown|8ac37d8bf0ddb40f":  {
+                                                    "serverName":  "plugin:valtown:valtown",
+                                                    "serverUrl":  "https://api.val.town/v3/mcp",
+                                                    "accessToken":  "",
+                                                    "discoveryState":  {
+                                                                           "authorizationServerUrl":  "https://www.val.town/oauth",
+                                                                           "resourceMetadataUrl":  "https://api.val.town/.well-known/oauth-protected-resource",
+                                                                           "oauthMetadataFound":  true
+                                                                       },
+                                                    "clientId":  "Y3uIPxZdY14BTdRiG66eGlsuE87PIrDj0Wev-xLvlc4",
+                                                    "issuer":  "https://www.val.town/oauth",
+                                                    "redirectUri":  "http://localhost:3118/callback"
+                                                },
+    "plugin:brand-voice:figma|d39d3b6252bc1ac5":  {
+                                                      "serverName":  "plugin:brand-voice:figma",
+                                                      "serverUrl":  "https://mcp.figma.com/mcp",
+                                                      "accessToken":  "",
+                                                      "discoveryState":  {
+                                                                             "authorizationServerUrl":  "https://api.figma.com",
+                                                                             "resourceMetadataUrl":  "https://mcp.figma.com/.well-known/oauth-protected-resource",
+                                                                             "oauthMetadataFound":  true
+                                                                         },
+                                                      "clientId":  "NHsjFuxYNswjbOCM5hZbMG",
+                                                      "clientSecret":  "VYzPs2ICpYenG6Xv2U3fxWy8kEpJqurJFX5Le8Aj",
+                                                      "issuer":  "https://api.figma.com",
+                                                      "redirectUri":  "http://localhost:3118/callback"
+                                                  },
+    "plugin:small-business:square|a274e60f5928eee4":  {
+                                                          "serverName":  "plugin:small-business:square",
+                                                          "serverUrl":  "https://mcp.squareup.com/sse",
+                                                          "accessToken":  "",
+                                                          "discoveryState":  {
+                                                                                 "authorizationServerUrl":  "https://mcp.squareup.com",
+                                                                                 "resourceMetadataUrl":  "https://mcp.squareup.com/.well-known/oauth-protected-resource/sse",
+                                                                                 "oauthMetadataFound":  true
+                                                                             },
+                                                          "clientId":  "KisNXeLFaQajTrNK",
+                                                          "issuer":  "https://mcp.squareup.com",
+                                                          "redirectUri":  "http://localhost:3118/callback"
+                                                      },
+    "plugin:planetscale:planetscale|b4aa0b9d0ae7d2f7":  {
+                                                            "serverName":  "plugin:planetscale:planetscale",
+                                                            "serverUrl":  "https://mcp.pscale.dev/mcp/planetscale",
+                                                            "accessToken":  "",
+                                                            "discoveryState":  {
+                                                                                   "authorizationServerUrl":  "https://api.planetscale.com",
+                                                                                   "resourceMetadataUrl":  "https://mcp.pscale.dev/.well-known/oauth-protected-resource/mcp/planetscale",
+                                                                                   "oauthMetadataFound":  true
+                                                                               },
+                                                            "clientId":  "pscale_app_66bc66c5968995094bdbf0defd2be50f",
+                                                            "clientSecret":  "pscale_app_secret_r7NTqPafLzS_JC0FcLBExiP-ZeI5DNca8fBn1tCJNTo",
+                                                            "issuer":  "https://api.planetscale.com",
+                                                            "redirectUri":  "http://localhost:3118/callback"
+                                                        },
+    "plugin:small-business:stripe|b6f5a41be97b6eed":  {
+                                                          "serverName":  "plugin:small-business:stripe",
+                                                          "serverUrl":  "https://mcp.stripe.com",
+                                                          "accessToken":  "",
+                                                          "discoveryState":  {
+                                                                                 "authorizationServerUrl":  "https://access.stripe.com/mcp",
+                                                                                 "resourceMetadataUrl":  "https://mcp.stripe.com/.well-known/oauth-protected-resource",
+                                                                                 "oauthMetadataFound":  true
+                                                                             },
+                                                          "clientId":  "oacli_VClibrox2gSRNl",
+                                                          "issuer":  "https://access.stripe.com/mcp",
+                                                          "redirectUri":  "http://localhost:3118/callback"
+                                                      },
+    "plugin:brand-voice:gong|89fd38dd7cc69ce6":  {
+                                                     "serverName":  "plugin:brand-voice:gong",
+                                                     "serverUrl":  "https://mcp.gong.io/mcp",
+                                                     "accessToken":  "",
+                                                     "discoveryState":  {
+                                                                            "authorizationServerUrl":  "https://mcp.gong.io",
+                                                                            "resourceMetadataUrl":  "https://mcp.gong.io/.well-known/oauth-protected-resource/mcp",
+                                                                            "oauthMetadataFound":  true
+                                                                        }
+                                                 },
+    "plugin:legal:atlassian|1eb778bd626fb68d":  {
+                                                    "serverName":  "plugin:legal:atlassian",
+                                                    "serverUrl":  "https://mcp.atlassian.com/v1/mcp",
+                                                    "accessToken":  "",
+                                                    "discoveryState":  {
+                                                                           "authorizationServerUrl":  "https://mcp.atlassian.com/",
+                                                                           "oauthMetadataFound":  true
+                                                                       },
+                                                    "clientId":  "hBwJr7gCoG0WH2Ep",
+                                                    "issuer":  "https://mcp.atlassian.com",
+                                                    "redirectUri":  "http://localhost:3118/callback"
+                                                },
+    "plugin:product-management:intercom|51f5eb6147df6f63":  {
+                                                                "serverName":  "plugin:product-management:intercom",
+                                                                "serverUrl":  "https://mcp.intercom.com/mcp",
+                                                                "accessToken":  "",
+                                                                "discoveryState":  {
+                                                                                       "authorizationServerUrl":  "https://mcp.intercom.com/",
+                                                                                       "oauthMetadataFound":  true
+                                                                                   },
+                                                                "clientId":  "R8M5F6CiZI1V0cVm",
+                                                                "issuer":  "https://mcp.intercom.com",
+                                                                "redirectUri":  "http://localhost:3118/callback"
+                                                            },
+    "plugin:bigdata-com:bigdata.com|85d54e247cfc3797":  {
+                                                            "serverName":  "plugin:bigdata-com:bigdata.com",
+                                                            "serverUrl":  "https://mcp.bigdata.com",
+                                                            "accessToken":  "",
+                                                            "discoveryState":  {
+                                                                                   "authorizationServerUrl":  "https://clerk.bigdata.com/",
+                                                                                   "oauthMetadataFound":  true
+                                                                               }
+                                                        },
+    "plugin:vanta:vanta-us|7deed92f7ff27320":  {
+                                                   "serverName":  "plugin:vanta:vanta-us",
+                                                   "serverUrl":  "https://mcp.vanta.com/mcp",
+                                                   "accessToken":  "",
+                                                   "discoveryState":  {
+                                                                          "authorizationServerUrl":  "https://api.vanta.com/mcp",
+                                                                          "resourceMetadataUrl":  "https://mcp.vanta.com/.well-known/oauth-protected-resource",
+                                                                          "oauthMetadataFound":  true
+                                                                      },
+                                                   "clientId":  "vci_457950ebd25a893b3884afa26ad03a90c923e4eaf613a651",
+                                                   "issuer":  "https://api.vanta.com/mcp",
+                                                   "redirectUri":  "http://localhost:3118/callback"
+                                               },
+    "plugin:signoz:mcp|2fc68fefb4c6aca8":  {
+                                               "serverName":  "plugin:signoz:mcp",
+                                               "serverUrl":  "https://mcp.us.signoz.cloud/mcp",
+                                               "accessToken":  "",
+                                               "discoveryState":  {
+                                                                      "authorizationServerUrl":  "https://mcp.us.signoz.cloud",
+                                                                      "resourceMetadataUrl":  "https://mcp.us.signoz.cloud/.well-known/oauth-protected-resource",
+                                                                      "oauthMetadataFound":  true
+                                                                  },
+                                               "clientId":  "J3A8z8nYbQphl2giRlcPF7aECCigYw7kI58ZqCZc_GD_oNuJz-3DM8x-MqIVg5nRcNZZ-VipGAgAtjyD4eQfHbsyBJPqcwjQmYxHIywbuBFtyK-novKY1SjP5BEkyOb6x8etkIQvp7ydESjpR8J8bNah1zkdEmakbwLWouGGRsGzVAv-G4eVAXgQLog8rznymQHArPJLAwuyhHyXy9rjRCvRpu2FY6clnLEtgXHqjA",
+                                               "issuer":  "https://mcp.us.signoz.cloud",
+                                               "redirectUri":  "http://localhost:3118/callback"
+                                           },
+    "plugin:zapier:zapier|861d36b56f1f7400":  {
+                                                  "serverName":  "plugin:zapier:zapier",
+                                                  "serverUrl":  "https://mcp.zapier.com/api/v1/connect",
+                                                  "accessToken":  "",
+                                                  "discoveryState":  {
+                                                                         "authorizationServerUrl":  "https://mcp.zapier.com",
+                                                                         "resourceMetadataUrl":  "https://mcp.zapier.com/.well-known/oauth-protected-resource/api/v1/connect",
+                                                                         "oauthMetadataFound":  true
+                                                                     },
+                                                  "clientId":  "C5a8nITNByndmobMsbgEpbaIDnR28XBYGKOlc0niQcE=",
+                                                  "issuer":  "https://mcp.zapier.com",
+                                                  "redirectUri":  "http://localhost:3118/callback"
+                                              },
+    "plugin:vanta:vanta-aus|1dcbd8d12f79af34":  {
+                                                    "serverName":  "plugin:vanta:vanta-aus",
+                                                    "serverUrl":  "https://mcp.aus.vanta.com/mcp",
+                                                    "accessToken":  "",
+                                                    "discoveryState":  {
+                                                                           "authorizationServerUrl":  "https://api.vanta.com/mcp",
+                                                                           "resourceMetadataUrl":  "https://mcp.aus.vanta.com/.well-known/oauth-protected-resource",
+                                                                           "oauthMetadataFound":  true
+                                                                       },
+                                                    "clientId":  "vci_001a03e2b622f3d3365c8414d5c1942926c861dd576db2ae",
+                                                    "issuer":  "https://api.vanta.com/mcp",
+                                                    "redirectUri":  "http://localhost:3118/callback"
+                                                },
+    "plugin:brand-voice:granola|55ca1435a7ba6440":  {
+                                                        "serverName":  "plugin:brand-voice:granola",
+                                                        "serverUrl":  "https://mcp.granola.ai/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://mcp-auth.granola.ai",
+                                                                               "resourceMetadataUrl":  "https://mcp.granola.ai/.well-known/oauth-protected-resource",
+                                                                               "oauthMetadataFound":  true
+                                                                           },
+                                                        "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                        "issuer":  "https://mcp-auth.granola.ai",
+                                                        "redirectUri":  "http://localhost:3118/callback"
+                                                    },
+    "plugin:nimble:nimble|cabe571e87399281":  {
+                                                  "serverName":  "plugin:nimble:nimble",
+                                                  "serverUrl":  "https://mcp.nimbleway.com/mcp",
+                                                  "accessToken":  "",
+                                                  "discoveryState":  {
+                                                                         "authorizationServerUrl":  "https://api.nimbleway.com/",
+                                                                         "resourceMetadataUrl":  "https://mcp.nimbleway.com/.well-known/oauth-protected-resource/mcp",
+                                                                         "oauthMetadataFound":  true
+                                                                     },
+                                                  "clientId":  "33d2bf13-373d-4fad-8bf4-341aae5e7cc6",
+                                                  "issuer":  "https://api.nimbleway.com",
+                                                  "redirectUri":  "http://localhost:3118/callback"
+                                              },
+    "plugin:bio-research:wiley|9d00ec788cebdbdb":  {
+                                                       "serverName":  "plugin:bio-research:wiley",
+                                                       "serverUrl":  "https://connector.scholargateway.ai/mcp",
+                                                       "accessToken":  "",
+                                                       "discoveryState":  {
+                                                                              "authorizationServerUrl":  "https://connector.scholargateway.ai",
+                                                                              "resourceMetadataUrl":  "https://connector.scholargateway.ai/.well-known/oauth-protected-resource/mcp",
+                                                                              "oauthMetadataFound":  true
+                                                                          },
+                                                       "clientId":  "ELLPFHpxu4elMA6h",
+                                                       "issuer":  "https://connector.scholargateway.ai",
+                                                       "redirectUri":  "http://localhost:3118/callback"
+                                                   },
+    "plugin:bio-research:biorender|3c4985950d81f528":  {
+                                                           "serverName":  "plugin:bio-research:biorender",
+                                                           "serverUrl":  "https://mcp.services.biorender.com/mcp",
+                                                           "accessToken":  "",
+                                                           "discoveryState":  {
+                                                                                  "authorizationServerUrl":  "https://mcp.services.biorender.com/",
+                                                                                  "resourceMetadataUrl":  "https://mcp.services.biorender.com/.well-known/oauth-authorization-server",
+                                                                                  "oauthMetadataFound":  true
+                                                                              },
+                                                           "clientId":  "c183d3137e8c836c74955e78d1bfd75f",
+                                                           "clientSecret":  "c548b663011cce7cdb0b07a2aab7a0d04424f3be526fcba8783780b116b99e71",
+                                                           "issuer":  "https://mcp.services.biorender.com",
+                                                           "redirectUri":  "http://localhost:3118/callback"
+                                                       },
+    "plugin:wix:wix-mcp|c8d30ebf833dd075":  {
+                                                "serverName":  "plugin:wix:wix-mcp",
+                                                "serverUrl":  "https://mcp.wix.com/mcp",
+                                                "accessToken":  "",
+                                                "discoveryState":  {
+                                                                       "authorizationServerUrl":  "https://mcp.wix.com",
+                                                                       "resourceMetadataUrl":  "https://mcp.wix.com/.well-known/oauth-protected-resource/mcp",
+                                                                       "oauthMetadataFound":  true
+                                                                   },
+                                                "clientId":  "zhR9xo0tCbIKlWyn",
+                                                "issuer":  "https://mcp.wix.com",
+                                                "redirectUri":  "http://localhost:3118/callback"
+                                            },
+    "plugin:engineering:github|1eea5f274543f247":  {
+                                                       "serverName":  "plugin:engineering:github",
+                                                       "serverUrl":  "https://api.githubcopilot.com/mcp/",
+                                                       "accessToken":  "",
+                                                       "discoveryState":  {
+                                                                              "authorizationServerUrl":  "https://github.com/login/oauth",
+                                                                              "resourceMetadataUrl":  "https://api.githubcopilot.com/.well-known/oauth-protected-resource/mcp/",
+                                                                              "oauthMetadataFound":  true
+                                                                          }
+                                                   },
+    "plugin:bio-research:owkin|638deef89046defe":  {
+                                                       "serverName":  "plugin:bio-research:owkin",
+                                                       "serverUrl":  "https://mcp.k.owkin.com/mcp",
+                                                       "accessToken":  "",
+                                                       "discoveryState":  {
+                                                                              "authorizationServerUrl":  "https://cognito-idp.eu-west-1.amazonaws.com/eu-west-1_sHA1n8NIn",
+                                                                              "resourceMetadataUrl":  "https://mcp.k.owkin.com/.well-known/oauth-protected-resource/mcp",
+                                                                              "oauthMetadataFound":  true
+                                                                          }
+                                                   },
+    "plugin:bio-research:synapse|66d13a8b18e21554":  {
+                                                         "serverName":  "plugin:bio-research:synapse",
+                                                         "serverUrl":  "https://mcp.synapse.org/mcp",
+                                                         "accessToken":  "",
+                                                         "discoveryState":  {
+                                                                                "authorizationServerUrl":  "https://mcp.synapse.org/",
+                                                                                "resourceMetadataUrl":  "https://mcp.synapse.org/.well-known/oauth-protected-resource/mcp",
+                                                                                "oauthMetadataFound":  true
+                                                                            },
+                                                         "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                         "issuer":  "https://mcp.synapse.org/",
+                                                         "redirectUri":  "http://localhost:3118/callback"
+                                                     },
+    "plugin:exa:exa|e804392a220fbaf7":  {
+                                            "serverName":  "plugin:exa:exa",
+                                            "serverUrl":  "https://mcp.exa.ai/mcp?client=claude-code-plugin",
+                                            "accessToken":  "",
+                                            "discoveryState":  {
+                                                                   "authorizationServerUrl":  "https://auth.exa.ai",
+                                                                   "resourceMetadataUrl":  "https://mcp.exa.ai/.well-known/oauth-protected-resource/mcp",
+                                                                   "oauthMetadataFound":  true
+                                                               },
+                                            "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                            "issuer":  "https://auth.exa.ai",
+                                            "redirectUri":  "http://localhost:3118/callback"
+                                        },
+    "plugin:tinyfish:tinyfish|efe4b6c9fc94e1ba":  {
+                                                      "serverName":  "plugin:tinyfish:tinyfish",
+                                                      "serverUrl":  "https://agent.tinyfish.ai/mcp",
+                                                      "accessToken":  "",
+                                                      "discoveryState":  {
+                                                                             "authorizationServerUrl":  "https://clerk.tinyfish.ai",
+                                                                             "resourceMetadataUrl":  "https://agent.tinyfish.ai/.well-known/oauth-protected-resource/mcp",
+                                                                             "oauthMetadataFound":  true
+                                                                         },
+                                                      "clientId":  "MhrmbhCJ50EXLrzY",
+                                                      "issuer":  "https://clerk.tinyfish.ai",
+                                                      "redirectUri":  "http://localhost:3118/callback"
+                                                  },
+    "plugin:synthflow:synthflow|45b565b9ddc10109":  {
+                                                        "serverName":  "plugin:synthflow:synthflow",
+                                                        "serverUrl":  "https://mcp.synthflow.ai/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://kind-prelude-27.authkit.app",
+                                                                               "resourceMetadataUrl":  "https://mcp.synthflow.ai/.well-known/oauth-protected-resource/mcp",
+                                                                               "oauthMetadataFound":  true
+                                                                           },
+                                                        "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                        "issuer":  "https://kind-prelude-27.authkit.app",
+                                                        "redirectUri":  "http://localhost:3118/callback"
+                                                    },
+    "plugin:enterprise-search:guru|d058c4565691e3d1":  {
+                                                           "serverName":  "plugin:enterprise-search:guru",
+                                                           "serverUrl":  "https://mcp.api.getguru.com/mcp",
+                                                           "accessToken":  "",
+                                                           "discoveryState":  {
+                                                                                  "authorizationServerUrl":  "https://mcp.api.getguru.com",
+                                                                                  "resourceMetadataUrl":  "https://mcp.api.getguru.com/.well-known/oauth-protected-resource/mcp",
+                                                                                  "oauthMetadataFound":  true
+                                                                              },
+                                                           "clientId":  "c5b68db8-f896-453e-b163-7274f99fc432",
+                                                           "issuer":  "https://mcp.api.getguru.com",
+                                                           "redirectUri":  "http://localhost:3118/callback"
+                                                       },
+    "plugin:lseg:lseg|e5f0773074b609d9":  {
+                                              "serverName":  "plugin:lseg:lseg",
+                                              "serverUrl":  "https://api.analytics.lseg.com/lfa/mcp",
+                                              "accessToken":  "",
+                                              "discoveryState":  {
+                                                                     "authorizationServerUrl":  "https://login.ciam.refinitiv.com",
+                                                                     "resourceMetadataUrl":  "https://api.analytics.lseg.com/.well-known/oauth-protected-resource/lfa/mcp",
+                                                                     "oauthMetadataFound":  true
+                                                                 }
+                                          },
+    "plugin:airwallex-agentos:airwallex-agentos|c773a7ba7fce8e49":  {
+                                                                        "serverName":  "plugin:airwallex-agentos:airwallex-agentos",
+                                                                        "serverUrl":  "https://mcp.airwallex.com/mcp",
+                                                                        "accessToken":  "",
+                                                                        "discoveryState":  {
+                                                                                               "authorizationServerUrl":  "https://mcp.airwallex.com/mcp",
+                                                                                               "resourceMetadataUrl":  "https://mcp.airwallex.com/.well-known/oauth-protected-resource/mcp/",
+                                                                                               "oauthMetadataFound":  true
+                                                                                           },
+                                                                        "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                                        "issuer":  "https://mcp.airwallex.com/mcp",
+                                                                        "redirectUri":  "http://localhost:3118/callback"
+                                                                    },
+    "plugin:honeycomb:honeycomb|15c0bbcf08cf9897":  {
+                                                        "serverName":  "plugin:honeycomb:honeycomb",
+                                                        "serverUrl":  "https://mcp.honeycomb.io/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://ui.honeycomb.io",
+                                                                               "resourceMetadataUrl":  "https://mcp.honeycomb.io/.well-known/oauth-protected-resource",
+                                                                               "oauthMetadataFound":  true
+                                                                           },
+                                                        "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                        "issuer":  "https://ui.honeycomb.io",
+                                                        "redirectUri":  "http://localhost:3118/callback"
+                                                    },
+    "plugin:airwallex-agentos:airwallex-dev|f3b448f9f5100826":  {
+                                                                    "serverName":  "plugin:airwallex-agentos:airwallex-dev",
+                                                                    "serverUrl":  "https://mcp.sandbox.airwallex.com/developer",
+                                                                    "accessToken":  "",
+                                                                    "discoveryState":  {
+                                                                                           "authorizationServerUrl":  "https://mcp.sandbox.airwallex.com/developer",
+                                                                                           "resourceMetadataUrl":  "https://mcp.sandbox.airwallex.com/.well-known/oauth-protected-resource/developer/",
+                                                                                           "oauthMetadataFound":  true
+                                                                                       },
+                                                                    "clientId":  "https://claude.ai/oauth/claude-code-client-metadata",
+                                                                    "issuer":  "https://mcp.sandbox.airwallex.com/developer",
+                                                                    "redirectUri":  "http://localhost:3118/callback"
+                                                                },
+    "plugin:small-business:apollo-io|2013d73a4367d09e":  {
+                                                             "serverName":  "plugin:small-business:apollo-io",
+                                                             "serverUrl":  "https://mcp.apollo.io/mcp",
+                                                             "accessToken":  "",
+                                                             "discoveryState":  {
+                                                                                    "authorizationServerUrl":  "https://mcp.apollo.io",
+                                                                                    "resourceMetadataUrl":  "https://mcp.apollo.io/.well-known/oauth-protected-resource",
+                                                                                    "oauthMetadataFound":  true
+                                                                                }
+                                                         },
+    "plugin:small-business:paypal|ae3d61c3b93305e2":  {
+                                                          "serverName":  "plugin:small-business:paypal",
+                                                          "serverUrl":  "https://mcp.paypal.com/mcp",
+                                                          "accessToken":  "",
+                                                          "discoveryState":  {
+                                                                                 "authorizationServerUrl":  "https://mcp.paypal.com",
+                                                                                 "resourceMetadataUrl":  "https://mcp.paypal.com/.well-known/oauth-protected-resource/mcp",
+                                                                                 "oauthMetadataFound":  true
+                                                                             }
+                                                      },
+    "plugin:small-business:emergent|6142439423354054":  {
+                                                            "serverName":  "plugin:small-business:emergent",
+                                                            "serverUrl":  "https://mcp.emergent.sh",
+                                                            "accessToken":  "",
+                                                            "discoveryState":  {
+                                                                                   "authorizationServerUrl":  "https://mcp.emergent.sh",
+                                                                                   "resourceMetadataUrl":  "https://mcp.emergent.sh/.well-known/oauth-protected-resource",
+                                                                                   "oauthMetadataFound":  true
+                                                                               }
+                                                        },
+    "plugin:small-business:clay|7ed73c92c7f62e7e":  {
+                                                        "serverName":  "plugin:small-business:clay",
+                                                        "serverUrl":  "https://api.clay.com/v3/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://api.clay.com",
+                                                                               "resourceMetadataUrl":  "https://api.clay.com/.well-known/oauth-protected-resource/v3/mcp",
+                                                                               "oauthMetadataFound":  true
+                                                                           }
+                                                    },
+    "plugin:small-business:airwallex-agentos|c773a7ba7fce8e49":  {
+                                                                     "serverName":  "plugin:small-business:airwallex-agentos",
+                                                                     "serverUrl":  "https://mcp.airwallex.com/mcp",
+                                                                     "accessToken":  "",
+                                                                     "discoveryState":  {
+                                                                                            "authorizationServerUrl":  "https://mcp.airwallex.com/mcp",
+                                                                                            "resourceMetadataUrl":  "https://mcp.airwallex.com/.well-known/oauth-protected-resource/mcp/",
+                                                                                            "oauthMetadataFound":  true
+                                                                                        }
+                                                                 },
+    "plugin:small-business:ringex-chat|4454475eea7cb988":  {
+                                                               "serverName":  "plugin:small-business:ringex-chat",
+                                                               "serverUrl":  "https://mcp.labs.ringcentral.com/ringex/v1.1.0/team-chat",
+                                                               "accessToken":  "",
+                                                               "discoveryState":  {
+                                                                                      "authorizationServerUrl":  "https://mcp.labs.ringcentral.com/ringex/v1.1.0/team-chat",
+                                                                                      "resourceMetadataUrl":  "https://mcp.labs.ringcentral.com/ringex/v1.1.0/team-chat/.well-known/oauth-protected-resource",
+                                                                                      "oauthMetadataFound":  true
+                                                                                  }
+                                                           },
+    "plugin:small-business:ramp|01667fc602b22115":  {
+                                                        "serverName":  "plugin:small-business:ramp",
+                                                        "serverUrl":  "https://mcp.ramp.com/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://mcp.ramp.com",
+                                                                               "resourceMetadataUrl":  "https://mcp.ramp.com/.well-known/oauth-protected-resource/mcp",
+                                                                               "oauthMetadataFound":  true
+                                                                           }
+                                                    },
+    "plugin:small-business:gusto|a15c3af7f08dc03e":  {
+                                                         "serverName":  "plugin:small-business:gusto",
+                                                         "serverUrl":  "https://mcp.api.gusto.com/anthropic",
+                                                         "accessToken":  "",
+                                                         "discoveryState":  {
+                                                                                "authorizationServerUrl":  "https://mcp.api.gusto.com",
+                                                                                "resourceMetadataUrl":  "https://mcp.api.gusto.com/.well-known/oauth-protected-resource",
+                                                                                "oauthMetadataFound":  true
+                                                                            }
+                                                     },
+    "plugin:small-business:square|71533d48a58a26bb":  {
+                                                          "serverName":  "plugin:small-business:square",
+                                                          "serverUrl":  "https://mcp.squareup.com/mcp",
+                                                          "accessToken":  "",
+                                                          "discoveryState":  {
+                                                                                 "authorizationServerUrl":  "https://mcp.squareup.com",
+                                                                                 "resourceMetadataUrl":  "https://mcp.squareup.com/.well-known/oauth-protected-resource/mcp",
+                                                                                 "oauthMetadataFound":  true
+                                                                             }
+                                                      },
+    "plugin:small-business:google-calendar|5cc3ae4d874c4870":  {
+                                                                   "serverName":  "plugin:small-business:google-calendar",
+                                                                   "serverUrl":  "https://calendarmcp.googleapis.com/mcp/v1",
+                                                                   "accessToken":  "",
+                                                                   "discoveryState":  {
+                                                                                          "authorizationServerUrl":  "https://accounts.google.com/",
+                                                                                          "resourceMetadataUrl":  "https://calendarmcp.googleapis.com/.well-known/oauth-protected-resource/mcp",
+                                                                                          "oauthMetadataFound":  true
+                                                                                      }
+                                                               },
+    "plugin:small-business:wix|c8d30ebf833dd075":  {
+                                                       "serverName":  "plugin:small-business:wix",
+                                                       "serverUrl":  "https://mcp.wix.com/mcp",
+                                                       "accessToken":  "",
+                                                       "discoveryState":  {
+                                                                              "authorizationServerUrl":  "https://mcp.wix.com",
+                                                                              "resourceMetadataUrl":  "https://mcp.wix.com/.well-known/oauth-protected-resource/mcp",
+                                                                              "oauthMetadataFound":  true
+                                                                          }
+                                                   },
+    "plugin:small-business:myob|d5d1ac7eae106699":  {
+                                                        "serverName":  "plugin:small-business:myob",
+                                                        "serverUrl":  "https://mcp.myob.com/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://id.myob.com/",
+                                                                               "oauthMetadataFound":  true
+                                                                           }
+                                                    },
+    "plugin:small-business:trello|9d19f903a0535c1f":  {
+                                                          "serverName":  "plugin:small-business:trello",
+                                                          "serverUrl":  "https://mcp.trello.com/v1",
+                                                          "accessToken":  "",
+                                                          "discoveryState":  {
+                                                                                 "authorizationServerUrl":  "https://auth.atlassian.com/VCeDsk8ZHncYF1g234fKtc4lNipbBhu3",
+                                                                                 "resourceMetadataUrl":  "https://mcp.trello.com/.well-known/oauth-protected-resource/v1",
+                                                                                 "oauthMetadataFound":  true
+                                                                             }
+                                                      },
+    "plugin:small-business:expensify|e83bfa78ac98bbb0":  {
+                                                             "serverName":  "plugin:small-business:expensify",
+                                                             "serverUrl":  "https://www.expensify.com/mcp",
+                                                             "accessToken":  "",
+                                                             "discoveryState":  {
+                                                                                    "authorizationServerUrl":  "https://www.expensify.com",
+                                                                                    "resourceMetadataUrl":  "https://www.expensify.com/.well-known/oauth-protected-resource/mcp",
+                                                                                    "oauthMetadataFound":  true
+                                                                                }
+                                                         },
+    "plugin:small-business:zoho-books|e63137c1981447cb":  {
+                                                              "serverName":  "plugin:small-business:zoho-books",
+                                                              "serverUrl":  "https://claude-zohobooks.zohomcp.com/mcp/message",
+                                                              "accessToken":  "",
+                                                              "discoveryState":  {
+                                                                                     "authorizationServerUrl":  "https://claude-zohobooks.zohomcp.com",
+                                                                                     "resourceMetadataUrl":  "https://claude-zohobooks.zohomcp.com/.well-known/oauth-protected-resource",
+                                                                                     "oauthMetadataFound":  true
+                                                                                 }
+                                                          },
+    "plugin:small-business:zoho-crm|2b1b57d4e4b6bbe0":  {
+                                                            "serverName":  "plugin:small-business:zoho-crm",
+                                                            "serverUrl":  "https://claude-zohocrm.zohomcp.com/mcp/message",
+                                                            "accessToken":  "",
+                                                            "discoveryState":  {
+                                                                                   "authorizationServerUrl":  "https://claude-zohocrm.zohomcp.com",
+                                                                                   "resourceMetadataUrl":  "https://claude-zohocrm.zohomcp.com/.well-known/oauth-protected-resource",
+                                                                                   "oauthMetadataFound":  true
+                                                                               }
+                                                        },
+    "plugin:small-business:zoho-projects|96ab8732618e5e22":  {
+                                                                 "serverName":  "plugin:small-business:zoho-projects",
+                                                                 "serverUrl":  "https://claude-zohoprojects.zohomcp.com/mcp/message",
+                                                                 "accessToken":  "",
+                                                                 "discoveryState":  {
+                                                                                        "authorizationServerUrl":  "https://claude-zohoprojects.zohomcp.com",
+                                                                                        "resourceMetadataUrl":  "https://claude-zohoprojects.zohomcp.com/.well-known/oauth-protected-resource",
+                                                                                        "oauthMetadataFound":  true
+                                                                                    }
+                                                             },
+    "plugin:small-business:zoho-desk|c9dff40ffe178eb6":  {
+                                                             "serverName":  "plugin:small-business:zoho-desk",
+                                                             "serverUrl":  "https://claude-zohodesk.zohomcp.com/mcp/message",
+                                                             "accessToken":  "",
+                                                             "discoveryState":  {
+                                                                                    "authorizationServerUrl":  "https://claude-zohodesk.zohomcp.com",
+                                                                                    "resourceMetadataUrl":  "https://claude-zohodesk.zohomcp.com/.well-known/oauth-protected-resource",
+                                                                                    "oauthMetadataFound":  true
+                                                                                }
+                                                         },
+    "plugin:small-business:zoom|cfe2c36cfcbf8ec6":  {
+                                                        "serverName":  "plugin:small-business:zoom",
+                                                        "serverUrl":  "https://mcp.zoom.us/mcp/zoom/streamable",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://zoom.us",
+                                                                               "resourceMetadataUrl":  "https://mcp.zoom.us/.well-known/oauth-protected-resource/mcp/zoom/streamable",
+                                                                               "oauthMetadataFound":  true
+                                                                           }
+                                                    },
+    "plugin:small-business:xero|1dd584bc21d6f716":  {
+                                                        "serverName":  "plugin:small-business:xero",
+                                                        "serverUrl":  "https://mcp.xero.com/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://identity.xero.com/",
+                                                                               "oauthMetadataFound":  true
+                                                                           }
+                                                    },
+    "plugin:sales:crunchbase|c56a18edaf78ba3c":  {
+                                                     "serverName":  "plugin:sales:crunchbase",
+                                                     "serverUrl":  "https://mcp.crunchbase.com/",
+                                                     "accessToken":  "",
+                                                     "discoveryState":  {
+                                                                            "authorizationServerUrl":  "https://www.crunchbase.com",
+                                                                            "resourceMetadataUrl":  "https://mcp.crunchbase.com/.well-known/oauth-protected-resource",
+                                                                            "oauthMetadataFound":  true
+                                                                        }
+                                                 },
+    "plugin:sales:otter-ai|3331e147b5eabbfb":  {
+                                                   "serverName":  "plugin:sales:otter-ai",
+                                                   "serverUrl":  "https://mcp.otter.ai/mcp",
+                                                   "accessToken":  "",
+                                                   "discoveryState":  {
+                                                                          "authorizationServerUrl":  "https://otter.ai/",
+                                                                          "resourceMetadataUrl":  "https://mcp.otter.ai/.well-known/oauth-protected-resource",
+                                                                          "oauthMetadataFound":  true
+                                                                      }
+                                               },
+    "plugin:sales:calendly|fc8492b47db4a6d7":  {
+                                                   "serverName":  "plugin:sales:calendly",
+                                                   "serverUrl":  "https://mcp.calendly.com/",
+                                                   "accessToken":  "",
+                                                   "discoveryState":  {
+                                                                          "authorizationServerUrl":  "https://calendly.com/",
+                                                                          "resourceMetadataUrl":  "https://mcp.calendly.com/.well-known/oauth-protected-resource",
+                                                                          "oauthMetadataFound":  true
+                                                                      }
+                                               },
+    "plugin:sales:lusha|85cd050ec83b899c":  {
+                                                "serverName":  "plugin:sales:lusha",
+                                                "serverUrl":  "https://mcp.lusha.com/mcp/claude",
+                                                "accessToken":  "",
+                                                "discoveryState":  {
+                                                                       "authorizationServerUrl":  "https://auth.lusha.com",
+                                                                       "resourceMetadataUrl":  "https://mcp.lusha.com/.well-known/oauth-protected-resource/mcp/claude",
+                                                                       "oauthMetadataFound":  true
+                                                                   }
+                                            },
+    "plugin:sales:microsoft-365|f5a76fae8a2cfb4f":  {
+                                                        "serverName":  "plugin:sales:microsoft-365",
+                                                        "serverUrl":  "https://microsoft365.mcp.claude.com/mcp",
+                                                        "accessToken":  "",
+                                                        "discoveryState":  {
+                                                                               "authorizationServerUrl":  "https://microsoft365.mcp.claude.com/",
+                                                                               "resourceMetadataUrl":  "https://microsoft365.mcp.claude.com/.well-known/oauth-protected-resource/mcp",
+                                                                               "oauthMetadataFound":  true
+                                                                           }
+                                                    },
+    "plugin:sales:salesforce|999552084918f5c9":  {
+                                                     "serverName":  "plugin:sales:salesforce",
+                                                     "serverUrl":  "https://api.salesforce.com/platform/mcp/v1/platform/headless-360",
+                                                     "accessToken":  "",
+                                                     "discoveryState":  {
+                                                                            "authorizationServerUrl":  "https://login.salesforce.com",
+                                                                            "oauthMetadataFound":  true
+                                                                        }
+                                                 },
+    "plugin:small-business:google-drive|01c11e4dd2ec03c5":  {
+                                                                "serverName":  "plugin:small-business:google-drive",
+                                                                "serverUrl":  "https://drivemcp.googleapis.com/mcp/v1",
+                                                                "accessToken":  "",
+                                                                "discoveryState":  {
+                                                                                       "authorizationServerUrl":  "https://accounts.google.com/",
+                                                                                       "resourceMetadataUrl":  "https://drivemcp.googleapis.com/.well-known/oauth-protected-resource/mcp",
+                                                                                       "oauthMetadataFound":  true
+                                                                                   }
+                                                            },
+    "plugin:small-business:gmail|ccf1c9a68b28be24":  {
+                                                         "serverName":  "plugin:small-business:gmail",
+                                                         "serverUrl":  "https://gmailmcp.googleapis.com/mcp/v1",
+                                                         "accessToken":  "",
+                                                         "discoveryState":  {
+                                                                                "authorizationServerUrl":  "https://accounts.google.com/",
+                                                                                "resourceMetadataUrl":  "https://gmailmcp.googleapis.com/.well-known/oauth-protected-resource/mcp",
+                                                                                "oauthMetadataFound":  true
+                                                                            }
+                                                     }
+}
