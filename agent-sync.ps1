@@ -37,6 +37,22 @@ $UserProfile   = $env:USERPROFILE
 $GeminiSource  = Join-Path $UserProfile ".gemini\antigravity"
 $ClaudeSource  = Join-Path $UserProfile ".claude"
 
+# Claude Desktop ilovasining o'z ma'lumotlari (yon paneldagi chatlar ro'yxati shu yerda)
+$DesktopSource      = Join-Path $env:APPDATA "Claude\claude-code-sessions"
+$DesktopDataDir     = Join-Path $DataDir "claude-desktop\claude-code-sessions"
+
+# MCP plagin OAuth tokenlari (.credentials.json ichidan faqat mcpOAuth bo'limi)
+$McpOAuthFile  = Join-Path $ClaudeDataDir "mcp-oauth.json"
+$CredFile      = Join-Path $ClaudeSource ".credentials.json"
+
+# MCP yozuvida haqiqiy token bormi? (bo'sh qoliplar haqiqiylarni o'chirmasligi uchun)
+function Test-RealMcpToken {
+    param($Entry)
+    if ($null -eq $Entry) { return $false }
+    $t = $Entry.accessToken
+    return ($t -is [string] -and $t.Length -gt 20)
+}
+
 # Robocopy helper funksiyasi
 function Invoke-RoboCopySafe {
     param(
@@ -140,6 +156,50 @@ function Invoke-Push {
         $skillDst = Join-Path $ClaudeDataDir "skills"
         Invoke-RoboCopySafe -Source $skillSrc -Destination $skillDst
 
+        # Maxsus agentlar (CLAUDE.md dagi delegatsiya jadvali shularga tayanadi)
+        Invoke-RoboCopySafe -Source (Join-Path $ClaudeSource "agents") -Destination (Join-Path $ClaudeDataDir "agents")
+
+        # Maxsus slash-buyruqlar
+        Invoke-RoboCopySafe -Source (Join-Path $ClaudeSource "commands") -Destination (Join-Path $ClaudeDataDir "commands")
+
+        # Plaginlar ro'yxati va marketplace'lar ('data' - mashinaga xos kesh, olinmaydi)
+        Invoke-RoboCopySafe -Source (Join-Path $ClaudeSource "plugins") -Destination (Join-Path $ClaudeDataDir "plugins") -ExcludeDirs @("data")
+
+        # MCP plagin OAuth tokenlari - FAQAT mcpOAuth bo'limi.
+        # Claude Code login tokeni (.credentials.json ning qolgan qismi) HECH QACHON olinmaydi.
+        if (Test-Path $CredFile) {
+            try {
+                $cred = Get-Content $CredFile -Raw -Encoding UTF8 | ConvertFrom-Json
+                if ($cred.PSObject.Properties.Name -contains 'mcpOAuth') {
+                    # Repo'dagi mavjud yozuvlardan boshlaymiz - hech narsa o'chirilmaydi
+                    if (Test-Path $McpOAuthFile) {
+                        $merged = Get-Content $McpOAuthFile -Raw -Encoding UTF8 | ConvertFrom-Json
+                    } else {
+                        $merged = [PSCustomObject]@{}
+                    }
+                    $real = 0; $skipped = 0
+                    foreach ($e in $cred.mcpOAuth.PSObject.Properties) {
+                        if (Test-RealMcpToken $e.Value) {
+                            # Haqiqiy token - yozamiz
+                            $merged | Add-Member -NotePropertyName $e.Name -NotePropertyValue $e.Value -Force
+                            $real++
+                        } elseif ($merged.PSObject.Properties.Name -notcontains $e.Name) {
+                            # Bo'sh qolip, repo'da hali yo'q - server ro'yxati uchun qo'shamiz
+                            $merged | Add-Member -NotePropertyName $e.Name -NotePropertyValue $e.Value -Force
+                            $skipped++
+                        } else {
+                            # Bo'sh qolip, repo'da allaqachon bor - TEGMAYMIZ (haqiqiy token bo'lishi mumkin)
+                            $skipped++
+                        }
+                    }
+                    $merged | ConvertTo-Json -Depth 20 | Set-Content $McpOAuthFile -Encoding UTF8
+                    Write-Host "     MCP OAuth: $real ta haqiqiy token, $skipped ta avtorizatsiyasiz" -ForegroundColor DarkGray
+                }
+            } catch {
+                Write-Warning "[OGOHLANTIRISH] .credentials.json o'qilmadi, MCP tokenlari o'tkazib yuborildi."
+            }
+        }
+
         # Asosiy sozlama va tarix fayllari
         $claudeFiles = @("history.jsonl", "CLAUDE.md", "settings.json", "config.json", "policy-limits.json")
         foreach ($f in $claudeFiles) {
@@ -148,6 +208,12 @@ function Invoke-Push {
                 Copy-Item -Path $cf -Destination (Join-Path $ClaudeDataDir $f) -Force
             }
         }
+    }
+
+    # Claude Desktop sessiya indeksi - yon paneldagi chatlar ro'yxati shundan o'qiladi
+    if (Test-Path $DesktopSource) {
+        Write-Host "  -> Claude Desktop sessiya indeksi olinmoqda..." -ForegroundColor Gray
+        Invoke-RoboCopySafe -Source $DesktopSource -Destination $DesktopDataDir
     }
 
     Write-Host "[+] [2/3] Ma'lumotlar xavfsiz papkaga yig'ildi." -ForegroundColor Green
@@ -234,6 +300,9 @@ function Invoke-Pull {
         Invoke-RoboCopySafe -Source (Join-Path $ClaudeDataDir "projects") -Destination (Join-Path $ClaudeSource "projects")
         Invoke-RoboCopySafe -Source (Join-Path $ClaudeDataDir "sessions") -Destination (Join-Path $ClaudeSource "sessions")
         Invoke-RoboCopySafe -Source (Join-Path $ClaudeDataDir "skills") -Destination (Join-Path $ClaudeSource "skills")
+        Invoke-RoboCopySafe -Source (Join-Path $ClaudeDataDir "agents") -Destination (Join-Path $ClaudeSource "agents")
+        Invoke-RoboCopySafe -Source (Join-Path $ClaudeDataDir "commands") -Destination (Join-Path $ClaudeSource "commands")
+        Invoke-RoboCopySafe -Source (Join-Path $ClaudeDataDir "plugins") -Destination (Join-Path $ClaudeSource "plugins")
 
         $claudeFiles = @("history.jsonl", "CLAUDE.md", "settings.json", "config.json", "policy-limits.json")
         foreach ($f in $claudeFiles) {
@@ -242,6 +311,49 @@ function Invoke-Pull {
                 Copy-Item -Path $cf -Destination (Join-Path $ClaudeSource $f) -Force
             }
         }
+
+        # MCP OAuth tokenlarini mahalliy .credentials.json ga QO'SHISH (almashtirish emas).
+        # Login tokeni va boshqa kalitlar teginilmaydi.
+        if (Test-Path $McpOAuthFile) {
+            try {
+                $incoming = Get-Content $McpOAuthFile -Raw -Encoding UTF8 | ConvertFrom-Json
+                if (Test-Path $CredFile) {
+                    Copy-Item -Path $CredFile -Destination "$CredFile.bak" -Force
+                    $local = Get-Content $CredFile -Raw -Encoding UTF8 | ConvertFrom-Json
+                } else {
+                    $local = [PSCustomObject]@{}
+                }
+                if ($local.PSObject.Properties.Name -notcontains 'mcpOAuth') {
+                    $local | Add-Member -NotePropertyName 'mcpOAuth' -NotePropertyValue ([PSCustomObject]@{}) -Force
+                }
+                $added = 0; $kept = 0
+                foreach ($entry in $incoming.PSObject.Properties) {
+                    $localEntry = $local.mcpOAuth.PSObject.Properties[$entry.Name]
+                    if (Test-RealMcpToken $entry.Value) {
+                        # Kelayotgan token haqiqiy - qabul qilamiz
+                        $local.mcpOAuth | Add-Member -NotePropertyName $entry.Name -NotePropertyValue $entry.Value -Force
+                        $added++
+                    } elseif ($null -eq $localEntry) {
+                        # Bo'sh qolip, mahalliyda yo'q - server ro'yxati uchun qo'shamiz
+                        $local.mcpOAuth | Add-Member -NotePropertyName $entry.Name -NotePropertyValue $entry.Value -Force
+                    } else {
+                        # Bo'sh qolip, mahalliyda yozuv bor - MAHALLIYNI SAQLAYMIZ
+                        $kept++
+                    }
+                }
+                $local | ConvertTo-Json -Depth 20 | Set-Content $CredFile -Encoding UTF8
+                Write-Host "     MCP OAuth: $added ta token qabul qilindi, $kept ta mahalliy saqlandi - login tegilmadi" -ForegroundColor DarkGray
+            } catch {
+                Write-Warning "[OGOHLANTIRISH] MCP tokenlarini qo'shib bo'lmadi: $($_.Exception.Message)"
+                Write-Warning "               Zaxira: $CredFile.bak"
+            }
+        }
+    }
+
+    # Claude Desktop sessiya indeksini tiklash - eski chatlar yon panelda ko'rinadi
+    if (Test-Path $DesktopDataDir) {
+        Write-Host "  -> Claude Desktop sessiya indeksi tiklanmoqda..." -ForegroundColor Gray
+        Invoke-RoboCopySafe -Source $DesktopDataDir -Destination $DesktopSource
     }
 
     Write-Host "`n[OK] BARCHA MA'LUMOTLAR MUVAFFAQIYATLI YANGILANDI!" -ForegroundColor Green
