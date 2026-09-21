@@ -34,3 +34,6 @@
 - [✅ Startdagi qotish 2026-09-12](project_startup_freeze_20260912.md) — ~69 s -> ~1.5 s. Sabab: bitta SQLite ulanishidagi raqobat (avto-zaxira har startda). Stabil tag custommod-stable-20260913; keyingi reja plans/2026-09-13-peak-performance-and-stability-plan.md.
 - [Sessiya har loyiha uchun](feedback_session_per_project.md) — 09-15 dan har loyiha FAQAT o'z sessiyasida (09-14 dagi birgalikdagi istisno yopildi)
 - [Kompyuterlar va yo'llar](reference_machines_paths.md) — laptop/PC; avval hostname, yo'llar <tdesktop>/docs/MACHINES.md dan (xotiradagi yo'llar laptop'niki)
+- [PC merge 2026-09-21](project_pc_merge_20260921.md) — 3 ta CustomMod xotira bloki + 399352 xabar merge; arxiv C: dan E:\customizationMainFolder ga ko'chirildi
+- [PC sessiya tarixi junction](reference_pc_session_history_junction.md) — ilova C--Users-... nomidan o’qiydi, CLI D--This-PC-... ga yozadi; junction bilan birlashtirildi
+- [Telegram API credentials](reference_telegram_api_credentials.md) — api_id/api_hash qayerda (Desktop'dagi txt) va qachon kerak (configure, prepare'da emas)

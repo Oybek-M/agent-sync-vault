@@ -71,6 +71,13 @@ function Invoke-RoboCopySafe {
         $Source,
         $Destination,
         "/E",
+        # /XO — nishondagi fayl YANGIROQ bo'lsa, uni eski nusxa bilan
+        # almashtirmaydi. Busiz pull boshqa kompyuterdagi eski sessiya
+        # transkriptini va xotira faylini joriy (yangi) nusxa ustiga
+        # yozib yuborardi: 2026-09-21 da PC'dagi jonli transkript
+        # laptopning 09-17 dagi nusxasi bilan almashib qolish xavfi
+        # aynan shundan edi.
+        "/XO",
         "/R:1",
         "/W:1",
         "/NFL",
@@ -144,7 +151,36 @@ function Invoke-Push {
         # Projects (Loyiha chatlari va xotirasi)
         $projSrc = Join-Path $ClaudeSource "projects"
         $projDst = Join-Path $ClaudeDataDir "projects"
-        Invoke-RoboCopySafe -Source $projSrc -Destination $projDst
+
+        # Vault'ga ikki nusxa tushmasligi uchun ikkita toifani chetlatamiz.
+        #
+        # 1) Junction NISHONLARI. PC'da ~\.claude\projects ichida
+        #    "C--Users-...-Telegram" papkasi "D--This-PC-...-Telegram" ga
+        #    junction qilingan (ilova loyihani C: nomi bilan, CLI esa D: nomi
+        #    bilan izlaydi - 2026-09-21 dagi "tarix ko'rinmayapti" muammosi).
+        #    Robocopy junction ICHIGA kirib nusxalaydi, ya'ni mazmun allaqachon
+        #    ko'chma "C--..." nomi ostida vault'ga tushadi. Nishon papkaning
+        #    o'zini ham ko'chirsak, vault'da (va laptopda) 120 MB ikkinchi,
+        #    laptop hech qachon o'qimaydigan nusxa paydo bo'ladi.
+        #
+        # 2) ".pre-junction-*" zaxiralari - junction qo'yilganda saqlab
+        #    qolingan eski papkalar. Ular mahalliy zaxira, sinxronlanmasin.
+        $projExclude = @()
+        if (Test-Path $projSrc) {
+            Get-ChildItem $projSrc -Directory -Force -ErrorAction SilentlyContinue | ForEach-Object {
+                if ($_.LinkType) {
+                    $t = @($_.Target)[0]
+                    if ($t) { $projExclude += (Split-Path $t -Leaf) }
+                } elseif ($_.Name -like "*.pre-junction-*") {
+                    $projExclude += $_.Name
+                }
+            }
+        }
+        $projExclude = $projExclude | Select-Object -Unique
+        if ($projExclude.Count -gt 0) {
+            Write-Host ("     (chetlatildi: " + ($projExclude -join ", ") + ")") -ForegroundColor DarkGray
+        }
+        Invoke-RoboCopySafe -Source $projSrc -Destination $projDst -ExcludeDirs $projExclude
 
         # Sessions
         $sessSrc = Join-Path $ClaudeSource "sessions"
