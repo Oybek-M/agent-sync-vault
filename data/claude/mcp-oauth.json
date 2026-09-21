@@ -1,4 +1,4 @@
-﻿{
+{
     "plugin:atlassian:atlassian|1eb778bd626fb68d":  {
                                                         "serverName":  "plugin:atlassian:atlassian",
                                                         "serverUrl":  "https://mcp.atlassian.com/v1/mcp",
@@ -1201,5 +1201,76 @@
                                                                                 "resourceMetadataUrl":  "https://gmailmcp.googleapis.com/.well-known/oauth-protected-resource/mcp",
                                                                                 "oauthMetadataFound":  true
                                                                             }
-                                                     }
+                                                     },
+    "plugin:figma:figma|1911faafc6afc7d9":  {
+                                                "serverName":  "plugin:figma:figma",
+                                                "serverUrl":  "https://mcp.figma.com/mcp",
+                                                "accessToken":  "",
+                                                "discoveryState":  {
+                                                                       "authorizationServerUrl":  "https://api.figma.com",
+                                                                       "resourceMetadataUrl":  "https://mcp.figma.com/.well-known/oauth-protected-resource",
+                                                                       "oauthMetadataFound":  true
+                                                                   }
+                                            },
+    "plugin:small-business:atlassian-rovo|1eb778bd626fb68d":  {
+                                                                  "serverName":  "plugin:small-business:atlassian-rovo",
+                                                                  "serverUrl":  "https://mcp.atlassian.com/v1/mcp",
+                                                                  "accessToken":  "",
+                                                                  "discoveryState":  {
+                                                                                         "authorizationServerUrl":  "https://mcp.atlassian.com/",
+                                                                                         "oauthMetadataFound":  true
+                                                                                     }
+                                                              },
+    "plugin:small-business:monday-com|0ea45a91be0a3df8":  {
+                                                              "serverName":  "plugin:small-business:monday-com",
+                                                              "serverUrl":  "https://mcp.monday.com/mcp",
+                                                              "accessToken":  "",
+                                                              "discoveryState":  {
+                                                                                     "authorizationServerUrl":  "https://auth.monday.com/mcp",
+                                                                                     "resourceMetadataUrl":  "https://mcp.monday.com/.well-known/oauth-protected-resource/mcp",
+                                                                                     "oauthMetadataFound":  true
+                                                                                 }
+                                                          },
+    "plugin:small-business:notion|eac663db915250e7":  {
+                                                          "serverName":  "plugin:small-business:notion",
+                                                          "serverUrl":  "https://mcp.notion.com/mcp",
+                                                          "accessToken":  "",
+                                                          "discoveryState":  {
+                                                                                 "authorizationServerUrl":  "https://mcp.notion.com",
+                                                                                 "resourceMetadataUrl":  "https://mcp.notion.com/.well-known/oauth-protected-resource/mcp",
+                                                                                 "oauthMetadataFound":  true
+                                                                             }
+                                                      },
+    "plugin:small-business:slack|38801a7d845718b3":  {
+                                                         "serverName":  "plugin:small-business:slack",
+                                                         "serverUrl":  "https://mcp.slack.com/mcp",
+                                                         "accessToken":  "",
+                                                         "discoveryState":  {
+                                                                                "authorizationServerUrl":  "https://mcp.slack.com",
+                                                                                "resourceMetadataUrl":  "https://mcp.slack.com/.well-known/oauth-protected-resource",
+                                                                                "oauthMetadataFound":  true
+                                                                            },
+                                                         "clientId":  "1601185624273.8899143856786",
+                                                         "issuer":  "https://mcp.slack.com",
+                                                         "redirectUri":  "http://localhost:3118/callback"
+                                                     },
+    "plugin:intercom:intercom|51f5eb6147df6f63":  {
+                                                      "serverName":  "plugin:intercom:intercom",
+                                                      "serverUrl":  "https://mcp.intercom.com/mcp",
+                                                      "accessToken":  "",
+                                                      "discoveryState":  {
+                                                                             "authorizationServerUrl":  "https://mcp.intercom.com/",
+                                                                             "oauthMetadataFound":  true
+                                                                         }
+                                                  },
+    "plugin:zoominfo:zoominfo|ecba06c1876e39b6":  {
+                                                      "serverName":  "plugin:zoominfo:zoominfo",
+                                                      "serverUrl":  "https://mcp.zoominfo.com/mcp",
+                                                      "accessToken":  "",
+                                                      "discoveryState":  {
+                                                                             "authorizationServerUrl":  "https://mcp.zoominfo.com",
+                                                                             "resourceMetadataUrl":  "https://mcp.zoominfo.com/.well-known/oauth-protected-resource",
+                                                                             "oauthMetadataFound":  true
+                                                                         }
+                                                  }
 }

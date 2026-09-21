@@ -1,0 +1,3 @@
+- [Oybek va ikki kompyuter](memory/oybek-ikki-kompyuter.md) — davlat ishi, laptop ofisda / PC uyda, PC kuchsizroq
+- [Xalqaro kanal sekin](memory/xalqaro-kanal-sekin.md) — GitHub 75-135 KB/s, katta klonlarni bo'laklash shart
+- [PC sozlash: davom ettirish](memory/pc-sozlash-davom-ettirish.md) — qayerda to'xtadi va qaysi hujjatdan davom etish

@@ -1,0 +1,2 @@
+- [Agent-Sync Vault PC sozlash holati](agent-sync-vault-pc-setup.md) — 2026-09-20: clone tayyor, install.ps1 va runtime'lar qolgan
+- [Oybek ish jadvali](oybek-ish-jadvali.md) — davlat idorasida ishlaydi, kech qaytadi, ba'zan mobil remote'dan yozadi
