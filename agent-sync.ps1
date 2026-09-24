@@ -347,7 +347,16 @@ function Invoke-Pull {
     if ($runningAgents -and (-not $Force)) {
         Write-Host "`n[DIQQAT] Antigravity yoki Claude dasturlari hozir ishlab turibdi!" -ForegroundColor Yellow
         Write-Host "Fayllar to'liq va buzilishlarsiz yangilanishi uchun dasturlarni vaqtincha yopish tavsiya etiladi." -ForegroundColor Yellow
-        $resp = Read-Host "Shunga qaramasdan yangilashni davom ettiraylikmi? (y/N)"
+        # Read-Host interaktiv bo'lmagan qobiqda (skript, CI, agent) xato beradi.
+        # Xatoni tutmasak, ekran tushunarsiz PowerShell xatosi bilan to'ladi va
+        # asl sabab ko'rinmay qoladi.
+        $resp = ""
+        try {
+            $resp = Read-Host "Shunga qaramasdan yangilashni davom ettiraylikmi? (y/N)"
+        } catch {
+            Write-Host "Bu qobiq interaktiv emas - savolga javob berib bo'lmaydi." -ForegroundColor Yellow
+            Write-Host "Baribir davom ettirish uchun: agent-sync pull -Force" -ForegroundColor Yellow
+        }
         if ($resp -ne "y" -and $resp -ne "Y") {
             Write-Host "[BEKOR QILINDI] Amaliyot to'xtatildi. Dasturlarni yopib, qayta urinib ko'ring." -ForegroundColor Red
             return
