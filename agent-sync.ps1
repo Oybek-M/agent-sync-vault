@@ -54,6 +54,27 @@ function Test-RealMcpToken {
 }
 
 # Robocopy helper funksiyasi
+# Git amallaridan oldingi xavfsizlik tekshiruvi.
+# `git push origin HEAD` FAQAT HEAD branchga ulangan bo'lsa ishlaydi. Yarim
+# qolgan rebase HEAD'ni detached qoldiradi va push quyidagi xato bilan yiqiladi:
+#   "The destination you provided is not a full refname"
+function Get-SyncBranch {
+    if ((Test-Path (Join-Path $RepoDir ".gitebase-merge")) -or
+        (Test-Path (Join-Path $RepoDir ".gitebase-apply"))) {
+        Write-Host "`n[XATO] Repozitoriyada yarim qolgan rebase bor." -ForegroundColor Red
+        Write-Host "       Tugatish     : git rebase --continue" -ForegroundColor Yellow
+        Write-Host "       Bekor qilish : git rebase --abort" -ForegroundColor Yellow
+        return $null
+    }
+    $b = git branch --show-current 2>$null
+    if ([string]::IsNullOrWhiteSpace($b)) {
+        Write-Host "`n[XATO] HEAD hech qaysi branchga ulanmagan (detached HEAD)." -ForegroundColor Red
+        Write-Host "       Tuzatish: git checkout main" -ForegroundColor Yellow
+        return $null
+    }
+    return $b.Trim()
+}
+
 function Invoke-RoboCopySafe {
     param(
         [string]$Source,
@@ -90,7 +111,12 @@ function Invoke-RoboCopySafe {
     )
 
     # Doimiy chetlatiladigan kataloglar
-    $alwaysExcludeDirs = @("node_modules", "scratch", "tasks", "bin", "crashes", "cache", "telemetry", "backups", "debug")
+    # ".git" MUHIM: Antigravity ba'zi brain papkalarini o'z git repo'si qilib
+    # saqlaydi. U ko'chirilsa, vault ichida ichki repo paydo bo'ladi va git uni
+    # gitlink (mode 160000) deb yozadi - ya'ni MAZMUNI sinxronlanmaydi, faqat
+    # SHA ko'rsatkichi saqlanadi. Ustiga u working tree'ni doimo "iflos"
+    # qoldiradi va pull --rebase ni to'xtatib, HEAD'ni detached holga soladi.
+    $alwaysExcludeDirs = @(".git", "node_modules", "scratch", "tasks", "bin", "crashes", "cache", "telemetry", "backups", "debug")
     $mergedDirs = ($ExcludeDirs + $alwaysExcludeDirs) | Select-Object -Unique
 
     if ($mergedDirs.Count -gt 0) {
@@ -273,12 +299,23 @@ function Invoke-Push {
     # Remote mavjudligini tekshirish
     $remotes = git remote 2>$null
     if ($remotes -contains "origin") {
-        try {
-            git push -u origin HEAD
+        $branch = Get-SyncBranch
+        if (-not $branch) {
+            Write-Host "[TO'XTATILDI] Push bajarilmadi. Commit mahalliy saqlandi: $finalMsg" -ForegroundColor Red
+            return
+        }
+        git push -u origin "${branch}:${branch}"
+        # MUHIM: git - tashqi dastur. U yiqilganda PowerShell'ning try/catch'i
+        # ISHLAMAYDI (u faqat PowerShell xatolarini tutadi), faqat $LASTEXITCODE
+        # o'zgaradi. Ilgari aynan shu sababli push yiqilsa ham ekranda
+        # "MUVAFFAQIYATLI ... yuklandi!" deb yozilaverardi.
+        if ($LASTEXITCODE -eq 0) {
             Write-Host "`n[MUVAFFAQIYATLI] Ma'lumotlar GitHub'ga yuklandi!" -ForegroundColor Green
             Write-Host "Oxirgi commit: $finalMsg" -ForegroundColor Yellow
-        } catch {
-            Write-Warning "[OGOHLANTIRISH] GitHub'ga push qilishda xatolik bo'ldi. Internet yoki SSH/HTTPS ulanishini tekshiring."
+        } else {
+            Write-Host "`n[XATO] GitHub'ga push BAJARILMADI (chiqish kodi: $LASTEXITCODE)." -ForegroundColor Red
+            Write-Host "       Commit mahalliy saqlandi: $finalMsg" -ForegroundColor Yellow
+            Write-Host "       Yuqoridagi git xabarini o'qing - ma'lumot GitHub'da YO'Q." -ForegroundColor Yellow
         }
     } else {
         Write-Host "`n[MAHALLIY] Repozitoriy lokal saqlandi (remote 'origin' hali ulanmagan)." -ForegroundColor Yellow
@@ -293,10 +330,14 @@ function Invoke-Pull {
     Set-Location $RepoDir
     $remotes = git remote 2>$null
     if ($remotes -contains "origin") {
-        try {
-            git pull --rebase origin HEAD
-        } catch {
-            Write-Warning "[OGOHLANTIRISH] Pull qilishda xatolik bo'ldi. Mahalliy o'zgarishlar bilan konflikt bo'lishi mumkin."
+        $branch = Get-SyncBranch
+        if (-not $branch) { Write-Host "[TO'XTATILDI] Pull bajarilmadi." -ForegroundColor Red; return }
+        # "origin HEAD" emas, aniq branch: bu origin/<branch> kuzatuv havolasini
+        # ham to'g'ri yangilaydi (HEAD bilan faqat FETCH_HEAD yangilanardi).
+        git pull --rebase origin $branch
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "`n[XATO] Pull BAJARILMADI (chiqish kodi: $LASTEXITCODE)." -ForegroundColor Red
+            Write-Host "       Yarim qolgan rebase qolgan bo'lishi mumkin: git status" -ForegroundColor Yellow
             return
         }
     }
