@@ -59,8 +59,8 @@ function Test-RealMcpToken {
 # qolgan rebase HEAD'ni detached qoldiradi va push quyidagi xato bilan yiqiladi:
 #   "The destination you provided is not a full refname"
 function Get-SyncBranch {
-    if ((Test-Path (Join-Path $RepoDir ".gitebase-merge")) -or
-        (Test-Path (Join-Path $RepoDir ".gitebase-apply"))) {
+    if ((Test-Path (Join-Path $RepoDir ".git/rebase-merge")) -or
+        (Test-Path (Join-Path $RepoDir ".git/rebase-apply"))) {
         Write-Host "`n[XATO] Repozitoriyada yarim qolgan rebase bor." -ForegroundColor Red
         Write-Host "       Tugatish     : git rebase --continue" -ForegroundColor Yellow
         Write-Host "       Bekor qilish : git rebase --abort" -ForegroundColor Yellow
