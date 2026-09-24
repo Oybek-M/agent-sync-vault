@@ -1,0 +1,28 @@
+The search for ""Lock bootloader to fix issue" "Play Integrity"" returned the following summary:
+The error message **"Lock bootloader to fix issue"** typically appears in the Google Play Store when Google’s security systems detect that your device's bootloader is unlocked or the firmware has been modified.
+
+### Why this happens
+The Play Integrity API is designed to verify the security and integrity of an Android device. An unlocked bootloader is considered a significant security risk by Google because it allows the operating system to be modified. Consequently, when the bootloader is unlocked, the device often fails the "Device Integrity" and sometimes "Basic Integrity" checks, leading to:
+*   **App restrictions:** Banking, payment (Google Wallet), and other security-sensitive apps may stop working.
+*   **Play Store warnings:** You may see the "Lock bootloader to fix issue" notification or find that your device is marked as "uncertified" in Play Store settings.
+
+### How to resolve the issue
+
+#### 1. The Official/Recommended Fix
+To permanently and reliably restore full device certification and pass all Play Integrity checks, you must return the device to its official, original state:
+*   **Flash Stock Firmware:** Use your manufacturer’s official tools (e.g., Mi Flash Tool for Xiaomi, Odin for Samsung) to re-flash the complete, official stock ROM.
+*   **Lock the Bootloader:** During or after the flashing process, use the official tool to relock the bootloader. 
+    *   *Warning:* **Do not lock the bootloader if you are still running a custom ROM.** This will likely "brick" your device (make it unable to boot). Ensure you have fully reverted to the factory-original software first.
+
+#### 2. Troubleshooting if already on Stock/Locked
+If your bootloader is already locked and you are running stock firmware but still failing checks:
+*   **Clear Cache/Data:** Go to **Settings > Apps**, find **Google Play Services** and **Google Play Store**, and clear their cache and data. Restart your device.
+*   **Check for Updates:** Ensure your system is fully up to date and that you have installed the latest Google Play system updates via **Settings > Security status**.
+*   **Verify Certification:** In the Play Store, tap your profile icon > Settings > About. Check if it says "Device is certified."
+
+#### 3. For Advanced Users (Custom ROMs/Root)
+If you intentionally use an unlocked bootloader or custom ROM, you cannot "fix" the status through standard settings. Instead, users often use advanced modifications to bypass these checks:
+*   **Rooting Tools:** Users typically use tools like **Magisk** or **KernelSU** in combination with modules like **Play Integrity Fix (PIF)**, **TrickyStore**, or **ReZygisk**.
+*   **The "Cat and Mouse" Game:** Be aware that Google frequently updates its security checks. Even if you successfully hide an unlocked bootloader today using these methods, a future update from Google may break the bypass, requiring you to update your modules or find new workarounds.
+
+**Disclaimer:** Modifying your device's firmware or bootloader state carries risks, including the potential for data loss or permanently damaging your device ("bricking"). Always ensure you have a backup of your data and are using official files specific to your exact device model.

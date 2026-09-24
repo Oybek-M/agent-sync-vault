@@ -1,0 +1,44 @@
+The search for ""Play Integrity API" remediation dialog "Lock bootloader"" returned the following summary:
+The Play Integrity API is a security feature used by apps to verify that they are running on a genuine, unmodified Android device[1][2]. When you see a remediation dialog requesting you to **"Lock bootloader,"** it is because the API has detected that your device's bootloader is unlocked[3][1].
+
+### Why this happens
+*   **Security Policy:** An unlocked bootloader allows for system-level modifications (like rooting or custom ROMs), which Google considers a security risk[3][2]. Apps that enforce high integrity (such as banking apps or digital wallets) will fail if they detect this state[3][4].
+*   **Integrity Levels:** The API provides different levels of verification[5]. `MEETS_DEVICE_INTEGRITY` and `MEETS_STRONG_INTEGRITY` specifically look for hardware-backed proof that the bootloader is locked and the device is running a certified manufacturer image[4][6][5].
+
+### How to resolve the "Lock Bootloader" requirement
+If you are receiving this message and want to pass the integrity check, you generally have two paths:
+
+#### 1. The Official/Recommended Path (Return to Stock)
+To satisfy the API legitimately, you must restore the device to its original, factory-secured state[3][7]:
+*   **Flash Stock ROM:** Use your manufacturer’s official flashing tool to reinstall the original factory software[7][8].
+*   **Relock the Bootloader:** After flashing the stock image, use the appropriate fastboot command (e.g., `fastboot flashing lock`) to relock the bootloader[9][8].
+    *   *Warning:* **Relocking the bootloader will typically trigger a factory reset**, erasing all data on your device[3]. Ensure your data is backed up first.
+*   **Verify Certification:** Once locked, go to the Google Play Store settings (`Settings > About`) to verify that the device is marked as "Certified"[7].
+
+#### 2. The Enthusiast Path (Bypassing/Spoofing)
+If you require root access or a custom ROM, many users utilize community-developed tools to attempt to "hide" the unlocked status from the Play Integrity API[3][10].
+*   **Common Tools:** Users typically employ modules like **PlayIntegrityFix** (by chiteroman) and **TrickyStore** (often used with KernelSU or Magisk) to spoof the device's integrity signals[10][11][12].
+*   **Caveat:** These methods are a "cat-and-mouse" game. Google frequently updates the API to detect these bypasses, meaning your fix may stop working after a security patch or app update[10][13].
+
+### Troubleshooting if you are already on a stock/locked device
+If you believe your bootloader is locked and you are still failing integrity checks:
+1.  **Clear Cache:** Clear data and cache for **Google Play Services** and the **Google Play Store**[7].
+2.  **Update:** Ensure your device has the latest system software and Google Play system updates installed[7].
+3.  **Check Developer Options:** Disable "OEM Unlocking" and "USB Debugging," then reboot[7].
+4.  **Factory Reset:** In some cases, a clean factory reset is necessary to clear out old attestation keys or cached states that may be causing a conflict[14][7].
+
+Sources:
+[1] [owasp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq-U1vJfD1l60RSZLCGm11i0XrMItt2egKgql6-PnKONfHcM9XANIumb8ILrBDLUHh0zXsK3tIrsKxWqUMSsdC5lae_cSghbOSJFfqjd1DxrkTxwDVuT_cFZPX)
+[2] [medium.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbDjh3FNH9L9r55QkDVX7yAflICJQD829m1jmy6sp-snlGumlP_lUwNEBhFzX8gsTDc0LaLHpJKEqwAB0nV5QA9ysIVj4Kn_6Iv6VMMDhHJ3ykwClXtNURukCfMLh6V62h7PbvpjiQKObzx8ARK74fWxzSpPA75iYglmRzVbL7tVb6Ds3Hbw==)
+[3] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ9nS61WCUeU4h3nJ7fmvXWC_BioKFBzivxqbTGUPughqqDqodYchCQsvnrGNjyrGDVaO4FzW71_CsAfbHBRVYw2i_CpPoCtgvDz4lW3iLV0nwfL6JLh-YlmQDM7NInzvhr_bYBnNeOopJIHQn4_w3NKxvGDG79bBXz1A2spGNrp0J5XcNnPEXUTPBgPqMb47AlzSa6mBakyppBoTCWhu0_6MvxhxY0F2o)
+[4] [trysonar.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn_DUaWb0iR1cPBlykcjigJuDir7C4dL755uf59-oGODkwFBDwMAHMcDFGaxvm5n69bgiJFZ5oBF3WNjxeB8yWyfUfu8RlsNcT_k-yfX9tZP5HsfGu5Wl8lQKvn2BD3cJMMAHaulcWkDvZigwIxvF839-lYmIJJeJWKNIYUok=)
+[5] [trysonar.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn_DUaWb0iR1cPBlykcjigJuDir7C4dL755uf59-oGODkwFBDwMAHMcDFGaxvm5n69bgiJFZ5oBF3WNjxeB8yWyfUfu8RlsNcT_k-yfX9tZP5HsfGu5Wl8lQKvn2BD3cJMMAHaulcWkDvZigwIxvF839-lYmIJJeJWKNIYUok=)
+[6] [android.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6eJPdfYE2-EH5owCLxzmW10K8MHJj5TX15npoji6KzOXYzKp4DYGwYHvQcUIphJ08lSu_2KEFVDD9tCp-B8wKo1SUGDY1AT-JdC-EkZ71NHv5YFtdiaY0cDjnyWkwChaMTkyIne09Qu9QU4rJlA==)
+[7] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9GJJP19Axnw8tn_HozzYTRrszx_eEWowPwAIkAh9c54F5bgbQEgGevQihafSkhBLGvMSGRCGfGIRVxepF7DgWPAP0gNETggKNIXzGMkAK7x8ttTgmyGcuS0Hht7bsUByL827-afrfdmEQSgwjf9-BU5fuBOaCUcsOQq4HDS1CVHzhLc0itgDbdFObgxKutJ7iX47AXx_tl071sBSRlF5Ak8ju70QhixqcVQ==)
+[8] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGety6ju5T0HCDP9HPoXSsOAIFsd3gMJYRDK48DybWOtqIitLGTOkyVDf1KorRJG1wWyr-tkKpmFZS6gp6RJ8gVXlgIV-nRqPg1G0VRfJpLLG9RlirCNKfcNHgnQrYtGBS17ebJHGhvOB6HmBcojsw-wBJpj85Pi3w4JtJtpsSHhcSvki3WqIXKpbRiw==)
+[9] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwbAcy0sb9H1quIP9v3UvbIBHPgZXuyQvOSbc6l6M1crXNcOmUHcEvXWkZ9Ix15u_7xw0WaiplYsWSmhEEO0Dh_AifyjB5T6J88YDm4DRU906TKpvi_q3oC0DMYa2vq15eQFGGSnEJgzT7R0tzPYePlQBsw8wOF-KEC-nvpW2J-0AmBU36eH_6DCdnDXINtZfVaVUki3IP_grSxq9UUxoj0NrY6BSORZ-rjni1bWST)
+[10] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiLRu_u5k8ZD2Fiizb40wV3842K7R5WMPdUns-8e1EIFIzwagsQdU67z9_4jveMzBmvQRd8iMknvS6PTPwDUkpRe2EZPTfFtJbWgUCmKYLpNSWhoxbaimB5WwaA5_ktctGVPKEY18naw==)
+[11] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiLRu_u5k8ZD2Fiizb40wV3842K7R5WMPdUns-8e1EIFIzwagsQdU67z9_4jveMzBmvQRd8iMknvS6PTPwDUkpRe2EZPTfFtJbWgUCmKYLpNSWhoxbaimB5WwaA5_ktctGVPKEY18naw==)
+[12] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwggwspcb6lSq0rUaLcbWp70SBvwKqC4GhUwsa5_DdNSPmQsRO1_E8nC1eYb_KmsugqV2l1YHh3SLU2T9uOsorPHkHPsM_SVyDilHKoGpCr0N26MhjfJsJPhpeStLI_2o=)
+[13] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELEn-v-3JEPPKfeh-vPJIjNShzRWZ87GyF6iKzfy0_6deEvjqW0_tSviiFSWZ36nUNyFE0TseSe7AVAEOuWVb4DmnET01VuTTw0NOQz_0F45TIFAaco_YWagLGXgGUzQk=)
+[14] [android.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0mswFvfWzclPbRLtZIEFduKPovGSUCwHXYUstvvtZRYKth0r5pWmkErGdGKg9L7GDyJHNCNNx6K1LVTCG4n0HFJkD3o-RnnJiUjC5eZNRsl0kP1yTuJHKrBad6dXCDzIsUkyLmD7DzHvvVl-ZPZHcmg==)
