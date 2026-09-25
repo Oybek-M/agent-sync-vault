@@ -9,6 +9,7 @@ Endi **PowerShell** va **CMD (Command Prompt)** terminallarida birdek ishlaydi!
 ## 🔒 Xavfsizlik qoidalari
 
 * **Mutlaqo saqlanmaydi:** `.credentials.json`, `.claude.json` (machine-id), OAuth tokenlar, login parollari.
+* **Claude Desktop sessiya indeksi sinxronlanmaydi** (`%APPDATA%\Claude\claude-code-sessions`). U mashinaga bog'langan: har bir yozuvda o'sha kompyuterning yo'llari va sessiya holati bor. Ikkala kompyuterda bir chat uchun fayl nomi bir xil, mazmuni har xil bo'lgani uchun git konflikt beradi va `<<<<<<< HEAD` belgilarini faylga yozib yuboradi — natijada chat ochilmay qoladi va boshqa kompyuterdan ulangandek ko'rinadi. **Chatlarning mazmuni** esa `projects/*.jsonl` orqali sinxronlanaveradi.
 * **Og'ir fayllar chetlatilgan:** Python virtual muhitlari (`agent-sdk-venv`), `node_modules/`, vaqtinchalik bazalar (`scratch/*.sqlite`), `.dll`, `.exe`, loglar.
 * **Faqat haqiqiy kontekst saqlanadi:** `brain/` transkriptlari, `conversations/*.db` (suhbatlar indeksi), `projects/*.jsonl` (Claude loyiha chatlari), `sessions/`, `skills/`.
 * **Ichki git repolari chetlatilgan:** Antigravity ba'zi `brain/` papkalarini o'zining git repo'si qilib saqlaydi. Agar ular `.git` bilan birga ko'chirilsa, git ularni *gitlink* deb yozadi va **mazmuni sinxronlanmay qoladi** — GitHub'ga faqat SHA ko'rsatkichi boradi, fayllar emas. Shuning uchun `.git` papkalari ko'chirilmaydi. (Jonli Antigravity papkangizdagi `.git` ga tegilmaydi.)

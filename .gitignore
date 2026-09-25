@@ -1,3 +1,8 @@
+# Claude Desktop sessiya indeksi - MASHINAGA BOG'LANGAN, sinxronlanmaydi.
+# Ikkala kompyuterda fayl nomlari bir xil, mazmuni har xil (cwd yo'llari,
+# sessiya holati) -> git konflikt belgilarini faylga yozib, chatni buzadi.
+data/claude-desktop/
+
 # Credentials & Machine Identifiers (CRITICAL)
 *.credentials.json
 .credentials.json

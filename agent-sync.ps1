@@ -37,9 +37,15 @@ $UserProfile   = $env:USERPROFILE
 $GeminiSource  = Join-Path $UserProfile ".gemini\antigravity"
 $ClaudeSource  = Join-Path $UserProfile ".claude"
 
-# Claude Desktop ilovasining o'z ma'lumotlari (yon paneldagi chatlar ro'yxati shu yerda)
-$DesktopSource      = Join-Path $env:APPDATA "Claude\claude-code-sessions"
-$DesktopDataDir     = Join-Path $DataDir "claude-desktop\claude-code-sessions"
+# DIQQAT: Claude Desktop sessiya indeksi (%APPDATA%\Claude\claude-code-sessions)
+# ATAYLAB sinxronlanmaydi. U mashinaga bog'langan holat: har bir yozuvda o'sha
+# kompyuterning `cwd` yo'li, sessiya holati va remote-control bayroqlari bor.
+# Ikkala kompyuterda bir xil chat uchun fayl nomi BIR XIL, mazmuni esa HAR XIL
+# bo'lgani uchun git har safar konflikt beradi va `<<<<<<< HEAD` belgilarini
+# faylga yozib yuboradi. O'sha fayl qaytib ilovaga ko'chirilsa, chat butunlay
+# ochilmay qoladi va boshqa kompyuterdan ulangandek ko'rinadi.
+# Chatlarning HAQIQIY mazmuni ~/.claude/projects/*.jsonl da bo'lib, u sinxronlanadi.
+# (.claude.json machine-id ham xuddi shu sababdan chetlatilgan.)
 
 # MCP plagin OAuth tokenlari (.credentials.json ichidan faqat mcpOAuth bo'limi)
 $McpOAuthFile  = Join-Path $ClaudeDataDir "mcp-oauth.json"
@@ -272,11 +278,6 @@ function Invoke-Push {
         }
     }
 
-    # Claude Desktop sessiya indeksi - yon paneldagi chatlar ro'yxati shundan o'qiladi
-    if (Test-Path $DesktopSource) {
-        Write-Host "  -> Claude Desktop sessiya indeksi olinmoqda..." -ForegroundColor Gray
-        Invoke-RoboCopySafe -Source $DesktopSource -Destination $DesktopDataDir
-    }
 
     Write-Host "[+] [2/3] Ma'lumotlar xavfsiz papkaga yig'ildi." -ForegroundColor Green
 
@@ -443,11 +444,6 @@ function Invoke-Pull {
         }
     }
 
-    # Claude Desktop sessiya indeksini tiklash - eski chatlar yon panelda ko'rinadi
-    if (Test-Path $DesktopDataDir) {
-        Write-Host "  -> Claude Desktop sessiya indeksi tiklanmoqda..." -ForegroundColor Gray
-        Invoke-RoboCopySafe -Source $DesktopDataDir -Destination $DesktopSource
-    }
 
     Write-Host "`n[OK] BARCHA MA'LUMOTLAR MUVAFFAQIYATLI YANGILANDI!" -ForegroundColor Green
     Write-Host "Endi bemalol Antigravity yoki Claude'ni ochib, ishingizni davom ettirishingiz mumkin." -ForegroundColor Green

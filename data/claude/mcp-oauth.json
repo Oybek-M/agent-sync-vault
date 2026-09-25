@@ -1272,5 +1272,15 @@
                                                                              "resourceMetadataUrl":  "https://mcp.zoominfo.com/.well-known/oauth-protected-resource",
                                                                              "oauthMetadataFound":  true
                                                                          }
-                                                  }
+                                                  },
+    "plugin:small-business:tiktok|4f836e04655e27e3":  {
+                                                          "serverName":  "plugin:small-business:tiktok",
+                                                          "serverUrl":  "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer",
+                                                          "accessToken":  "",
+                                                          "discoveryState":  {
+                                                                                 "authorizationServerUrl":  "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer/oauth",
+                                                                                 "resourceMetadataUrl":  "https://business-api.tiktok.com/.well-known/oauth-protected-resource/open_mcp/tt-ads-mcp-layer",
+                                                                                 "oauthMetadataFound":  true
+                                                                             }
+                                                      }
 }
