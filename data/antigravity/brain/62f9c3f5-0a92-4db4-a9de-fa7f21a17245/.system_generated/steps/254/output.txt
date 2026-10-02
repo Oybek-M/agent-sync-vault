@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+
+Scanning the drive:
+1 file, 23446255 bytes (23 MiB)
+
+Creating archive: C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_stock_fix.tar
+
+Add new data to archive: 1 file, 23446255 bytes (23 MiB)
+
+
+Files read from disk: 1
+Archive size: 23448064 bytes (23 MiB)
+Everything is Ok
+
+Name                 Length
+----                 ------
+boot_stock_fix.tar 23448064
+
+
+

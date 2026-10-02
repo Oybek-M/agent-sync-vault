@@ -1,0 +1,122 @@
+
+The command exited with code 0.
+Output:
+<truncated 1 lines>
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 pwd -> coreutils
+-rwx------  1 u0_a474 u0_a474    8560 2026-09-18 00:17 pwdx
+-rwx------  1 u0_a474 u0_a474   29552 2026-09-18 00:17 rarp
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 readlink -> coreutils
+-rwx------  1 u0_a474 u0_a474   29448 2026-09-18 00:17 readprofile
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 realpath -> coreutils
+-rwx------  1 u0_a474 u0_a474     119 2026-09-18 00:17 red
+-rwx------  1 u0_a474 u0_a474   19680 2026-09-18 00:17 rename
+-rwx------  1 u0_a474 u0_a474   10048 2026-09-18 00:17 renice
+lrwxrwxrwx  1 u0_a474 u0_a474       4 2026-09-18 00:17 reset -> tset
+-rwx------  1 u0_a474 u0_a474   71232 2026-09-18 00:17 resizepart
+-rwx------  1 u0_a474 u0_a474    9160 2026-09-18 00:17 rev
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 rm -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 rmdir -> coreutils
+-rwx------  1 u0_a474 u0_a474   53376 2026-09-18 00:17 route
+-rwx------  1 u0_a474 u0_a474   43472 2026-09-18 00:17 rtcwake
+-rwx------  1 u0_a474 u0_a474   18600 2026-09-18 00:17 run-parts
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 runcon -> coreutils
+-rwx------  1 u0_a474 u0_a474   10517 2026-09-18 00:17 savelog
+-rwx------  1 u0_a474 u0_a474   68480 2026-09-18 00:17 script
+-rwx------  1 u0_a474 u0_a474   53880 2026-09-18 00:17 scriptlive
+-rwx------  1 u0_a474 u0_a474   40184 2026-09-18 00:17 scriptreplay
+-rwx------  1 u0_a474 u0_a474   56968 2026-09-18 00:17 sdiff
+-rwx------  1 u0_a474 u0_a474  147160 2026-09-18 00:17 sed
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 seq -> coreutils
+-rwx------  1 u0_a474 u0_a474   82328 2026-09-18 00:17 setarch
+-rwx------  1 u0_a474 u0_a474    8576 2026-09-18 00:17 setpgid
+-rwx------  1 u0_a474 u0_a474   88992 2026-09-18 00:17 setpriv
+-rwx------  1 u0_a474 u0_a474    8832 2026-09-18 00:17 setsid
+-rwx------  1 u0_a474 u0_a474   38800 2026-09-18 00:17 setterm
+-rwx------  1 u0_a474 u0_a474     122 2026-09-18 00:17 settings
+lrwxrwxrwx  1 u0_a474 u0_a474       4 2026-09-18 00:17 sh -> dash
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 sha1sum -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 sha224sum -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 sha256sum -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 sha384sum -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 sha512sum -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 shred -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 shuf -> coreutils
+-rwx------  1 u0_a474 u0_a474   36352 2026-09-18 00:17 slattach
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 sleep -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 sort -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 split -> coreutils
+-rwx------  1 u0_a474 u0_a474   36600 2026-09-18 00:17 start-stop-daemon
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 stat -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 stdbuf -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 stty -> coreutils
+-rwx------  1 u0_a474 u0_a474    1051 2026-09-18 00:17 su
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 sum -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 sync -> coreutils
+-rwx------  1 u0_a474 u0_a474   16648 2026-09-18 00:17 sysctl
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 tac -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 tail -> coreutils
+-rwx------  1 u0_a474 u0_a474  459432 2026-09-18 00:17 tar
+-rwx------  1 u0_a474 u0_a474   58512 2026-09-18 00:17 taskset
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 tee -> coreutils
+-rwx------  1 u0_a474 u0_a474  145648 2026-09-18 00:17 telnet
+-rwx------  1 u0_a474 u0_a474    8624 2026-09-18 00:17 tempfile
+-rwx------  1 u0_a474 u0_a474    3865 2026-09-18 00:17 termux-backup
+-rwx------  1 u0_a474 u0_a474     433 2026-09-18 00:17 termux-fix-shebang
+-rwx------  1 u0_a474 u0_a474    2949 2026-09-18 00:17 termux-info
+-rwx------  1 u0_a474 u0_a474    1338 2026-09-18 00:17 termux-open
+-rwx------  1 u0_a474 u0_a474     350 2026-09-18 00:17 termux-open-url
+-rwx------  1 u0_a474 u0_a474     469 2026-09-18 00:17 termux-reload-settings
+-rwx------  1 u0_a474 u0_a474    1825 2026-09-18 00:17 termux-reset
+-rwx------  1 u0_a474 u0_a474    3421 2026-09-18 00:17 termux-restore
+-rwx------  1 u0_a474 u0_a474      80 2026-09-18 00:17 termux-setup-package-manager
+-rwx------  1 u0_a474 u0_a474     935 2026-09-18 00:17 termux-setup-storage
+-rwx------  1 u0_a474 u0_a474     398 2026-09-18 00:17 termux-wake-lock
+-rwx------  1 u0_a474 u0_a474     395 2026-09-18 00:17 termux-wake-unlock
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 test -> coreutils
+-rwx------  1 u0_a474 u0_a474   53856 2026-09-18 00:17 tftp
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 timeout -> coreutils
+-rwx------  1 u0_a474 u0_a474   16784 2026-09-18 00:17 tload
+-rwx------  1 u0_a474 u0_a474     117 2026-09-18 00:17 top
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 touch -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 tr -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 true -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 truncate -> coreutils
+-rwx------  1 u0_a474 u0_a474   18192 2026-09-18 00:17 tset
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 tsort -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 tty -> coreutils
+-rwx------  1 u0_a474 u0_a474   59264 2026-09-18 00:17 uclampset
+-rwx------  1 u0_a474 u0_a474   14384 2026-09-18 00:17 ul
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 uname -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       7 2026-09-18 00:17 uname26 -> setarch
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 unexpand -> coreutils
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 uniq -> coreutils
+-rwx------  1 u0_a474 u0_a474   46296 2026-09-18 00:17 unix2dos
+lrwxrwxrwx  1 u0_a474 u0_a474       8 2026-09-18 00:17 unix2mac -> unix2dos
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 unlink -> coreutils
+-rwx------  1 u0_a474 u0_a474   80568 2026-09-18 00:17 unshare
+-rwx------  1 u0_a474 u0_a474  139616 2026-09-18 00:17 unzip
+-rwx------  1 u0_a474 u0_a474   66728 2026-09-18 00:17 unzipsfx
+-rwx------  1 u0_a474 u0_a474   70672 2026-09-18 00:17 update-alternatives
+-rwx------  1 u0_a474 u0_a474    8024 2026-09-18 00:17 uptime
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 vdir -> coreutils
+-rwx------  1 u0_a474 u0_a474   26992 2026-09-18 00:17 vmstat
+-rwx------  1 u0_a474 u0_a474   27608 2026-09-18 00:17 waitpid
+-rwx------  1 u0_a474 u0_a474   26360 2026-09-18 00:17 watch
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 wc -> coreutils
+-rwx------  1 u0_a474 u0_a474   11612 2026-09-18 00:17 wcurl
+-rwx------  1 u0_a474 u0_a474   64952 2026-09-18 00:17 wdctl
+-rwx------  1 u0_a474 u0_a474   25200 2026-09-18 00:17 whereis
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 whoami -> coreutils
+-rwx------  1 u0_a474 u0_a474   73936 2026-09-18 00:17 xargs
+lrwxrwxrwx  1 u0_a474 u0_a474      11 2026-09-18 00:17 xdg-open -> termux-open
+lrwxrwxrwx  1 u0_a474 u0_a474       6 2026-09-18 00:17 xxh128sum -> xxhsum
+lrwxrwxrwx  1 u0_a474 u0_a474       6 2026-09-18 00:17 xxh32sum -> xxhsum
+lrwxrwxrwx  1 u0_a474 u0_a474       6 2026-09-18 00:17 xxh3sum -> xxhsum
+lrwxrwxrwx  1 u0_a474 u0_a474       6 2026-09-18 00:17 xxh64sum -> xxhsum
+-rwx------  1 u0_a474 u0_a474   47368 2026-09-18 00:17 xxhsum
+-rwx------  1 u0_a474 u0_a474   32952 2026-09-18 00:17 yat2m
+lrwxrwxrwx  1 u0_a474 u0_a474       9 2026-09-18 00:17 yes -> coreutils
+-rwx------  1 u0_a474 u0_a474    2990 2026-09-18 00:17 zipgrep
+lrwxrwxrwx  1 u0_a474 u0_a474      41 2026-09-18 00:17 zipinfo -> /data/data/com.termux/files/usr/bin/unzip
+-rwx------  1 u0_a474 u0_a474  116096 2026-09-18 00:17 zramctl
+

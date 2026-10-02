@@ -1,0 +1,68 @@
+
+The command exited with code 0.
+Output:
+
+> src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:10:/// Processes TDLib updates (updateNewMessage, 
+updateDeleteMessages, updateMessageContent,
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:11:/// updateUser, updateUserStatus) sequentially in exact 
+arrival order, caching in-scope
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:12:/// messages and emitting durable events to capture_outbox.
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:13:/// </summary>
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:14:public class CaptureUpdateHandler
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:15:{
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:16:    private readonly MessageCache _cache;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:17:    private readonly ICaptureScope _scope;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:18:    private readonly IActivityScope _activityScope;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:19:    private readonly ConcurrentDictionary<string, bool> 
+_contactMap = new();
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:20:    private readonly TimeProvider _timeProvider;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:21:    private readonly ILogger<CaptureUpdateHandler>? 
+_logger;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:22:    private readonly object _lock = new();
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:23:    private readonly Queue<string> _earlyQueue = new();
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:24:    private string? _accountId;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:25:    private ITdClient? _client;
+> src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:189:        type is "updateNewMessage" or 
+"updateDeleteMessages" or "updateMessageContent" or "updateMessageEdited" or "updateUser" or "updateUserStatus";
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:190:
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:191:    // Zaxira yo'l: my_id odatda updateOption bilan 
+keladi, lekin u kelmasa
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:192:    // yoki obunadan oldin kelib qolsa, bufer cheksiz 
+o'sadi va hech narsa
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:193:    // yozilmaydi. Avtorizatsiya tayyor bo'lganda getMe 
+bilan so'raymiz.
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:194:    private void ProcessAuthorizationState(JsonElement 
+root)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:195:    {
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:196:        if (!string.IsNullOrEmpty(_accountId) || _client 
+is null)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:197:            return;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:198:
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:199:        if (!root.TryGetProperty("authorization_state", 
+out var state)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:200:            || !state.TryGetProperty("@type", out var 
+stateType)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:201:            || stateType.GetString() != 
+"authorizationStateReady")
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:202:            return;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:203:
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:204:        _ = FetchAccountIdAsync(_client);
+> src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:248:            case "updateNewMessage":
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:249:                HandleNewMessage(root);
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:250:                break;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:251:            case "updateDeleteMessages":
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:252:                HandleDeleteMessages(root);
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:253:                break;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:254:            case "updateMessageContent":
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:255:                HandleMessageContent(root);
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:256:                break;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:257:            case "updateMessageEdited":
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:258:                HandleMessageEdited(root);
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:259:                break;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:260:            case "updateUser":
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:261:                HandleUpdateUser(root);
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:262:                break;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:263:            case "updateUserStatus":
+
+
+

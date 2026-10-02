@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+
+Extension      Count Size(GB)
+---------      ----- --------
+.obj            2077     25.8
+.pch              13     4.67
+.pdb              20     4.34
+.lib              45     4.14
+.exe              13     0.55
+.cpp             198     0.17
+[no extension]   388     0.07
+.tlog            642     0.06
+.ilk               1     0.04
+.dll              48     0.02
+.nupkg             1     0.01
+.h                97     0.01
+.vcxproj         136     0.01
+.xml               9        0
+.targets           4        0
+
+
+

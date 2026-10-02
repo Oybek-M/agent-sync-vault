@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of '.gitattributes', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'PROGRESS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'deploy/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Media/MediaCaptureConfig.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Media/MediaDownloader.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Preflight/CapturePreflight.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Tdlib/TdRequestPolicy.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Worker.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/CustomSync.Tests/CaptureMediaTests.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Maintenance/StorageMaintenance.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Media/IDiskSpaceProbe.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Media/MediaStore.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/CustomSync.Tests/CaptureStorageMaintenanceTests.cs', LF will be replaced by CRLF the next time Git touches it
+

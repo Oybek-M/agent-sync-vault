@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'PROGRESS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Api/Endpoints/DeviceEndpoints.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Maintenance/StorageMaintenance.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Sync/CaptureSyncHttpClient.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Sync/CaptureSyncRunner.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Data/SyncDbContext.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Services/SettingsService.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Maintenance/ICaptureHealthReporter.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Sync/CaptureHealthReporter.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Data/Entities/DeviceHealthEntity.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/CustomSync.Tests/CaptureHealthReportingTests.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/CustomSync.Tests/DeviceHealthEndpointsTests.cs', LF will be replaced by CRLF the next time Git touches it
+

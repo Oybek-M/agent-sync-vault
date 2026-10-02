@@ -1,0 +1,5 @@
+
+The command exited with code 1.
+Output:
+fatal: path 'docs/prompts/2026-10-01-plan-05-task-9a-storage-maintenance.md' does not exist in 'bbe8322'
+

@@ -1,0 +1,17 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-609
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-609.log
+Log output:
+<truncated 129 lines>
+atable production driver.
+09-26 02:32:45.860 14933 14933 D LoadedApk: LoadedApk::makeApplication() appContext.mOpPackageName=com.topjohnwu.magisk appContext.mBasePackageName=com.topjohnwu.magisk
+09-26 02:32:45.860 14933 14933 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+09-26 02:32:45.866 14933 14933 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+09-26 02:32:45.890 14933 14933 D ActivityThread: handleBindApplication() --
+09-26 02:33:57.398 14933 14967 I AppIconSolution: night mode is changed to true
+09-26 02:33:57.409 14933 14933 D CompatibilityChangeReporter: Compat change id reported: 147798919; UID 10320; state: ENABLED
+09-26 02:33:57.436 14933 14933 V Toast   : show: caller = a.qu.run:1 
+09-26 02:33:57.436 14933 14933 V Toast   : show: focusDisplayId = 0, isFocusInDesktop = false mCustomDisplayId=-1 isDexDualMode=false
+09-26 02:33:57.436 14933 14933 V Toast   : show: isActivityContext = false
+
+Last progress: 13s ago

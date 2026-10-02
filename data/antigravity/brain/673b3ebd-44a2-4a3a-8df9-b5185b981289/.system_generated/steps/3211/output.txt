@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+
+Folder             Size(GB)
+------             --------
+tdesktop              40.09
+Libraries             13.52
+ThirdParty              1.2
+wstest                 0.17
+st-build               0.01
+.claude-dev-helper        0
+DesktopPrivate            0
+
+
+

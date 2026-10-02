@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+bbe8322 docs: add the plan 05 task 9a and 9b prompts
+d1cbd4d docs: record the plan 05 task 8 verification round
+bb1bcb4 fix(capture): stop losing or mislabelling deleted-message media
+7181cc2 Implement Plan 05 Task 8: opt-in media capture for deleted messages
+e05ca42 docs: add the plan 05 task 8 prompt and record the media contract gaps
+

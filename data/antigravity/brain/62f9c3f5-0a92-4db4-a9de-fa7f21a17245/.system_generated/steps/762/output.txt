@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+total 68
+drwx------   5 u0_a320 u0_a320        3488 2026-09-26 02:24 .
+drwxrwx--x 546 system  system        57344 2026-09-26 02:23 ..
+drwxrws--x   3 u0_a320 u0_a320_cache  3488 2026-09-26 02:31 cache
+drwxrws--x   2 u0_a320 u0_a320_cache  3488 2026-09-26 02:23 code_cache
+drwxrwx--x   2 u0_a320 u0_a320        3488 2026-09-26 02:26 files
+

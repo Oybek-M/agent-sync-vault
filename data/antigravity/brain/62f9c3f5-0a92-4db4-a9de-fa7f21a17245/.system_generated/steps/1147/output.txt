@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+
+Folder         Size(MB)
+------         --------
+brain            650.98
+conversations    188.01
+bin               12.98
+builtin            0.06
+code_tracker       0.03
+mcp                0.02
+implicit           0.01
+scratch               0
+plugin_data           0
+playground            0
+knowledge             0
+context_state         0
+annotations           0
+html_artifacts        0
+crashes               0
+
+
+

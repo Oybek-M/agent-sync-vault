@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+      android.intent.action.MAIN:
+        4e1b375 com.topjohnwu.magisk/.ui.MainActivity filter a453f0a
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+      android.intent.action.VIEW:
+        a82f598 com.topjohnwu.magisk/.ui.surequest.SuRequestActivity filter c2711f1
+

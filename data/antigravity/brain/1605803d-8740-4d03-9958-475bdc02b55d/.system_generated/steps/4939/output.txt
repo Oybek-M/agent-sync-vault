@@ -1,0 +1,23 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4934
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4934.log
+Log output:
+<truncated 9 lines>
+stomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:03.06]     CustomSync.Tests.CaptureCacheTests.Test09_Concurrency_parallel_puts_gets_and_prune_succeed_without_locking [FAIL]
+  Failed CustomSync.Tests.CaptureCacheTests.Test09_Concurrency_parallel_puts_gets_and_prune_succeed_without_locking [1 s]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 500
+Actual:   501
+  Stack Trace:
+     at CustomSync.Tests.CaptureCacheTests.Test09_Concurrency_parallel_puts_gets_and_prune_succeed_without_locking() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 294
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:   204, Skipped:     0, Total:   205, Duration: 7 s - CustomSync.Tests.dll (net8.0)
+
+Last progress: 1s ago

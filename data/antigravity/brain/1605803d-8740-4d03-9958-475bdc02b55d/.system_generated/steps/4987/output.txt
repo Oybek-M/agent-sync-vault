@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+To https://github.com/Oybek-M/customsync-server.git
+   8ea60ed..b456dae  Oybek -> Oybek
+

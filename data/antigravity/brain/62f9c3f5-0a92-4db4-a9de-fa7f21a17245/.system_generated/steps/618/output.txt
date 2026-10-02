@@ -1,0 +1,86 @@
+
+The command exited with code 0.
+Output:
+<truncated 3499 lines>
+09-26 02:35:47.123  2335  2335 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:47.123  2335  2335 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:47.123  2335  2335 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:47.266  2356  2356 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:47.370  2356  2356 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:47.370  2356  2356 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:47.370  2356  2356 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:47.370  2356  2356 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:47.370  2356  2356 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:47.497  2379  2379 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:47.588  2379  2379 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:47.588  2379  2379 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:47.588  2379  2379 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:47.588  2379  2379 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:47.588  2379  2379 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:47.728  2406  2406 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:47.827  2406  2406 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:47.827  2406  2406 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:47.827  2406  2406 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:47.827  2406  2406 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:47.827  2406  2406 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:47.966  2432  2432 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:48.076  2432  2432 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:48.076  2432  2432 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:48.076  2432  2432 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:48.076  2432  2432 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:48.076  2432  2432 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:48.076  2432  2432 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+09-26 02:35:48.221  2457  2457 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:48.328  2457  2457 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:48.328  2457  2457 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:48.328  2457  2457 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:48.328  2457  2457 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:48.328  2457  2457 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:48.453  2483  2483 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:48.552  2483  2483 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:48.552  2483  2483 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:48.552  2483  2483 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:48.552  2483  2483 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:48.552  2483  2483 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:48.692  2508  2508 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:48.817  2508  2508 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:48.817  2508  2508 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:48.817  2508  2508 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:48.817  2508  2508 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:48.817  2508  2508 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:48.963  2530  2530 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:49.070  2530  2530 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:49.070  2530  2530 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:49.070  2530  2530 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:49.070  2530  2530 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:49.070  2530  2530 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:49.218  2551  2551 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:49.323  2551  2551 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:49.323  2551  2551 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:49.323  2551  2551 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:49.323  2551  2551 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:49.323  2551  2551 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:49.323  2551  2551 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+09-26 02:35:49.472  2575  2575 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:49.553  2589  2589 D hw-ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:49.579  2575  2575 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:49.579  2575  2575 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:49.579  2575  2575 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:49.579  2575  2575 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:49.579  2575  2575 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:49.720  2600  2600 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:49.821  2600  2600 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:49.821  2600  2600 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:49.821  2600  2600 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:49.821  2600  2600 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:49.821  2600  2600 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:49.902  5937  6122 E SatsServiceData: Failed to connect daemon - java.io.IOException: Connection refused
+09-26 02:35:49.967  2630  2630 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:50.070  2630  2630 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:50.070  2630  2630 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:50.070  2630  2630 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:50.070  2630  2630 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:50.070  2630  2630 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+
+
+

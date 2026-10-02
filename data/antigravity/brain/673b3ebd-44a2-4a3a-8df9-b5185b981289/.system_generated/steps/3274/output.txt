@@ -1,0 +1,29 @@
+
+The command exited with code 0.
+Output:
+
+Name                                                        Size(MB)
+----                                                        --------
+inzone.zip                                                     90.35
+@itsoftwareuz Bandicam 5.4.2.1921.zip                          27.95
+11-� �. 2026 (3) (3).xlsx                                24.99
+video_2026-09-09_12-06-25.mp4                                  19.99
+video_2026-08-24_23-50-01.mp4                                  19.47
+video_2026-09-08_13-29-15.mp4                                  19.17
+IMG_3337.MP4                                                   18.75
+?�ࠬ� 18-100 � ⮨䠫� (2).xlsx                            18.63
+?�ࠬ� 18-100 � ⮨䠫�.xlsx                                18.63
+Axmadjonova Ma'muraxon Arabboy qizi.pdf                         13.9
+video_2026-09-16_21-58-39.mp4                                  13.34
+video_2026-08-25_00-31-18.mp4                                  12.99
+video_2026-08-24_15-24-49.mp4                                  11.64
+IMG_9244.MP4                                                   11.49
+IMG_9306.JPG                                                   11.18
+video_2026-08-15_14-38-06.mp4                                   9.49
+Green71 - Wolf 123 (�६� �४� 2023).mp3                    9.27
+Passport dadam_00000.png                                         8.8
+IMG_5058.MP4                                                    8.05
+M1noR_ft_MajoR_L1GHTDreaM_Long_Time_WwW_M1noR_CoM_86982.mp3     7.86
+
+
+

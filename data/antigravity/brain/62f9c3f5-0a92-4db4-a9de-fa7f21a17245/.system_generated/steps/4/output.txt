@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+
+FriendlyName                                               InstanceId                                                  
+------------                                               ----------                                                  
+AMD USB 3.10 eXtensible Host Controller - 1.10 (Microsoft) PCI\VEN_1022&DEV_1639&SUBSYS_201F1043&REV_00\4&12C9051D&0...
+AMD USB 3.10 eXtensible Host Controller - 1.10 (Microsoft) PCI\VEN_1022&DEV_1639&SUBSYS_201F1043&REV_00\4&12C9051D&0...
+USB Root Hub (USB 3.0)                                     USB\ROOT_HUB30\5&315B279C&0&0                               
+Camera DFU Device                                          USB\VID_13D3&PID_5458&MI_02\7&139903B1&0&0002               
+USB Composite Device                                       USB\VID_13D3&PID_3563\000000000                             
+USB Composite Device                                       USB\VID_13D3&PID_5458\0X0001                                
+USB Root Hub (USB 3.0)                                     USB\ROOT_HUB30\5&18C1FFF2&0&0                               
+
+
+

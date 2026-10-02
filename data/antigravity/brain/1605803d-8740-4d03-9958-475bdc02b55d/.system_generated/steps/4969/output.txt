@@ -1,0 +1,18 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\PROGRESS.md. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -540,6 +540,12 @@
+ 19. **`ITdTransport` ajratilishi** — P/Invoke'ni to'g'ridan-to'g'ri chaqirish o'rniga transport interfeysi qo'yildi; bu barcha TDLib klient va autentifikatsiya testlarini native `libtdjson`siz va tarmoqsiz ishonchli yurgizish imkonini berdi.
+ 20. **`NativeLibrary.SetDllImportResolver`** — `Telegram:TdJsonPath` orqali native kutubxona joylashuvini ixtiyoriy papkadan yoki muhitdan yuklash imkoniyati yaratildi.
+ 21. **`TdRedactor` orqali maxfiy ma'lumotlarni yashirish** — loglarga `api_hash`, `phone_number`, `code`, `password` va h.k. chiqib ketishining oldini olish uchun yagona tozalovchi kiritildi.
++22. **`Put` avvalgi qatorni qaytarishi (read-and-replace atomar tranzaksiyasi)** — Plandagi `INSERT OR REPLACE` eski matnni yo'q qilardi. Ammo `updateMessageContent` hodisasida `edited` yozuvi `{old_text, new_text, is_out}` talab qilgani uchun `old_text` saqlanib qolishi shart. Shuning uchun `Put` almashtirilgan eski satrni qaytaradi.
++23. **WAL va busy_timeout sozlamalari** — SQLite doimiy xizmat rejimida `Prune` va parallel yozuvchilar to'qnashuvida `database is locked` xatoligi chiqmasligi uchun `PRAGMA journal_mode = WAL` va `PRAGMA busy_timeout = 5000` o'rnatildi.
++24. **Sxema versiyasi (`PRAGMA user_version = 1`)** — Kelgusi vazifalarda migratsiyalarni aniq boshqarish uchun sxema versiyasi belgilandi.
++25. **Injectable clock (`TimeProvider`)** — Vaqt o'tishi va `Prune` tozalash chegaralarini 30 kun kutmasdan aniq sinovdan o'tkazish uchun keshga vaqt provayderi ulandi.
++26. **`PeriodicCachePruner` ajratilishi va Worker'da ulanishi** — `Prune` o'lik kod bo'lib qolmasligi uchun alohida fon komponenti sifatida Worker'da sozlanuvchi interval (`Capture:CachePruneIntervalHours`, default 6) va retention (`Capture:CacheRetentionDays`, default 30) bilan ishga tushirildi.
++27. **`CacheStats Stats()` metodi** — Monitoring uchun keshdagi qatorlar soni va diskdagi SQLite fayl hajmini qaytaruvchi metod kiritildi.
+ 
+ ---
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

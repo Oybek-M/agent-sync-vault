@@ -1,0 +1,19 @@
+
+The command exited with code 1.
+Output:
+At line:5 char:31
++ texts = re.findall(r'text=\"([^\"]+)\"', text)
++                               ~
+Missing type name after '['.
+At line:6 char:17
++ print('UI texts:', texts)
++                 ~~~~~~~~~
+The string is missing the terminator: '.
+At line:7 char:2
++ "
++  ~
+Missing closing ')' in expression.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingTypename
+ 
+

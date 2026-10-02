@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+
+tests\CustomSync.Tests\CaptureInvisibilityTests.cs:318:        var intersection = 
+TdRequestPolicy.AllowedRequestTypes.Intersect(forbidden).ToList();
+
+
+

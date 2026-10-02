@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 4
+    con.execute('DELETE FROM strings WHERE name=" requester\')
+                ^
+SyntaxError: unterminated string literal (detected at line 4); perhaps you escaped the end quote?
+

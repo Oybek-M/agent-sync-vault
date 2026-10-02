@@ -1,0 +1,75 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -213,9 +213,11 @@
+ 
+     // 11. 401 -> one refresh and one retry; a second 401 -> false; count the requests (no loop).
+     [Fact]
++    // 11. 401 -> one refresh and one retry; a second 401 -> false; count the requests (no loop).
++    [Fact]
+     public async Task Test11_ReportAsync_401_refreshes_once_and_retries_second_401_returns_false()
+     {
+-        var (config, _, _) = CreateSyncTestEnv(enabled: true);
++        var (config, _, _, dbPath) = CreateSyncTestEnv(enabled: true);
+         var handler = new MockHttpMessageHandler();
+         int healthRequests = 0;
+         int refreshRequests = 0;
+@@ -246,7 +246,6 @@
+ 
+         var httpClient = new HttpClient(handler);
+         var syncClient = new CaptureSyncHttpClient(httpClient);
+-        var dbPath = TempPath(".db");
+         var cache = new MessageCache(dbPath);
+         var runner = new CaptureSyncRunner(cache, syncClient, config);
+         var reporter = new CaptureHealthReporter(runner);
+@@ -262,7 +262,7 @@
+     [Fact]
+     public async Task Test12_ReportAsync_server_error_and_network_error_returns_false_and_logs_exception_type_only()
+     {
+-        var (config, _, _) = CreateSyncTestEnv(enabled: true);
++        var (config, _, _, dbPath) = CreateSyncTestEnv(enabled: true);
+ 
+         // 12a: 500 Internal Server Error
+         var handler500 = new MockHttpMessageHandler
+@@ -277,7 +277,7 @@
+             }
+         };
+         var syncClient500 = new CaptureSyncHttpClient(new HttpClient(handler500));
+-        var runner500 = new CaptureSyncRunner(new MessageCache(TempPath(".db")), syncClient500, config);
++        var runner500 = new CaptureSyncRunner(new MessageCache(dbPath), syncClient500, config);
+         var reporter500 = new CaptureHealthReporter(runner500);
+ 
+         var res500 = await reporter500.ReportAsync(CreateSampleSnapshot());
+@@ -297,7 +297,7 @@
+             }
+         };
+         var syncClientNetErr = new CaptureSyncHttpClient(new HttpClient(handlerNetErr), logger);
+-        var runnerNetErr = new CaptureSyncRunner(new MessageCache(TempPath(".db")), syncClientNetErr, config);
++        var runnerNetErr = new CaptureSyncRunner(new MessageCache(dbPath), syncClientNetErr, config);
+         var reporterNetErr = new CaptureHealthReporter(runnerNetErr);
+ 
+         var resNet = await reporterNetErr.ReportAsync(CreateSampleSnapshot());
+@@ -314,10 +314,10 @@
+     [Fact]
+     public async Task Test13_ReportAsync_sync_disabled_sends_no_requests()
+     {
+-        var (config, _, _) = CreateSyncTestEnv(enabled: false);
++        var (config, _, _, dbPath) = CreateSyncTestEnv(enabled: false);
+         var handler = new MockHttpMessageHandler();
+         var syncClient = new CaptureSyncHttpClient(new HttpClient(handler));
+-        var runner = new CaptureSyncRunner(new MessageCache(TempPath(".db")), syncClient, config);
++        var runner = new CaptureSyncRunner(new MessageCache(dbPath), syncClient, config);
+         var reporter = new CaptureHealthReporter(runner);
+ 
+         var result = await reporter.ReportAsync(CreateSampleSnapshot());
+@@ -329,7 +329,7 @@
+     [Fact]
+     public void Test14_Real_registrations_wire_null_and_real_reporters()
+     {
+-        var (config, _, _) = CreateSyncTestEnv(enabled: true);
++        var (config, _, _, _) = CreateSyncTestEnv(enabled: true);
+ 
+         // 14a: AddCaptureHandlers alone -> NullCaptureHealthReporter
+         var services1 = new ServiceCollection();
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

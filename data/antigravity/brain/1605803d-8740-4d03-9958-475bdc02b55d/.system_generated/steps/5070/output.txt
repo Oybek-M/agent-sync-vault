@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is up to date with 'origin/Oybek'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   src/CustomSync.Capture/Program.cs
+	modified:   src/CustomSync.Capture/Tdlib/TdClient.cs
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	src/CustomSync.Capture/Tdlib/INativeLibraryProbe.cs
+	src/CustomSync.Capture/Tdlib/SessionInvisibility.cs
+	src/CustomSync.Capture/Tdlib/TdRequestNotAllowedException.cs
+	src/CustomSync.Capture/Tdlib/TdRequestPolicy.cs
+	src/CustomSync.Capture/Tdlib/TdlibRegistration.cs
+	tests/CustomSync.Tests/CaptureInvisibilityTests.cs
+
+no changes added to commit (use "git add" and/or "git commit -a")
+

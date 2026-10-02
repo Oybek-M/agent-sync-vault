@@ -1,0 +1,64 @@
+
+The command exited with code 0.
+Output:
+
+  src\CustomSync.Capture\Capture\MessageCache.cs:7:    private readonly string _databasePath;
+  src\CustomSync.Capture\Capture\MessageCache.cs:8:    private readonly string _connectionString;
+> src\CustomSync.Capture\Capture\MessageCache.cs:9:    private readonly TimeProvider? _timeProvider;
+  src\CustomSync.Capture\Capture\MessageCache.cs:10:
+  src\CustomSync.Capture\Capture\MessageCache.cs:11:    public MessageCache(string databasePath, TimeProvider? 
+timeProvider = null)
+  src\CustomSync.Capture\Capture\MessageCache.cs:13:        _databasePath = databasePath;
+  src\CustomSync.Capture\Capture\MessageCache.cs:14:        _connectionString = $"Data Source={databasePath};Default 
+Timeout=30;";
+> src\CustomSync.Capture\Capture\MessageCache.cs:15:        _timeProvider = timeProvider;
+  src\CustomSync.Capture\Capture\MessageCache.cs:16:    }
+  src\CustomSync.Capture\Capture\MessageCache.cs:17:
+  src\CustomSync.Capture\Capture\MessageCache.cs:220:                    upgradeCmd4.Transaction = upgradeTx4;
+  src\CustomSync.Capture\Capture\MessageCache.cs:221:
+> src\CustomSync.Capture\Capture\MessageCache.cs:222:                    long now = 
+_timeProvider.GetUtcNow().ToUnixTimeSeconds();
+  src\CustomSync.Capture\Capture\MessageCache.cs:223:
+  src\CustomSync.Capture\Capture\MessageCache.cs:224:                    // Tuzoq: Initialize CREATE TABLE IF NOT 
+EXISTS ni versiya
+  src\CustomSync.Capture\Capture\MessageCache.cs:318:                }
+  src\CustomSync.Capture\Capture\MessageCache.cs:319:
+> src\CustomSync.Capture\Capture\MessageCache.cs:320:                long now = (_timeProvider ?? 
+TimeProvider.System).GetUtcNow().ToUnixTimeSeconds();
+  src\CustomSync.Capture\Capture\MessageCache.cs:321:                long cachedAt = message.CachedAt ?? now;
+  src\CustomSync.Capture\Capture\MessageCache.cs:322:
+  src\CustomSync.Capture\Capture\MessageCache.cs:405:            cmd.Parameters.AddWithValue("@date", message.Date);
+  src\CustomSync.Capture\Capture\MessageCache.cs:406:            cmd.Parameters.AddWithValue("@cached_at",
+> src\CustomSync.Capture\Capture\MessageCache.cs:407:                message.CachedAt ?? (_timeProvider ?? 
+TimeProvider.System).GetUtcNow().ToUnixTimeSeconds());
+  src\CustomSync.Capture\Capture\MessageCache.cs:408:            return cmd.ExecuteNonQuery() > 0;
+  src\CustomSync.Capture\Capture\MessageCache.cs:409:        }
+  src\CustomSync.Capture\Capture\MessageCache.cs:449:        try
+  src\CustomSync.Capture\Capture\MessageCache.cs:450:        {
+> src\CustomSync.Capture\Capture\MessageCache.cs:451:            long now = (_timeProvider ?? 
+TimeProvider.System).GetUtcNow().ToUnixTimeSeconds();
+  src\CustomSync.Capture\Capture\MessageCache.cs:452:            long cutoff = now - (olderThanDays * 86400L);
+  src\CustomSync.Capture\Capture\MessageCache.cs:453:
+  src\CustomSync.Capture\Capture\MessageCache.cs:514:        try
+  src\CustomSync.Capture\Capture\MessageCache.cs:515:        {
+> src\CustomSync.Capture\Capture\MessageCache.cs:516:            long now = observedAt ?? (_timeProvider ?? 
+TimeProvider.System).GetUtcNow().ToUnixTimeSeconds();
+  src\CustomSync.Capture\Capture\MessageCache.cs:517:            using var conn = OpenConnection();
+  src\CustomSync.Capture\Capture\MessageCache.cs:518:            using var tx = conn.BeginTransaction();
+  src\CustomSync.Capture\Capture\MessageCache.cs:630:        try
+  src\CustomSync.Capture\Capture\MessageCache.cs:631:        {
+> src\CustomSync.Capture\Capture\MessageCache.cs:632:            long now = observedAt ?? (_timeProvider ?? 
+TimeProvider.System).GetUtcNow().ToUnixTimeSeconds();
+  src\CustomSync.Capture\Capture\MessageCache.cs:633:            using var conn = OpenConnection();
+  src\CustomSync.Capture\Capture\MessageCache.cs:634:            using var tx = conn.BeginTransaction();
+  src\CustomSync.Capture\Capture\MessageCache.cs:1678:                (peer_id, msg_id, chat_id, message_id, 
+content_type, status, attempts, next_attempt_at, size, created_at)
+  src\CustomSync.Capture\Capture\MessageCache.cs:1679:                VALUES (@peer_id, @msg_id, @chat_id, 
+@message_id, @content_type, 'pending', 0, @next_attempt_at, @size, @created_at);";
+> src\CustomSync.Capture\Capture\MessageCache.cs:1680:            long now = 
+_timeProvider.GetUtcNow().ToUnixTimeSeconds();
+  src\CustomSync.Capture\Capture\MessageCache.cs:1681:            cmd.Parameters.AddWithValue("@peer_id", peerId);
+  src\CustomSync.Capture\Capture\MessageCache.cs:1682:            cmd.Parameters.AddWithValue("@msg_id", msgId);
+
+
+

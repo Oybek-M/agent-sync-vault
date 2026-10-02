@@ -1,0 +1,14 @@
+The search for "site:github.com/topjohnwu/Magisk "MAGISKBIN"" returned the following summary:
+In the context of the Magisk repository, `MAGISKBIN` is a shell variable used to define the directory where Magisk's executable files and binaries are stored[1][2].
+
+### Key Details:
+*   **Default Path:** In standard installations, `MAGISKBIN` is set to `/data/adb/magisk`[3][4].
+*   **Usage in Scripts:** It is widely used across Magisk's internal scripts (such as `addon.d.sh` and `util_functions.sh`) to locate essential binaries, utility functions, and module data[1][2].
+*   **Purpose:** By using this variable, scripts can maintain a consistent reference point for Magisk-related files, even if the installation environment changes or requires specific path lookups during operations like OTA survival or module installation[1][2][5].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNXlPT8KJXgs1a1CHeb_I8Il0OGj2GcGqGalJglUT_qSkkCgwKouVgAC1FfcO04A6hGcmHQOMMYwnwyLj-8WHm1FGm637JMgd22xwIwtAi4rAuwE_ouExv2lR1-Q05VBZQuf9InqvBDEpT-m4g4NlVJOFDgyJCbQ==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMZbYETdSos-43yPef4tA1REwUb7XTEIMnt_BNINfR8EeoVPk96gh7al6T-rt06C0TnseL0ocPkI1aBlzWumpdysCkbQS9kFTk7TIAhPbxDqTIkXIrx5lCp9A-VJFiQmyo8rqqXjXggiq-n4nsukI5bfXxiIYJoYPXPzTgCSs=)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfB29RuLBNI9BGO88C_GiKppVYtXLxsnWIvkttgLzEtEjOKwJUpoa3uMRB0IeVaQ0wBshDmgEn37CmDXLmnhZnrCt3Td0W6o7edEDy8YgBau00gwBYvkoKveDbDhGODY4mxG-e)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfB29RuLBNI9BGO88C_GiKppVYtXLxsnWIvkttgLzEtEjOKwJUpoa3uMRB0IeVaQ0wBshDmgEn37CmDXLmnhZnrCt3Td0W6o7edEDy8YgBau00gwBYvkoKveDbDhGODY4mxG-e)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfB29RuLBNI9BGO88C_GiKppVYtXLxsnWIvkttgLzEtEjOKwJUpoa3uMRB0IeVaQ0wBshDmgEn37CmDXLmnhZnrCt3Td0W6o7edEDy8YgBau00gwBYvkoKveDbDhGODY4mxG-e)

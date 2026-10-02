@@ -1,0 +1,40 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -235,7 +235,7 @@
+     }
+ 
+     [Fact]
+-    public void Test09_Concurrency_parallel_puts_gets_and_prune_succeed_without_locking()
++    public async Task Test09_Concurrency_parallel_puts_gets_and_prune_succeed_without_locking()
+     {
+         var dbPath = CreateTempDbPath();
+         var cache = new MessageCache(dbPath);
+@@ -266,7 +266,7 @@
+             cache.Prune(30);
+         }));
+ 
+-        Task.WaitAll(tasks.ToArray());
++        await Task.WhenAll(tasks);
+ 
+         var stats = cache.Stats();
+         Assert.Equal(writerCount * messagesPerWriter, stats.RowCount);
+@@ -273,6 +273,6 @@
+ 
+     [Fact]
+-    public void Test10_Two_parallel_Puts_for_same_message_exactly_one_reports_preexisting_row()
++    public async Task Test10_Two_parallel_Puts_for_same_message_exactly_one_reports_preexisting_row()
+     {
+         var dbPath = CreateTempDbPath();
+         var cache = new MessageCache(dbPath);
+@@ -297,7 +297,7 @@
+             replaced2 = cache.Put(new CachedMessage(555L, 999L, "v2", "u1", false, false, null, 1002L));
+         });
+ 
+-        Task.WaitAll(t1, t2);
++        await Task.WhenAll(t1, t2);
+ 
+         // Exactly one should report the initial "v0" row
+         int countV0 = (replaced1?.Text == "v0" ? 1 : 0) + (replaced2?.Text == "v0" ? 1 : 0);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

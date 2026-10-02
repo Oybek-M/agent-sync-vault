@@ -1,0 +1,220 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1601,7 +1601,214 @@
+             throw new MessageCacheException("Failed to read synced setting from database.", ex);
+         }
+     }
++
++    public virtual bool QueueCapturedMedia(
++        string peerId,
++        long msgId,
++        long chatId,
++        long messageId,
++        string contentType,
++        long? size = null,
++        long? nextAttemptAt = null)
++    {
++        try
++        {
++            using var conn = OpenConnection();
++            using var cmd = conn.CreateCommand();
++            cmd.CommandText = @"
++                INSERT OR IGNORE INTO captured_media
++                (peer_id, msg_id, chat_id, message_id, content_type, status, attempts, next_attempt_at, size)
++                VALUES (@peer_id, @msg_id, @chat_id, @message_id, @content_type, 'pending', 0, @next_attempt_at, @size);";
++            cmd.Parameters.AddWithValue("@peer_id", peerId);
++            cmd.Parameters.AddWithValue("@msg_id", msgId);
++            cmd.Parameters.AddWithValue("@chat_id", chatId);
++            cmd.Parameters.AddWithValue("@message_id", messageId);
++            cmd.Parameters.AddWithValue("@content_type", contentType);
++            cmd.Parameters.AddWithValue("@next_attempt_at", (object?)nextAttemptAt ?? DBNull.Value);
++            cmd.Parameters.AddWithValue("@size", (object?)size ?? DBNull.Value);
++            return cmd.ExecuteNonQuery() > 0;
++        }
++        catch (SqliteException ex)
++        {
++            throw new MessageCacheException("Failed to queue captured media.", ex);
++        }
++    }
++
++    public virtual CapturedMediaRow? GetCapturedMedia(string peerId, long msgId)
++    {
++        try
++        {
++            using var conn = OpenConnection();
++            using var cmd = conn.CreateCommand();
++            cmd.CommandText = @"
++                SELECT peer_id, msg_id, chat_id, message_id, content_type, status, attempts, next_attempt_at, local_path, sha256, size
++                FROM captured_media
++                WHERE peer_id = @peer_id AND msg_id = @msg_id;";
++            cmd.Parameters.AddWithValue("@peer_id", peerId);
++            cmd.Parameters.AddWithValue("@msg_id", msgId);
++            using var reader = cmd.ExecuteReader();
++            if (reader.Read())
++            {
++                return ReadCapturedMediaRow(reader);
++            }
++            return null;
++        }
++        catch (SqliteException ex)
++        {
++            throw new MessageCacheException("Failed to get captured media.", ex);
++        }
++    }
++
++    public virtual CapturedMediaRow? GetNextDuePendingMedia(long now)
++    {
++        try
++        {
++            using var conn = OpenConnection();
++            using var cmd = conn.CreateCommand();
++            cmd.CommandText = @"
++                SELECT peer_id, msg_id, chat_id, message_id, content_type, status, attempts, next_attempt_at, local_path, sha256, size
++                FROM captured_media
++                WHERE status = 'pending' AND (next_attempt_at IS NULL OR next_attempt_at <= @now)
++                ORDER BY (next_attempt_at IS NULL) DESC, next_attempt_at ASC, attempts ASC
++                LIMIT 1;";
++            cmd.Parameters.AddWithValue("@now", now);
++            using var reader = cmd.ExecuteReader();
++            if (reader.Read())
++            {
++                return ReadCapturedMediaRow(reader);
++            }
++            return null;
++        }
++        catch (SqliteException ex)
++        {
++            throw new MessageCacheException("Failed to get due pending media.", ex);
++        }
++    }
++
++    public virtual void UpdateMediaDownloaded(string peerId, long msgId, string localPath, string sha256, long size)
++    {
++        try
++        {
++            using var conn = OpenConnection();
++            using var cmd = conn.CreateCommand();
++            cmd.CommandText = @"
++                UPDATE captured_media
++                SET status = 'downloaded', local_path = @local_path, sha256 = @sha256, size = @size
++                WHERE peer_id = @peer_id AND msg_id = @msg_id;";
++            cmd.Parameters.AddWithValue("@peer_id", peerId);
++            cmd.Parameters.AddWithValue("@msg_id", msgId);
++            cmd.Parameters.AddWithValue("@local_path", localPath);
++            cmd.Parameters.AddWithValue("@sha256", sha256);
++            cmd.Parameters.AddWithValue("@size", size);
++            cmd.ExecuteNonQuery();
++        }
++        catch (SqliteException ex)
++        {
++            throw new MessageCacheException("Failed to update media downloaded.", ex);
++        }
++    }
++
++    public virtual void UpdateMediaSkipped(string peerId, long msgId)
++    {
++        try
++        {
++            using var conn = OpenConnection();
++            using var cmd = conn.CreateCommand();
++            cmd.CommandText = @"
++                UPDATE captured_media
++                SET status = 'skipped'
++                WHERE peer_id = @peer_id AND msg_id = @msg_id;";
++            cmd.Parameters.AddWithValue("@peer_id", peerId);
++            cmd.Parameters.AddWithValue("@msg_id", msgId);
++            cmd.ExecuteNonQuery();
++        }
++        catch (SqliteException ex)
++        {
++            throw new MessageCacheException("Failed to update media skipped.", ex);
++        }
++    }
++
++    public virtual void UpdateMediaFailed(string peerId, long msgId, int attempts, long? nextAttemptAt)
++    {
++        try
++        {
++            using var conn = OpenConnection();
++            using var cmd = conn.CreateCommand();
++            if (nextAttemptAt.HasValue)
++            {
++                cmd.CommandText = @"
++                    UPDATE captured_media
++                    SET status = 'pending', attempts = @attempts, next_attempt_at = @next_attempt_at
++                    WHERE peer_id = @peer_id AND msg_id = @msg_id;";
++                cmd.Parameters.AddWithValue("@next_attempt_at", nextAttemptAt.Value);
++            }
++            else
++            {
++                cmd.CommandText = @"
++                    UPDATE captured_media
++                    SET status = 'failed', attempts = @attempts, next_attempt_at = NULL
++                    WHERE peer_id = @peer_id AND msg_id = @msg_id;";
++            }
++            cmd.Parameters.AddWithValue("@peer_id", peerId);
++            cmd.Parameters.AddWithValue("@msg_id", msgId);
++            cmd.Parameters.AddWithValue("@attempts", attempts);
++            cmd.ExecuteNonQuery();
++        }
++        catch (SqliteException ex)
++        {
++            throw new MessageCacheException("Failed to update media failed.", ex);
++        }
++    }
++
++    public virtual void UpdateMediaUploaded(string peerId, long msgId)
++    {
++        try
++        {
++            using var conn = OpenConnection();
++            using var cmd = conn.CreateCommand();
++            cmd.CommandText = @"
++                UPDATE captured_media
++                SET status = 'uploaded'
++                WHERE peer_id = @peer_id AND msg_id = @msg_id;";
++            cmd.Parameters.AddWithValue("@peer_id", peerId);
++            cmd.Parameters.AddWithValue("@msg_id", msgId);
++            cmd.ExecuteNonQuery();
++        }
++        catch (SqliteException ex)
++        {
++            throw new MessageCacheException("Failed to update media uploaded.", ex);
++        }
++    }
++
++    private static CapturedMediaRow ReadCapturedMediaRow(SqliteDataReader reader)
++    {
++        return new CapturedMediaRow(
++            PeerId: reader.GetString(0),
++            MsgId: reader.GetInt64(1),
++            ChatId: reader.GetInt64(2),
++            MessageId: reader.GetInt64(3),
++            ContentType: reader.GetString(4),
++            Status: reader.GetString(5),
++            Attempts: reader.GetInt32(6),
++            NextAttemptAt: reader.IsDBNull(7) ? null : reader.GetInt64(7),
++            LocalPath: reader.IsDBNull(8) ? null : reader.GetString(8),
++            Sha256: reader.IsDBNull(9) ? null : reader.GetString(9),
++            Size: reader.IsDBNull(10) ? null : reader.GetInt64(10));
++    }
+ }
+ 
+ public record SyncedSettingRow(string Key, string Value, long OccurredAt, string RecordId);
++
++public record CapturedMediaRow(
++    string PeerId,
++    long MsgId,
++    long ChatId,
++    long MessageId,
++    string ContentType,
++    string Status,
++    int Attempts,
++    long? NextAttemptAt,
++    string? LocalPath,
++    string? Sha256,
++    long? Size);
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

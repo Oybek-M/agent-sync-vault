@@ -1,0 +1,88 @@
+
+The command exited with code 0.
+Output:
+
+Folder                        Size(GB)
+------                        --------
+Documents                        13.81
+Pictures                         13.49
+Downloads                        13.42
+.nuget                            1.67
+.cache                            1.36
+Videos                            1.32
+.vscode                           1.23
+.gemini                           0.88
+.workbuddy-ai                     0.71
+.antigravity                      0.64
+.claude                           0.61
+.antigravity-ide                  0.57
+agent-sync-vault                  0.55
+.rustup                           0.55
+.agent-browser                    0.41
+customizationMainFolder           0.28
+.workbuddy                        0.28
+Desktop                           0.22
+.openclaw-autoclaw                0.17
+.docker                           0.15
+go                                0.14
+.codex                            0.13
+OneDrive                          0.09
+.verdent                          0.07
+Music                             0.06
+.copilot                          0.06
+.local                            0.05
+.agents                           0.02
+platform-tools                    0.02
+.smartcity-deploy                 0.01
+node_modules                      0.01
+.claude-server-commander          0.01
+ansel                                0
+Apple                                0
+.zenflow                             0
+AntColonyProjects                    0
+3D Objects                           0
+.zenmap                              0
+Searches                             0
+Saved Games                          0
+SmartCity-KillSwitch-Secrets         0
+WorkBuddy AI                         0
+source                               0
+Postman                              0
+Favorites                            0
+Contacts                             0
+iCloudDrive                          0
+npm-cache                            0
+Links                                0
+.zencoder                            0
+.dotnet                              0
+.config                              0
+.claude-server-commander-logs        0
+.gitlab                              0
+.lemminx                             0
+.idlerc                              0
+.gk                                  0
+.arduinoIDE                          0
+.ant_colony                          0
+.android                             0
+.azure                               0
+.chocolatey                          0
+.chatgpt-copilot                     0
+.cagent                              0
+.LightBurn                           0
+.thumbnails                          0
+.templateengine                      0
+.stackhawk                           0
+.venv-html-to-docx                   0
+.workbuddy-key-fallback              0
+.vscode-shared                       0
+.VirtualBox                          0
+.oracle_jre_usage                    0
+.omniroute                           0
+.mcp-auth                            0
+.pdf-filler-profiles                 0
+.ssh                                 0
+.pm2                                 0
+.pdf-toolkit-files                   0
+
+
+

@@ -1,0 +1,54 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Worker.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -62,16 +62,7 @@
+         // konstruktor inyeksiyasi preflight'gacha xostni yiqitardi.
+         var client = _services.GetRequiredService<ITdClient>();
+ 
+-        var invisibilityTimeout = SessionInvisibility.ReadTimeout(_configuration, _logger);
+-        var invisibility = await SessionInvisibility.EnsureAsync(client, invisibilityTimeout, stoppingToken);
+-        if (!invisibility.Success)
+-        {
+-            _logger.LogError("Capture session invisibility verification failed: {Error}", invisibility.Error);
+-            Fail();
+-            return;
+-        }
+-
+-        // Set log verbosity level after invisibility (deliberate break n)
++        // Set log verbosity level before authorization
+         try
+         {
+             int logVerbosity = _configuration.GetValue<int?>("Capture:Tdlib:LogVerbosity") ?? 1;
+@@ -86,6 +86,30 @@
+             _logger.LogWarning("Failed to set TDLib log verbosity level: {ExceptionType}", ex.GetType().Name);
+         }
+ 
++        var authenticator = _services.GetRequiredService<TdAuthenticator>();
++        var gate = new AuthorizationGate(client, authenticator,
++            _services.GetService<ILogger<AuthorizationGate>>());
++
++        var outcome = await gate.RunAsync(TimeSpan.FromMinutes(2), stoppingToken);
++        if (!outcome.Ready)
++        {
++            _logger.LogError(
++                "Capture service is not authorized: {Message} Run it once with --login on the VPS.",
++                outcome.Message);
++
++            Fail();
++            return;
++        }
++
++        var invisibilityTimeout = SessionInvisibility.ReadTimeout(_configuration, _logger);
++        var invisibility = await SessionInvisibility.EnsureAsync(client, invisibilityTimeout, stoppingToken);
++        if (!invisibility.Success)
++        {
++            _logger.LogError("Capture session invisibility verification failed: {Error}", invisibility.Error);
++            Fail();
++            return;
++        }
++
+         _services.GetRequiredService<CustomSync.Capture.Media.MediaDownloader>().Start(stoppingToken);
+         _services.GetRequiredService<CustomSync.Capture.Maintenance.StorageMaintenance>().Start(stoppingToken);
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

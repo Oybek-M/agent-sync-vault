@@ -1,0 +1,32 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is up to date with 'origin/Oybek'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   PROGRESS.md
+	modified:   src/CustomSync.Api/Endpoints/DeviceEndpoints.cs
+	modified:   src/CustomSync.Capture/Capture/CaptureHandlerRegistration.cs
+	modified:   src/CustomSync.Capture/Maintenance/StorageMaintenance.cs
+	modified:   src/CustomSync.Capture/Sync/CaptureSyncHttpClient.cs
+	modified:   src/CustomSync.Capture/Sync/CaptureSyncRegistration.cs
+	modified:   src/CustomSync.Capture/Sync/CaptureSyncRunner.cs
+	modified:   src/CustomSync.Data/Migrations/SyncDbContextModelSnapshot.cs
+	modified:   src/CustomSync.Data/SyncDbContext.cs
+	modified:   src/CustomSync.Services/SettingsService.cs
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	src/CustomSync.Capture/Maintenance/ICaptureHealthReporter.cs
+	src/CustomSync.Capture/Sync/CaptureHealthReporter.cs
+	src/CustomSync.Data/Entities/DeviceHealthEntity.cs
+	src/CustomSync.Data/Migrations/20261002023636_AddDeviceHealth.Designer.cs
+	src/CustomSync.Data/Migrations/20261002023636_AddDeviceHealth.cs
+	tests/CustomSync.Tests/CaptureHealthReportingTests.cs
+	tests/CustomSync.Tests/DeviceHealthEndpointsTests.cs
+
+no changes added to commit (use "git add" and/or "git commit -a")
+

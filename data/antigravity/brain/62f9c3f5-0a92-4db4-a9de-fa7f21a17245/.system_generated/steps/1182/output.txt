@@ -1,0 +1,98 @@
+
+The command exited with code 0.
+Output:
+<truncated 75 lines>
+certificate-National-AI-Hackathon---Andijon.pdf                                     1.64
+CexExport - O'zbekiston B2B To'qimachilik Marketpleysi.pptx                         0.89
+ChatGPT Image Jun 18, 2026, 06_28_03 PM.png                                         1.94
+ChatGPT Image Jun 25, 2026, 05_52_37 PM.png                                         1.82
+ChatGPT Image Jun 25, 2026, 05_52_46 PM.png                                         1.76
+ChatGPT Image Jun 4, 2026, 10_06_22 AM.png                                          1.82
+com.symantec.applock_1.5.3.525-525_minAPI23(nodpi)_apkmirror.com.apk                5.13
+compressed_image_2.jpeg                                                             0.09
+CV_LeverX_Bekhzodbek_Dadaboev_EN.docx                                               0.05
+digital_city_students.xlsx                                                          0.02
+download.htm                                                                        1.56
+ec2-18-215-167-5.compute-1.amazonaws.com.rdp                                           0
+full-length-sat-paper-practice-test_-bundle-1.zip                                   5.95
+full-length-sat-paper-practice-test_-bundle-2.zip                                   5.53
+full-length-sat-paper-practice-test_-bundle-3.zip                                   9.62
+full-length-sat-paper-practice-test_-bundle-4.zip                                  11.74
+full-length-sat-paper-practice-test_-bundle-5.zip                                   5.61
+full-length-sat-paper-practice-test_-bundle-6.zip                                   4.96
+generic-sequence-generator.zip                                                      0.03
+Gumbaz_MFY_pasporti.docx                                                            0.03
+Identifikatsion raqam.pdf                                                           0.09
+IMG_3829.jpg                                                                        0.64
+Iqtisodiyot_va_moliya_vazirligi_Xizmatlar_sohasi_suhbat_savollari.docx              0.06
+Iqtisodiyot_va_moliya_vazirligi_Xizmatlar_sohasi_suhbat_savollari.pdf               0.09
+Jamg'arib boriladigan pensiya.pdf                                                   0.07
+JO'RABOYEVA MAVJUDAXON NOZIMJON QIZI 20923064080774.pdf                             0.04
+Magisk-v24.3.apk                                                                   10.37
+magisk_stub.apk                                                                     0.03
+MediaCreationTool_22H2.exe                                                         18.56
+MIROLIMOVA SARVINOZ TAG'DIRALI QIZI QAYD VARAQA.pdf                                 0.06
+MOHLAROY YO'LDASHOVA DILSHODBEK QIZI.pdf                                            0.26
+MUBINAXON ZAYNOBIDDINOVA ASATILLO QIZI.pdf                                          0.26
+MUXITDINOVA MASTURAXON RAVSHANBEK QIZI 2026 QAYD VARAQA 2026-07-11_14-42-22.pdf     0.06
+MUXITDINOVA MASTURAXON RAVSHANBEK QIZI 2026 QAYD VARAQA 2026-07-27_17-34-51.pdf     0.06
+MUXITDINOVA MASTURAXON RAVSHANBEK QIZI 2026 QAYD VARAQA 2026-07-31_17-29-44.pdf     0.06
+MUXITDINOVA MASTURAXON RAVSHANBEK QIZI 39741184144472.pdf                           0.04
+MUXITDINOVA MASTURAXON RAVSHANBEK QIZI QAYD VARAQA.pdf                              0.06
+MUXTORALIYEV OYBEK ULUG'BEK O'G'LI QAYD VARAQA.pdf                                  0.06
+Narkologiya.pdf                                                                     0.07
+NUSRATOVA DURDONA ZOYIRJON QIZI QAYD VARAQA.pdf                                     0.06
+Obsolete.pdf                                                                        0.25
+Orta_tibbiyot_xodimlari_uchun_savol_javoblar_101_200.docx                           0.05
+Orta_tibbiyot_xodimlari_uchun_savol_javoblar_1_100.docx                             0.05
+OYBEK MUXTORALIYEV ULUG'BEK O'G'LI.pdf                                              0.26
+Oybek_Mukhtaraliyev_CV (1).pdf                                                      0.03
+Oybek_Mukhtaraliyev_CV.docx                                                         0.03
+Oybek_Mukhtaraliyev_CV.pdf                                                          0.43
+Oybek_Mukhtaraliyev_CV_2026.pdf                                                     0.03
+passport.pdf                                                                        0.23
+platform-tools-latest-windows.zip                                                   7.67
+psiphon3.exe                                                                       10.79
+RO'ZIXON XAKIMOVA JO'RABEK QIZI.pdf                                                 0.26
+rufus-4.14.exe                                                                      1.91
+Ruhiy.pdf                                                                           0.07
+sat-practice-essays-and-score-explanations-digital.zip                              5.71
+Sertifikat.jpg                                                                      1.27
+Shaharga-Nazar.pdf                                                                  1.32
+Shaharga-Nazar.pptx                                                                 1.92
+SHAXOBIDINOV SHAMSHIDDIN NURIDDIN O'G'LI QAYD VARAQA.pdf                            0.06
+SinoMed_Andijon_hokimlik_taqdimoti.pptx                                              0.1
+SinoMed_Andijon_hokimlik_taqdimoti_1.pptx                                            0.1
+SinoMed_Andijon_hokimlik_taqdimoti_2.pptx                                            0.1
+SinoMed_Andijon_hokimlik_taqdimoti_3.pptx                                            0.1
+SinoMed_Andijon_hokimlik_taqdimoti_4.pptx                                            0.1
+Soliq_qomitasi_suhbat_savollari_1_qism.docx                                         0.05
+Soliq_qomitasi_suhbat_savollari_2_qism.docx                                         0.05
+Soliq_qomitasi_suhbat_savollari_3_qism.docx                                         0.05
+Soliq_qomitasi_suhbat_savollari_4_qism.docx                                         0.05
+Soliq_qomitasi_suhbat_savollari_5_qism.docx                                         0.04
+Soliq_qomitasi_suhbat_savollari_6_qism.docx                                         0.04
+Soliq_qomitasi_suhbat_savollari_7_qism.docx                                         0.04
+Soliq_qomitasi_suhbat_savollari_8_qism.docx                                         0.04
+Sudlanmaganlik.pdf                                                                  0.09
+TF677f5c66-2320-431a-b04f-e13165d80e78de28c20b_wac-07d9a01704ce.docx                0.05
+Tibbiy_jihoz_transport_va_insonparvarlik_yordami_suhbat_savollari.docx              0.05
+Tibbiy_yordamni_tashkillashtirish_sohasi_suhbat_savollari_1_100.docx                0.05
+TO'LQINOVA LAYLO JASURBEK QIZI QAYD VARAQA.pdf                                      0.06
+twrp-3.7.0_9-1-d2x.img.tar                                                          56.4
+USMONOVA MADINABONU RAXMATJONOVNA QAYD VARAQA.pdf                                   0.06
+Video by mercedesofindianapolis.mp4                                                 3.95
+XURSHIDAXON KARIMJONOVA QODIRALI QIZI.pdf                                           0.26
+Yashash joyi.pdf                                                                    0.09
+YO'LDASHOVA MOHLAROY DILSHODBEK QIZI QAYD VARAQA.pdf                                0.06
+zakovat muslima.docx                                                                0.31
+ZAYNOBIDDINOVA MUBINAXON ASATILLO QIZI QAYD VARAQA.pdf                              0.06
+ZULAYXO MAXSUDBEKOVA ELMUROD QIZI.pdf                                               0.26
+� � � ?�.pdf                                               0.25
+� � � ?�.pdf                                          0.25
+� � �?� �?�.pdf                                                  0.25
+� � � ?�.pdf                                                   0.25
+� � ?� ?�.pdf                                            0.25
+
+
+

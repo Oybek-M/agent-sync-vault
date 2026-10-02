@@ -1,0 +1,5 @@
+
+The command exited with code 1.
+Output:
+adb: error: failed to stat remote object '/data/data/com.termux/files/usr/bin/su': Permission denied
+

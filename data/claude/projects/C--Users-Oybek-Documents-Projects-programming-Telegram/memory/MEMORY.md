@@ -37,3 +37,8 @@
 - [PC merge 2026-09-21](project_pc_merge_20260921.md) — 3 ta CustomMod xotira bloki + 399352 xabar merge; arxiv C: dan E:\customizationMainFolder ga ko'chirildi
 - [PC sessiya tarixi junction](reference_pc_session_history_junction.md) — ilova C--Users-... nomidan o’qiydi, CLI D--This-PC-... ga yozadi; junction bilan birlashtirildi
 - [Telegram API credentials](reference_telegram_api_credentials.md) — api_id/api_hash qayerda (Desktop'dagi txt) va qachon kerak (configure, prepare'da emas)
+- [Adashgan rasm arxivi 2026-09-26](project_stray_photo_archive_20260926.md) — photoLoadDone ArchiveRoot ni chetlab o'tardi; hook o'chirildi (76ab3eddba), build kutilmoqda; 858 orfan fayl qoldi
+- [Kvota hisoblagichi 2026-09-26](project_quota_counter_20260926.md) — gUsedBytes faqat oshardi; ResyncFromDisk() + alertni resync'dan keyinga ko'chirish (2de92da355, 5e2ab33bb4), build kutilmoqda
+- [Build faqat laptopda](feedback_build_only_on_laptop.md) — 09-26 dan: PC faqat kod yozish uchun, barcha build'lar laptopda (out/ tayyor, Qt 6.11.1, inkremental yetarli)
+- [✅ Build 2026-09-26 partiyasi](project_build_20260926_batch.md) — 10 commit build+sinovdan o'tdi: sxema v17, kvota 10.6→5.25 GB, orfan hook yopildi; 7.2 s start = SOVUQ start, regressiya emas
+- [🔴 Inject oyna xatosi + A22](project_inject_window_bug_20260926.md) — Ildiz sabab zanjiri (mainView/_clientSideMessages/addCreatedOlderSlice). Tuzatish 9302f1e8a3 build o'tdi, LEKIN sinovda reinserted/window=0 — yo'l bosilmagan, qoldiq muammo A22 (docs/NEXT_TASKS.md)

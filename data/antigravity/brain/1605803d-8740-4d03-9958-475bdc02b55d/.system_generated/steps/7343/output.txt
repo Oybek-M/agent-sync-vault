@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                             Length
+--------                                             ------
+C:\Users\Oybek\.gemini\antigravity\test-vectors.json  13849
+
+
+

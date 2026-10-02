@@ -1,0 +1,66 @@
+
+The command exited with code 1.
+Output:
+On branch Oybek
+Your branch is up to date with 'origin/Oybek'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   src/CustomSync.Api/Endpoints/MediaEndpoints.cs
+	modified:   src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs
+	modified:   src/CustomSync.Capture/Capture/MessageCache.cs
+	modified:   src/CustomSync.Capture/Preflight/CapturePreflight.cs
+	modified:   src/CustomSync.Capture/Tdlib/TdRequestPolicy.cs
+	modified:   src/CustomSync.Services/MediaService.cs
+	modified:   src/CustomSync.Services/SyncService.cs
+	modified:   tests/CustomSync.Tests/CaptureCacheTests.cs
+	modified:   tests/CustomSync.Tests/CaptureInvisibilityTests.cs
+	modified:   tests/CustomSync.Tests/CapturePreflightTests.cs
+	modified:   tests/CustomSync.Tests/CaptureSyncPullTests.cs
+	modified:   tests/CustomSync.Tests/MediaEndpointsTests.cs
+	modified:   tests/CustomSync.Tests/MediaServiceTests.cs
+	modified:   tests/CustomSync.Tests/PaginationTests.cs
+	modified:   tests/CustomSync.Tests/PurgeSafetyTests.cs
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	src/CustomSync.Capture/Media/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+  CustomSync.Api -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\bin\Debug\net8.0\CustomSync.Api.dll
+  CustomSync.Capture -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\bin\Debug\net8.0\CustomSync.Capture.dll
+  CustomSync.Tests -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll
+Test run for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:02.99]     CustomSync.Tests.CaptureSyncTests.Test15_Migration_upgrades_v1_database_and_preserves_rows [FAIL]
+  Failed CustomSync.Tests.CaptureSyncTests.Test15_Migration_upgrades_v1_database_and_preserves_rows [281 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 3
+Actual:   4
+  Stack Trace:
+     at CustomSync.Tests.CaptureSyncTests.Test15_Migration_upgrades_v1_database_and_preserves_rows() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureSyncTests.cs:line 1014
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+[xUnit.net 00:00:04.73]     CustomSync.Tests.CaptureSyncVerificationTests.S05_A_database_from_before_pending_edits_upgrades_completely [FAIL]
+  Failed CustomSync.Tests.CaptureSyncVerificationTests.S05_A_database_from_before_pending_edits_upgrades_completely [289 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 3
+Actual:   4
+  Stack Trace:
+     at CustomSync.Tests.CaptureSyncVerificationTests.S05_A_database_from_before_pending_edits_upgrades_completely() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureSyncVerificationTests.cs:line 366
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Failed!  - Failed:     2, Passed:   380, Skipped:     0, Total:   382, Duration: 11 s - CustomSync.Tests.dll (net8.0)
+

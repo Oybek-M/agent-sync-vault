@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+b'uestSendAccessibilityEvent\x00\x14requestWindowFeature\x00\trequester\x00\x07require\x00\x0erequireNonNull\x00\x0frequireViewById\x00\x04res/\x00\x12reserved bit set: \x00\x05reset\x00\x13reset not supported\x00\rre'
+

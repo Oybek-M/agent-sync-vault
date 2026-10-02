@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+
+tests\CustomSync.Tests\CaptureSyncTests.cs:235:                INSERT INTO capture_outbox (kind, account_id, peer_id, 
+msg_id, occurred_at, observed_at, payload_json, created_at)
+tests\CustomSync.Tests\CaptureSyncTests.cs:301:                INSERT INTO capture_outbox (kind, account_id, peer_id, 
+msg_id, occurred_at, observed_at, payload_json, created_at)
+tests\CustomSync.Tests\CaptureSyncTests.cs:384:                    INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+tests\CustomSync.Tests\CaptureSyncTests.cs:472:                INSERT INTO capture_outbox (kind, account_id, peer_id, 
+msg_id, occurred_at, observed_at, payload_json, created_at)
+tests\CustomSync.Tests\CaptureSyncTests.cs:505:                    INSERT OR REPLACE INTO capture_outbox (kind, 
+account_id, peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+
+
+

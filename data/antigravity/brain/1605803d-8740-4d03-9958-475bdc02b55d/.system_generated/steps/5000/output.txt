@@ -1,0 +1,74 @@
+
+The command exited with code 1.
+Output:
+<truncated 123 lines>
+  git -C <tdesktop> show origin/Oybek:docs/sync-protocol/test-vectors.json > <repo tashqarisidagi fayl>
+  Stack Trace:
+     at CustomSync.Tests.TestVectors.Get(String section) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\TestVectors.cs:line 33
+   at CustomSync.Tests.CaptureKeyWrapTests.Test05_Wrong_passphrase_twice_right_on_third_try_fetches_wrap_once() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureKeyWrapTests.cs:line 286
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:00.76]     CustomSync.Tests.CaptureKeyWrapVerificationTests.K03_The_same_key_already_on_disk_is_left_untouched [FAIL]
+[xUnit.net 00:00:00.77]     CustomSync.Tests.CaptureKeyWrapTests.Test08_No_passphrase_wrap_exits_1_and_multiple_wraps_selects_chosen [FAIL]
+[xUnit.net 00:00:00.77]     CustomSync.Tests.CaptureKeyWrapTests.Test02_Fingerprint_vectors_and_key_wrap_case_fingerprints [FAIL]
+[xUnit.net 00:00:00.77]     CustomSync.Tests.CaptureKeyWrapTests.Test11_Existing_key_file_same_fp_not_rewritten_different_fp_confirms_replacement [FAIL]
+  Failed CustomSync.Tests.CaptureKeyWrapVerificationTests.K03_The_same_key_already_on_disk_is_left_untouched [6 ms]
+  Error Message:
+   System.InvalidOperationException : test-vectors.json da 'key_wrap' bo'limi yo'q: C:\TBuild\tdesktop\docs\sync-protocol\test-vectors.json
+Ehtimol shu kompyuterdagi tdesktop nusxasi eskirgan. U repo'ga bu sessiyadan tegilmaydi; uning o'z sessiyasida yangilang yoki CUSTOMSYNC_TEST_VECTORS ga yangi nusxani bering:
+  git -C <tdesktop> show origin/Oybek:docs/sync-protocol/test-vectors.json > <repo tashqarisidagi fayl>
+  Stack Trace:
+     at CustomSync.Tests.TestVectors.Get(String section) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\TestVectors.cs:line 33
+   at CustomSync.Tests.CaptureKeyWrapVerificationTests.Case(Int32 i) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureKeyWrapVerificationTests.cs:line 37
+   at CustomSync.Tests.CaptureKeyWrapVerificationTests.K03_The_same_key_already_on_disk_is_left_untouched() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureKeyWrapVerificationTests.cs:line 130
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureKeyWrapTests.Test08_No_passphrase_wrap_exits_1_and_multiple_wraps_selects_chosen [11 ms]
+  Error Message:
+   System.InvalidOperationException : test-vectors.json da 'key_wrap' bo'limi yo'q: C:\TBuild\tdesktop\docs\sync-protocol\test-vectors.json
+Ehtimol shu kompyuterdagi tdesktop nusxasi eskirgan. U repo'ga bu sessiyadan tegilmaydi; uning o'z sessiyasida yangilang yoki CUSTOMSYNC_TEST_VECTORS ga yangi nusxani bering:
+  git -C <tdesktop> show origin/Oybek:docs/sync-protocol/test-vectors.json > <repo tashqarisidagi fayl>
+  Stack Trace:
+     at CustomSync.Tests.TestVectors.Get(String section) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\TestVectors.cs:line 33
+   at CustomSync.Tests.CaptureKeyWrapTests.Test08_No_passphrase_wrap_exits_1_and_multiple_wraps_selects_chosen() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureKeyWrapTests.cs:line 581
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureKeyWrapTests.Test02_Fingerprint_vectors_and_key_wrap_case_fingerprints [< 1 ms]
+  Error Message:
+   System.InvalidOperationException : test-vectors.json da 'fingerprint' bo'limi yo'q: C:\TBuild\tdesktop\docs\sync-protocol\test-vectors.json
+Ehtimol shu kompyuterdagi tdesktop nusxasi eskirgan. U repo'ga bu sessiyadan tegilmaydi; uning o'z sessiyasida yangilang yoki CUSTOMSYNC_TEST_VECTORS ga yangi nusxani bering:
+  git -C <tdesktop> show origin/Oybek:docs/sync-protocol/test-vectors.json > <repo tashqarisidagi fayl>
+  Stack Trace:
+     at CustomSync.Tests.TestVectors.Get(String section) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\TestVectors.cs:line 33
+   at CustomSync.Tests.CaptureKeyWrapTests.Test02_Fingerprint_vectors_and_key_wrap_case_fingerprints() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureKeyWrapTests.cs:line 118
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.CaptureKeyWrapTests.Test11_Existing_key_file_same_fp_not_rewritten_different_fp_confirms_replacement [3 ms]
+  Error Message:
+   System.InvalidOperationException : test-vectors.json da 'key_wrap' bo'limi yo'q: C:\TBuild\tdesktop\docs\sync-protocol\test-vectors.json
+Ehtimol shu kompyuterdagi tdesktop nusxasi eskirgan. U repo'ga bu sessiyadan tegilmaydi; uning o'z sessiyasida yangilang yoki CUSTOMSYNC_TEST_VECTORS ga yangi nusxani bering:
+  git -C <tdesktop> show origin/Oybek:docs/sync-protocol/test-vectors.json > <repo tashqarisidagi fayl>
+  Stack Trace:
+     at CustomSync.Tests.TestVectors.Get(String section) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\TestVectors.cs:line 33
+   at CustomSync.Tests.CaptureKeyWrapTests.Test11_Existing_key_file_same_fp_not_rewritten_different_fp_confirms_replacement() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureKeyWrapTests.cs:line 761
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:01.03]     CustomSync.Tests.CaptureActivityTests.Test15b_Discriminator_matches_every_protocol_vector [FAIL]
+  Failed CustomSync.Tests.CaptureActivityTests.Test15b_Discriminator_matches_every_protocol_vector [< 1 ms]
+  Error Message:
+   System.InvalidOperationException : test-vectors.json da 'discriminator' bo'limi yo'q: C:\TBuild\tdesktop\docs\sync-protocol\test-vectors.json
+Ehtimol shu kompyuterdagi tdesktop nusxasi eskirgan. U repo'ga bu sessiyadan tegilmaydi; uning o'z sessiyasida yangilang yoki CUSTOMSYNC_TEST_VECTORS ga yangi nusxani bering:
+  git -C <tdesktop> show origin/Oybek:docs/sync-protocol/test-vectors.json > <repo tashqarisidagi fayl>
+  Stack Trace:
+     at CustomSync.Tests.TestVectors.Get(String section) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\TestVectors.cs:line 33
+   at CustomSync.Tests.CaptureActivityTests.Test15b_Discriminator_matches_every_protocol_vector() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureActivityTests.cs:line 807
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+[xUnit.net 00:00:02.37]     CustomSync.Tests.CaptureSyncTests.Test05_Outbox_row_to_sync_record_matches_vectors [FAIL]
+  Failed CustomSync.Tests.CaptureSyncTests.Test05_Outbox_row_to_sync_record_matches_vectors [3 ms]
+  Error Message:
+   System.InvalidOperationException : Operation is not valid due to the current state of the object.
+  Stack Trace:
+     at System.Text.Json.JsonElement.GetRawText()
+   at CustomSync.Tests.CaptureSyncTests.Test05_Outbox_row_to_sync_record_matches_vectors() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureSyncTests.cs:line 211
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Failed!  - Failed:    17, Passed:   339, Skipped:     0, Total:   356, Duration: 9 s - CustomSync.Tests.dll (net8.0)
+

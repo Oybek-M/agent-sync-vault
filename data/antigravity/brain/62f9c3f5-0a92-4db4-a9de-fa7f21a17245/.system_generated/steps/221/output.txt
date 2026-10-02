@@ -1,0 +1,5 @@
+
+The command exited with code 1.
+Output:
+bsdtar 3.5.2 - libarchive 3.5.2 zlib/1.2.5.f-ipp 
+

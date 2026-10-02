@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+
+Folder    Size(GB)
+------    --------
+medias        10.3
+db            0.94
+backups       0.05
+config           0
+bombmedia        0
+
+
+

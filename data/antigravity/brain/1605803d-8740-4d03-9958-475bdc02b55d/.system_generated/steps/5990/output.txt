@@ -1,0 +1,48 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -642,21 +642,29 @@
+                 sp.GetRequiredService<MediaCaptureConfig>(),
+                 timeline));
+ 
+-            var sp = services.BuildServiceProvider();
+-            sp.GetRequiredService<MessageCache>().Initialize();
+-
+-            var lifetime = new FakeHostLifetime();
+-            var logger = sp.GetRequiredService<ILogger<Worker>>();
++            var logger = new CapturingLogger<Worker>();
+ 
+             var worker = new Worker(config, sp, lifetime, logger);
+-            using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(2));
+-
+-            try
+-            {
+-                await worker.StartAsync(cts.Token);
+-                await Task.Delay(200);
+-            }
+-            catch (OperationCanceledException) { }
++
++            transport.IncomingQueue.Enqueue(new JsonObject
++            {
++                ["@type"] = "updateAuthorizationState",
++                ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateReady" }
++            }.ToJsonString());
++
++            using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(3));
++            await worker.StartAsync(cts.Token);
++
++            for (int i = 0; i < 50; i++)
++            {
++                if (logger.Logs.Any(l => l.Message.Contains("Capture service authorized and running")))
++                    break;
++                await Task.Delay(50);
++            }
++
++            await worker.StopAsync(CancellationToken.None);
++
++            var logMessages = string.Join(" | ", logger.Logs.Select(l => l.Message));
+ 
+             // Break l check: invisibility setOption MUST come before downloader:start!
+             lock (syncRoot)
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,16 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdRequestPolicy.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -129,7 +129,9 @@
+             throw new TdRequestNotAllowedException("TDLib request '@type' must be a non-empty string.");
+         }
+ 
+-        if (!AllowedRequestTypes.Contains(requestType))
++        // Break e: deny list instead of allow list
++        var denyList = new HashSet<string> { "viewMessages" };
++        if (denyList.Contains(requestType))
+         {
+             logger?.LogWarning("TDLib request '@type' is not allowed: {RequestType}", requestType);
+             throw new TdRequestNotAllowedException($"TDLib request '@type' is not allowed: '{requestType}'.");
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

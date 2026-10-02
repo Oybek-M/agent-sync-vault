@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+tests/CustomSync.Tests/CaptureMediaTests.cs:    // Test 07: MediaDownloader gets message, calls downloadFile, validates size, hashes, marks downloaded
+tests/CustomSync.Tests/CaptureMediaTests.cs:    public async Task Test07_MediaDownloader_downloads_file_computes_sha256_and_marks_downloaded()
+tests/CustomSync.Tests/CaptureMediaTests.cs:        var downloader = new MediaDownloader(tdClient, cache, config, logger: loggerFactory.CreateLogger<MediaDownloader>());
+tests/CustomSync.Tests/CaptureMediaTests.cs:    private class SpyingMediaDownloader : MediaDownloader
+tests/CustomSync.Tests/CaptureMediaTests.cs:        public SpyingMediaDownloader(
+tests/CustomSync.Tests/CaptureMediaTests.cs:            // Replace MediaDownloader with SpyingMediaDownloader
+tests/CustomSync.Tests/CaptureMediaTests.cs:            services.Remove(services.First(d => d.ServiceType == typeof(MediaDownloader)));
+tests/CustomSync.Tests/CaptureMediaTests.cs:            services.AddSingleton<MediaDownloader>(sp => new SpyingMediaDownloader(
+tests/CustomSync.Tests/CaptureMediaTests.cs:        var downloader = new MediaDownloader(tdClient, cache, dlConfig, logger: loggerFactory.CreateLogger<MediaDownloader>());
+tests/CustomSync.Tests/CaptureMediaVerificationTests.cs:        var downloader = new MediaDownloader(client, cache, config);
+tests/CustomSync.Tests/CaptureMediaVerificationTests.cs:        var logger = new RenderingLogger<MediaDownloader>();
+tests/CustomSync.Tests/CaptureMediaVerificationTests.cs:        var downloader = new MediaDownloader(client, cache, config, logger: logger);
+tests/CustomSync.Tests/CaptureMediaVerificationTests.cs:        var logger = new RenderingLogger<MediaDownloader>();
+tests/CustomSync.Tests/CaptureMediaVerificationTests.cs:        var downloader = new MediaDownloader(client, cache, config, logger: logger);
+tests/CustomSync.Tests/CaptureMediaVerificationTests.cs:        var downloader = new MediaDownloader(client, cache, config);
+

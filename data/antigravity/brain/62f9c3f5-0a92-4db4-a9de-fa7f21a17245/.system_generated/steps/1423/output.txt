@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+-rwx------ 1 u0_a474 u0_a474 1051 2026-09-18 00:17 /data/data/com.termux/files/usr/bin/su
+

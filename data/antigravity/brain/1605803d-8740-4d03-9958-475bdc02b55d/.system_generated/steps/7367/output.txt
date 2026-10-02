@@ -1,0 +1,86 @@
+
+The command exited with code 0.
+Output:
+
+  PROGRESS.md:13:| | |
+  PROGRESS.md:14:|---|---|
+> PROGRESS.md:15:| **Oxirgi tekshirib qabul qilingan** | **Plan 05 Task 9a** — capture diski: media ombori, retention, 
+TDLib `optimizeStorage`, systemd unit (`c07ae35` + tekshiruv tuzatishi `a4d74a4`) |
+> PROGRESS.md:16:| **Keyingi bajariladigan** | **Plan 05 Task 9b** (health hisobot backend'ga) — prompt TAYYOR: 
+`docs/05-task9b-prompt.md` (2026-10-02 da 9a ning haqiqiy kodiga moslandi) — Gemini'ga berish mumkin |
+  PROGRESS.md:17:| Undan keyin | Task 10, `photo` maydoni, sessiya himoyasi vazifasi |
+  PROGRESS.md:18:| 🔴 DEPLOY TO'XTATILGAN | VPS 2026-09 da buzilgan (miner). Birgalikdagi to'liq xavfsizlik auditisiz 
+VPS'ga hech narsa deploy qilinmaydi va ishga tushirilmaydi — pastdagi "Deploy oldidan xavfsizlik auditi" bo'limi |
+  PROGRESS.md:23:| ⚠️ Laptop muhiti (2026-10-01) | Laptop'dagi tdesktop nusxasi `origin` dan 18 commit orqada, ya'ni 
+`test-vectors.json` da `key_wrap`/`fingerprint`/`discriminator` yo'q va 17 test yiqiladi (kod emas). tdesktop'ga bu 
+sessiyadan tegilmaydi: `git -C C:\TBuild\tdesktop show origin/Oybek:docs/sync-protocol/test-vectors.json > <repo 
+tashqarisi>` va `CUSTOMSYNC_TEST_VECTORS` — shunda hammasi o'tadi. Doimiy yechim: tdesktop o'z sessiyasida pull 
+qilinsin. Eski test yurishlari qoldirgan papkalar (repo'ga aloqasiz, egasi o'chirishi mumkin): 
+`C:\var\lib\customsync-capture` (`message-cache.db` 2026-09-26, bo'sh `media` 2026-10-02) va 
+`C:\var\lib\customsync\media` (server testlari hali ham yozadi — §5) |
+  PROGRESS.md:24:
+> PROGRESS.md:25:2026-10-02 (tun, laptop): Task 9a (Gemini, `c07ae35`) tekshirilib qabul
+  PROGRESS.md:26:qilindi — 7 nuqson (eng og'iri: retention production'da yuklangan
+  PROGRESS.md:27:media'ni o'chirilishini kutmay 10 daqiqa ichida yo'q qilardi — xabar
+  PROGRESS.md:436:Tuzatishdan keyin 14/14 ushlanadi. 317/317 x3.
+  PROGRESS.md:437:
+> PROGRESS.md:438:### Plan 05 Task 9a tekshiruvi (2026-10-02, laptop) — qanday qabul qilindi
+  PROGRESS.md:439:
+  PROGRESS.md:440:Testlar mustaqil yurgizildi: 461/461 (delegate) uch marta; tuzatishlardan
+  PROGRESS.md:1009:---
+  PROGRESS.md:1010:
+> PROGRESS.md:1011:## 2. 🔴 KEYINGI QADAM — plan 05 Task 9b (health hisobot backend'ga)
+  PROGRESS.md:1012:
+  PROGRESS.md:1013:Prompt: `docs/05-task9b-prompt.md` (2026-10-01 yozilgan, 2026-10-02 da
+  PROGRESS.md:1025:protokoli emas) haqida bir qator.
+  PROGRESS.md:1026:
+> PROGRESS.md:1027:### Oldingi qadam tarixi — plan 05 Task 9a (capture diski)
+  PROGRESS.md:1028:
+  PROGRESS.md:1029:Prompt: `docs/05-task9a-prompt.md`. Task 9 ikkiga bo'lindi: plan'ning uch qismi
+  PROGRESS.md:1068:  qattiqlashtirish; `MemoryDenyWriteExecute` taqiqlangan (.NET JIT).
+  PROGRESS.md:1069:
+> PROGRESS.md:1070:Tekshiruv natijasi — §1 "Plan 05 Task 9a tekshiruvi"; ochiq qolganlar —
+  PROGRESS.md:1071:§8 band 40.
+  PROGRESS.md:1072:
+  PROGRESS.md:1537:    - **Plandan ongli chetlashishlar**: (1) kech yuklash — plan "yuklangan fayl shifrlanib 
+yuboriladi" deydi, lekin havolasiz blob boshqa qurilmalarga ko'rinmaydi va hech qachon tozalanmaydi (`orphaned_at` 
+faqat purge'da), shuning uchun blob faqat `deleted` yozuv havola qilganda yuklanadi; (2) `media_index` yozuvlari 
+yuborilmaydi — maydon qiymatlari tdesktop bilan kelishilmagan, yozuvlar serverda abadiy; havola — yozuvning `media` 
+massivi; (3) plan'dagi `capture.download_media`/`media_peer_list`/`media_max_bytes` o'rniga `Capture:Media:*` (capture 
+`server_settings` ni o'qimaydi); (4) `MaxBytes` ≤ 25 MiB — API Kestrel'ning ~28.6 MB chegarasi (§5).
+  PROGRESS.md:1538:
+> PROGRESS.md:1539:40. **Capture diski: media ombori, retention, TDLib tozalash va systemd unit (Plan 05 Task 9a, 
+`c07ae35` + `a4d74a4`)** —
+  PROGRESS.md:1540:    - **Media ombori** (`Media/MediaStore.cs`): `Capture:Media:StorageDirectory` (standart 
+`/var/lib/customsync-capture/media`, Linux'da 0700, fayllar 0600). Yuklangan fayl TDLib keshidan 
+`<peer_id>-<msg_id>.bin` nomi bilan o'z `FileStream` imiz orqali nusxalanadi (`File.Copy` emas — u manbaning eski 
+vaqtini olib o'tib, yangi nusxani yetim tozalashga "eski" qilib ko'rsatardi); xesh va hajm nusxadan, `MaxBytes` dan 
+oshsa `.part` o'chiriladi va media `skipped`; diskka flush, keyin rename. Sabab: `optimizeStorage` TDLib keshini 
+tozalaydi — kutilayotgan o'chirishning media'si u yerda yashay olmaydi. `IsManaged` — faqat ombor papkasining bevosita 
+farzandi va qat'iy nom naqshi (oxiridagi `/` olib tashlanadi).
+  PROGRESS.md:1541:    - **Disk himoyasi** (yuklovchida, har TDLib so'rovidan oldin): bo'sh joy − qator hajmi < 
+`Capture:Storage:MinFreeBytes` yoki `downloaded` hajmlar + qator > `Capture:Media:MaxTotalBytes` → TDLib'ga 
+tegilmaydi, qator 300 s ga kechiktiriladi, urinish sarflanmaydi, ogohlantirish 10 daqiqada ≤ 1. Bo'sh joy noma'lum 
+bo'lsa — to'xtatmaydi, bir marta ogohlantiradi. `IDiskSpaceProbe` → `SystemDiskSpaceProbe` (`DriveInfo`, eng yaqin 
+mavjud ota papka); `MediaDownloader` ning har konstruktori ombor va o'lchagichni talab qiladi.
+  PROGRESS.md:1547:    - **systemd unit** `deploy/customsync-capture.service` — plan'dagidan chetlashishlar: alohida 
+`customsync-capture` foydalanuvchisi (API internetga ochiq, capture'da Telegram sessiyasi va master kalit — "Deploy 
+oldidan xavfsizlik auditi"); `DOTNET_ENVIRONMENT` (generic host `ASPNETCORE_ENVIRONMENT` ni o'qimaydi — plan'dagi 
+qator hech narsa qilmasdi); `customsync.service` ga bog'liqlik yo'q (capture boshqa xostda bo'lishi mumkin, API bilan 
+HTTPS orqali); `StateDirectory=customsync-capture` (0700); qo'shimcha qattiqlashtirish (`ProtectSystem=strict` + 
+`ReadWritePaths`, `PrivateDevices`, `RestrictAddressFamilies`, `RestrictSUIDSGID`, `LockPersonality`, bo'sh 
+`CapabilityBoundingSet`); `MemoryDenyWriteExecute` taqiqlangan (.NET JIT), `Type=exec`. Hali hech qachon ishga 
+tushirilmagan — audit ro'yxatida.
+  PROGRESS.md:1548:    - **Ochiq qolganlar**: TDLib'ning o'z xabar bazasi (`use_message_database = true`) faqat 
+o'lchanadi, chegaralanmaydi; byudjet to'lganda eski media siqib chiqarilmaydi (yuklash to'xtaydi); ombor yo'li 
+o'zgartirilsa eski papkadagi fayllar "ombordan tashqarida" bo'lib qoladi va hech qachon o'chirilmaydi (qo'lda 
+tozalanadi); disk himoyasi har tekshiruvda bitta faylgacha (≤ `MaxBytes`) oshib ketishga yo'l qo'yadi, TDLib'ning o'z 
+nusxasi esa `optimizeStorage` gacha diskda turadi; `optimizeStorage` yuklanayotgan faylga tegishi mumkinmi — TDLib 
+hujjatida yo'q (himoya: `immunity_delay ≥ 2 × DownloadTimeoutSeconds`).
+> PROGRESS.md:1549:    - Delegate 42 test yozgan (jami 461); tekshiruv — §1 "Plan 05 Task 9a tekshiruvi" (7 nuqson, 7 
+test bo'shlig'i, jami 493).
+  PROGRESS.md:1550:
+  PROGRESS.md:1551:---
+
+
+

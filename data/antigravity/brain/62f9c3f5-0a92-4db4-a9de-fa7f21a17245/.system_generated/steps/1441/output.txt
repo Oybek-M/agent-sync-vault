@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+C:\Users\Oybek\open-magisk: 1 file pushed, 0 skipped. 1.2 MB/s (343 bytes in 0.000s)
+C:\Users\Oybek\hide-magisk: 1 file pushed, 0 skipped. 0.5 MB/s (157 bytes in 0.000s)
+C:\Users\Oybek\unhide-magisk: 1 file pushed, 0 skipped. 0.4 MB/s (159 bytes in 0.000s)
+

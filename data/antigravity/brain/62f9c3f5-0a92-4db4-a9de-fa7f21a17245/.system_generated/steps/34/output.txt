@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+
+type             snippet                                                                                               
+----             -------                                                                                               
+GENERIC          Created At: 2026-09-05T17:00:47+05:00...                                                              
+PLANNER_RESPONSE                                                                                                       
+SYSTEM_MESSAGE   The following is a <SYSTEM_MESSAGE> not actually sent by the user. It is provided by the system as ...
+PLANNER_RESPONSE                                                                                                       
+GENERIC          Created At: 2026-09-05T17:00:56+05:00...                                                              
+PLANNER_RESPONSE                                                                                                       
+GENERIC          Created At: 2026-09-05T17:02:07+05:00...                                                              
+PLANNER_RESPONSE                                                                                                       
+
+
+

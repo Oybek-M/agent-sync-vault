@@ -1,0 +1,10 @@
+
+The command exited with code 1.
+Output:
+MSBUILD : error MSB1001: Unknown switch.
+    Full command line: 'C:\Program Files\dotnet\sdk\8.0.405\MSBuild.dll -maxcpucount -verbosity:m -nologo -restore -target:VSTest -nodereuse:false -nologo -property:VSTestTestCaseFilter="FullyQualifiedName~Test01_PostHealth_valid_token_stores_row_and_uses_server_now" --no-incremental -property:VSTestArtifactsProcessingMode=collect -property:VSTestSessionCorrelationId=31356_ff4e7777-f00d-4cae-b98c-449cbeb29e9e -distributedlogger:Microsoft.DotNet.Tools.MSBuild.MSBuildLogger,C:\Program Files\dotnet\sdk\8.0.405\dotnet.dll*Microsoft.DotNet.Tools.MSBuild.MSBuildForwardingLogger,C:\Program Files\dotnet\sdk\8.0.405\dotnet.dll'
+  Switches appended by response files:
+Switch: --no-incremental
+
+For switch syntax, type "MSBuild -help"
+

@@ -1,0 +1,21 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-6990
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-6990.log
+Log output:
+<truncated 128 lines>
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test05_PostHealth_body_larger_than_4096_bytes_returns_413() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 201
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test08_GetHealth_with_device_role_token_returns_403 [6 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: Forbidden
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test08_GetHealth_with_device_role_token_returns_403() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 313
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:    14, Passed:     1, Skipped:     0, Total:    15, Duration: 1 s - CustomSync.Tests.dll (net8.0)
+
+Last progress: 3s ago

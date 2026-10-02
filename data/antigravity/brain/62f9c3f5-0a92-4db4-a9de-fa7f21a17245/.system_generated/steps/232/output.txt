@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+
+
+
+Command Line Error:
+The command must be specified
+

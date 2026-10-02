@@ -1,0 +1,17 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4720
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4720.log
+Log output:
+<truncated 130 lines>
+CaptureCacheTests.Test10_Two_parallel_Puts_for_same_message_exactly_one_reports_preexisting_row [1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Capture.MessageCache.Initialize() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs:line 11
+   at CustomSync.Tests.CaptureCacheTests.Test10_Two_parallel_Puts_for_same_message_exactly_one_reports_preexisting_row() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 281
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Failed!  - Failed:    13, Passed:     0, Skipped:     0, Total:    13, Duration: 92 ms - CustomSync.Tests.dll (net8.0)
+
+Last progress: 2s ago

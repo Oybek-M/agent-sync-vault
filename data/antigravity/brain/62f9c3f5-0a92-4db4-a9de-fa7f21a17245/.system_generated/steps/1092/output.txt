@@ -1,0 +1,30 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part1.rar                           
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part1.rar                           
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part2.rar                           
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part2.rar                           
+C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_recovery_stock_fix.tar                                                   
+C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_recovery_stock_fix.tar                                                   
+C:\Users\Oybek\Pictures\customizationMainFolder\db\actioned_messages.db                                                
+C:\Users\Oybek\Downloads\twrp-3.7.0_9-1-d2x.img.tar                                                                    
+C:\Users\Oybek\Downloads\twrp-3.7.0_9-1-d2x.img.tar                                                                    
+C:\Users\Oybek\.gemini\antigravity\conversations\673b3ebd-44a2-4a3a-8df9-b5185b981289.db                               
+C:\Users\Oybek\.gemini\antigravity\conversations\fce6c504-62c7-4074-adc0-885863f051b5.db                               
+C:\Users\Oybek\.claude\projects\C--Users-Oybek-Documents-Projects-programming-Telegram\25c9aa91-ce37-4b89-8936-66cf1...
+C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_stock_fix.tar                                                            
+C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_stock_fix.tar                                                            
+C:\Users\Oybek\Pictures\customizationMainFolder\backups\CustomModBackup_20260926_002820.zip                            
+C:\Users\Oybek\.gemini\antigravity\conversations\62f9c3f5-0a92-4db4-a9de-fa7f21a17245.db                               
+C:\Users\Oybek\.gemini\antigravity\bin\webm_encoder.exe                                                                
+C:\Users\Oybek\.claude\projects\C--Users-Oybek-Documents-Projects-programming-DC-SmartCity\4d6c8266-511c-44a0-87f7-a...
+C:\Users\Oybek\.claude\projects\C--Users-Oybek-Documents-Projects-programming-Telegram-customsync-server\b3204be4-1b...
+C:\Users\Oybek\Downloads\Magisk-v24.3.apk                                                                              
+C:\Users\Oybek\Downloads\Magisk-v24.3.apk                                                                              
+
+
+

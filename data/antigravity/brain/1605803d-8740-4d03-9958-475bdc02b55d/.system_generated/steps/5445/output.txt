@@ -1,0 +1,109 @@
+
+The command exited with code 0.
+Output:
+<truncated 236 lines>
+tests\CustomSync.Tests\PurgeSafetyTests.cs:869:    public async Task 
+Test_K2_Sweep_orphaned_media_atomic_not_exists_check()
+tests\CustomSync.Tests\PurgeSafetyTests.cs:872:        var mediaRoot = Path.Combine(_tempDir, "media");
+tests\CustomSync.Tests\PurgeSafetyTests.cs:875:        var (blob, path) = MakeMediaBlob(mediaRoot, 
+DateTime.UtcNow.AddDays(-60), orphanedAt: DateTime.UtcNow.AddHours(-25));
+tests\CustomSync.Tests\PurgeSafetyTests.cs:876:        db.MediaBlobs.Add(blob);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:882:        db.RecordMedia.Add(new RecordMediaEntity { RecordId = 
+activeRec.RecordId, Hash = blob.Hash });
+tests\CustomSync.Tests\PurgeSafetyTests.cs:885:        var mediaService = new MediaService(db, mediaRoot);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:888:        var purge = new PurgeService(db, settingsService, mediaService, 
+auditService, []);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:891:        var deletedBlobs = await 
+purge.SweepOrphanedMediaAsync(DateTime.UtcNow);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:895:        var stillBlob = await db.MediaBlobs.FirstOrDefaultAsync(b => 
+b.Hash == blob.Hash);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:904:        var mediaRoot = Path.Combine(_tempDir, "media");
+tests\CustomSync.Tests\PurgeSafetyTests.cs:906:        // 6 ta himoyalangan eski yozuv (received_at: 70 kun oldin) - 
+bular media'ga ega
+tests\CustomSync.Tests\PurgeSafetyTests.cs:914:            var (blob, _) = MakeMediaBlob(mediaRoot, 
+DateTime.UtcNow.AddDays(-70));
+tests\CustomSync.Tests\PurgeSafetyTests.cs:915:            db.MediaBlobs.Add(blob);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:916:            db.RecordMedia.Add(new RecordMediaEntity { RecordId = 
+pr.RecordId, Hash = blob.Hash });
+tests\CustomSync.Tests\PurgeSafetyTests.cs:919:        // 1 ta yaroqli yangiroq yozuv (received_at: 50 kun oldin) - 
+media'siz
+tests\CustomSync.Tests\PurgeSafetyTests.cs:923:        // Media'li yozuvlar uchun never_delete (priority 100)
+tests\CustomSync.Tests\PurgeSafetyTests.cs:927:            Name = "Protect Media on Peer",
+tests\CustomSync.Tests\PurgeSafetyTests.cs:930:            MediaOnly = true,
+tests\CustomSync.Tests\PurgeSafetyTests.cs:952:        var mediaService = new MediaService(db, mediaRoot);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:955:        var purge = new PurgeService(db, settingsService, mediaService, 
+auditService, []);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:959:            // limit = 5 (eng eski 6 ta nomzod protected media'ga 
+tegishli)
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1015:        var mediaRoot = Path.Combine(_tempDir, "media");
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1016:        var mediaService = new MediaService(db, mediaRoot);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1020:        var purge = new PurgeService(db, settingsService, 
+mediaService, auditService, [target]);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1034:    public async Task 
+Test_T2_Archive_includes_referenced_media_blobs_and_counts_missing()
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1041:        var mediaRoot = Path.Combine(_tempDir, "media");
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1044:        var (blob1, path1) = MakeMediaBlob(mediaRoot, 
+DateTime.UtcNow.AddDays(-60));
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1045:        db.MediaBlobs.Add(blob1);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1046:        db.RecordMedia.Add(new RecordMediaEntity { RecordId = 
+record.RecordId, Hash = blob1.Hash });
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1048:        // 2. Diskda MAVJUD BO'LMAGAN blob (missing media)
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1050:        var missingBlob = new MediaBlobEntity
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1055:            StoragePath = Path.Combine(mediaRoot, "non_existent_file"),
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1059:        db.MediaBlobs.Add(missingBlob);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1060:        db.RecordMedia.Add(new RecordMediaEntity { RecordId = 
+record.RecordId, Hash = missingHash });
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1065:            Name = "T2 Media Archive Policy",
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1078:        var mediaService = new MediaService(db, mediaRoot);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1082:        var purge = new PurgeService(db, settingsService, 
+mediaService, auditService, [target]);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1089:        Assert.Equal(1, result.MissingMedia); // Diskda yo'q blob 
+MissingMedia = 1
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1095:        var (manifest, syncRecords, mediaBytes) = await 
+CmxReader.ReadAsync(archiveStream, readMedia: true);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1099:        Assert.True(mediaBytes.ContainsKey(blob1.Hash), "Mavjud media 
+blob arxiv ichida bo'lishi shart!");
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1101:        Assert.Equal(diskBytes, mediaBytes[blob1.Hash]);
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1103:        // RecordMedia dagi MediaRef.Size va Nonce media_blobs dan 
+to'g'ri olingan
+tests\CustomSync.Tests\PurgeSafetyTests.cs:1104:        var ref1 = syncRecords[0].Media.FirstOrDefault(m => m.Hash == 
+blob1.Hash);
+tests\CustomSync.Tests\RecordIdTests.cs:60:        var negative = RecordId.Compute("media_index", "acc1", "a3f9c2", 
+-42, 1753800000);
+tests\CustomSync.Tests\RecordIdTests.cs:61:        var positive = RecordId.Compute("media_index", "acc1", "a3f9c2", 
+42, 1753800000);
+tests\CustomSync.Tests\ReleaseUploadTests.cs:102:        chunk1Content.Headers.ContentType = new 
+MediaTypeHeaderValue("application/octet-stream");
+tests\CustomSync.Tests\ReleaseUploadTests.cs:119:        chunk2Content.Headers.ContentType = new 
+MediaTypeHeaderValue("application/octet-stream");
+tests\CustomSync.Tests\ReleaseUploadTests.cs:180:        chunkContent.Headers.ContentType = new 
+MediaTypeHeaderValue("application/octet-stream");
+tests\CustomSync.Tests\ReleaseUploadTests.cs:215:        chunkContent.Headers.ContentType = new 
+MediaTypeHeaderValue("application/octet-stream");
+tests\CustomSync.Tests\ReleaseUploadTests.cs:257:        content.Headers.ContentType = new 
+MediaTypeHeaderValue("application/octet-stream");
+tests\CustomSync.Tests\RetentionPolicyTests.cs:17:            HasMedia: false,
+tests\CustomSync.Tests\RetentionPolicyTests.cs:40:            HasMedia: true,
+tests\CustomSync.Tests\RetentionPolicyTests.cs:84:            HasMedia: false,
+tests\CustomSync.Tests\RetentionPolicyTests.cs:129:            HasMedia: false,
+tests\CustomSync.Tests\RetentionPolicyTests.cs:161:            HasMedia: false,
+tests\CustomSync.Tests\RetentionPolicyTests.cs:192:            HasMedia: false,
+tests\CustomSync.Tests\RetentionPolicyTests.cs:236:            HasMedia: false,
+tests\CustomSync.Tests\RetentionPolicyTests.cs:265:            HasMedia: false,
+tests\CustomSync.Tests\RetentionPolicyTests.cs:275:            Action = "destroy_immediately", // Noma'lum action
+tests\CustomSync.Tests\RetentionPolicyTests.cs:302:            HasMedia: false,
+tests\CustomSync.Tests\StorageMetricsTests.cs:20:        await db.MediaBlobs.ExecuteDeleteAsync();
+tests\CustomSync.Tests\StorageMetricsTests.cs:40:    private static MediaBlobEntity MakeMedia(long size, DateTime 
+uploadedAt) => new()
+tests\CustomSync.Tests\StorageMetricsTests.cs:61:        Assert.Equal(0, summary.MediaCount);
+tests\CustomSync.Tests\StorageMetricsTests.cs:62:        Assert.Equal(0, summary.MediaBytes);
+tests\CustomSync.Tests\StorageMetricsTests.cs:106:    public async Task 
+Media_inside_window_contributes_to_daily_growth()
+tests\CustomSync.Tests\StorageMetricsTests.cs:112:        // 2 kunlik oyna: yozuvlar 2,000 bayt, media 8,000 bayt -> 
+jami 10,000 bayt.
+tests\CustomSync.Tests\StorageMetricsTests.cs:114:        // Media bilan birga: 10,000 / 2 = 5,000 bo'lishi shart.
+tests\CustomSync.Tests\StorageMetricsTests.cs:117:        db.MediaBlobs.Add(MakeMedia(8_000, now.AddDays(-1)));
+tests\CustomSync.Tests\StorageMetricsTests.cs:124:        Assert.Equal(8_000, summary.MediaBytes);
+
+
+

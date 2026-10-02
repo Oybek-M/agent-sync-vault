@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+C:\Users\Oybek\.gemini\antigravity\test-vectors.json:66:      "setting: msg_id = DiscriminatorFor(setting_key). 
+activity: msg_id = DiscriminatorFor(field) (2026-09-27 gacha 0 deb yozilgan edi -- XATO). DiscriminatorFor ta'rifi 
+'discriminator' bo'limida.",
+C:\Users\Oybek\.gemini\antigravity\test-vectors.json:202:  "discriminator": {
+C:\Users\Oybek\.gemini\antigravity\test-vectors.json:204:      "tdesktop custom_sync_record.cpp 
+DiscriminatorFor(text).",
+C:\Users\Oybek\.gemini\antigravity\test-vectors.json:235:  "key_wrap": {
+C:\Users\Oybek\.gemini\antigravity\test-vectors.json:283:        "name": "key_wrap master",
+
+
+

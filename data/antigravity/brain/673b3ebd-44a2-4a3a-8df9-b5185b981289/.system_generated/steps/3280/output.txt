@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Temp papkasi hajmi: 14.95 MB
+

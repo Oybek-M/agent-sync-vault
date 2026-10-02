@@ -1,0 +1,13 @@
+
+The command exited with code 1.
+Output:
+tar.exe: Must specify one of -c, -r, -t, -u, -x
+Get-Item : Cannot find path 'C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_stock_fix.tar' because it does not exist.
+At line:4 char:1
++ Get-Item "boot_stock_fix.tar" | Select-Object Name, Length
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Oybek\...t_stock_fix.tar:String) [Get-Item], ItemNotFoundExcep 
+   tion
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetItemCommand
+ 
+

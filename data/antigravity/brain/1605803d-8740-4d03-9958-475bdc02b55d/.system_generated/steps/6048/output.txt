@@ -1,0 +1,49 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\PROGRESS.md. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1223,6 +1223,43 @@
+     - **`Worker` va DI ulanishi**: `Worker` da `AuthorizationGate.RunAsync` muvaffaqiyatli o'tgach, darhol `SessionInvisibility.EnsureAsync` chaqiriladi. Tekshiruv muvaffaqiyatsiz bo'lsa xatolik loglanadi, `Environment.ExitCode = 1` o'rnatiladi va xizmat to'xtatiladi; "Capture service authorized and running" hech qachon loglanmaydi.
+     - **`INativeLibraryProbe` va `SystemNativeLibraryProbe`**: Native kutubxona mavjudligini testlash uchun seam ajratildi va `AddTdlibClient` orqali DI ga ulandi.
+     - **Testlar va buzishlar**: 14 ta yangi test yozildi (`CaptureInvisibilityTests`), jami testlar soni 370 taga yetdi. Barcha 11 ta ataylab buzish (a–k) mustaqil tasdiqlandi.
++39. **O'chirilgan xabarlar uchun opt-in media capture (Plan 05 Task 8)** —
++    - **Server media shartnomasi va sinxronizatsiya validatsiyasi**:
++      - `MediaEndpoints`: `/api/v1/media/{hash}` barcha HEAD, PUT, GET so'rovlarida `{hash}` qat'iy `^[0-9a-f]{64}$` formati bilan tekshiriladi (yaroqsiz bo'lsa 400).
++      - PUT so'rovlarida `X-Nonce` sarlavhasi (12 bayt base64) talab qilinadi (yetishmasa yoki noto'g'ri bo'lsa 400 Bad Request; server hech qachon 500 bermaydi, nol nonce saqlamaydi).
++      - HEAD va GET so'rovlarida mavjud bloblar uchun saqlangan `nonce` qiymati `X-Nonce` javob sarlavhasida (base64) qaytariladi.
++      - `SyncService` ning `/api/v1/sync/push` jarayonida `record.Media` ro'yxati tekshiriladi: agar hash `media_blobs` da mavjud bo'lmasa yozuv saqlanmaydi va `status: "error"`, `message: "media_hash_missing"` qaytadi; agar hash yoki nonce formati noto'g'ri bo'lsa `message: "media_ref_invalid"` qaytadi. Batch boshqa yozuvlar uchun davom etadi.
++    - **Capture:Media konfiguratsiyasi va Preflight tekshiruvi**:
++      - `Capture:Media:Enabled` (bool, default `false`).
++      - `Capture:Media:PeerIds` (kanonik tdesktop peer ID ro'yxati, decimal musbat sonlar; TDLib chat ID qabul qilinmaydi).
++      - `Capture:Media:MaxBytes` (long, default `10485760` = 10 MiB, ruxsat etilgan oraliq `1..26214400` = 25 MiB).
++      - `Capture:Media:DownloadTimeoutSeconds` (int, default `120`, musbat).
++      - `Capture:Media:MaxAttempts` (int, default `5`, musbat).
++      - Preflight Check 8: konfiguratsiya qiymatlari validatsiya qilinadi, xatoliklar maxfiy qiymatlarni sizdirmasdan loglanadi.
++    - **TDLib so'rovlar siyosati (Invisibility)**:
++      - `TdRequestPolicy` oq ro'yxatiga `downloadFile` metodi qo'shildi. Metod faqat `file_id > 0` butun son bilan chaqirilgandagina ruxsat etiladi; boshqa variantlar qat'iy rad etiladi.
++    - **SQLite sxemasi (`user_version = 4`)**:
++      - `captured_media` jadvali (`peer_id`, `msg_id`, `tdlib_file_id`, `tdlib_msg_id`, `content_type`, `size`, `status`, `local_path`, `sha256`, `attempts`, `next_attempt_at`, `created_at`, `updated_at`) va indeks yaratildi.
++    - **CaptureUpdateHandler va MediaExtractor**:
++      - Faqat 7 ta ruxsat etilgan media turi ushlanadi: `messagePhoto`, `messageVideo`, `messageDocument`, `messageAudio`, `messageVoiceNote`, `messageVideoNote`, `messageAnimation`.
++      - Xabar kelganda (`updateNewMessage`): `Enabled == true`, peer `PeerIds` ichida, `ShouldAntiDelete` ruxsat bergan va media hajmi `MaxBytes` dan oshmagan bo'lsagina `captured_media` ga `pending` holatda navbatga qo'shiladi.
++    - **MediaDownloader fon xizmati**:
++      - `Worker` da faqat avtorizatsiya va `SessionInvisibility.EnsureAsync` muvaffaqiyatli yakunlangach ishga tushadi (break l himoyasi).
++      - `getMessage` orqali yangi fayl ma'lumotini olib, `downloadFile(synchronous: true)` ni chaqiradi.
++      - Yuklangach diskdagi ochiq fayldan SHA-256 xesh hisoblaydi, hajmni tekshiradi va qatorni `downloaded` qiladi; agar haqiqiy hajm `MaxBytes` dan oshsa `skipped` qiladi; xatolikda eksponentsial kechikish bilan qayta urinadi yoki `failed` qiladi.
++    - **CaptureSyncRunner va media shifrlash**:
++      - Faqat `deleted` yozuvlar uchun: agar xabarga tegishli yuklangan media bo'lsa, diskdagi fayl mavjudligi va SHA-256 xeshi qayta tekshiriladi.
++      - Serverga `HEAD /api/v1/media/{hash}` so'rovi yuboriladi:
++        - Agar `200 OK` bo'lsa, server qaytargan `X-Nonce` olinadi (break k: qayta shifrlanmaydi va yangi nonce generatsiya qilinmaydi).
++        - Agar `404 Not Found` bo'lsa, master kalitdan `HKDF(master, "customsync-media-v1")` orqali media kaliti hosil qilinadi, yangi 12 baytli nonce bilan AES-256-GCM shifrlanadi va `PUT /api/v1/media/{hash}` orqali yuklanadi.
++        - Server `507 Insufficient Storage` bersa outbox qatori keyinroq qayta urinish uchun qoldiriladi.
++        - Server `413 Payload Too Large` bersa media `skipped` qilinadi va yozuv mediasiz push qilinadi (break i: cheksiz qolib ketmaydi).
++        - Diskda fayl yo'qolib qolsa yozuv mediasiz push qilinadi (break j).
++      - `PushCycleAsync` muvaffaqiyatli yakunlangach, agar yozuvda media mavjud bo'lsa, media qatori `uploaded` deb belgilanadi.
++    - **Buzishlar va testlar**:
++      - 17 ta yangi test yozildi (`MediaEndpointsTests` 3 ta, `CapturePreflightTests` 1 ta, `CaptureInvisibilityTests` 1 ta, `CaptureCacheTests` 1 ta, `CaptureMediaTests` 11 ta). Jami testlar soni 376 dan 393 taga yetdi.
++      - Barcha 13 ta ataylab buzish (a–m) to'liq tasdiqlandi.
++    - **Task 9 uchun eslatma**: Mahalliy media fayllar va `captured_media` qatorlari Task 8 da diskda saqlanadi va tozalanmaydi; ularning tozalanishi va retention siyosati Task 9 ga qoldirildi.
+ 
+ ---
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

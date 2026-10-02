@@ -1,0 +1,22 @@
+The search for ""Note 10" "Android 12" Magisk "Ramdisk: Yes" OR "Ramdisk: No"" returned the following summary:
+For the Samsung Galaxy Note 10 series running Android 12, the system does **not** have a boot ramdisk (**Ramdisk: No**)[1][2].
+
+Because the device is a System-as-Root (SAR) device without a boot ramdisk, Magisk cannot be installed via the standard `boot.img` patching method used on devices that include one[1][2][3].
+
+### Key Installation Details:
+*   **Ramdisk Status:** No[2][3].
+*   **Required Method:** You must patch the `recovery.img` file instead of the `boot.img`[2][3][4].
+*   **Magisk Installation:** When patching the firmware file (AP) in the Magisk app, you must ensure the **"Recovery Mode"** option is checked[5][6].
+*   **Booting Requirements:** Because Magisk is installed in the recovery partition, you are typically required to boot into Recovery Mode (often using a specific button combination and a USB cable connected to a PC) to properly load Magisk each time the device restarts[2][7][4].
+
+Always ensure you are using the correct firmware matching your specific device model (e.g., SM-N970F, SM-N975U) and patch the stock `recovery.img` obtained from that firmware[1][8][5].
+
+Sources:
+[1] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUMqcoc77xpAAOiR63bC0CKtOo0AumyKBu0xi8IuEu1McduzJKgzgZM9QdKIBCyOCZnHFf-JCtoyeTBdV08a9TnSXS1XhLObifN-rmMv6rZcOqCber1wO-EwqgoMJbmYT6tvSTGm8Z0hkq6kg7cEPY6IjaJk0RsW6WMuPifL27dypwlBlj5sO87AS9iwaFmUEf35MoWrDUER33)
+[2] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrQpugDZ4C-IgRXvloPb999dWAFbWaTWQ0v5DS0oFnvfhAtzjoRHqRYaM7F_YCJR0sr2GMsHdxHUmbMZDsn0z2RLmV9n5dnNfttr-y-CG0rWBHTQYsLiaVSdnI_ALRSpSB)
+[3] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq2EXCRV3vr3Z0ltPm3qHWOk0Bj6wiKmU0B2cT1buBG1V6RgLFeYN6kizvkzDGuyOALeBdpJcIhA0a1hJ1jtfSMGLk-VNLhef6lfr0P0S76SXNOc0Y-HzBvlapatR9qBLgjRfYBYdAhTy3NCQPUH892rNYuSKp8xeWHIgIcEkCilxcEn0Earm-Oyv_)
+[4] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtCZNyEgwFsNMsJA9cL_P6HAFDTD8Un-epBkIdGIlxGF9BhQPwkXQxRx8zERodHtlbZjjJCQacndRE8aBWOLzBrYupRiM81dtc9sipioMH778XsuMfZLW5MqQBlKUj3pLWSSwu8Q==)
+[5] [krispitech.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUPAtuifri3synRscIBa0AcPoVfqxR_B3ypkfOY4j6bxhbjQbZsMQEsycZ5X1U523Rv8GCrFZvHEVhAIEy0Xjuy8SNo-g1m2ImqMb3u377ImBhhi_jq_m7X8cWns7PUjXWWl4QRv7-Fkwk_y6jMRjw7ZPlTp-eSE4iyFdCHG4=)
+[6] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtCZNyEgwFsNMsJA9cL_P6HAFDTD8Un-epBkIdGIlxGF9BhQPwkXQxRx8zERodHtlbZjjJCQacndRE8aBWOLzBrYupRiM81dtc9sipioMH778XsuMfZLW5MqQBlKUj3pLWSSwu8Q==)
+[7] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrQpugDZ4C-IgRXvloPb999dWAFbWaTWQ0v5DS0oFnvfhAtzjoRHqRYaM7F_YCJR0sr2GMsHdxHUmbMZDsn0z2RLmV9n5dnNfttr-y-CG0rWBHTQYsLiaVSdnI_ALRSpSB)
+[8] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpU91nXOgenMRSPvOicl3x1a4fBzw62tfKp0aZ7bQN2CSziAsCo_T1JLLde9cTn_Cap9JL94bK7KPV0XrlR4U3GKppNr96GPFXy0VQEUfq4sb8C0GGxYj9gcr_G5NEgPgM)

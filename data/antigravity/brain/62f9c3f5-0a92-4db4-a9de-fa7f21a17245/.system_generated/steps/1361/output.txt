@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+#!/system/bin/sh
+magisk resetprop ro.boot.verifiedbootstate green
+magisk resetprop ro.boot.flash.locked 1-rwxr-xr-x 1 root root 105 2026-09-27 22:07 /data/adb/service.d/02-hide-props.sh
+

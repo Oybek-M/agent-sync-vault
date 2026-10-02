@@ -1,0 +1,31 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -389,6 +389,7 @@
+         var transport = new QueueTransport { Reply = StorageReplies };
+         using var client = new TdClient(transport);
+         var cache = new MessageCache(TempPath(".db"));
++        cache.Initialize();
+         var store = new MediaStore(TempDir());
+         var logger = new LevelLogger<StorageMaintenance>();
+ 
+@@ -424,6 +424,8 @@
+ 
+         // 15c: A shutdown while the report is in flight ends the loop with no warning or error logged
+         var cancelLogger = new LevelLogger<StorageMaintenance>();
++        var cancelCache = new MessageCache(TempPath(".db"));
++        cancelCache.Initialize();
+         using var shutdownCts = new CancellationTokenSource();
+         var inflightReporter = new MockReporter
+         {
+@@ -435,7 +435,7 @@
+         };
+ 
+         var shutdownMaintenance = new StorageMaintenance(
+-            cache, store, client, FixedDiskSpaceProbe.Ample(),
++            cancelCache, store, client, FixedDiskSpaceProbe.Ample(),
+             new MediaCaptureConfig(), logger: cancelLogger, reporter: inflightReporter);
+ 
+         await shutdownMaintenance.RunLoopAsync(shutdownCts.Token);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

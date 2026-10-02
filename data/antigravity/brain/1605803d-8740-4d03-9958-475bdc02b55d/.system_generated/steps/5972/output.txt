@@ -1,0 +1,35 @@
+
+The command exited with code 0.
+Output:
+PROGRESS.md:| 4a — O'chirilgan va tahrirlangan xabarlarni saqlash (outbox) | `7d9b98f` + tekshiruv tuzatishlari | `capture_outbox` jadvali (SQLite, durativ outbox), `TdIdMapper` (peer << 48, msg_id >> 20), `PayloadBuilder` (BuildDeleted/BuildEdited UTF-8 mosligi, non-ASCII/emojilar saqlanadi), `NoneCaptureScope` (fail-closed placeholder), atomar delete+outbox tranzaksiyasi (`DeleteMessagesAndRecordOutbox`), ketma-ket qayta ishlash navbati va early queue; `AddCaptureHandlers` ishlab chiqarish simi; 17+8 test (jami 236) | 9 ta buzish (a–i) + 14 ta mustaqil mutatsiya; 6 ta nuqson tuzatildi |
+PROGRESS.md:29. **`TdIdMapper` orqali identifikatorlar moslashtirilishi** — TDLib va tdesktop identifikatorlari tubdan farq qiladi: `peer_id` tdesktop kabi tip bitlari (`<< 48`) bilan, server `msg_id` esa faqat quyi 20 biti 0 bo'lganda `tdlib_id >> 20` orqali olinadi. Maxfiy chatlar (secret chats) qamrab olinmaydi (`null`).
+docs/05-task4-prompt.md:static `TdIdMapper` converting TDLib → tdesktop form. Secret chats → no
+docs/05-task4b-prompt.md:`peer_id` is the watched user's tdesktop peer id (`TdIdMapper` form).
+docs/05-task5-prompt.md:`TdIdMapper`):
+docs/05-task8-prompt.md:   `Capture/TdIdMapper.cs`, `Capture/CaptureScopeEvaluator.cs`,
+docs/05-task8-prompt.md:ids the outbox uses — `TdIdMapper`), plus the TDLib `chat_id` /
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:        var peerId = TdIdMapper.ToPeerId(chatId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:        var serverMsgId = TdIdMapper.ToServerMessageId(tdlibId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:        var peerId = TdIdMapper.ToPeerId(chatId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:        var serverMsgId = TdIdMapper.ToServerMessageId(tdlibId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:            ? TdIdMapper.ToSenderId(senderProp)
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:        var peerId = TdIdMapper.ToPeerId(chatId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:                var srvId = TdIdMapper.ToServerMessageId(tdId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:        var peerId = TdIdMapper.ToPeerId(chatId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:        var serverMsgId = TdIdMapper.ToServerMessageId(tdlibId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:        var peerId = TdIdMapper.ToPeerId(chatId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:        var serverMsgId = TdIdMapper.ToServerMessageId(tdlibId);
+src/CustomSync.Capture/Capture/ScopeConfigReader.cs:    /// TdIdMapper chiqaradigan AYNAN shakl: musbat, belgisiz, bo'shliqsiz,
+src/CustomSync.Capture/Capture/TdIdMapper.cs:public static class TdIdMapper
+tests/CustomSync.Tests/CaptureScopeTests.cs:        // lekin TdIdMapper hech qachon chiqarmaydigan shakl Block'da turib,
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:    public void Test01_TdIdMapper_maps_peers_and_messages_correctly()
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        Assert.Equal("7053823996", TdIdMapper.ToPeerId(7053823996L));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        Assert.Equal(expectedBasicGroup.ToString(), TdIdMapper.ToPeerId(-123456789L));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        Assert.Equal("562952781246744", TdIdMapper.ToPeerId(-1002827825432L));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        Assert.Null(TdIdMapper.ToPeerId(-2000000000001L));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        Assert.Null(TdIdMapper.ToPeerId(0L));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        Assert.Equal(395278L, TdIdMapper.ToServerMessageId(serverShifted));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        Assert.Null(TdIdMapper.ToServerMessageId(nonServerId));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        Assert.Equal("7053823996", TdIdMapper.ToSenderId(userDoc.RootElement));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        Assert.Equal("562952781246744", TdIdMapper.ToSenderId(chatDoc.RootElement));
+

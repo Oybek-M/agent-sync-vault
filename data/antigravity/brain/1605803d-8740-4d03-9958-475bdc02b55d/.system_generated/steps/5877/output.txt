@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+
+> src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:81:    public void Attach(ITdClient client)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:82:    {
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:83:        _client = client;
+> src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:87:    public void SetAccountId(string accountId)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:88:    {
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:89:        lock (_lock)
+> src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:111:    public void HandleUpdate(string rawJson)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:112:    {
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:113:        lock (_lock)
+
+
+

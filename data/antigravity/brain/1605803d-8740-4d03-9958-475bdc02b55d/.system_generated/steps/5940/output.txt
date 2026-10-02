@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+tests/CustomSync.Tests/CaptureAuthTests.cs:public class FakeConsolePrompt : IConsolePrompt
+tests/CustomSync.Tests/CaptureAuthTests.cs:    private static (FakeTdTransport Transport, TdClient Client, FakeConsolePrompt Prompt, TdAuthenticator Auth) CreateAuthenticator(
+tests/CustomSync.Tests/CaptureAuthTests.cs:        var prompt = new FakeConsolePrompt();
+tests/CustomSync.Tests/CaptureInvisibilityTests.cs:        var prompt = new FakeConsolePrompt();
+tests/CustomSync.Tests/CaptureInvisibilityTests.cs:        services.AddSingleton<IConsolePrompt, FakeConsolePrompt>();
+tests/CustomSync.Tests/CaptureInvisibilityTests.cs:            services.AddSingleton<IConsolePrompt, FakeConsolePrompt>();
+tests/CustomSync.Tests/CaptureVerificationTests.cs:        var prompt = new FakeConsolePrompt();
+tests/CustomSync.Tests/CaptureVerificationTests.cs:        var auth = new TdAuthenticator(client, config, new FakeConsolePrompt(), isInteractive: false);
+

@@ -1,0 +1,29 @@
+The search for ""Magisk" "Hide the Magisk app" "Failed" Samsung Android 12" returned the following summary:
+If you are encountering a "Failed" error when attempting to "Hide the Magisk app" on a Samsung device running Android 12, it is a known issue often related to how Android handles app permissions or conflicts with system security settings like Play Protect.
+
+Below are the most common troubleshooting steps to resolve this.
+
+### 1. Disable Google Play Protect
+Google Play Protect often interferes with the process of "repackaging" or renaming the Magisk app, as it views the process as a potential security threat.
+*   Go to the **Google Play Store**.
+*   Tap your **profile icon** in the top right.
+*   Tap **Play Protect** > **Settings** (gear icon).
+*   **Turn off** "Scan apps with Play Protect."
+*   Try the "Hide the Magisk app" process again in Magisk settings. (You can re-enable Play Protect after the process is complete).
+
+### 2. Check "Install Unknown Apps" Permission
+The Magisk app needs permission to install new packages (the renamed stub). If this permission is not granted or the prompt fails, the process will fail.
+*   When you tap "Hide the Magisk app," you should be prompted to grant permission for "Install unknown apps."
+*   If the screen appears but nothing happens, go to **Android Settings** > **Apps** > **Magisk** > **Install unknown apps** and manually ensure this is set to **Allowed**.
+
+### 3. Use a Compatible Version
+On Android 12, older versions of Magisk (like v23.0) may struggle with system compatibility. 
+*   Ensure you are using a recent stable or canary version of Magisk. Some users have reported that specific builds (e.g., certain canary versions) have bugs related to hiding the app; updating to the latest **stable** version often resolves these glitches.
+
+### 4. Alternative Workarounds
+If the native "Hide" function continues to fail:
+*   **Manual Rename/Reinstall:** Sometimes the issue is a leftover "stub" from a previous attempt. Uninstall any existing renamed Magisk apps (check your app drawer for apps named "Settings" or generic names), then try the hide process again.
+*   **Check for Conflicts:** Ensure no other app-hiding or "freezing" apps (like Airfrozen, Island, or work profiles) are currently interfering with the Magisk app's ability to modify its own package name.
+*   **System Integrity:** If your goal is simply to pass root detection for banking or other apps, renaming the Magisk app is often only part of the solution. Ensure you have **Zygisk** enabled in the Magisk settings and consider installing the **Shamiko** module or **Universal SafetyNet Fix** to properly hide root from system-level detection.
+
+**Warning:** Be cautious when using "Hide" features. If you rename the app and lose the ability to open it, you may need to reinstall the Magisk APK via your recovery (TWRP) or by patching your boot image again to regain control.

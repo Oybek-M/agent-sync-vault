@@ -1,0 +1,89 @@
+
+The command exited with code 0.
+Output:
+<truncated 76 lines>
+`b6d3e22`), ism (`langFullName`), username (`active_usernames[0]` yoki `editable_username`) va diskriminator 
+(`SHA256(field)[0:8] & 0x7FFFFFFFFFFFFFFF`) tdesktop'ga to'liq moslandi. 60 soniyalik offline bump shovqin filtri 
+(`|oldAge - newAge| < 60`) SQLite'dagi `activity_latest` jadvali bilan atomar tranzaksiyada birlashtirildi. Xavfsizlik 
+uchun alohida `IActivityScope` (Server Exclude > Server Include > Synced Snapshot > TrackAllContacts) va Preflight 
+Check 6 kiritildi. Maxfiy ma'lumotlar (status, ism, username, peer_id) hech qachon loglarga yozilmaydi.
+> PROGRESS.md:1454:34. **`edited` yozuvlarida Telegram'ning `edit_date` ishlatilishi va `pending_edits` juftlash 
+mexanizmi (Plan 05 Task 4c)** — Spec §3.1/§3.2 talabiga ko'ra `edited` yozuvlarining `occurred_at` vaqti tahrir 
+qilingan vaqt (`edit_date`) bo'lishi shart. TDLib tahrirni ikki alohida yangilanishga (`updateMessageContent` va 
+`updateMessageEdited`) ajratgani sababli ular `pending_edits` SQLite jadvalida `(chat_id, message_id)` bo'yicha 
+bog'lanadi. Qaysi biri birinchi kelishidan qat'i nazar (content-then-edited yoki edited-then-content) juftlanib 
+`capture_outbox` ga chiqariladi. Oraliq tahrirlar yo'qolmasligi uchun birinchi tahrir zaxira vaqt bilan darhol 
+chiqariladi. Agar `updateMessageEdited` kelmasa, sozlanuvchi timeout (`Capture:EditPairingTimeoutSeconds`, standart 
+60s) asosida `SweepPendingEdits` orqali zaxira `occurred_at = msg_date` bilan chiqariladi. Tozalash har yangilanishda 
+(soniyasiga ko'pi bilan bir marta, xatosi update'ni to'xtatmaydi) va `PeriodicCachePruner` da (ishga tushishda va 
+davriy) `TimeProvider` orqali amalga oshiriladi. Xabar o'chirilganda kutayotgan tahrir avval chiqariladi.
+> PROGRESS.md:1455:35. **Capture sync mijozi va outbox push arxitekturasi (Plan 05 Task 6a)** —
+  PROGRESS.md:1456:    - **Yangi konfiguratsiya kalitlari**: `Capture:Sync:Enabled` (bool, default false, bo'sh 
+bo'lganda false, faqat aniq `true` qiymatda ishlaydi), `Capture:Sync:ServerUrl` (string, preflight da `https://` yoki 
+`http://localhost|127.0.0.1` ekani tekshiriladi), `Capture:Sync:MasterKeyPath` (string, default 
+`/var/lib/customsync-capture/master.key`), `Capture:Sync:StatePath` (string, default 
+`/var/lib/customsync-capture/device-state.json`), `Capture:Sync:IntervalSeconds` (int, default 30s), 
+`Capture:Sync:PushBatchSize` (int, default 500 ta qator yoki taxminan 5 MB).
+  PROGRESS.md:1461:    - **Outbox push va qayta ishlash**: Push natijasida `created`, `duplicate`, `superseded` 
+bo'lgan qatorlar bazadan **faqat birlamchi kalit `id` bo'yicha** o'chiriladi (unique key bo'yicha emas — parvoz 
+vaqtidagi yangi versiyalar o'chib ketmasligi uchun). `error` yoki javobda tushib qolgan qatorlar uchun `retry_count` 
+oshirilib, `next_retry_at` (1s..300s eksponentsial backoff) belgilanadi. `400 batch_too_large` xatoligida batch hajmi 
+ikkiga bo'linadi (min 1). 5xx yoki tarmoq xatolarida butun sikl kechiktiriladi (1s..300s).
+> PROGRESS.md:1462:36. **`--set-key` parol o'ramidan master kalitni ochish va `Capture:Sync:MaxWrapIterations` (Plan 
+05 Task 6a-2)** —
+  PROGRESS.md:1463:    - **Parol o'ramidan kalitni ochish**: Spec §4.4.0 talabiga binoan tdesktop master kalitni 
+to'g'ridan-to'g'ri ko'rsatmaydi — u serverdagi parol o'rami (`passphrase` wrap) orqali ochiladi. 
+`SyncCrypto.UnwrapMasterKey` PBKDF2-SHA256 (KEK) va AES-256-GCM yordamida master kalitni oladi. KEK va oraliq buferlar 
+xotirada darhol tozalanishi (`CryptographicOperations.ZeroMemory`) kafolatlangan. Noto'g'ri parol yoki teg mos 
+kelmasligi `KeyUnwrapStatus.WrongPassphrase` qaytaradi va istisno bilan yiqilmaydi.
+  PROGRESS.md:1469:      3) `appsettings.Production.json` da `Capture:Sync:Enabled` ni `true` qilib xizmatni ishga 
+tushirish.
+> PROGRESS.md:1470:37. **Setting yozuvlarini pull qilish, verifikatsiya va scope snapshot'lari (Plan 05 Task 6b)** —
+  PROGRESS.md:1471:    - **Server kind filtri**: `/api/v1/sync/pull` ga ixtiyoriy `kind` query parametri qo'shildi 
+(`PullAsync(since, limit, kind = null)`). Berilgan holda faqat shu turdagi qatorlar `seq > since` tartibida 
+sahifalanadi, `next_since` oxirgi qaytgan `seq` (yoki 0 qator bo'lsa `since`), `has_more` odatdagidek. 
+Noto'g'ri/noma'lum kind berilsa `400 Bad Request` qaytaradi; `kind` berilmaganda avvalgi xatti-harakat baytma-bayt 
+saqlanadi.
+  PROGRESS.md:1490:      - Maxfiylik: sozlama qiymatlari, payload'lar, tokenlar, kalitlar, `account_id` yoki `peer_id` 
+hech qachon loglanmaydi.
+> PROGRESS.md:1491:38. **Capture sessiyasini ko'rinmas saqlash (Plan 05 Task 7)** —
+  PROGRESS.md:1492:    - **`TdRequestPolicy` darvozaboni**: Chiquvchi barcha TDLib so'rovlari (`SendAsync` va 
+`Execute`) oldidan transportga yetib bormasdan tekshiriladi. Faqat 8 ta ruxsat etilgan metod o'tadi 
+(`setTdlibParameters`, `setAuthenticationPhoneNumber`, `checkAuthenticationCode`, `checkAuthenticationPassword`, 
+`getMe`, `getMessage`, `setOption`, `getOption`).
+  PROGRESS.md:1499:    - **Testlar va buzishlar**: 14 ta yangi test yozildi (`CaptureInvisibilityTests`), jami testlar 
+soni 370 taga yetdi. Barcha 11 ta ataylab buzish (a–k) mustaqil tasdiqlandi.
+> PROGRESS.md:1500:39. **O'chirilgan xabarlar uchun opt-in media capture (Plan 05 Task 8)** —
+  PROGRESS.md:1501:    - **Server media shartnomasi va sinxronizatsiya validatsiyasi**:
+  PROGRESS.md:1534:      - 17 ta yangi test yozildi (`MediaEndpointsTests` 3 ta, `CapturePreflightTests` 1 ta, 
+`CaptureInvisibilityTests` 1 ta, `CaptureCacheTests` 1 ta, `CaptureMediaTests` 11 ta). Jami testlar soni 376 dan 393 
+taga yetdi.
+> PROGRESS.md:1535:      - Delegate o'z 13 buzishini (a–m, promptdagidan boshqa ro'yxat) yozgan. TeamLead tekshiruvi — 
+§1 dagi "Plan 05 Task 8 tekshiruvi" bo'limi: 6 nuqson va 6 test bo'shlig'i tuzatildi (`bb1bcb4`, jami 419).
+  PROGRESS.md:1536:    - **Tekshiruvdan keyingi xatti-harakat (`bb1bcb4`)**: HEAD/PUT vaqtinchalik xatosi (5xx, 401, 
+tarmoq) va `X-Nonce` siz yoki 12 bayt bo'lmagan HEAD 200 — qator backoff bilan ushlab turiladi (mediasiz ketmaydi); 
+fayl bir marta o'qiladi va xesh yuklashdagisi bilan solishtiriladi (mos kelmasa — media `failed`, yozuv mediasiz); 
+o'qib bo'lmaydigan fayl — media `failed`, yozuv mediasiz, boshqa qatorlar to'xtamaydi; yuklovchida TDLib 404 — darhol 
+`failed`, to'xtash urinish hisoblanmaydi; log'da fayl yo'li hech qachon yo'q.
+  PROGRESS.md:1538:
+> PROGRESS.md:1539:40. **Capture diski: media ombori, retention, TDLib tozalash va systemd unit (Plan 05 Task 9a, 
+`c07ae35` + `a4d74a4`)** —
+  PROGRESS.md:1540:    - **Media ombori** (`Media/MediaStore.cs`): `Capture:Media:StorageDirectory` (standart 
+`/var/lib/customsync-capture/media`, Linux'da 0700, fayllar 0600). Yuklangan fayl TDLib keshidan 
+`<peer_id>-<msg_id>.bin` nomi bilan o'z `FileStream` imiz orqali nusxalanadi (`File.Copy` emas — u manbaning eski 
+vaqtini olib o'tib, yangi nusxani yetim tozalashga "eski" qilib ko'rsatardi); xesh va hajm nusxadan, `MaxBytes` dan 
+oshsa `.part` o'chiriladi va media `skipped`; diskka flush, keyin rename. Sabab: `optimizeStorage` TDLib keshini 
+tozalaydi — kutilayotgan o'chirishning media'si u yerda yashay olmaydi. `IsManaged` — faqat ombor papkasining bevosita 
+farzandi va qat'iy nom naqshi (oxiridagi `/` olib tashlanadi).
+  PROGRESS.md:1548:    - **Ochiq qolganlar**: TDLib'ning o'z xabar bazasi (`use_message_database = true`) faqat 
+o'lchanadi, chegaralanmaydi; byudjet to'lganda eski media siqib chiqarilmaydi (yuklash to'xtaydi); ombor yo'li 
+o'zgartirilsa eski papkadagi fayllar "ombordan tashqarida" bo'lib qoladi va hech qachon o'chirilmaydi (qo'lda 
+tozalanadi); disk himoyasi har tekshiruvda bitta faylgacha (≤ `MaxBytes`) oshib ketishga yo'l qo'yadi, TDLib'ning o'z 
+nusxasi esa `optimizeStorage` gacha diskda turadi; `optimizeStorage` yuklanayotgan faylga tegishi mumkinmi — TDLib 
+hujjatida yo'q (himoya: `immunity_delay ≥ 2 × DownloadTimeoutSeconds`).
+> PROGRESS.md:1549:    - Delegate 42 test yozgan (jami 461); tekshiruv — §1 "Plan 05 Task 9a tekshiruvi" (7 nuqson, 7 
+test bo'shlig'i, jami 493).
+  PROGRESS.md:1550:
+
+
+

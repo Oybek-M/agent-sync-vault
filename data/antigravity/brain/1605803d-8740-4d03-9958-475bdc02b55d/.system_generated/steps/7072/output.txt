@@ -1,0 +1,24 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\CaptureHandlerRegistration.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -68,6 +68,8 @@
+                 sp.GetService<ILogger<MediaDownloader>>());
+         });
+ 
++        services.TryAddSingleton<ICaptureHealthReporter, NullCaptureHealthReporter>();
++
+         services.TryAddSingleton<CustomSync.Capture.Maintenance.StorageMaintenance>(sp =>
+         {
+             var config = sp.GetService<IConfiguration>();
+@@ -81,7 +81,8 @@
+                 sp.GetRequiredService<MediaCaptureConfig>(),
+                 retentionDays,
+                 sp.GetService<ILogger<CustomSync.Capture.Maintenance.StorageMaintenance>>(),
+-                timeProvider: sp.GetService<TimeProvider>());
++                timeProvider: sp.GetService<TimeProvider>(),
++                reporter: sp.GetRequiredService<ICaptureHealthReporter>());
+         });
+ 
+         services.AddSingleton(sp =>
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

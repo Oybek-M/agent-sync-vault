@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'PROGRESS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Preflight/CapturePreflight.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Program.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Worker.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Capture/CacheStats.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Capture/CachedMessage.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Capture/MessageCache.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Capture/MessageCacheException.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/CustomSync.Capture/Capture/PeriodicCachePruner.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/CustomSync.Tests/CaptureCacheTests.cs', LF will be replaced by CRLF the next time Git touches it
+

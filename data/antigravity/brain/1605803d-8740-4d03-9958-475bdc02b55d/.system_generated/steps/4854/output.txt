@@ -1,0 +1,32 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -11,7 +11,7 @@
+     public MessageCache(string databasePath, TimeProvider? timeProvider = null)
+     {
+         _databasePath = databasePath;
+-        _connectionString = $"Data Source={databasePath};Default Timeout=0;";
++        _connectionString = $"Data Source={databasePath};Default Timeout=5;";
+         _timeProvider = timeProvider;
+     }
+ 
+@@ -19,7 +19,7 @@
+         var conn = new SqliteConnection(_connectionString);
+         conn.Open();
+         using var cmd = conn.CreateCommand();
+-        cmd.CommandText = "PRAGMA busy_timeout = 0;";
++        cmd.CommandText = "PRAGMA busy_timeout = 5000;";
+         cmd.ExecuteNonQuery();
+         return conn;
+     }
+@@ -36,7 +36,7 @@
+             using var conn = OpenConnection();
+             using var cmd = conn.CreateCommand();
+             cmd.CommandText = @"
+-                PRAGMA journal_mode = DELETE;
++                PRAGMA journal_mode = WAL;
+                 CREATE TABLE IF NOT EXISTS message_cache (
+                     chat_id INTEGER NOT NULL,
+                     message_id INTEGER NOT NULL,
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,10 @@
+
+The command exited with code 1.
+Output:
+
+FullName                                        Length LastWriteTime      
+--------                                        ------ -------------      
+C:\TBuild\tdesktop\out\Release\Telegram.pdb 3887996928 9/14/26 12:26:59 AM
+
+
+

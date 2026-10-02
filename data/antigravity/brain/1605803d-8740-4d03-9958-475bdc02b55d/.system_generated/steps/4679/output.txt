@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+Written successfully, len: 10906
+Written successfully, len: 0
+Written successfully, len: 1008
+Written successfully, len: 0
+Written successfully, len: 1153
+

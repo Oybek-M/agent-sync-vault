@@ -1,0 +1,48 @@
+
+The command exited with code 0.
+Output:
+
+09-26 02:32:45.764  5470  5470 D Zygote  : Forked child process 14933
+09-26 02:32:45.765  5937  5981 I ActivityManager: Start proc 14933:com.topjohnwu.magisk/u0a320 for activelaunch 
+{com.topjohnwu.magisk/com.topjohnwu.magisk.ui.MainActivity}
+09-26 02:32:45.812 14933 14933 E opjohnwu.magis: Not starting debugger since process cannot load the jdwp agent.
+09-26 02:32:45.815 14933 14933 E USNET   : USNET: appName: com.topjohnwu.magisk
+09-26 02:32:45.816 14933 14933 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:32:45.822 14933 14933 D ActivityThread: setConscryptValidator
+09-26 02:32:45.822 14933 14933 D ActivityThread: setConscryptValidator - put
+09-26 02:32:45.831  5937 10992 D ActivityManager: attachApplicationLocked() app=ProcessRecord{f50820e 
+14933:com.topjohnwu.magisk/u0a320} app.isolatedEntryPoint=null instr2=null
+09-26 02:32:45.835 14933 14933 D ActivityThread: handleBindApplication()++ app=com.topjohnwu.magisk
+09-26 02:32:45.836 14933 14933 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10320; state: 
+ENABLED
+09-26 02:32:45.858 14933 14933 V GraphicsEnvironment: ANGLE Developer option for 'com.topjohnwu.magisk' set to: 
+'default'
+09-26 02:32:45.859 14933 14933 V GraphicsEnvironment: App is not on the allowlist for updatable production driver.
+09-26 02:32:45.860 14933 14933 D LoadedApk: LoadedApk::makeApplication() 
+appContext.mOpPackageName=com.topjohnwu.magisk appContext.mBasePackageName=com.topjohnwu.magisk
+09-26 02:32:45.860 14933 14933 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+09-26 02:32:45.866 14933 14933 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+09-26 02:32:45.890 14933 14933 D ActivityThread: handleBindApplication() --
+09-26 02:32:49.687  5143  5143 I lmkd    : check proc pid launching app : 14933
+09-26 02:33:24.389  5937  5993 D FreecessController: FZ : com.topjohnwu.magisk(14933)
+09-26 02:33:57.367  5937 12902 D FreecessController: UFZ : com.topjohnwu.magisk(14933)
+09-26 02:33:57.398 14933 14967 I AppIconSolution: night mode is changed to true
+09-26 02:33:57.409 14933 14933 D CompatibilityChangeReporter: Compat change id reported: 147798919; UID 10320; state: 
+ENABLED
+09-26 02:33:57.436 14933 14933 V Toast   : show: caller = a.qu.run:1 
+09-26 02:33:57.436 14933 14933 V Toast   : show: focusDisplayId = 0, isFocusInDesktop = false mCustomDisplayId=-1 
+isDexDualMode=false
+09-26 02:33:57.436 14933 14933 V Toast   : show: isActivityContext = false
+09-26 02:35:33.710  5937  5993 D FreecessController: FZ : com.topjohnwu.magisk(14933)
+09-26 02:36:20.568  5937 11639 D FreecessController: UFZ : com.topjohnwu.magisk(14933)
+09-26 02:36:20.605 14933 14933 V Toast   : show: caller = a.qu.run:1 
+09-26 02:36:20.605 14933 14933 V Toast   : show: focusDisplayId = 0, isFocusInDesktop = false mCustomDisplayId=-1 
+isDexDualMode=false
+09-26 02:36:20.605 14933 14933 V Toast   : show: isActivityContext = false
+09-26 02:37:06.150 14933 14933 V Toast   : show: caller = a.qu.run:1 
+09-26 02:37:06.150 14933 14933 V Toast   : show: focusDisplayId = 0, isFocusInDesktop = false mCustomDisplayId=-1 
+isDexDualMode=false
+09-26 02:37:06.150 14933 14933 V Toast   : show: isActivityContext = false
+
+
+

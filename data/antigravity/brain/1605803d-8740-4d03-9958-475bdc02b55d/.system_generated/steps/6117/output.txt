@@ -1,0 +1,44 @@
+
+The command exited with code 0.
+Output:
+tests/CustomSync.Tests/CaptureActivityTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000000));
+tests/CustomSync.Tests/CaptureActivityTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000000));
+tests/CustomSync.Tests/CaptureActivityTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000010));
+tests/CustomSync.Tests/CaptureActivityTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000000));
+tests/CustomSync.Tests/CaptureActivityTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000000));
+tests/CustomSync.Tests/CaptureActivityTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000000));
+tests/CustomSync.Tests/CaptureActivityTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000000));
+tests/CustomSync.Tests/CaptureActivityTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000000));
+tests/CustomSync.Tests/CaptureCacheTests.cs:public class TestTimeProvider(DateTimeOffset initialUtcNow) : TimeProvider
+tests/CustomSync.Tests/CaptureCacheTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1700000000));
+tests/CustomSync.Tests/CaptureCacheTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1700000000));
+tests/CustomSync.Tests/CaptureCacheTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1700000000));
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000000));
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000000));
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:        var time = new TestTimeProvider(T0);
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:    private sealed class CountingCache(string path, TimeProvider time) : MessageCache(path, time)
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:        var time = new TestTimeProvider(T0);
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:    private static (ServiceProvider Sp, TestTimeProvider Time) BuildProduction(string dbPath, string timeoutSeconds)
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:        var time = new TestTimeProvider(T0);
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:        services.AddSingleton<TimeProvider>(time);
+tests/CustomSync.Tests/CaptureScopeTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787111222));
+tests/CustomSync.Tests/CaptureScopeTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787111222));
+tests/CustomSync.Tests/CaptureScopeTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787111222));
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        services.AddSingleton(TimeProvider.System);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:            services.AddSingleton(TimeProvider.System);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:            services.AddSingleton(TimeProvider.System);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, client, config, TimeProvider.System, loggerFactory.CreateLogger<CaptureSyncRunner>());
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var loop = new CaptureSyncLoop(runner, TimeProvider.System, config);
+tests/CustomSync.Tests/CaptureSyncTests.cs:    private class TestTimeProvider : TimeProvider
+tests/CustomSync.Tests/CaptureSyncTests.cs:        public TestTimeProvider(long unixSeconds) => _utcNow = DateTimeOffset.FromUnixTimeSeconds(unixSeconds);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config, TimeProvider.System, loggerFactory.CreateLogger<CaptureSyncRunner>());
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var timeProvider = new TestTimeProvider(now);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var timeProvider = new TestTimeProvider(1000);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config, TimeProvider.System, loggerFactory.CreateLogger<CaptureSyncRunner>());
+tests/CustomSync.Tests/CaptureSyncVerificationTests.cs:        var time = new TestTimeProvider(T0);
+tests/CustomSync.Tests/CaptureSyncVerificationTests.cs:        var loop = new CaptureSyncLoop(runner, TimeProvider.System, config);
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787111222));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787999999));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787555555));
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var timeProvider = new TestTimeProvider(DateTimeOffset.FromUnixTimeSeconds(1787000100));
+

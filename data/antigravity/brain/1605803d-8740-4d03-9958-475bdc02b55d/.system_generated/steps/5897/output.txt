@@ -1,0 +1,45 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Media\MediaDownloader.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -83,11 +83,11 @@
+     {
+         try
+         {
+-            var req = JsonSerializer.Serialize(new
+-            {
+-                @type = "getMessage",
+-                chat_id = row.ChatId,
+-                message_id = row.MessageId
++            var req = JsonSerializer.Serialize(new Dictionary<string, object?>
++            {
++                ["@type"] = "getMessage",
++                ["chat_id"] = row.ChatId,
++                ["message_id"] = row.MessageId
+             });
+ 
+             var resp = await _client.SendAsync(req, TimeSpan.FromSeconds(15), ct);
+@@ -132,14 +132,14 @@
+                     return;
+                 }
+ 
+-                var dlReq = JsonSerializer.Serialize(new
+-                {
+-                    @type = "downloadFile",
+-                    file_id = fileId,
+-                    priority = 1,
+-                    offset = 0,
+-                    limit = 0,
+-                    synchronous = true
++                var dlReq = JsonSerializer.Serialize(new Dictionary<string, object?>
++                {
++                    ["@type"] = "downloadFile",
++                    ["file_id"] = fileId,
++                    ["priority"] = 1,
++                    ["offset"] = 0,
++                    ["limit"] = 0,
++                    ["synchronous"] = true
+                 });
+ 
+                 var dlResp = await _client.SendAsync(dlReq, TimeSpan.FromSeconds(_config.DownloadTimeoutSeconds), ct);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

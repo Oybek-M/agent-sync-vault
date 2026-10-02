@@ -1,0 +1,32 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -331,7 +331,7 @@
+         // 14a: AddCaptureHandlers alone -> NullCaptureHealthReporter
+         var services1 = new ServiceCollection();
+         services1.AddSingleton<IConfiguration>(config);
+-        services1.AddSingleton<ITdTransport>(new FakeRecordingTdTransport());
++        services1.AddSingleton<ITdTransport>(new QueueTransport());
+         services1.AddSingleton<ITdClient, TdClient>();
+         CaptureCacheRegistration.AddMessageCache(services1, config);
+         CaptureHandlerRegistration.AddCaptureHandlers(services1);
+@@ -342,7 +342,7 @@
+         // 14b: AddCaptureHandlers + AddCaptureSyncClient -> CaptureHealthReporter
+         var services2 = new ServiceCollection();
+         services2.AddSingleton<IConfiguration>(config);
+-        services2.AddSingleton<ITdTransport>(new FakeRecordingTdTransport());
++        services2.AddSingleton<ITdTransport>(new QueueTransport());
+         services2.AddSingleton<ITdClient, TdClient>();
+         CaptureCacheRegistration.AddMessageCache(services2, config);
+         CaptureHandlerRegistration.AddCaptureHandlers(services2);
+@@ -371,7 +371,7 @@
+     [Fact]
+     public async Task Test15_StorageMaintenance_sends_report_and_handles_exception_and_cancellation()
+     {
+-        var transport = new FakeRecordingTdTransport();
++        var transport = new QueueTransport { Reply = StorageReplies };
+         using var client = new TdClient(transport);
+         var cache = new MessageCache(TempPath(".db"));
+         var store = new MediaStore(TempDir());
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

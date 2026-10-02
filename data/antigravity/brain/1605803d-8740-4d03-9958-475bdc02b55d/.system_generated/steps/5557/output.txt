@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PaginationTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -204,7 +204,7 @@
+         var before = await stats.StorageAsync();
+ 
+         var peerHash = $"peer_st_{Guid.NewGuid():N}";
+-        var mediaHash = $"media_st_{Guid.NewGuid():N}";
++        var mediaHash = Convert.ToHexString(System.Security.Cryptography.RandomNumberGenerator.GetBytes(32)).ToLowerInvariant();
+ 
+         // 2 ta yozuv qo'shamiz (har biri 50 bayt)
+         await sync.PushAsync("test-device", [
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

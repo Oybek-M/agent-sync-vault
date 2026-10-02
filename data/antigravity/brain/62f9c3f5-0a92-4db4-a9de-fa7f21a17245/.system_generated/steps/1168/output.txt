@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+
+Name                       Size(MB) LastWriteTime      
+----                       -------- -------------      
+cache_stub.apk                 0.55 9/26/26 02:41:57 AM
+fix_db.py                         0 9/26/26 03:03:26 AM
+HideAPK.kt                     0.01 9/26/26 02:40:36 AM
+lazoq.apk                      0.03 9/26/26 02:55:49 AM
+Magisk-v24.3.apk              10.37 9/26/26 02:19:47 AM
+magisk.db                       0.2 9/26/26 03:03:30 AM
+test_stub.apk                  0.03 9/26/26 02:42:17 AM
+twrp-3.7.0_9-1-d2x.img.tar     56.4 9/26/26 01:52:44 AM
+ui.xml                         0.01 9/26/26 02:58:41 AM
+
+
+

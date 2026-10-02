@@ -1,0 +1,6 @@
+
+The command exited with code 1.
+Output:
+/system/bin/sh: can't create /data/adb/service.d/02-hide-props.sh: Permission denied
+chmod: /data/adb/service.d/02-hide-props.sh: Permission denied
+

@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Package com.topjohnwu.magisk new hidden state: true
+

@@ -1,0 +1,31 @@
+
+The command exited with code 0.
+Output:
+
+> src\CustomSync.Capture\Capture\MessageCache.cs:290:    public virtual CachedMessage? Put(CachedMessage message)
+  src\CustomSync.Capture\Capture\MessageCache.cs:291:    {
+  src\CustomSync.Capture\Capture\MessageCache.cs:292:        try
+> src\CustomSync.Capture\Capture\MessageCache.cs:303:                CachedMessage? previous = null;
+  src\CustomSync.Capture\Capture\MessageCache.cs:304:                using (var selCmd = conn.CreateCommand())
+  src\CustomSync.Capture\Capture\MessageCache.cs:305:                {
+> src\CustomSync.Capture\Capture\MessageCache.cs:388:    public virtual bool TryAdd(CachedMessage message)
+  src\CustomSync.Capture\Capture\MessageCache.cs:389:    {
+  src\CustomSync.Capture\Capture\MessageCache.cs:390:        try
+> src\CustomSync.Capture\Capture\MessageCache.cs:416:    public virtual CachedMessage? Get(long chatId, long messageId)
+  src\CustomSync.Capture\Capture\MessageCache.cs:417:    {
+  src\CustomSync.Capture\Capture\MessageCache.cs:418:        try
+> src\CustomSync.Capture\Capture\MessageCache.cs:527:                    CachedMessage? cached = null;
+  src\CustomSync.Capture\Capture\MessageCache.cs:528:                    using (var selCmd = conn.CreateCommand())
+  src\CustomSync.Capture\Capture\MessageCache.cs:529:                    {
+> src\CustomSync.Capture\Capture\MessageCache.cs:638:                CachedMessage? cached = null;
+  src\CustomSync.Capture\Capture\MessageCache.cs:639:                using (var selCmd = conn.CreateCommand())
+  src\CustomSync.Capture\Capture\MessageCache.cs:640:                {
+> src\CustomSync.Capture\Capture\MessageCache.cs:1440:    private static CachedMessage ReadRow(SqliteDataReader reader)
+  src\CustomSync.Capture\Capture\MessageCache.cs:1441:    {
+  src\CustomSync.Capture\Capture\MessageCache.cs:1442:        long chatId = reader.GetInt64(0);
+> src\CustomSync.Capture\Capture\MessageCache.cs:1452:        return new CachedMessage(
+  src\CustomSync.Capture\Capture\MessageCache.cs:1453:            ChatId: chatId,
+  src\CustomSync.Capture\Capture\MessageCache.cs:1454:            MessageId: messageId,
+
+
+

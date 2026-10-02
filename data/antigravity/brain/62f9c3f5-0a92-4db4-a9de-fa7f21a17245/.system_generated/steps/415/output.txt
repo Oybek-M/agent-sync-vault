@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+Linux localhost 4.14.113-23727237-JA MOBILE UAE #1 SMP PREEMPT Tue Mar 8 07:58:48 KST 2022 aarch64
+Filesystem                    Size Used Avail Use% Mounted on
+/dev/9qWN9/.magisk/block/data 230G 153G   76G  67% /system/etc/hosts
+

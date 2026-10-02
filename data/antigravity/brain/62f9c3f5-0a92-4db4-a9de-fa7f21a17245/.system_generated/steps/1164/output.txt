@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                             Size(MB) LastWriteTime     
+--------                                             -------- -------------     
+C:\Users\Oybek\Downloads\Telegram Desktop\inzone.zip    90.35 8/1/26 09:16:03 AM
+
+
+

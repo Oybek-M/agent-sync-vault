@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+Match at 2265115:
+ HZ  Handshake{  Header index too large   Header map contained null key. )Header map contained null value for key '  Header map was null.  Headers cannot be null #Headers parameter must not be null.  HideAPK patch error  HideAPK.kt  HomeViewModel.kt  Horizontal  HorizontalRun   HorizontalScrollView.SavedState{  Host  Hostname  %Http2Connection.Listener failure for   I  I)  I)TT;  I)TVH;  I)V  I)Z  IC  ICLII  ICY   ID1ID2  IDDD  IF  IFF  IFFFFI  IFFFFII  IFFFFL  IFFLIII  II  II)TT;  II)V  II)Z  I
+Match at 2265136:
+er index too large   Header map contained null key. )Header map contained null value for key '  Header map was null.  Headers cannot be null #Headers parameter must not be null.  HideAPK patch error  HideAPK.kt  HomeViewModel.kt  Horizontal  HorizontalRun   HorizontalScrollView.SavedState{  Host  Hostname  %Http2Connection.Listener failure for   I  I)  I)TT;  I)TVH;  I)V  I)Z  IC  ICLII  ICY   ID1ID2  IDDD  IF  IFF  IFFFFI  IFFFFII  IFFFFL  IFFLIII  II  II)TT;  II)V  II)Z  IIF  III  III)V  IIIF 
+Match at 2429236:
+andler 4com.topjohnwu.magisk.core.su.SuRequestHandler$init$2 7com.topjohnwu.magisk.core.su.SuRequestHandler$respond$1 /com.topjohnwu.magisk.core.tasks.FlashZip$exec$2 'com.topjohnwu.magisk.core.tasks.HideAPK 6com.topjohnwu.magisk.core.tasks.HideAPK$hide$success$1 9com.topjohnwu.magisk.core.tasks.HideAPK$restore$success$1 1com.topjohnwu.magisk.core.tasks.MagiskInstallImpl ?com.topjohnwu.magisk.core.tasks.MagiskInstallImpl$exec$result$1 /com.topjohnwu.magisk.core.tasks.MagiskInstaller 6com.topjohn
+Match at 2429277:
+questHandler$init$2 7com.topjohnwu.magisk.core.su.SuRequestHandler$respond$1 /com.topjohnwu.magisk.core.tasks.FlashZip$exec$2 'com.topjohnwu.magisk.core.tasks.HideAPK 6com.topjohnwu.magisk.core.tasks.HideAPK$hide$success$1 9com.topjohnwu.magisk.core.tasks.HideAPK$restore$success$1 1com.topjohnwu.magisk.core.tasks.MagiskInstallImpl ?com.topjohnwu.magisk.core.tasks.MagiskInstallImpl$exec$result$1 /com.topjohnwu.magisk.core.tasks.MagiskInstaller 6com.topjohnwu.magisk.core.tasks.MagiskInstaller$FixE
+Match at 2429333:
+estHandler$respond$1 /com.topjohnwu.magisk.core.tasks.FlashZip$exec$2 'com.topjohnwu.magisk.core.tasks.HideAPK 6com.topjohnwu.magisk.core.tasks.HideAPK$hide$success$1 9com.topjohnwu.magisk.core.tasks.HideAPK$restore$success$1 1com.topjohnwu.magisk.core.tasks.MagiskInstallImpl ?com.topjohnwu.magisk.core.tasks.MagiskInstallImpl$exec$result$1 /com.topjohnwu.magisk.core.tasks.MagiskInstaller 6com.topjohnwu.magisk.core.tasks.MagiskInstaller$FixEnv 9com.topjohnwu.magisk.core.tasks.MagiskInstaller$Unin
+

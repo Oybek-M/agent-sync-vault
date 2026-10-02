@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+
+Folder          Size(MB)
+------          --------
+tdata            1006.18
+DebugLogs          728.7
+release-staging   222.07
+modules             4.69
+
+
+

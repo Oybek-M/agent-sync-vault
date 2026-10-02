@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+  mCurrentFocus=Window{b7c9356 u0 NotificationShade}
+  mFocusedApp=null
+

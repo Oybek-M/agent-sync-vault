@@ -1,0 +1,17 @@
+The search for ""23727237" "N976B"" returned the following summary:
+The string **"23727237"** in the context of the Samsung Galaxy Note10+ 5G (**N976B**) refers to a specific **changelist number** associated with its firmware updates[1][2][3].
+
+### Key Details:
+*   **Changelist 23727237:** This is an internal Samsung build identifier used for various regional firmware releases of the Galaxy Note10+ 5G (SM-N976B), typically corresponding to Android 12 updates released around March/April 2022 (e.g., firmware version N976BXXU7HVC6)[1][2][3].
+*   **SM-N976B:** This is the model number for the international, global variant of the Samsung Galaxy Note10+ 5G[4][5][6].
+
+In technical discussions on forums like 4PDA, users often reference the changelist and build number to verify software versions or troubleshoot device behavior[7].
+
+Sources:
+[1] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAI_GU25PoU7hgJVjOk_d-xV3JgapOOEerqf7d6Vc2rrl7iv5BmRAwREK25GdWWOuS2LEd-pvScj_ql4co-w4hUMubVYm-uljVZJtslLvW0L7axoeW33a2t_LW80sCTegbCuCxxGgevrpc4zWK2OIuWIVHF0-7QQ7zRXWCZWou68m86S74n43FRagwhDQ=)
+[2] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG42t-4T5-uXcD1mpNvJUXtU5CwSZYVJWPy-q8bHpKx0xzf8HD-OYSC_WbZzFLYu6698k74dGEDIto1Ae1MBd83nNloAtdBcXYEdAO3CP2bWQY1jBqkN4JdHLByIkzbTFTANm7VeT8YKGDydMJstgVSnHjY5tdGxGeaqmOJqD0Qc2jPCNLdYgSHYggqAgA=)
+[3] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFajf5hTEX2BAs9T-SVxRp5DJvhhSSu_D9kQhl6SXw82dE_i_T_uh7WCVdHZx-rv0gMqdztltUwM7ps9K_YDKnh1qEBgWkxQKVjkdw5qz8LQbQbXVAV73LAi9w-xs1PQ_QCAwvkaPEzzNtsQpyiUG2-RUkhYHe0W6HsgZULpR4fHjjODqoWYi6i4ZZ-4Wc=)
+[4] [gsmarena.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnpZxTcf9G0YGbtmDjtMpwOhVGOFeqSDnyWNRvYYDc-3FQdWJaModoxGkN0p9oK-HaDxpAi1LHb-1wJIZH5WWTs-41sRtnF_3Q7Dop1jl3ypz7nkmQ7EIDa6qz7o7R6eEVuCt_YnLqu26OeUK3m5vRDw==)
+[5] [bhphotovideo.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU02x8zDJlYx1f_5FxIPPJEI6IixFIN_VzTXkRxLO7fGdByBzfueUHhdlFy_LTT_1_wlMpnui5sJEYSWzpnLgcxf_QTvk-XTbR-xAa1NapslnIXiVzzs9gX7zU34ka9y9-N5UvKYyAcLBRn3_rFW0E9xVaD4IVOxrb3_NaxIi1UW2xwXItLCV9Dr3ZkeQSa2U9IEPwVSMXnu0=)
+[6] [ebay.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi1zLErmySOwLXteMMEln487t08TSoJgx1fDZnAu3TZ5BAeVp9WW55GAaW_A3gDS_cAI2dsd9QA2Vfbgw3hh5r4AAYSdjQB3mS1Q3LPxaaXMC3We0iU0xYQ3ys)
+[7] [4pda.to](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh6QmTXj2dZPniWNNNXiRbJueju4Q0oafAwJGkmpwLAzze0100xkiyGxJ5cTPzBjwGwEuXCUbAoCYVTm-yJTyH1g6WfDjBGdjz4Sj-U3k6aafjRR8Olv_WzvVWtFSFXNjZOLpnWfjRs0FfmNf2MA==)

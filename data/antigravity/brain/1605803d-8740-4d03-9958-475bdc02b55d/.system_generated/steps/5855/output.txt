@@ -1,0 +1,33 @@
+
+The command exited with code 0.
+Output:
+
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:275:    {
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:276:        if (!root.TryGetProperty("message", out var msg) 
+|| msg.ValueKind != JsonValueKind.Object)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:277:            return;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:278:
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:279:        CacheMessage(msg, addOnly: false);
+> src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:280:        ConsiderQueueMedia(msg);
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:281:    }
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:282:
+> src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:283:    private void ConsiderQueueMedia(JsonElement msg)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:284:    {
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:285:        // 1. Enabled is true
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:286:        if (!_mediaConfig.Enabled)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:287:            return;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:288:
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:289:        if (!msg.TryGetProperty("chat_id", out var 
+chatProp) || !msg.TryGetProperty("id", out var idProp))
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:290:            return;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:291:
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:292:        long chatId = chatProp.GetInt64();
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:293:        long tdlibId = idProp.GetInt64();
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:294:
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:295:        var peerId = TdIdMapper.ToPeerId(chatId);
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:296:        if (peerId is null)
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:297:            return;
+  src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:298:
+
+
+

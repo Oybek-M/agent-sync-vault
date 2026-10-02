@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -213,8 +213,6 @@
+ 
+     // 11. 401 -> one refresh and one retry; a second 401 -> false; count the requests (no loop).
+     [Fact]
+-    // 11. 401 -> one refresh and one retry; a second 401 -> false; count the requests (no loop).
+-    [Fact]
+     public async Task Test11_ReportAsync_401_refreshes_once_and_retries_second_401_returns_false()
+     {
+         var (config, _, _, dbPath) = CreateSyncTestEnv(enabled: true);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

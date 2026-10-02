@@ -1,0 +1,83 @@
+
+The command exited with code 1.
+Output:
+<truncated 61 lines>
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Capture.MessageCache.Initialize() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs:line 11
+   at CustomSync.Tests.CaptureCacheTests.Test09_Concurrency_parallel_puts_gets_and_prune_succeed_without_locking() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 242
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.CaptureCacheTests.Test06_Get_for_unknown_returns_null_and_does_not_throw [1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Capture.MessageCache.Initialize() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs:line 11
+   at CustomSync.Tests.CaptureCacheTests.Test06_Get_for_unknown_returns_null_and_does_not_throw() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 187
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.CaptureCacheTests.Test08_Stats_reports_row_count_and_non_zero_file_size [2 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Capture.MessageCache.Initialize() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs:line 11
+   at CustomSync.Tests.CaptureCacheTests.Test08_Stats_reports_row_count_and_non_zero_file_size() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 226
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.CaptureCacheTests.Test03_Put_returns_replaced_row_with_old_text_and_Get_returns_new_text [1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Capture.MessageCache.Initialize() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs:line 11
+   at CustomSync.Tests.CaptureCacheTests.Test03_Put_returns_replaced_row_with_old_text_and_Get_returns_new_text() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 110
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.CaptureCacheTests.Test02_Round_trip_Put_and_Get_preserves_all_fields_including_null_text [1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Capture.MessageCache.Initialize() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs:line 11
+   at CustomSync.Tests.CaptureCacheTests.Test02_Round_trip_Put_and_Get_preserves_all_fields_including_null_text() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 76
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+[xUnit.net 00:00:00.89]     CustomSync.Tests.CaptureCacheTests.Test05_Negative_message_id_round_trips [FAIL]
+[xUnit.net 00:00:00.89]     CustomSync.Tests.CaptureCacheTests.Test04_First_Put_returns_null [FAIL]
+[xUnit.net 00:00:00.89]     CustomSync.Tests.CaptureCacheTests.Test13_CapturePreflight_reports_unwritable_cache_path_without_secrets [FAIL]
+[xUnit.net 00:00:00.90]     CustomSync.Tests.CaptureCacheTests.Test10_Two_parallel_Puts_for_same_message_exactly_one_reports_preexisting_row [FAIL]
+  Failed CustomSync.Tests.CaptureCacheTests.Test05_Negative_message_id_round_trips [1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Capture.MessageCache.Initialize() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs:line 11
+   at CustomSync.Tests.CaptureCacheTests.Test05_Negative_message_id_round_trips() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 165
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.CaptureCacheTests.Test04_First_Put_returns_null [< 1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Capture.MessageCache.Initialize() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs:line 11
+   at CustomSync.Tests.CaptureCacheTests.Test04_First_Put_returns_null() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 153
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.CaptureCacheTests.Test13_CapturePreflight_reports_unwritable_cache_path_without_secrets [13 ms]
+  Error Message:
+   Assert.False() Failure
+Expected: False
+Actual:   True
+  Stack Trace:
+     at CustomSync.Tests.CaptureCacheTests.Test13_CapturePreflight_reports_unwritable_cache_path_without_secrets() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 401
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.CaptureCacheTests.Test10_Two_parallel_Puts_for_same_message_exactly_one_reports_preexisting_row [1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Capture.MessageCache.Initialize() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs:line 11
+   at CustomSync.Tests.CaptureCacheTests.Test10_Two_parallel_Puts_for_same_message_exactly_one_reports_preexisting_row() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 281
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Failed!  - Failed:    13, Passed:     0, Skipped:     0, Total:    13, Duration: 92 ms - CustomSync.Tests.dll (net8.0)
+

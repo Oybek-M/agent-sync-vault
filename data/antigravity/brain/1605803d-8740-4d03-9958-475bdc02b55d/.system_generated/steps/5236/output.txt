@@ -1,0 +1,15 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -150,7 +150,8 @@
+                 ["Telegram:DatabaseDirectory"] = tempDir,
+                 ["Telegram:FilesDirectory"] = tempDir,
+                 ["Capture:CacheDatabasePath"] = Path.Combine(tempDir, "cache.db"),
+-                ["Capture:SessionInvisibilityTimeoutSeconds"] = "5"
++                ["Capture:SessionInvisibilityTimeoutSeconds"] = "5",
++                ["Capture:Scope:DefaultEnabled"] = "true"
+             })
+             .Build();
+     }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

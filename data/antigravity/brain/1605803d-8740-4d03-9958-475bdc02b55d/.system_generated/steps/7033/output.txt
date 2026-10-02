@@ -1,0 +1,14 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+  CustomSync.Api -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\bin\Debug\net8.0\CustomSync.Api.dll
+  CustomSync.Capture -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\bin\Debug\net8.0\CustomSync.Capture.dll
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs(311,34): error CS0117: 'CaptureCacheRegistration' does not contain a definition for 'AddCaptureCache' [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CustomSync.Tests.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs(323,34): error CS0117: 'CaptureCacheRegistration' does not contain a definition for 'AddCaptureCache' [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CustomSync.Tests.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs(302,23): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CustomSync.Tests.csproj]
+

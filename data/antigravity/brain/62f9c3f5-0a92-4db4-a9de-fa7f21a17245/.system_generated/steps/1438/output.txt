@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+C:\Users\Oybek\.gemini\antigravity\scratch\termux_su: 1 file pushed, 0 skipped. 3.5 MB/s (1087 bytes in 0.000s)
+

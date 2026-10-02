@@ -1,0 +1,13 @@
+
+The command exited with code 1.
+Output:
+/system/bin/sh: no closing quote
+\' : The term '\'' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:60
++ adb shell "su -c 'magisk --sqlite \"SELECT * FROM settings;\"'"
++                                                            ~~~~
+    + CategoryInfo          : ObjectNotFound: (\':String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

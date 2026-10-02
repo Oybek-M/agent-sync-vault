@@ -1,0 +1,48 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\Downloads
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----           9/26/26   2:27 AM                magisk_24_files                                                      
+-a----           9/26/26   2:19 AM       10878069 Magisk-v24.3.apk                                                     
+-a----            9/4/26   1:19 AM          26345 magisk_stub.apk                                                      
+
+
+    Directory: C:\Users\Oybek\Downloads\magisk_24_files
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----            1/1/81   1:01 AM         222928 magisk                                                               
+-a----            1/1/81   1:01 AM         139188 magisk32                                                             
+-a----            1/1/81   1:01 AM         616696 magiskboot                                                           
+-a----            1/1/81   1:01 AM         672928 magiskinit                                                           
+
+
+    Directory: C:\Users\Oybek\Downloads
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----           9/26/26   2:27 AM                magisk_24_files                                                      
+-a----           9/26/26   2:19 AM       10878069 Magisk-v24.3.apk                                                     
+-a----            9/4/26   1:19 AM          26345 magisk_stub.apk                                                      
+
+
+    Directory: C:\Users\Oybek\Downloads\magisk_24_files
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----            1/1/81   1:01 AM         222928 magisk                                                               
+-a----            1/1/81   1:01 AM         139188 magisk32                                                             
+-a----            1/1/81   1:01 AM         616696 magiskboot                                                           
+-a----            1/1/81   1:01 AM         672928 magiskinit                                                           
+
+
+

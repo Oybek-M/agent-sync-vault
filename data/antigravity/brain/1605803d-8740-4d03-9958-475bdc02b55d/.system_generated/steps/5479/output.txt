@@ -1,0 +1,12 @@
+
+The command exited with code 1.
+Output:
+Select-String : The file C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests cannot be 
+read: Access to the path 'C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests' is denied.
+At line:1 char:1
++ Select-String -Path tests -Pattern "AllowedRequestTypes" -Context 0,5
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Select-String], ArgumentException
+    + FullyQualifiedErrorId : ProcessingFile,Microsoft.PowerShell.Commands.SelectStringCommand
+ 
+

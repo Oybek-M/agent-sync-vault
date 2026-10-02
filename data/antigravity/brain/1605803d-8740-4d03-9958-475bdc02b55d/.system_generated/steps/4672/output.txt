@@ -1,0 +1,28 @@
+
+The command exited with code 1.
+Output:
+= : The term '=' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:2
++  = Get-Content 'C:\Users\Oybek\.gemini\antigravity\brain\1605803d-874 ...
++  ~
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+= : The term '=' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:232
++ ... sk 3' -and  -match 'USER_INPUT' } | Select-Object -Last 1;  =  | Conv ...
++                                                                 ~
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+.content : The term '.content' is not recognized as the name of a cmdlet, function, script file, or operable program. 
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:255
++ ... ' } | Select-Object -Last 1;  =  | ConvertFrom-Json; .content | Out-F ...
++                                                          ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.content:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

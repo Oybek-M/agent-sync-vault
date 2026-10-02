@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+src/CustomSync.Capture/Tdlib/TdAuthenticator.cs:12:public class TdAuthenticator
+

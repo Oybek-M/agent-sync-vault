@@ -1,0 +1,26 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1095,9 +1095,11 @@
+         var client = new TdClient(transport);
+         var config = new MediaCaptureConfig { StorageDirectory = storeDir };
+ 
++        var logger = new CapturingLogger<StorageMaintenance>();
+         int delayCount = 0;
+         var maintenance = new StorageMaintenance(
+             cache, store, client, new MockDiskSpaceProbe(10L * 1024 * 1024 * 1024), config,
++            logger: logger,
+             delay: (ts, ct) =>
+             {
+                 delayCount++;
+@@ -1120,7 +1120,7 @@
+ 
+         // Snapshot was still created
+         Assert.NotNull(maintenance.LatestSnapshot);
+-        Assert.Equal(100, maintenance.LatestSnapshot.TdlibFilesBytes);
++        Assert.True(100 == maintenance.LatestSnapshot.TdlibFilesBytes, $"Logs: {string.Join(" | ", logger.Logs.Select(l => l.Message))}");
+         Assert.True(delayCount >= 2);
+     }
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

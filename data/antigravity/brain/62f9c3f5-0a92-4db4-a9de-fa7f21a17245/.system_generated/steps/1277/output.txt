@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+('air.com.ssdsoftwaresolutions.clickuz', 'air.com.ssdsoftwaresolutions.clickuz')
+('com.hamkorbank.mobile', 'com.hamkorbank.mobile')
+('com.ipakyulibank.mobile', 'com.ipakyulibank.mobile')
+('uz.soliq.mobile', 'uz.soliq.mobile')
+('uz.kapitalbank.android', 'uz.kapitalbank.android')
+('uz.uzum.tezkor', 'uz.uzum.tezkor')
+('uz.uzum.tezkor', 'uz.uzum.tezkor:phoenix')
+('com.ipakyulibank.mobile', 'com.ipakyulibank.mobile:gib')
+('com.hamkorbank.mobile', 'com.hamkorbank.mobile:pushservice')
+('air.com.ssdsoftwaresolutions.clickuz', 'air.com.ssdsoftwaresolutions.clickuz:AppMetrica')
+('uz.kapitalbank.android', 'uz.kapitalbank.android:phoenix')
+('uz.egov.oneId', 'uz.egov.oneId')
+('uz.uzum.app', 'uz.uzum.app')
+('uz.uzum.app', 'uz.uzum.app:phoenix')
+('air.com.ssdsoftwaresolutions.clickuz', 'air.com.ssdsoftwaresolutions.clickuz_zygote')
+('uz.paynet.app', 'uz.paynet.app')
+

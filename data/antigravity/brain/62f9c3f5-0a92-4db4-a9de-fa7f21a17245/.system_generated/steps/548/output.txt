@@ -1,0 +1,50 @@
+
+The command exited with code 0.
+Output:
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+
+Scanning the drive for archives:
+1 file, 10878069 bytes (11 MiB)
+
+Listing archive: C:\Users\Oybek\Downloads\Magisk-v24.3.apk
+
+--
+Path = C:\Users\Oybek\Downloads\Magisk-v24.3.apk
+Type = zip
+Physical Size = 10878069
+Embedded Stub Size = 132
+Characteristics = Local Central apk Minor_Extra_ERROR
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+1981-01-01 01:01:02 .....          914          914  assets\dexopt\baseline.prof
+1981-01-01 01:01:02 .....      2102536      1090195  lib\arm64-v8a\libbusybox.so
+1981-01-01 01:01:02 .....       222928       106637  lib\arm64-v8a\libmagisk64.so
+1981-01-01 01:01:02 .....       616696       332500  lib\arm64-v8a\libmagiskboot.so
+1981-01-01 01:01:02 .....       672928       352968  lib\arm64-v8a\libmagiskinit.so
+1981-01-01 01:01:02 .....      1455148       914326  lib\armeabi-v7a\libbusybox.so
+1981-01-01 01:01:02 .....       139188        84018  lib\armeabi-v7a\libmagisk32.so
+1981-01-01 01:01:02 .....       315336       210702  lib\armeabi-v7a\libmagiskboot.so
+1981-01-01 01:01:02 .....       336544       221271  lib\armeabi-v7a\libmagiskinit.so
+1981-01-01 01:01:02 .....      2231328      1099287  lib\x86\libbusybox.so
+1981-01-01 01:01:02 .....       215472       100034  lib\x86\libmagisk32.so
+1981-01-01 01:01:02 .....       507608       257833  lib\x86\libmagiskboot.so
+1981-01-01 01:01:02 .....       556272       271266  lib\x86\libmagiskinit.so
+1981-01-01 01:01:02 .....      2257336      1110529  lib\x86_64\libbusybox.so
+1981-01-01 01:01:02 .....       229008       104042  lib\x86_64\libmagisk64.so
+1981-01-01 01:01:02 .....       707752       340515  lib\x86_64\libmagiskboot.so
+1981-01-01 01:01:02 .....       775480       361968  lib\x86_64\libmagiskinit.so
+1981-01-01 01:01:02 .....         3530         1388  assets\addon.d.sh
+1981-01-01 01:01:02 .....         5738         2107  assets\boot_patch.sh
+1981-01-01 01:01:02 .....       154248        50669  assets\bootctl
+1981-01-01 01:01:02 .....       548140       312558  assets\chromeos\futility
+1981-01-01 01:01:02 .....         1208         1205  assets\chromeos\kernel.keyblock
+1981-01-01 01:01:02 .....         1199         1204  assets\chromeos\kernel_data_key.vbprivk
+1981-01-01 01:01:02 .....         2782         2777  assets\main.jar
+1981-01-01 01:01:02 .....          612          291  assets\module_installer.sh
+1981-01-01 01:01:02 .....         4682         1759  assets\uninstaller.sh
+1981-01-01 01:01:02 .....        23789         7682  assets\util_functions.sh
+------------------- ----- ------------ ------------  ------------------------
+1981-01-01 01:01:02           14088402      7340645  27 files
+

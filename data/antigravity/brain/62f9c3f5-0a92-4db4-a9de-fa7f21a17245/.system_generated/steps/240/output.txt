@@ -1,0 +1,40 @@
+
+The command exited with code 0.
+Output:
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+
+Scanning the drive for archives:
+1 file, 5447577790 bytes (5196 MiB)
+
+Listing archive: C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\AP_N976NKSU2HXJ2_CL27170661_QB92100536_REV01_user_low_ship_meta_OS12.tar.md5
+
+--
+Path = C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\AP_N976NKSU2HXJ2_CL27170661_QB92100536_REV01_user_low_ship_meta_OS12.tar.md5
+Open WARNING: Cannot open the file as [Hash] archive
+Type = tar
+WARNINGS:
+There are data after the end of archive
+Physical Size = 5447577600
+Tail Size = 190
+Headers Size = 12800
+Code Page = UTF-8
+Characteristics = GNU ASCII
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2025-02-03 13:15:07 .....     23446255     23446528  boot.img.lz4
+2025-02-03 13:15:19 .....     39320368     39320576  recovery.img.lz4
+2025-02-03 13:17:37 .....       108450       108544  dt.img.lz4
+2025-02-03 13:17:38 .....       611875       612352  dtbo.img.lz4
+2025-02-03 13:16:49 .....   4197545458   4197545472  system.img.lz4
+2025-02-03 13:17:00 .....    773836015    773836288  vendor.img.lz4
+2025-02-03 13:17:41 .....         3653         4096  vbmeta.img.lz4
+2025-02-03 13:17:02 .....         1165         1536  dqmdbg.img.lz4
+2025-02-03 13:17:59 D....            0            0  meta-data
+2025-02-03 13:17:59 .....    412689196    412689408  meta-data\fota.zip
+------------------- ----- ------------ ------------  ------------------------
+2025-02-03 13:17:59         5447562435   5447564800  9 files, 1 folders
+
+Warnings: 2
+

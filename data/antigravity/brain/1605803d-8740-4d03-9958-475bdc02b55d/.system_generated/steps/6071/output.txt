@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+commit 7181cc2669e138b1842b9e2c181f555442d8bb13
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Thu Oct 1 20:54:54 2026 +0500
+
+    Implement Plan 05 Task 8: opt-in media capture for deleted messages
+    
+    - Enforce server media contract: ^[0-9a-f]{64}$ hash regex, require X-Nonce on PUT (400, no 500, no zero-nonce storage), return X-Nonce on HEAD/GET 200, validate record.Media on sync push (media_hash_missing, media_ref_invalid).
+    - Add Capture:Media:* configuration with strict Preflight Check 8.
+    - Whitelist downloadFile with integer file_id > 0 in TdRequestPolicy.
+    - Upgrade SQLite cache schema to user_version = 4 with captured_media table and index.
+    - Add MediaExtractor for 7 allowed media types and size limits; queue pending media in CaptureUpdateHandler on updateNewMessage.
+    - Add MediaDownloader background worker starting strictly after invisibility check.
+    - In CaptureSyncRunner, encrypt (HKDF customsync-media-v1) and upload media on push of deleted records (handle HEAD 200/404, PUT 507/413, and missing files).
+    - Add 17 new tests covering all 13 deliberate breaks (a-m), bringing total tests to 393/393.
+

@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+[Oybek b456dae] feat: add local message cache for capture service
+ 11 files changed, 942 insertions(+), 2 deletions(-)
+ create mode 100644 src/CustomSync.Capture/Capture/CacheStats.cs
+ create mode 100644 src/CustomSync.Capture/Capture/CachedMessage.cs
+ create mode 100644 src/CustomSync.Capture/Capture/MessageCache.cs
+ create mode 100644 src/CustomSync.Capture/Capture/MessageCacheException.cs
+ create mode 100644 src/CustomSync.Capture/Capture/PeriodicCachePruner.cs
+ create mode 100644 tests/CustomSync.Tests/CaptureCacheTests.cs
+

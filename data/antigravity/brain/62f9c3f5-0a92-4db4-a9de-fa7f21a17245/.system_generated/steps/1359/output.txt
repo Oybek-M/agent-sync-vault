@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+C:\Users\Oybek\02-hide-props.sh: 1 file pushed, 0 skipped. 0.0 MB/s (105 bytes in 0.004s)
+

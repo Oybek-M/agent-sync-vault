@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+/data/local/tmp/magisk.db: 1 file pulled, 0 skipped. 20.0 MB/s (200704 bytes in 0.010s)
+

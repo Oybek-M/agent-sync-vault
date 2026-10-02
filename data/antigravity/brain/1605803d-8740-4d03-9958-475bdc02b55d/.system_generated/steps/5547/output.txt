@@ -1,0 +1,70 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+  CustomSync.Capture -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\bin\Debug\net8.0\CustomSync.Capture.dll
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+  CustomSync.Api -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\bin\Debug\net8.0\CustomSync.Api.dll
+  CustomSync.Tests -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll
+Test run for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:05.14]     CustomSync.Tests.MediaServiceTests.Storing_the_same_hash_twice_is_a_no_op [FAIL]
+[xUnit.net 00:00:05.15]     CustomSync.Tests.MediaServiceTests.Stored_blob_can_be_read_back_byte_for_byte [FAIL]
+[xUnit.net 00:00:05.15]     CustomSync.Tests.MediaServiceTests.Missing_blob_reads_as_null_rather_than_throwing [FAIL]
+  Failed CustomSync.Tests.MediaServiceTests.Storing_the_same_hash_twice_is_a_no_op [1 ms]
+  Error Message:
+   System.ArgumentException : Hash must be a 64-character lowercase hex SHA-256 string. (Parameter 'hash')
+  Stack Trace:
+     at CustomSync.Services.MediaService.ValidateHash(String hash) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 23
+   at CustomSync.Services.MediaService.StoreAsync(String hash, Byte[] encryptedContent, Byte[] nonce, String deviceId, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 59
+   at CustomSync.Tests.MediaServiceTests.Storing_the_same_hash_twice_is_a_no_op() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\MediaServiceTests.cs:line 39
+   at CustomSync.Tests.MediaServiceTests.Storing_the_same_hash_twice_is_a_no_op() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\MediaServiceTests.cs:line 43
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.MediaServiceTests.Stored_blob_can_be_read_back_byte_for_byte [1 ms]
+  Error Message:
+   System.ArgumentException : Hash must be a 64-character lowercase hex SHA-256 string. (Parameter 'hash')
+  Stack Trace:
+     at CustomSync.Services.MediaService.ValidateHash(String hash) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 23
+   at CustomSync.Services.MediaService.StoreAsync(String hash, Byte[] encryptedContent, Byte[] nonce, String deviceId, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 59
+   at CustomSync.Tests.MediaServiceTests.Stored_blob_can_be_read_back_byte_for_byte() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\MediaServiceTests.cs:line 27
+   at CustomSync.Tests.MediaServiceTests.Stored_blob_can_be_read_back_byte_for_byte() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\MediaServiceTests.cs:line 30
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.MediaServiceTests.Missing_blob_reads_as_null_rather_than_throwing [1 ms]
+  Error Message:
+   System.ArgumentException : Hash must be a 64-character lowercase hex SHA-256 string. (Parameter 'hash')
+  Stack Trace:
+     at CustomSync.Services.MediaService.ValidateHash(String hash) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 23
+   at CustomSync.Services.MediaService.ReadAsync(String hash, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 86
+   at CustomSync.Tests.MediaServiceTests.Missing_blob_reads_as_null_rather_than_throwing() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\MediaServiceTests.cs:line 52
+   at CustomSync.Tests.MediaServiceTests.Missing_blob_reads_as_null_rather_than_throwing() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\MediaServiceTests.cs:line 53
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:05.40]     CustomSync.Tests.PaginationTests.Stats_storage_reflects_pushed_records_and_media [FAIL]
+  Failed CustomSync.Tests.PaginationTests.Stats_storage_reflects_pushed_records_and_media [72 ms]
+  Error Message:
+   System.ArgumentException : Hash must be a 64-character lowercase hex SHA-256 string. (Parameter 'hash')
+  Stack Trace:
+     at CustomSync.Services.MediaService.ValidateHash(String hash) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 23
+   at CustomSync.Services.MediaService.StoreAsync(String hash, Byte[] encryptedContent, Byte[] nonce, String deviceId, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 59
+   at CustomSync.Tests.PaginationTests.Stats_storage_reflects_pushed_records_and_media() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PaginationTests.cs:line 216
+   at CustomSync.Tests.PaginationTests.Stats_storage_reflects_pushed_records_and_media() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PaginationTests.cs:line 223
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:06.46]     CustomSync.Tests.PurgeSafetyTests.Test5_Orphaned_blob_not_deleted_immediately_deleted_only_after_24h_and_exists_clears_flag [FAIL]
+  Failed CustomSync.Tests.PurgeSafetyTests.Test5_Orphaned_blob_not_deleted_immediately_deleted_only_after_24h_and_exists_clears_flag [26 ms]
+  Error Message:
+   System.ArgumentException : Hash must be a 64-character lowercase hex SHA-256 string. (Parameter 'hash')
+  Stack Trace:
+     at CustomSync.Services.MediaService.ValidateHash(String hash) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 23
+   at CustomSync.Services.MediaService.GetBlobAsync(String hash, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 28
+   at CustomSync.Services.MediaService.ExistsAsync(String hash, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\MediaService.cs:line 43
+   at CustomSync.Tests.PurgeSafetyTests.Test5_Orphaned_blob_not_deleted_immediately_deleted_only_after_24h_and_exists_clears_flag() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 683
+   at CustomSync.Tests.PurgeSafetyTests.Test5_Orphaned_blob_not_deleted_immediately_deleted_only_after_24h_and_exists_clears_flag() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\PurgeSafetyTests.cs:line 687
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     5, Passed:   374, Skipped:     0, Total:   379, Duration: 11 s - CustomSync.Tests.dll (net8.0)
+

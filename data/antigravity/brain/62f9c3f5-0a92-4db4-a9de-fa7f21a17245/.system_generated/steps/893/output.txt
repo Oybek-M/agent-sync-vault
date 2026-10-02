@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+[(10475, 'lazoq.jt.vruebm.g', 2, 0, 1, 1)]
+

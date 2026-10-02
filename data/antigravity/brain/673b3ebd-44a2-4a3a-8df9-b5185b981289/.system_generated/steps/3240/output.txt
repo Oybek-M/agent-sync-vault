@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+
+Name                                              Type   Size(GB)
+----                                              ----   --------
+Telegram Desktop                                  Folder    12.98
+Odin_Fix_Note10                                   Folder     0.14
+twrp-3.7.0_9-1-d2x.img.tar                        File       0.06
+twrp-3.7.0_9-1-beyondx.img.tar                    File       0.05
+MediaCreationTool_22H2.exe                        File       0.02
+38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App    Folder     0.02
+3uTools                                           Folder     0.02
+psiphon3.exe                                      File       0.01
+full-length-sat-paper-practice-test_-bundle-5.zip File       0.01
+Magisk-v24.3.apk                                  File       0.01
+
+
+

@@ -1,0 +1,16 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-614
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-614.log
+Log output:
+<truncated 28252 lines>
+sRecord{554e603 28558:com.sec.android.diagmonagent/1000}
+09-26 02:34:50.924  5937  9629 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 1000; state: DISABLED
+09-26 02:34:50.924  5937  9629 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 1000; state: DISABLED
+09-26 02:34:50.924  5937  9629 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 1000; state: DISABLED
+09-26 02:34:50.924  5937  9629 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 1000; state: ENABLED
+09-26 02:34:50.949  5470  5470 D Zygote  : Forked child process 28578
+09-26 02:34:50.951  5937  5981 I ActivityManager: Start proc 28578:com.sec.android.diagmonagent/1000 for restart com.sec.android.diagmonagent
+09-26 02:34:51.015 28578 28578 E id.diagmonagen: Not starting debugger since process cannot load the jdwp agent.
+09-26 02:34:51.037 28578 28578 E USNET   : USNET: appName: com.sec.android.diagmonagent
+09-26 02:34:51.039
+Last progress: 0s ago

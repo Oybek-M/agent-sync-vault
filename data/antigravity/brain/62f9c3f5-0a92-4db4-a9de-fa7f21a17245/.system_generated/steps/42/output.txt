@@ -1,0 +1,31 @@
+
+The command exited with code 0.
+Output:
+
+FriendlyName                                     InstanceId                                                          St
+                                                                                                                     at
+                                                                                                                     us
+------------                                     ----------                                                          --
+SAMSUNG Mobile USB Composite Device              USB\VID_04E8&PID_6864\R3CM705YCCH                                   Un
+SAMSUNG Android ADB Interface                    USB\VID_04E8&PID_6860&ADB\7&14D20AEC&1&0004                         Un
+Oybek's Note10+ 5G                               USB\VID_04E8&PID_6860&MS_COMP_MTP&SAMSUNG_ANDROID\7&14D20AEC&1&0000 Un
+Galaxy S10 5G                                    USB\VID_04E8&PID_6860&MS_COMP_MTP&GALAXY_S10_5G\7&2301C815&0&0000   Un
+SAMSUNG Mobile USB Connectivity Device V2        USB\VID_04E8&PID_6860&CONN2\7&2301C815&0&0003                       Un
+SAMSUNG Mobile USB Modem #2                      USB\VID_04E8&PID_6860&MODEM\7&2301C815&0&0001                       Un
+SAMSUNG Android ADB Interface                    USB\VID_04E8&PID_6864&ADB\7&34400CB8&0&0002                         Un
+SAMSUNG Android ADB Interface                    USB\VID_04E8&PID_6864&ADB\7&1CB68C39&0&0002                         Un
+SAMSUNG Mobile USB Composite Device              USB\VID_04E8&PID_6860\R3CM90447WH                                   Un
+SAMSUNG Mobile USB Modem #3                      USB\VID_04E8&PID_685D&MODEM\7&6BCC2F5&0&0000                        Un
+SAMSUNG Mobile USB CDC Composite Device          USB\VID_04E8&PID_685D\6&5280D8E&0&1                                 Un
+SAMSUNG Mobile USB Connectivity Device V2        USB\VID_04E8&PID_6860&CONN2\7&14D20AEC&1&0003                       Un
+SAMSUNG Mobile USB Composite Device              USB\VID_04E8&PID_6864\R3CM90447WH                                   Un
+SAMSUNG Mobile USB Modem                         USB\VID_04E8&PID_6860&MODEM\7&14D20AEC&1&0001                       Un
+SAMSUNG Mobile USB Remote NDIS Network Device    USB\VID_04E8&PID_6864&RNDIS\7&34400CB8&0&0000                       Un
+SAMSUNG Mobile USB Remote NDIS Network Device #2 USB\VID_04E8&PID_6864&RNDIS\7&1CB68C39&0&0000                       Un
+SAMSUNG Mobile USB Composite Device              USB\VID_04E8&PID_6860\R3CM705YCCH                                   Un
+SAMSUNG Android ADB Interface                    USB\VID_04E8&PID_6860&ADB\7&2301C815&0&0001                         Un
+SAMSUNG Android ADB Interface                    USB\VID_04E8&PID_6860&ADB\7&2301C815&0&0004                         Un
+Galaxy S10 5G                                    USB\VID_04E8&PID_6860&MS_COMP_MTP&SAMSUNG_ANDROID\7&2301C815&0&0000 Un
+
+
+

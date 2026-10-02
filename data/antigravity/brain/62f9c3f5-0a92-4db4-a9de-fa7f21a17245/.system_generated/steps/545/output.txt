@@ -1,0 +1,22 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-543
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-543.log
+Log output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+total 4011
+-rwxr-xr-x 1 root root    4034 2026-09-25 23:44 addon.d.sh
+-rwxr-xr-x 1 root root    7197 2026-09-25 23:44 boot_patch.sh
+-rwxr-xr-x 1 root root 1710600 2026-09-25 23:44 busybox
+drwxr-xr-x 2 root root    3488 2026-09-25 23:44 chromeos
+-rwxr-xr-x 1 root root    5208 2026-09-25 23:44 init-ld
+-rwxr-xr-x 1 root root  400568 2026-09-25 23:44 magisk
+-rwxr-xr-x 1 root root  259688 2026-09-25 23:44 magisk32
+-rwxr-xr-x 1 root root 1015160 2026-09-25 23:44 magiskboot
+-rwxr-xr-x 1 root root  254584 2026-09-25 23:44 magiskinit
+-rwxr-xr-x 1 root root  372928 2026-09-25 23:44 magiskpolicy
+-rwxr-xr-x 1 root root   33149 2026-09-25 23:44 stub.apk
+-rwxr-xr-x 1 root root   20418 2026-09-25 23:44 util_functions.sh
+Cannot connect to daemon: No such file or directory (os error 2)
+
+Last progress: 3s ago

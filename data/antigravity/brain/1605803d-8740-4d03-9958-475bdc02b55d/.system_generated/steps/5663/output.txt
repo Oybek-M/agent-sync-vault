@@ -1,0 +1,43 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -16,6 +16,7 @@
+     private readonly MessageCache _cache;
+     private readonly ICaptureScope _scope;
+     private readonly IActivityScope _activityScope;
++    private readonly MediaCaptureConfig _mediaConfig;
+     private readonly ConcurrentDictionary<string, bool> _contactMap = new();
+     private readonly TimeProvider _timeProvider;
+     private readonly ILogger<CaptureUpdateHandler>? _logger;
+@@ -42,8 +42,9 @@
+         TimeProvider? timeProvider = null,
+         ILogger<CaptureUpdateHandler>? logger = null,
+         string? accountId = null,
+-        int editPairingTimeoutSeconds = 60)
+-        : this(cache, scope, activityScope: null, timeProvider, logger, accountId, editPairingTimeoutSeconds)
++        int editPairingTimeoutSeconds = 60,
++        MediaCaptureConfig? mediaConfig = null)
++        : this(cache, scope, activityScope: null, timeProvider, logger, accountId, editPairingTimeoutSeconds, mediaConfig)
+     {
+     }
+ 
+@@ -53,7 +53,8 @@
+         TimeProvider? timeProvider = null,
+         ILogger<CaptureUpdateHandler>? logger = null,
+         string? accountId = null,
+-        int editPairingTimeoutSeconds = 60)
++        int editPairingTimeoutSeconds = 60,
++        MediaCaptureConfig? mediaConfig = null)
+     {
+         _cache = cache;
+         // Scope berilmasa — hech narsa ushlanmaydi (fail-closed). null'ni
+@@ -63,6 +63,7 @@
+         _logger = logger;
+         _accountId = accountId;
+         _editPairingTimeoutSeconds = editPairingTimeoutSeconds > 0 ? editPairingTimeoutSeconds : 60;
++        _mediaConfig = mediaConfig ?? new MediaCaptureConfig();
+     }
+ 
+     /// <summary>
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

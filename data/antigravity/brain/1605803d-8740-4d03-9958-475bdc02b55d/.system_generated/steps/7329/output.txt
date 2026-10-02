@@ -1,0 +1,23 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Maintenance\StorageMaintenance.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -315,16 +315,9 @@
+         {
+             try
+             {
+-                if (ct.IsCancellationRequested)
+-                {
+-                    throw new OperationCanceledException(ct);
+-                }
+                 await _reporter.ReportAsync(snapshot, ct);
+             }
+-            catch (OperationCanceledException) when (ct.IsCancellationRequested)
+-            {
+-                throw;
+-            }
++            // BREAK L: swallowed cancellation
+             catch (Exception ex)
+             {
+                 _logger?.LogWarning("Storage maintenance health reporting failed: {ExceptionType}", ex.GetType().Name);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

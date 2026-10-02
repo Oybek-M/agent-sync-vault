@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is up to date with 'origin/Oybek'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   PROGRESS.md
+	new file:   src/CustomSync.Capture/Capture/CacheStats.cs
+	new file:   src/CustomSync.Capture/Capture/CachedMessage.cs
+	new file:   src/CustomSync.Capture/Capture/MessageCache.cs
+	new file:   src/CustomSync.Capture/Capture/MessageCacheException.cs
+	new file:   src/CustomSync.Capture/Capture/PeriodicCachePruner.cs
+	modified:   src/CustomSync.Capture/Preflight/CapturePreflight.cs
+	modified:   src/CustomSync.Capture/Program.cs
+	modified:   src/CustomSync.Capture/Worker.cs
+	modified:   src/CustomSync.Capture/appsettings.json
+	new file:   tests/CustomSync.Tests/CaptureCacheTests.cs
+
+

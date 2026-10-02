@@ -1,0 +1,9 @@
+
+The command exited with code 1.
+Output:
+Traceback (most recent call last):
+  File "<string>", line 7, in <module>
+    chunk_type, header_size, chunk_size, string_count, style_count, flags, strings_start, styles_start = struct.unpack('<HH6I', axml[8:40])
+                                                                                                         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+struct.error: unpack requires a buffer of 28 bytes
+

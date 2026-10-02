@@ -1,0 +1,24 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-845
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-845.log
+Log output:
+<truncated 1003 lines>
+xtech.videoplayer.ad:game')
+   ('com.mxtech.videoplayer.ad', 'com.mxtech.videoplayer.ad:games')
+   ('com.android.providers.userdictionary', 'android.process.acore')
+   ('uz.sirly.sirly', 'uz.sirly.sirly')
+   ('com.samsung.android.providers.media', 'android.process.media')
+   ('com.cyphergames.royalsmash', 'com.cyphergames.royalsmash')
+   ('com.symantec.applock', 'com.symantec.applock')
+   ('com.android.providers.downloads.ui', 'android.process.media')
+   ('com.android.providers.downloads', 'android.process.media')
+   ('com.cpuid.cpu_z', 'com.cpuid.cpu_z')
+   ('com.abs.cpu_z_advance', 'com.abs.cpu_z_advance')
+   ('com.samsung.android.providers.contacts', 'android.process.acore')
+   ('com.android.providers.media', 'android.process.media')
+   ('com.samsung.android.bixbyvision.framework', 'com.samsung.android.bixbyvision.framework')
+   ('com.finalwire.aida64', 'com.finalwire.aida64')
+   ('com.xbuddymobile.app', 'com.xbuddymobile.app')
+   ('uz.paynet.app', 'uz.paynet.app')
+
+Last progress: 2s ago

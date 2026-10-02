@@ -1,0 +1,21 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -73,6 +73,7 @@
+ {
+     private readonly List<(LogLevel Level, string Message)> _logs = new();
+     private readonly object _lock = new();
++    public Action<string>? OnLog { get; set; }
+ 
+     public IReadOnlyList<(LogLevel Level, string Message)> Logs
+     {
+@@ -91,6 +91,7 @@
+         lock (_lock)
+         {
+             _logs.Add((logLevel, msg));
++            OnLog?.Invoke(msg);
+         }
+     }
+ }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

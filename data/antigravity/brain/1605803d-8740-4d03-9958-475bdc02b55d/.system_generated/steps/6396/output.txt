@@ -1,0 +1,27 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1004,6 +1004,21 @@
+             TdlibImmunitySeconds = 7200
+         };
+ 
++        var reqTest = JsonSerializer.Serialize(new
++        {
++            @type = "optimizeStorage",
++            size = config.TdlibFilesMaxBytes,
++            ttl = (long)config.TdlibFilesTtlHours * 3600,
++            count = -1,
++            immunity_delay = config.TdlibImmunitySeconds,
++            file_types = Array.Empty<object>(),
++            chat_ids = Array.Empty<long>(),
++            exclude_chat_ids = Array.Empty<long>(),
++            return_deleted_file_statistics = true,
++            chat_limit = 0
++        });
++        TdRequestPolicy.ValidateAndNormalize(reqTest);
++
+         var logger = new CapturingLogger<StorageMaintenance>();
+         var maintenance = new StorageMaintenance(
+             cache, store, client, new MockDiskSpaceProbe(10L * 1024 * 1024 * 1024), config, logger: logger);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

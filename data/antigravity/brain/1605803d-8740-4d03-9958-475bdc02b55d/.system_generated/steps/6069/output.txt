@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+warning: in the working copy of 'PROGRESS.md', LF will be replaced by CRLF the next time Git touches it
+[Oybek 7181cc2] Implement Plan 05 Task 8: opt-in media capture for deleted messages
+ Date: Thu Oct 1 20:54:54 2026 +0500
+ 27 files changed, 2885 insertions(+), 68 deletions(-)
+ create mode 100644 src/CustomSync.Capture/Media/MediaCaptureConfig.cs
+ create mode 100644 src/CustomSync.Capture/Media/MediaDownloader.cs
+ create mode 100644 src/CustomSync.Capture/Media/MediaExtractor.cs
+ create mode 100644 tests/CustomSync.Tests/CaptureMediaTests.cs
+

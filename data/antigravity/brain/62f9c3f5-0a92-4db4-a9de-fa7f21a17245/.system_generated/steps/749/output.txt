@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+b'\x00\x03#1C\x00\x07#MAGISK\x00\x08#MAGISK\n\x00\x12#getMaxItemCount()\x00\x01$\x00!$MAGISKBIN/magiskinit -x manager \x00\x07$VALUES\x00\x10${applicationId}\x00\x05%-22s\x00\x0e%.2f / %.2f MB\x00\x0c%.2f MB / ??\x00\x04%02d\x00\x04%02x\x00'
+

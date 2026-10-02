@@ -1,0 +1,17 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-592
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-592.log
+Log output:
+<truncated 1627 lines>
+ET   : USNET: appName: com.sec.android.diagmonagent
+09-26 02:34:30.119 26425 26425 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:34:30.127 26425 26425 D ActivityThread: setConscryptValidator
+09-26 02:34:30.127 26425 26425 D ActivityThread: setConscryptValidator - put
+09-26 02:34:30.130  5937 11639 I ActivityManager: DSS OFF for com.sec.android.diagmonagent
+09-26 02:34:30.136  5937 11639 D ActivityManager: attachApplicationLocked() app=ProcessRecord{554e603 26425:com.sec.android.diagmonagent/1000} app.isolatedEntryPoint=null instr2=null
+09-26 02:34:30.141 26425 26425 D ActivityThread: handleBindApplication()++ app=com.sec.android.diagmonagent
+09-26 02:34:30.142 26425 26425 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 1000; state: ENABLED
+09-26 02:34:30.209  5937 11639 I GenerationRegistry: mBackingStore.isClosed() : false
+09-26 02:34:30.210 26425 26425 I DMASA[S]: [SaUtil]set diagnostics agreement: 1
+
+Last progress: 0s ago

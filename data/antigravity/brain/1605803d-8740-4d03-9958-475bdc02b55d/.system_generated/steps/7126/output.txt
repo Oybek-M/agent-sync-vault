@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:1395:    // TeamLead tekshiruvi (6b): pull'da 401 kelsa token majburan yangilanadi
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:1398:    public async Task P03_Pull_401_refreshes_token_and_retries_once()
+tests/CustomSync.Tests/CaptureSyncTests.cs:812:    // 13. 401 → one refresh; the rotated refresh token is on disk before the retried push; refresh 401 → sync stops, outbox intact.
+tests/CustomSync.Tests/CaptureSyncTests.cs:814:    public async Task Test13_Token_401_refreshes_and_persists_rotated_token_before_retrying_push_and_refresh_401_stops_sync()
+tests/CustomSync.Tests/CaptureSyncTests.cs:837:        bool pushFailedWith401 = false;
+tests/CustomSync.Tests/CaptureSyncTests.cs:854:            if (!pushFailedWith401)
+tests/CustomSync.Tests/CaptureSyncTests.cs:856:                pushFailedWith401 = true;
+tests/CustomSync.Tests/CaptureSyncTests.cs:892:        // Now test scenario 2: Refresh itself answers 401 Unauthorized
+

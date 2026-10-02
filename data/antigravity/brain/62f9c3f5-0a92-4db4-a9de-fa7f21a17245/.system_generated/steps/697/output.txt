@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+=== classes.dex ===
+2ViewStub
+5Lcom/topjohnwu/magisk/core/model/StubJsonJsonAdapter
+6com.topjohnwu.magisk.core.tasks.HideAPK
+9com.topjohnwu.magisk.core.tasks.HideAPK
+ACTION_HIDE_TOOLTIP
+ELcom/google/android/material/behavior/HideBottomViewOnScrollBehavior
+GLcom/google/android/material/behavior/HideBottomViewOnScrollBehavior
+Landroid/view/ViewStub
+Landroidx/appcompat/widget/ViewStubCompat
+Lcom/topjohnwu/magisk/core/model/StubJson
+ViewStub
+com.topjohnwu.magisk.core.model.StubJson
+com.topjohnwu.magisk.core.tasks.HideAPK
+item_hide_md2
+item_hide_process_md2
+layout/item_hide_md2_0
+layout/item_hide_process_md2_0
+patchAndHide
+setHideOverlayWindows
+

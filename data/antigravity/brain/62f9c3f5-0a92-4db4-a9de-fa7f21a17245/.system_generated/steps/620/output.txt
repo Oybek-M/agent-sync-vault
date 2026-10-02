@@ -1,0 +1,19 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-618
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-618.log
+Log output:
+<truncated 3568 lines>
+ android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:49.821  2600  2600 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:49.821  2600  2600 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:49.902  5937  6122 E SatsServiceData: Failed to connect daemon - java.io.IOException: Connection refused
+09-26 02:35:49.967  2630  2630 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:35:50.070  2630  2630 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:35:50.070  2630  2630 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:50.070  2630  2630 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:50.070  2630  2630 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:50.070  2630  2630 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+
+
+
+Last progress: 6s ago

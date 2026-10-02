@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\Migrations
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           10/2/26   7:36 AM           2134 20261002023636_AddDeviceHealth.cs                                    
+-a----           10/2/26   7:36 AM          29755 20261002023636_AddDeviceHealth.Designer.cs                           
+
+
+

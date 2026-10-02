@@ -1,0 +1,38 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -612,6 +612,16 @@
+         services.AddCaptureSyncClient(config);
+ 
+         var logger = new CapturingLogger<Worker>();
++        logger.OnLog = msg =>
++        {
++            if (msg.Contains("Capture service authorized and running"))
++            {
++                lock (syncRoot)
++                {
++                    timeline.Add("log:running");
++                }
++            }
++        };
+         var lifetime = new FakeHostLifetime();
+ 
+         using var provider = services.BuildServiceProvider();
+@@ -652,6 +652,15 @@
+         Assert.True(setOptionIndex >= 0, "setOption was never sent");
+         Assert.True(getOptionIndex >= 0, "getOption was never sent");
+         Assert.True(setOptionIndex < getOptionIndex, "setOption must precede getOption");
++
++        lock (syncRoot)
++        {
++            var getOptionTimelineIdx = timeline.IndexOf("transport:getOption");
++            var logRunningTimelineIdx = timeline.IndexOf("log:running");
++            Assert.True(getOptionTimelineIdx >= 0, "getOption was not found in timeline");
++            Assert.True(logRunningTimelineIdx >= 0, "log:running was not found in timeline");
++            Assert.True(getOptionTimelineIdx < logRunningTimelineIdx, "Invisibility check must complete before running is logged");
++        }
+     }
+ 
+     [Fact]
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,23 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1004,8 +1004,9 @@
+             TdlibImmunitySeconds = 7200
+         };
+ 
+-        var maintenance = new StorageMaintenance(
+-            cache, store, client, new MockDiskSpaceProbe(10L * 1024 * 1024 * 1024), config);
++        var logger = new CapturingLogger<StorageMaintenance>();
++        var maintenance = new StorageMaintenance(
++            cache, store, client, new MockDiskSpaceProbe(10L * 1024 * 1024 * 1024), config, logger: logger);
+ 
+         await maintenance.RunOnceAsync();
+ 
+@@ -1012,4 +1012,4 @@
+-        Assert.NotNull(optCall);
++        Assert.True(optCall != null, $"optimizeStorage not sent. Logs: {string.Join(" | ", logger.Logs.Select(l => l.Message))}");
+ 
+         using var doc = JsonDocument.Parse(optCall);
+         var root = doc.RootElement;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

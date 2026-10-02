@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+At line:5 char:51
++ cur.execute(\"INSERT OR REPLACE INTO policies (uid, package_name, pol ...
++                                                   ~
+Missing argument in parameter list.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingArgument
+ 
+

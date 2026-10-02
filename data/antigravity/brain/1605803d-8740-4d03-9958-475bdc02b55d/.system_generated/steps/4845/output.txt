@@ -1,0 +1,32 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -241,6 +241,26 @@
+         var cache = new MessageCache(dbPath);
+         cache.Initialize();
+ 
++        // 1. Verify WAL mode is active
++        using (var checkConn = new SqliteConnection($"Data Source={dbPath}"))
++        {
++            checkConn.Open();
++            using var checkCmd = checkConn.CreateCommand();
++            checkCmd.CommandText = "PRAGMA journal_mode;";
++            var mode = checkCmd.ExecuteScalar()?.ToString();
++            Assert.Equal("wal", mode?.ToLowerInvariant());
++        }
++
++        // 2. An active reader must not block a concurrent Put (WAL guarantee)
++        using (var activeReadConn = new SqliteConnection($"Data Source={dbPath};Default Timeout=0;"))
++        {
++            activeReadConn.Open();
++            using var activeReadCmd = activeReadConn.CreateCommand();
++            activeReadCmd.CommandText = "SELECT * FROM message_cache;";
++            using var reader = activeReadCmd.ExecuteReader();
++            cache.Put(new CachedMessage(999L, 999L, "wal_test", "u1", false, false, null, 1700000000L));
++        }
++
+         const int writerCount = 20;
+         const int messagesPerWriter = 25;
+         var tasks = new List<Task>();
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

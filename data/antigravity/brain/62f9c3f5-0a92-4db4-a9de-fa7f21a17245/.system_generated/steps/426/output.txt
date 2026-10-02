@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+    mCallState=0
+    mServiceState={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mOperatorAlphaLong=<MASKED>, mOperatorAlphaShort=<MASKED>, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=<MASKED>, mSystemId=<MASKED>, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, VoiceRegType=0, Snap=0, MobileData=OUT_OF_SERVICE, MobileDataRoamingType=home, MobileDataRat=Unknown, OptRadioTech=0, PsOnly=false, FemtocellInd=0, SprDisplayRoam=false, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mArfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=null nrState=**** rRplmn= isUsingCarrierAggregation=false}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=null nrState=**** rRplmn= isUsingCarrierAggregation=false}], mNrFrequencyRange=0, mOperatorAlphaLongRaw=<MASKED>, mOperatorAlphaShortRaw=<MASKED>, mIsDataRoamingFromRegistration=false, mIsIwlanPreferred=false}
+    mSignalStrength=SignalStrength:{mCdma=Invalid,mGsm=Invalid,mWcdma=Invalid,mTdscdma=Invalid,mLte=Invalid,mNr=Invalid,SignalBarInfo{ wcdmaLevel=3 },rat=14,primary=CellSignalStrengthLte}
+    mCallState=0
+    mServiceState={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=0, duplexMode()=0, mCellBandwidths=[], mOperatorAlphaLong=<MASKED>, mOperatorAlphaShort=<MASKED>, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=<MASKED>, mSystemId=<MASKED>, mCdmaRoamingIndicator=0, mCdmaDefaultRoamingIndicator=0, VoiceRegType=0, Snap=0, MobileData=OUT_OF_SERVICE, MobileDataRoamingType=home, MobileDataRat=Unknown, OptRadioTech=0, PsOnly=false, FemtocellInd=0, SprDisplayRoam=false, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mArfcnRsrpBoost=0, mNetworkRegistrationInfos=[], mNrFrequencyRange=0, mOperatorAlphaLongRaw=<MASKED>, mOperatorAlphaShortRaw=<MASKED>, mIsDataRoamingFromRegistration=false, mIsIwlanPreferred=false}
+    mSignalStrength=SignalStrength:{mCdma=Invalid,mGsm=Invalid,mWcdma=Invalid,mTdscdma=Invalid,mLte=Invalid,mNr=Invalid,SignalBarInfo{ no level },rat=14,primary=CellSignalStrengthLte}
+UNKNOWN,UNKNOWN
+,
+

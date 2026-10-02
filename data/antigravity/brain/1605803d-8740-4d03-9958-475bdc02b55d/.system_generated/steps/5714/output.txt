@@ -1,0 +1,127 @@
+
+Encountered error in step execution: context canceled
+Output:
+<truncated 1 lines>
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

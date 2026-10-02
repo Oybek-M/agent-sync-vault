@@ -1,0 +1,22 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\SyncDbContext.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -135,6 +135,16 @@
+             e.ToTable("archive_job_runs");
+             e.HasKey(x => x.RunDate);
+         });
++
++        b.Entity<DeviceHealthEntity>(e =>
++        {
++            e.ToTable("device_health");
++            e.HasKey(x => x.DeviceId);
++            e.HasOne(x => x.Device)
++             .WithOne()
++             .HasForeignKey<DeviceHealthEntity>(x => x.DeviceId)
++             .OnDelete(DeleteBehavior.Cascade);
++        });
+     }
+ }
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

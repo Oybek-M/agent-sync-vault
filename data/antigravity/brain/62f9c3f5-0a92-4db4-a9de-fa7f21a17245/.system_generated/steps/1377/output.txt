@@ -1,0 +1,35 @@
+
+The command exited with code 0.
+Output:
+table policies
+CREATE TABLE policies (uid INT, package_name TEXT, policy INT, until INT, logging INT, notification INT, PRIMARY KEY(uid))
+----------------------------------------
+index sqlite_autoindex_policies_1
+None
+----------------------------------------
+table settings
+CREATE TABLE settings (key TEXT, value INT, PRIMARY KEY(key))
+----------------------------------------
+index sqlite_autoindex_settings_1
+None
+----------------------------------------
+table strings
+CREATE TABLE strings (key TEXT, value TEXT, PRIMARY KEY(key))
+----------------------------------------
+index sqlite_autoindex_strings_1
+None
+----------------------------------------
+table denylist
+CREATE TABLE denylist (package_name TEXT, process TEXT, PRIMARY KEY(package_name, process))
+----------------------------------------
+index sqlite_autoindex_denylist_1
+None
+----------------------------------------
+=== POLICIES ===
+(2000, 'com.android.shell', 2, 0, 1, 1)
+(10317, 'com.hamkorbank.mobile', 1, 0, 1, 1)
+=== SETTINGS ===
+('zygisk', 1)
+('su_biometric', 0)
+('denylist', 1)
+

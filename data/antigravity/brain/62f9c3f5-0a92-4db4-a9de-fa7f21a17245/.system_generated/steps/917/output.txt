@@ -1,0 +1,19 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-915
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-915.log
+Log output:
+<truncated 44 lines>
+9-26 02:58:07.809  5937 12110 W Binder  : 	at com.samsung.android.privacydashboard.PermissionAccessInformationControll
+er.flush(PermissionAccessInformationController.java:98)
+09-26 02:58:07.809  5937 12110 W Binder  : 	at com.samsung.android.privacydashboard.PermissionAccessInformationControll
+er$1.run(PermissionAccessInformationController.java:77)
+09-26 02:58:07.809  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32347 in 0ms
+09-26 02:58:08.043  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32389 in 0ms
+09-26 02:58:08.241  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32434 in 0ms
+09-26 02:58:08.443  5567  5567 I SurfaceFlinger: SFWD update time=2863932834913
+09-26 02:58:08.482  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32456 in 2ms
+09-26 02:58:08.700  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32479 in 0ms
+
+
+
+Last progress: 2s ago

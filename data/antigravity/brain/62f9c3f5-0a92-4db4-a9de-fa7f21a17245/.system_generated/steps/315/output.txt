@@ -1,0 +1,25 @@
+
+The command exited with code 0.
+Output:
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+
+Scanning the drive for archives:
+1 file, 59136000 bytes (57 MiB)
+
+Listing archive: C:\Users\Oybek\Downloads\twrp-3.7.0_9-1-d2x.img.tar
+
+--
+Path = C:\Users\Oybek\Downloads\twrp-3.7.0_9-1-d2x.img.tar
+Type = tar
+Physical Size = 59136000
+Headers Size = 10240
+Code Page = UTF-8
+Characteristics = GNU ASCII
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2023-02-08 04:45:33 .....     59125760     59125760  recovery.img
+------------------- ----- ------------ ------------  ------------------------
+2023-02-08 04:45:33           59125760     59125760  1 files
+

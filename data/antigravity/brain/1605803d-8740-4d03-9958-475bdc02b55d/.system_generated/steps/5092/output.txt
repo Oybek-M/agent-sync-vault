@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+src/CustomSync.Capture/Sync/CaptureSyncRegistration.cs:43:public static class CaptureSyncStartup
+src/CustomSync.Capture/Worker.cs:37:            _ = CustomSync.Capture.Sync.CaptureSyncStartup.Start(
+

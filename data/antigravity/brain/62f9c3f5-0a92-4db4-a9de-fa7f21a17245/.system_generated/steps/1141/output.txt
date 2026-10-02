@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+Name                Attributes
+----                ----------
+Chrome               Directory
+Chrome for Testing   Directory
+GBScreensaver        Directory
+Picasa2              Directory
+Play Games           Directory
+Play Games Services  Directory
+
+
+

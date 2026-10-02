@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+
+assets/dexopt/baseline.prof
+assets/addon.d.sh
+assets/boot_patch.sh
+assets/bootctl
+assets/chromeos/futility
+assets/chromeos/kernel.keyblock
+assets/chromeos/kernel_data_key.vbprivk
+assets/main.jar
+assets/module_installer.sh
+assets/uninstaller.sh
+assets/util_functions.sh
+
+
+

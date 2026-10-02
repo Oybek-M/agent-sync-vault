@@ -1,0 +1,65 @@
+
+The command exited with code 0.
+Output:
+
+> tests\CustomSync.Tests\PurgeSafetyTests.cs:74:    private (MediaBlobEntity Blob, string FilePath) MakeMediaBlob(
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:75:        string mediaRoot,
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:76:        DateTime uploadedAt,
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:77:        DateTime? orphanedAt = null)
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:78:    {
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:79:        var hash = Guid.NewGuid().ToString("N");
+> tests\CustomSync.Tests\PurgeSafetyTests.cs:579:        var (blob1, path1) = MakeMediaBlob(mediaRoot, 
+DateTime.UtcNow.AddDays(-60));
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:580:        // blob2: yangi yuklangan blob, hali hech qanday yozuvga 
+ulanmagan
+> tests\CustomSync.Tests\PurgeSafetyTests.cs:581:        var (blob2, path2) = MakeMediaBlob(mediaRoot, 
+DateTime.UtcNow);
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:582:
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:583:        db.MediaBlobs.AddRange(blob1, blob2);
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:584:        db.RecordMedia.AddRange(
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:585:            new RecordMediaEntity { RecordId = rec1.RecordId, Hash = 
+blob1.Hash },
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:586:            new RecordMediaEntity { RecordId = rec2.RecordId, Hash = 
+blob1.Hash });
+> tests\CustomSync.Tests\PurgeSafetyTests.cs:638:        var (blobA, pathA) = MakeMediaBlob(mediaRoot, 
+DateTime.UtcNow.AddDays(-60));
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:639:        db.Records.Add(recA);
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:640:        db.MediaBlobs.Add(blobA);
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:641:        db.RecordMedia.Add(new RecordMediaEntity { RecordId = 
+recA.RecordId, Hash = blobA.Hash });
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:642:
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:643:        // blobB: avvalroq (25 soat oldin) yetim bo'lgan blob
+> tests\CustomSync.Tests\PurgeSafetyTests.cs:644:        var (blobB, pathB) = MakeMediaBlob(mediaRoot, 
+DateTime.UtcNow.AddDays(-60), orphanedAt: DateTime.UtcNow.AddHours(-25));
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:645:        db.MediaBlobs.Add(blobB);
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:646:
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:647:        var policy = new RetentionPolicyEntity
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:648:        {
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:649:            PolicyId = "pol_orphan_lifecycle_test",
+> tests\CustomSync.Tests\PurgeSafetyTests.cs:875:        var (blob, path) = MakeMediaBlob(mediaRoot, 
+DateTime.UtcNow.AddDays(-60), orphanedAt: DateTime.UtcNow.AddHours(-25));
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:876:        db.MediaBlobs.Add(blob);
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:877:
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:878:        // Shu blob'ga havola qiluvchi yangi yozuv
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:879:        var peerHash = Guid.NewGuid().ToString("N");
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:880:        var activeRec = MakeRecord(peerHash, daysAgo: 5);
+> tests\CustomSync.Tests\PurgeSafetyTests.cs:914:            var (blob, _) = MakeMediaBlob(mediaRoot, 
+DateTime.UtcNow.AddDays(-70));
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:915:            db.MediaBlobs.Add(blob);
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:916:            db.RecordMedia.Add(new RecordMediaEntity { RecordId = 
+pr.RecordId, Hash = blob.Hash });
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:917:        }
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:918:
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:919:        // 1 ta yaroqli yangiroq yozuv (received_at: 50 kun oldin) - 
+media'siz
+> tests\CustomSync.Tests\PurgeSafetyTests.cs:1044:        var (blob1, path1) = MakeMediaBlob(mediaRoot, 
+DateTime.UtcNow.AddDays(-60));
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:1045:        db.MediaBlobs.Add(blob1);
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:1046:        db.RecordMedia.Add(new RecordMediaEntity { RecordId = 
+record.RecordId, Hash = blob1.Hash });
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:1047:
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:1048:        // 2. Diskda MAVJUD BO'LMAGAN blob (missing media)
+  tests\CustomSync.Tests\PurgeSafetyTests.cs:1049:        var missingHash = Guid.NewGuid().ToString("N");
+
+
+

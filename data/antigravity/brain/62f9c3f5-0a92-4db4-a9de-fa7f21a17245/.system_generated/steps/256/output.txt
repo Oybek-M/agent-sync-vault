@@ -1,0 +1,25 @@
+
+The command exited with code 0.
+Output:
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+
+Scanning the drive for archives:
+1 file, 23448064 bytes (23 MiB)
+
+Listing archive: C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_stock_fix.tar
+
+--
+Path = C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_stock_fix.tar
+Type = tar
+Physical Size = 23448064
+Headers Size = 1536
+Code Page = UTF-8
+Characteristics = GNU ASCII
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2025-02-03 13:15:07 .....     23446255     23446528  boot.img.lz4
+------------------- ----- ------------ ------------  ------------------------
+2025-02-03 13:15:07           23446255     23446528  1 files
+

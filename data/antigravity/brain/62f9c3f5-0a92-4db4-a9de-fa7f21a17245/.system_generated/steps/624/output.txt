@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+
+Exception occurred while executing 'disable':
+java.lang.SecurityException: Shell cannot change component state for com.sec.android.diagmonagent/null to 2
+	at com.android.server.pm.PackageManagerService.setEnabledSetting(PackageManagerService.java:28725)
+	at com.android.server.pm.PackageManagerService.setApplicationEnabledSetting(PackageManagerService.java:28405)
+	at com.android.server.pm.PackageManagerShellCommand.runSetEnabledSetting(PackageManagerShellCommand.java:2230)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:248)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.pm.PackageManagerService.onShellCommand(PackageManagerService.java:29558)
+	at android.os.Binder.shellCommand(Binder.java:986)
+	at android.os.Binder.onTransact(Binder.java:860)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:5366)
+	at com.android.server.pm.PackageManagerService.onTransact(PackageManagerService.java:9887)
+	at android.os.Binder.execTransactInternal(Binder.java:1220)
+	at android.os.Binder.execTransact(Binder.java:1179)
+POST_NOTIFICATION: ignore
+REQUEST_INSTALL_PACKAGES: allow
+

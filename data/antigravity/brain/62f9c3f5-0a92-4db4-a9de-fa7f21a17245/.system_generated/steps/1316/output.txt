@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+
+air.com.ssdsoftwaresolutions.clickuz|air.com.ssdsoftwaresolutions.clickuz
+air.com.ssdsoftwaresolutions.clickuz|air.com.ssdsoftwaresolutions.clickuz:AppMetrica
+air.com.ssdsoftwaresolutions.clickuz|air.com.ssdsoftwaresolutions.clickuz_zygote
+com.hamkorbank.mobile|com.hamkorbank.mobile
+com.hamkorbank.mobile|com.hamkorbank.mobile:pushservice
+com.ipakyulibank.mobile|com.ipakyulibank.mobile
+com.ipakyulibank.mobile|com.ipakyulibank.mobile:gib
+uz.kapitalbank.android|uz.kapitalbank.android
+uz.kapitalbank.android|uz.kapitalbank.android:phoenix
+uz.paynet.app|uz.paynet.app
+uz.uzum.app|uz.uzum.app
+uz.uzum.app|uz.uzum.app:phoenix
+uz.uzum.tezkor|uz.uzum.tezkor
+uz.uzum.tezkor|uz.uzum.tezkor:phoenix
+
+
+

@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+total 6
+drwxr-xr-x 2 root root 3488 2026-09-05 17:13 .
+drwx------ 6 root root 3488 2026-08-11 12:22 ..
+-rwxr-xr-x 1 root root  215 2026-09-05 17:13 01-perf-tune.sh
+total 6
+drwxr-xr-x 2 root root 3488 2026-08-11 12:22 .
+drwx------ 6 root root 3488 2026-08-11 12:22 ..
+

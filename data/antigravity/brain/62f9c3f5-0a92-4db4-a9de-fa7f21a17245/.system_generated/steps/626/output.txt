@@ -1,0 +1,21 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-624
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-624.log
+Log output:
+<truncated 7 lines>
+geManagerService.setApplicationEnabledSetting(PackageManagerService.java:28405)
+	at com.android.server.pm.PackageManagerShellCommand.runSetEnabledSetting(PackageManagerShellCommand.java:2230)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:248)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.pm.PackageManagerService.onShellCommand(PackageManagerService.java:29558)
+	at android.os.Binder.shellCommand(Binder.java:986)
+	at android.os.Binder.onTransact(Binder.java:860)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:5366)
+	at com.android.server.pm.PackageManagerService.onTransact(PackageManagerService.java:9887)
+	at android.os.Binder.execTransactInternal(Binder.java:1220)
+	at android.os.Binder.execTransact(Binder.java:1179)
+POST_NOTIFICATION: ignore
+REQUEST_INSTALL_PACKAGES: allow
+
+Last progress: 3s ago

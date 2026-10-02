@@ -1,0 +1,29 @@
+
+The command exited with code 0.
+Output:
+commit bbe83223e4db13a59a5284ad9306e10b5b3ae51b
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Thu Oct 1 23:45:09 2026 +0500
+
+    docs: add the plan 05 task 9a and 9b prompts
+    
+    Task 9 grew past one delegate task: the plan's cleanup, systemd unit
+    and memory metric now sit on top of what Task 8 left behind (media files
+    in TDLib's cache, captured_media rows that are never removed, no disk
+    check). 9a keeps the capture's disk bounded without touching the
+    server; 9b, given only after 9a is verified, reports the measurements.
+    
+    The 9a prompt calls out three traps found while preparing it. The
+    plan's sample optimizeStorage call (count = 0, immunity_delay = 0)
+    would delete every file in TDLib's cache, including one downloaded a
+    second ago, so the gate only accepts count = -1 and a real immunity
+    delay. Initialize creates captured_media before the version steps, so
+    an unconditional ALTER TABLE in the 4 -> 5 migration would fail on any
+    older cache file and stop the service for good. And the generic host
+    never reads ASPNETCORE_ENVIRONMENT, so the plan's unit line would only
+    mislead.
+
+PROGRESS.md
+docs/05-task9a-prompt.md
+docs/05-task9b-prompt.md
+

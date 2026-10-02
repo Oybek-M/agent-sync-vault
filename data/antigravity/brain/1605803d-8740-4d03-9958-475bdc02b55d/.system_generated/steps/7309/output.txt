@@ -1,0 +1,13 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -418,6 +418,7 @@
+         await loopMaintenance.RunLoopAsync(cts.Token);
+         Assert.True(runs >= 2, "Loop must continue even if reporter throws");
+         Assert.Contains(logger.Entries, e => e.Text.Contains("InvalidOperationException"));
++        Assert.DoesNotContain(logger.Entries, e => e.Level == LogLevel.Error);
+ 
+         // 15c: A shutdown while the report is in flight ends the loop with no warning or error logged
+         var cancelLogger = new LevelLogger<StorageMaintenance>();
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

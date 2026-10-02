@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+src/CustomSync.Capture/Capture/CaptureHandlerRegistration.cs:17:    public static IServiceCollection AddCaptureHandlers(this IServiceCollection services)
+src/CustomSync.Capture/Capture/CaptureHandlerRegistration.cs:21:                "ITdClient must be registered before AddCaptureHandlers; otherwise the handler is never attached.");
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:74:    /// Production'da buni AddCaptureHandlers ITdClient yaratilganda chaqiradi.
+src/CustomSync.Capture/Program.cs:33:builder.Services.AddCaptureHandlers();
+

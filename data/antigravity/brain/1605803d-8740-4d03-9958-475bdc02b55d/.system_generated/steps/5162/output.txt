@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:277:    // addOnly: getMessage javobi uchun — bor qator ustiga yozilmaydi.
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:422:                $"{{\"@type\":\"getMessage\",\"chat_id\":{chatId},\"message_id\":{tdlibId}}}"));
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:436:            _logger?.LogError("getMessage for edit baseline failed ({ErrorType}) chat {ChatId} message {MessageId}",
+src/CustomSync.Capture/Capture/MessageCache.cs:283:    /// Kechikib kelgan getMessage javobi yangiroq ma'lumot ustiga yozmasligi
+src/CustomSync.Capture/Capture/MessageCache.cs:560:                    // beradi. To'liq xabarni handler getMessage bilan oladi.
+

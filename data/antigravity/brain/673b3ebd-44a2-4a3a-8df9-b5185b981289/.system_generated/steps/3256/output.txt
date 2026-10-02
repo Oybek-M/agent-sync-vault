@@ -1,0 +1,35 @@
+
+The command exited with code 0.
+Output:
+
+Folder             Size(GB)
+------             --------
+StartUps               6.02
+DC                      1.9
+Telegram               1.25
+IBOS                   0.73
+SehExport              0.41
+VideoDownloader        0.32
+ant-colony-ai          0.16
+SmartCRM               0.16
+TahsinERP              0.07
+Custom                 0.02
+Telegram BOTs          0.01
+University                0
+rebloom_bot               0
+ZumerExam                 0
+Works for intern          0
+ATM                       0
+BankApp                   0
+Arduino                   0
+AkifMarketCRM             0
+allTests                  0
+BlogPost                  0
+IoT                       0
+Publishes                 0
+.claude-dev-helper        0
+ChatApp                   0
+EPAM                      0
+
+
+

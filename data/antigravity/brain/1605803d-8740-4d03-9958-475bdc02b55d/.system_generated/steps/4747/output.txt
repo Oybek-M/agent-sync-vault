@@ -1,0 +1,22 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Worker.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -40,6 +40,16 @@
+             return;
+         }
+ 
++        // Initialize message cache and start periodic pruning
++        var cache = _services.GetService<CustomSync.Capture.Capture.MessageCache>();
++        cache?.Initialize();
++
++        var pruner = _services.GetService<CustomSync.Capture.Capture.PeriodicCachePruner>();
++        if (pruner != null)
++        {
++            _ = Task.Run(() => pruner.RunLoopAsync(stoppingToken), stoppingToken);
++        }
++
+         // ITdClient FAQAT preflight o'tgandan keyin olinadi: uni yaratish
+         // native kutubxonaga P/Invoke qiladi, ya'ni kutubxona yo'q mashinada
+         // konstruktor inyeksiyasi preflight'gacha xostni yiqitardi.
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

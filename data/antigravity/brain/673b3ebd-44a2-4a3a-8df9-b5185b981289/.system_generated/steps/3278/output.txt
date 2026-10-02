@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Eski .bak fayllar soni: 14, Hajmi: 837.32 MB
+

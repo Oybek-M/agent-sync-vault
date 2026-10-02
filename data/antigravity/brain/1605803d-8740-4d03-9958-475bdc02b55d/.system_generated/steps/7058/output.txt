@@ -1,0 +1,58 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -74,17 +74,31 @@
+         }
+     }
+ 
+-    private sealed class FakeRecordingTdTransport : ITdTransport
+-    {
+-        public readonly List<string> Sent = new();
++    private sealed class QueueTransport : ITdTransport
++    {
++        private readonly System.Collections.Concurrent.BlockingCollection<string> _incoming = new();
++        public readonly System.Collections.Concurrent.ConcurrentQueue<string> Sent = new();
+         public Func<JsonObject, JsonObject?>? Reply { get; set; }
+ 
+         public int CreateClientId() => 1;
++
+         public void Send(int clientId, string requestJson)
+         {
+-            Sent.Add(requestJson);
+-        }
+-        public string? Receive(double timeoutSeconds) => null;
++            Sent.Enqueue(requestJson);
++            var req = JsonNode.Parse(requestJson)!.AsObject();
++            var resp = Reply?.Invoke(req);
++            if (resp is not null)
++            {
++                resp["@extra"] = req["@extra"]?.GetValue<string>();
++                _incoming.Add(resp.ToJsonString());
++            }
++        }
++
++        public void PushUpdate(string json) => _incoming.Add(json);
++
++        public string? Receive(double timeoutSeconds)
++            => _incoming.TryTake(out var item, TimeSpan.FromSeconds(Math.Min(timeoutSeconds, 0.05))) ? item : null;
++
+         public string? Execute(string requestJson) => null;
+         public void Dispose() { }
+     }
+@@ -91,3 +91,14 @@
++    private static JsonObject? StorageReplies(JsonObject req) => req["@type"]!.GetValue<string>() switch
++    {
++        "optimizeStorage" => new JsonObject { ["@type"] = "storageStatistics", ["size"] = 0, ["count"] = 0, ["by_chat"] = new JsonArray() },
++        "getStorageStatisticsFast" => new JsonObject
++        {
++            ["@type"] = "storageStatisticsFast", ["files_size"] = 0, ["file_count"] = 0, ["database_size"] = 0,
++            ["language_pack_database_size"] = 0, ["log_size"] = 0
++        },
++        _ => null
++    };
++
+     private static StorageSnapshot CreateSampleSnapshot(long? memLimit = 1_000_000_000L, long? freeDisk = 50_000_000_000L)
+     {
+         return new StorageSnapshot(
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

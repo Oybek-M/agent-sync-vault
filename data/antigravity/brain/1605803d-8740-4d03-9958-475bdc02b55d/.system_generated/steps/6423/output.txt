@@ -1,0 +1,45 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Maintenance\StorageMaintenance.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -129,18 +129,18 @@
+         int optimizeDeletedFiles = 0;
+         try
+         {
+-            var optimizeReq = JsonSerializer.Serialize(new
+-            {
+-                @type = "optimizeStorage",
+-                size = _config.TdlibFilesMaxBytes,
+-                ttl = (long)_config.TdlibFilesTtlHours * 3600,
+-                count = -1,
+-                immunity_delay = _config.TdlibImmunitySeconds,
+-                file_types = Array.Empty<object>(),
+-                chat_ids = Array.Empty<long>(),
+-                exclude_chat_ids = Array.Empty<long>(),
+-                return_deleted_file_statistics = true,
+-                chat_limit = 0
++            var optimizeReq = JsonSerializer.Serialize(new Dictionary<string, object?>
++            {
++                ["@type"] = "optimizeStorage",
++                ["size"] = _config.TdlibFilesMaxBytes,
++                ["ttl"] = (long)_config.TdlibFilesTtlHours * 3600,
++                ["count"] = -1,
++                ["immunity_delay"] = _config.TdlibImmunitySeconds,
++                ["file_types"] = Array.Empty<object>(),
++                ["chat_ids"] = Array.Empty<long>(),
++                ["exclude_chat_ids"] = Array.Empty<long>(),
++                ["return_deleted_file_statistics"] = true,
++                ["chat_limit"] = 0
+             });
+ 
+             var responseJson = await _tdClient.SendAsync(optimizeReq, TimeSpan.FromSeconds(120), ct);
+@@ -176,7 +176,7 @@
+         long? tdlibDatabaseBytes = null;
+         try
+         {
+-            var statReq = JsonSerializer.Serialize(new { @type = "getStorageStatisticsFast" });
++            var statReq = JsonSerializer.Serialize(new Dictionary<string, object?> { ["@type"] = "getStorageStatisticsFast" });
+             var statJson = await _tdClient.SendAsync(statReq, TimeSpan.FromSeconds(30), ct);
+             using var doc = JsonDocument.Parse(statJson);
+             var root = doc.RootElement;
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

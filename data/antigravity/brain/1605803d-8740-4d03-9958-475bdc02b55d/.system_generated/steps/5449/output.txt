@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+
+> src\CustomSync.Services\Storage\PurgeService.cs:47:    private readonly MediaService _media;
+  src\CustomSync.Services\Storage\PurgeService.cs:48:    private readonly AuditService _audit;
+  src\CustomSync.Services\Storage\PurgeService.cs:49:    private readonly IEnumerable<Targets.IArchiveTarget> _targets;
+  src\CustomSync.Services\Storage\PurgeService.cs:50:    private readonly Func<DateTime> _clock;
+  src\CustomSync.Services\Storage\PurgeService.cs:51:
+  src\CustomSync.Services\Storage\PurgeService.cs:52:    public PurgeService(
+> src\CustomSync.Services\Storage\PurgeService.cs:55:        MediaService media,
+  src\CustomSync.Services\Storage\PurgeService.cs:56:        AuditService audit,
+  src\CustomSync.Services\Storage\PurgeService.cs:57:        IEnumerable<Targets.IArchiveTarget> targets,
+  src\CustomSync.Services\Storage\PurgeService.cs:58:        Func<DateTime>? clock = null)
+  src\CustomSync.Services\Storage\PurgeService.cs:59:    {
+  src\CustomSync.Services\Storage\PurgeService.cs:60:        _db = db;
+
+
+

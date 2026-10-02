@@ -1,0 +1,148 @@
+
+The command exited with code 0.
+Output:
+<truncated 55 lines>
+       - DI da `services.Replace` orqali `AddCaptureHandlers` qo'ygan `Null...` manbalar to'liq almashtiriladi.
+       - Maxfiylik: sozlama qiymatlari, payload'lar, tokenlar, kalitlar, `account_id` yoki `peer_id` hech qachon loglanmaydi.
++38. **Capture sessiyasini ko'rinmas saqlash (Plan 05 Task 7)** —
++    - **`TdRequestPolicy` darvozaboni**: Chiquvchi barcha TDLib so'rovlari (`SendAsync` va `Execute`) oldidan transportga yetib bormasdan tekshiriladi. Faqat 8 ta ruxsat etilgan metod o'tadi (`setTdlibParameters`, `setAuthenticationPhoneNumber`, `checkAuthenticationCode`, `checkAuthenticationPassword`, `getMe`, `getMessage`, `setOption`, `getOption`).
++    - **Katta-kichik harfga sezgir va xavfsiz validatsiya**: `StringComparer.Ordinal` orqali solishtiriladi; takroriy JSON kalitlar (`Utf8JsonReader` bilan chuqurlik steki asosida) va noto'g'ri `@type` turlari qat'iy rad etiladi.
++    - **Taqiqlangan so'rovlar**: `viewMessages`, `openChat`, `closeChat`, `openMessageContent`, `sendChatAction`, `sendMessage`, `logOut` va barcha boshqa metodlar `TdRequestNotAllowedException` tashlaydi, transportga bormaydi, `PendingRequestCount` ga ta'sir qilmaydi (0 qoladi) va loglarda faqat `@type` nomi qayd etilib, foydalanuvchi ma'lumotlari yoki maxfiy payloadlar hech qachon loglanmaydi.
++    - **`setOption` va `getOption` cheklovlari**: `setOption` faqat `{"name":"online","value":{"@type":"optionValueBoolean","value":false}}` bo'lganda ruxsat etiladi; `getOption` faqat `{"name":"online"}` bo'lganda ruxsat etiladi. Har qanday boshqa parametrlar (masalan `online: true`, `optionValueEmpty` yoki boshqa parametr nomlari) rad etiladi.
++    - **`SessionInvisibility.EnsureAsync`**: `setOption` yuborib `"ok"` javobini, keyin `getOption` yuborib `optionValueBoolean: false` javobini talab qiladi. `Capture:SessionInvisibilityTimeoutSeconds` sozlamasidan (standart 30s) vaqt chegarasini o'qiydi.
++    - **`Worker` va DI ulanishi**: `Worker` da `AuthorizationGate.RunAsync` muvaffaqiyatli o'tgach, darhol `SessionInvisibility.EnsureAsync` chaqiriladi. Tekshiruv muvaffaqiyatsiz bo'lsa xatolik loglanadi, `Environment.ExitCode = 1` o'rnatiladi va xizmat to'xtatiladi; "Capture service authorized and running" hech qachon loglanmaydi.
++    - **`INativeLibraryProbe` va `SystemNativeLibraryProbe`**: Native kutubxona mavjudligini testlash uchun seam ajratildi va `AddTdlibClient` orqali DI ga ulandi.
++    - **Testlar va buzishlar**: 14 ta yangi test yozildi (`CaptureInvisibilityTests`), jami testlar soni 370 taga yetdi. Barcha 11 ta ataylab buzish (a–k) mustaqil tasdiqlandi.
+ 
+ ---
+ 
+diff --git a/src/CustomSync.Capture/Program.cs b/src/CustomSync.Capture/Program.cs
+index 03e77d5..1942bb6 100644
+--- a/src/CustomSync.Capture/Program.cs
++++ b/src/CustomSync.Capture/Program.cs
+@@ -27,15 +27,7 @@ if (args.Contains("--enroll"))
+     return await CustomSync.Capture.Sync.SyncCliCommands.EnrollAsync(builder.Configuration, prompt, http);
+ }
+ 
+-builder.Services.AddSingleton<ITdTransport, NativeTdTransport>();
+-builder.Services.AddSingleton<ITdClient, TdClient>();
+-builder.Services.AddSingleton<IConsolePrompt, ConsolePrompt>();
+-builder.Services.AddSingleton(sp => new TdAuthenticator(
+-    sp.GetRequiredService<ITdClient>(),
+-    builder.Configuration,
+-    sp.GetRequiredService<IConsolePrompt>(),
+-    isInteractiveLogin,
+-    sp.GetService<ILogger<TdAuthenticator>>()));
++builder.Services.AddTdlibClient(builder.Configuration, isInteractiveLogin);
+ 
+ builder.Services.AddMessageCache(builder.Configuration);
+ builder.Services.AddCaptureHandlers();
+diff --git a/src/CustomSync.Capture/Tdlib/TdClient.cs b/src/CustomSync.Capture/Tdlib/TdClient.cs
+index dcf92f7..af30f98 100644
+--- a/src/CustomSync.Capture/Tdlib/TdClient.cs
++++ b/src/CustomSync.Capture/Tdlib/TdClient.cs
+@@ -52,8 +52,7 @@ public class TdClient : ITdClient
+     {
+         ObjectDisposedException.ThrowIf(_disposed, this);
+ 
+-        var node = JsonNode.Parse(requestJson)?.AsObject()
+-            ?? throw new ArgumentException("Request must be a valid JSON object.", nameof(requestJson));
++        var node = TdRequestPolicy.ValidateAndNormalize(requestJson, _logger);
+ 
+         string extra;
+         if (node["@extra"] != null)
+@@ -107,7 +106,9 @@ public class TdClient : ITdClient
+     public string? Execute(string requestJson)
+     {
+         ObjectDisposedException.ThrowIf(_disposed, this);
+-        return _transport.Execute(requestJson);
++        var node = TdRequestPolicy.ValidateAndNormalize(requestJson, _logger);
++        var payload = node.ToJsonString();
++        return _transport.Execute(payload);
+     }
+ 
+     private void ReceiveLoop()
+diff --git a/src/CustomSync.Capture/Worker.cs b/src/CustomSync.Capture/Worker.cs
+index 8a254dd..ce4439f 100644
+--- a/src/CustomSync.Capture/Worker.cs
++++ b/src/CustomSync.Capture/Worker.cs
+@@ -44,7 +44,8 @@ public class Worker : BackgroundService
+             return;
+         }
+ 
+-        var preflight = CapturePreflight.Check(_configuration);
++        var probe = _services.GetService<INativeLibraryProbe>();
++        var preflight = CapturePreflight.Check(_configuration, probe != null ? probe.CanLoad : null);
+         if (!preflight.Success)
+         {
+             foreach (var err in preflight.Errors)
+@@ -75,6 +76,15 @@ public class Worker : BackgroundService
+             return;
+         }
+ 
++        var invisibilityTimeout = SessionInvisibility.ReadTimeout(_configuration, _logger);
++        var invisibility = await SessionInvisibility.EnsureAsync(client, invisibilityTimeout, stoppingToken);
++        if (!invisibility.Success)
++        {
++            _logger.LogError("Capture session invisibility verification failed: {Error}", invisibility.Error);
++            Fail();
++            return;
++        }
++
+         _logger.LogInformation("Capture service authorized and running.");
+ 
+         while (!stoppingToken.IsCancellationRequested)
+diff --git a/tests/CustomSync.Tests/CaptureClientTests.cs b/tests/CustomSync.Tests/CaptureClientTests.cs
+index 4d886d9..46e9363 100644
+--- a/tests/CustomSync.Tests/CaptureClientTests.cs
++++ b/tests/CustomSync.Tests/CaptureClientTests.cs
+@@ -81,8 +81,8 @@ public class CaptureClientTests
+ 
+         using var client = new TdClient(transport);
+ 
+-        var taskA = client.SendAsync("{\"@type\":\"methodA\"}");
+-        var taskB = client.SendAsync("{\"@type\":\"methodB\"}");
++        var taskA = client.SendAsync("{\"@type\":\"getMe\"}");
++        var taskB = client.SendAsync("{\"@type\":\"getOption\",\"name\":\"online\"}");
+ 
+         var resA = await taskA;
+         var resB = await taskB;
+@@ -90,8 +90,8 @@ public class CaptureClientTests
+         var nodeA = JsonNode.Parse(resA)!;
+         var nodeB = JsonNode.Parse(resB)!;
+ 
+-        Assert.Equal("methodA", nodeA["method"]?.ToString());
+-        Assert.Equal("methodB", nodeB["method"]?.ToString());
++        Assert.Equal("getMe", nodeA["method"]?.ToString());
++        Assert.Equal("getOption", nodeB["method"]?.ToString());
+     }
+ 
+     [Fact]
+@@ -133,7 +133,7 @@ public class CaptureClientTests
+ 
+         var ex = await Assert.ThrowsAsync<TdException>(async () =>
+         {
+-            await client.SendAsync("{\"@type\":\"getNonExistent\"}");
++            await client.SendAsync("{\"@type\":\"getMe\"}");
+         });
+ 
+         Assert.Equal(404, ex.Code);
+@@ -149,7 +149,7 @@ public class CaptureClientTests
+ 
+         await Assert.ThrowsAsync<TimeoutException>(async () =>
+         {
+-            await client.SendAsync("{\"@type\":\"hangingRequest\"}");
++            await client.SendAsync("{\"@type\":\"getMe\"}");
+         });
+ 
+         Assert.Equal(0, client.PendingRequestCount);
+@@ -161,7 +161,7 @@ public class CaptureClientTests
+         var transport = new FakeTdTransport();
+         var client = new TdClient(transport, defaultTimeout: TimeSpan.FromSeconds(60));
+ 
+-        var reqTask = client.SendAsync("{\"@type\":\"pendingBeforeDispose\"}");
++        var reqTask = client.SendAsync("{\"@type\":\"getMe\"}");
+         Assert.Equal(1, client.PendingRequestCount);
+ 
+         client.Dispose();
+

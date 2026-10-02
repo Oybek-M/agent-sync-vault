@@ -1,0 +1,49 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -462,7 +462,11 @@
+         await File.WriteAllBytesAsync(mediaFile, fileBytes);
+         var expectedSha256 = Convert.ToHexString(SHA256.HashData(fileBytes)).ToLowerInvariant();
+ 
+-        cache.QueueCapturedMedia("user456", 200, 777, 200, "messagePhoto", fileBytes.Length);
++        var storeDir = Path.Combine(Path.GetTempPath(), "test-store-" + Guid.NewGuid().ToString("N"));
++        Directory.CreateDirectory(storeDir);
++        var mediaStore = new MediaStore(storeDir);
++
++        cache.QueueCapturedMedia("456", 200, 777, 200, "messagePhoto", fileBytes.Length);
+ 
+         var tdClient = new MockTdClient
+         {
+@@ -520,20 +520,21 @@
+         var config = new MediaCaptureConfig
+         {
+             Enabled = true,
+-            PeerIds = new HashSet<string> { "user456" },
+-            MaxBytes = 10485760
+-        };
+-
+-        var loggerProvider = new TestLoggerProvider();
+-        var loggerFactory = LoggerFactory.Create(b => b.AddProvider(loggerProvider).SetMinimumLevel(LogLevel.Trace));
+-        var downloader = new MediaDownloader(tdClient, cache, config, logger: loggerFactory.CreateLogger<MediaDownloader>());
++            PeerIds = new HashSet<string> { "456" },
++            MaxBytes = 10485760,
++            StorageDirectory = storeDir
++        };
++
++        var loggerProvider = new TestLoggerProvider();
++        var loggerFactory = LoggerFactory.Create(b => b.AddProvider(loggerProvider).SetMinimumLevel(LogLevel.Trace));
++        var downloader = new MediaDownloader(tdClient, cache, config, mediaStore, new MockDiskSpaceProbe(100L * 1024 * 1024 * 1024), logger: loggerFactory.CreateLogger<MediaDownloader>());
+         bool processed = await downloader.ProcessPendingOnceAsync();
+         Assert.True(processed, string.Join(" | ", loggerProvider.Messages));
+ 
+-        var mediaRow = cache.GetCapturedMedia("user456", 200);
++        var mediaRow = cache.GetCapturedMedia("456", 200);
+         Assert.NotNull(mediaRow);
+         Assert.True(mediaRow.Status == "downloaded", $"Status was {mediaRow.Status}, attempts: {mediaRow.Attempts}, logs: {string.Join(" | ", loggerProvider.Messages)}");
+-        Assert.Equal(mediaFile, mediaRow.LocalPath);
++        Assert.Equal(mediaStore.PathFor("456", 200), mediaRow.LocalPath);
+         Assert.Equal(expectedSha256, mediaRow.Sha256);
+         Assert.Equal(fileBytes.Length, mediaRow.Size);
+     }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

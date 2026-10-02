@@ -1,0 +1,28 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-505
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-505.log
+Log output:
+<truncated 8 lines>
+2 char:89
++ ... isk.db \"UPDATE strings SET value=null WHERE key=\\\"requester\\\";\"
++                                                                        ~~
+    + CategoryInfo          : ObjectNotFound: (\
+sqlite3 /data/adb/magisk.db \DELETE:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+\
+rm -f /data/local/tmp/Magisk-v24.3.apk
+' : The term '\
+rm -f /data/local/tmp/Magisk-v24.3.apk
+'' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the 
+name, or if a path was included, verify that the path is correct and try again.
+At line:3 char:94
++ ... b \"DELETE FROM policies WHERE package_name=\\\"hr.pcp.fpprtrl\\\";\"
++                                                                        ~~
+    + CategoryInfo          : ObjectNotFound: (\
+rm -f /data/l...isk-v24.3.apk
+':String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+Last progress: 2s ago

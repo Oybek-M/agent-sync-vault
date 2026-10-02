@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+PROGRESS.md:15:| **Oxirgi tekshirib qabul qilingan** | **Plan 05 Task 7** — capture sessiyasini ko'rinmas saqlash (`64b10f3` + tekshiruv tuzatishi `e3c2ac0`) |
+PROGRESS.md:16:| **Keyingi bajariladigan** | **Plan 05 Task 8** (media) — prompt TAYYOR: `docs/05-task8-prompt.md` (2026-10-01, laptop). Gemini bajaradi, TeamLead tekshiradi |
+PROGRESS.md:20:| Plan 05 holati | 1–2 ✅, 3 ✅, 4a ✅, 4b ✅, 5 ✅, 4c ✅, 6a ✅, 6a-2 ✅, 6b ✅, 7 ✅, 8–10 ⏸ |
+PROGRESS.md:278:### Plan 05 — Always-on capture service 🟡 JARAYONDA (1–7 + 4a/4b/4c + 6a/6a-2/6b tekshirildi; keyingi: 8)
+PROGRESS.md:301:### Plan 05 Task 1–2 tekshiruvi (2026-09-17) — qanday qabul qilindi
+PROGRESS.md:337:### Plan 05 Task 3 tekshiruvi (2026-09-26) — qanday qabul qilindi
+PROGRESS.md:380:### Plan 05 Task 6a tekshiruvi (2026-09-30) — qanday qabul qilindi
+PROGRESS.md:419:### Plan 05 Task 7 tekshiruvi (2026-10-01, laptop) — qanday qabul qilindi
+PROGRESS.md:478:### Plan 05 Task 6b tekshiruvi (2026-10-01) — qanday qabul qilindi
+PROGRESS.md:525:### Plan 05 Task 6a-2 tekshiruvi (2026-09-30) — qanday qabul qilindi
+PROGRESS.md:649:### Plan 05 Task 4c tekshiruvi (2026-09-29) — qanday qabul qilindi
+PROGRESS.md:681:### Plan 05 Task 4b tekshiruvi (2026-09-27) — qanday qabul qilindi
+PROGRESS.md:711:### Plan 05 Task 5 tekshiruvi (2026-09-27) — qanday qabul qilindi
+PROGRESS.md:735:### Plan 05 Task 4a tekshiruvi (2026-09-27) — qanday qabul qilindi
+PROGRESS.md:844:### Plan 05 navbati (2026-09-29 holati)
+PROGRESS.md:922:403, WebSocket handshake) qoplamaydi. Plan 05 shu kontraktning C# dagi
+PROGRESS.md:987:### 🔴 Plan 05 ga qo'shiladigan alohida vazifa: sessiya himoyasi
+PROGRESS.md:1178:33. **Activity capture va shovqin filtri (Plan 05 Task 4b)** — Foydalanuvchi faolligi (`status`, `name`, `username`) tdesktop bilan baytma-bayt mos kodlandi. Status holatlari (`online:<expires>`, `offline:<was_online>`, `recently`, `within_week`, `within_month`, `long_ago`; `empty` hech qachon yozilmaydi — `b6d3e22`), ism (`langFullName`), username (`active_usernames[0]` yoki `editable_username`) va diskriminator (`SHA256(field)[0:8] & 0x7FFFFFFFFFFFFFFF`) tdesktop'ga to'liq moslandi. 60 soniyalik offline bump shovqin filtri (`|oldAge - newAge| < 60`) SQLite'dagi `activity_latest` jadvali bilan atomar tranzaksiyada birlashtirildi. Xavfsizlik uchun alohida `IActivityScope` (Server Exclude > Server Include > Synced Snapshot > TrackAllContacts) va Preflight Check 6 kiritildi. Maxfiy ma'lumotlar (status, ism, username, peer_id) hech qachon loglarga yozilmaydi.
+PROGRESS.md:1179:34. **`edited` yozuvlarida Telegram'ning `edit_date` ishlatilishi va `pending_edits` juftlash mexanizmi (Plan 05 Task 4c)** — Spec §3.1/§3.2 talabiga ko'ra `edited` yozuvlarining `occurred_at` vaqti tahrir qilingan vaqt (`edit_date`) bo'lishi shart. TDLib tahrirni ikki alohida yangilanishga (`updateMessageContent` va `updateMessageEdited`) ajratgani sababli ular `pending_edits` SQLite jadvalida `(chat_id, message_id)` bo'yicha bog'lanadi. Qaysi biri birinchi kelishidan qat'i nazar (content-then-edited yoki edited-then-content) juftlanib `capture_outbox` ga chiqariladi. Oraliq tahrirlar yo'qolmasligi uchun birinchi tahrir zaxira vaqt bilan darhol chiqariladi. Agar `updateMessageEdited` kelmasa, sozlanuvchi timeout (`Capture:EditPairingTimeoutSeconds`, standart 60s) asosida `SweepPendingEdits` orqali zaxira `occurred_at = msg_date` bilan chiqariladi. Tozalash har yangilanishda (soniyasiga ko'pi bilan bir marta, xatosi update'ni to'xtatmaydi) va `PeriodicCachePruner` da (ishga tushishda va davriy) `TimeProvider` orqali amalga oshiriladi. Xabar o'chirilganda kutayotgan tahrir avval chiqariladi.
+PROGRESS.md:1180:35. **Capture sync mijozi va outbox push arxitekturasi (Plan 05 Task 6a)** —
+PROGRESS.md:1187:36. **`--set-key` parol o'ramidan master kalitni ochish va `Capture:Sync:MaxWrapIterations` (Plan 05 Task 6a-2)** —
+PROGRESS.md:1195:37. **Setting yozuvlarini pull qilish, verifikatsiya va scope snapshot'lari (Plan 05 Task 6b)** —
+PROGRESS.md:1216:38. **Capture sessiyasini ko'rinmas saqlash (Plan 05 Task 7)** —
+

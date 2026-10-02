@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+  File "<string>", line 4
+    con.execute(" UPDATE policies SET policy=2 WHERE package=lazoq.jt.vruebm.g\)
+                ^
+SyntaxError: unterminated string literal (detected at line 4)
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+C:\Users\Oybek\Downloads\magisk.db: 1 file pushed, 0 skipped. 133.1 MB/s (204800 bytes in 0.001s)
+

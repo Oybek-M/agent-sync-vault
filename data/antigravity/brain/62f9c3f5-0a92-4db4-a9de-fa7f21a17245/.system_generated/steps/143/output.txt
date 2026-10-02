@@ -1,0 +1,24 @@
+The search for ""twrp" "d2x" OR "SM-N976B" OR "SM-N976N" site:twrp.me OR site:xdaforums.com" returned the following summary:
+The Samsung Galaxy Note 10+ 5G (Exynos variants, including **SM-N976B** and **SM-N976N**) is identified by the codename **d2x**[1][2].
+
+### Official TWRP Resources
+*   **TWRP Website:** You can find the official TWRP project page for the Galaxy Note 10+ 5G (Exynos) at [twrp.me](https://twrp.me/samsung/samsunggalaxynote10plus5G.html)[3].
+*   **XDA Developers:** The primary support and discussion thread for official TWRP on this device can be found on the [XDA Forums](https://xdaforums.com/t/recovery-official-3-6-1-x-twrp-for-galaxy-note-10-5g-exynos.4193563/)[4][2].
+
+### Important Installation Notes
+*   **Device Compatibility:** Ensure you are using the files specifically for **d2x**. Do not use images intended for other variants (such as d1, d1x, or d2s), as this will likely result in a non-booting device[5][2].
+*   **Rooting and Magisk:** On this device, Magisk is typically installed to the recovery partition[6]. Users are generally advised to root with Magisk first before flashing TWRP to ensure proper integration, as installing TWRP prior to rooting can be problematic[6].
+*   **Verified Boot:** The device uses Android Verified Boot (AVB)[6]. You will likely need to flash a "vbmeta disabled" image alongside TWRP to prevent the device from failing to boot[6][7].
+*   **Methodology:** Common installation methods include using **Odin** (for `.tar` files)[8][9] or using an existing TWRP recovery to flash a new image[10][7]. Always check the specific XDA thread for your firmware version, as updates can sometimes break compatibility or change rooting requirements[6][5].
+
+Sources:
+[1] [twrp.me](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdvkXnVR01Bmy0jEsDH_bUHhG3BM4DUzGJbl1oCyF6Bf7M_N0BglZq0myfUctqhahxdku4nO5oOyzMBQkLPvi1cZ4ubDJjJ9hGnYOVCiRoM-J_3YE=)
+[2] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsaIemGwXAAlPDt7Le7OchFDmGibkfeUEyvikZ5yC046ra8ydvZzcfLEJmQaRSxS9XIbt8Nck9mGxhah0WzBWiy7Mmmt3VemyJcN64KA6Q771PWwhT7TBI5EYWzkkbOBLq4OoyfXcLh320d3ecHhFiWy3FOaZpI164i2WxHyIbWEWINM1-wgNYhzARsi7jVbIV)
+[3] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPeoELraDXKtFDgEvMPIvp9CcuUCg9l3T-YKepOSDNUeE13-tf2UI-iaRYg_kJHCqfyhP7U7b8v6ofOQ8lGY3Yj4NDA0uxGvFiX7iHdgE8wVdrVQKjhs_8Us_CSVYHUlo1A54dxgm9IeMyZELB4tNLm9eDKhSVq2bz7IvHgGob1-GVar68RWngiAq5Qds-F4B195-2rON7hPWcjNxqX7-I)
+[4] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi7CuS_0JVVfWtfWczXpYiD9CY1tRVLVu7KDb4WH0iu9U7FPSW4u-zmLZX-oRVKMc25_--1Dn5KAqJ56wLv3ehU5NSpJ4kRyPZuOpWuQR4DcLZ5aCGmUYjTeSfsGBjIM91-Q1lQDoPOlImea-D-WLJXT1DYjAESpVInzbXKgzBzXidKEgnNyXlIQJsOAubHVCgEWTdymhg)
+[5] [twrp.me](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-xRfBYrSk93Wk9M0PiedApETDUzkagzSgEmva1WguZ-2Tuhn-CI2V-BdsXGZqP72B87VYweqkNfoO5LD2STJ2G-LVib-J3OrqO2Ml)
+[6] [twrp.me](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvyqeFM1yoshXPGtlxtdt7VxNKhr-eMogg5_o0hO_mq-oowTQvHEj5JprLdCyzz0a4ZeF-FWsN897CvU9bkMugxrovf-gDonXExaRTE20k98wq5HNfubaX6RotcowQhDIVZ5WiyqoGxJjr)
+[7] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZLdPNxlet-hwHyVS8ABToe0gZLclL6Jcd-UeBF7vhmnNRHHZOdTGsqo4bmKZWJ5kz3tEsLXMbAeDvn7qlRfSNK9jsNIPoygw2dmm2hg1e7x_32j8yvL6liqTdROJCcHyCKRHaUt66UDwISs1lBswsMPULvfoRTKs6wWnWWqCkrXSHOU5OJXu9NLi4IbI6W3n2Pg3-Dbl0)
+[8] [twrp.me](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvyqeFM1yoshXPGtlxtdt7VxNKhr-eMogg5_o0hO_mq-oowTQvHEj5JprLdCyzz0a4ZeF-FWsN897CvU9bkMugxrovf-gDonXExaRTE20k98wq5HNfubaX6RotcowQhDIVZ5WiyqoGxJjr)
+[9] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH73qqGAPQ73A0X63p6UcEsz8wLn2DRimLEygKA2jwg7qo-taXujLDW9MWQtXst_rKoeFudgg0gA8-zAlFX-h1I2fvkzccKhpS7mTQ3SsGb-op2DzxY5JdbmnI3h9xTnp2Gi_TCs_oU8mCh_scrZpSYQZAnyE_jl1mwq3kapP4tp1s9bGGxEiDFShI-IE-Lmy_IULN_cujDNIo=)
+[10] [twrp.me](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvyqeFM1yoshXPGtlxtdt7VxNKhr-eMogg5_o0hO_mq-oowTQvHEj5JprLdCyzz0a4ZeF-FWsN897CvU9bkMugxrovf-gDonXExaRTE20k98wq5HNfubaX6RotcowQhDIVZ5WiyqoGxJjr)

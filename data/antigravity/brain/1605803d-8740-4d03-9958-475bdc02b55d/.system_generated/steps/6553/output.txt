@@ -1,0 +1,43 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1308,22 +1308,21 @@
+             ["Capture:Sync:StatePath"] = syncStatePath
+         }).Build();
+ 
+-        var transport = new FakeRecordingTdTransport
+-        {
+-            OnExecute = req =>
+-            {
+-                using var d = JsonDocument.Parse(req);
+-                var type = d.RootElement.GetProperty("@type").GetString();
+-                lock (timeline) timeline.Add("execute:" + type);
+-                return "{\"@type\":\"ok\"}";
+-            },
+-            OnSend = (c, req) =>
+-            {
+-                using var d = JsonDocument.Parse(req);
+-                var type = d.RootElement.GetProperty("@type").GetString();
+-                var extra = d.RootElement.TryGetProperty("@extra", out var ex) ? ex.GetString() : null;
+-
+-                lock (timeline) timeline.Add("send:" + type);
++        var transport = new FakeRecordingTdTransport();
++        transport.OnExecute = req =>
++        {
++            using var d = JsonDocument.Parse(req);
++            var type = d.RootElement.GetProperty("@type").GetString();
++            lock (timeline) timeline.Add("execute:" + type);
++            return "{\"@type\":\"ok\"}";
++        };
++        transport.OnSend = (c, req) =>
++        {
++            using var d = JsonDocument.Parse(req);
++            var type = d.RootElement.GetProperty("@type").GetString();
++            var extra = d.RootElement.TryGetProperty("@extra", out var ex) ? ex.GetString() : null;
++
++            lock (timeline) timeline.Add("send:" + type);
+ 
+                 if (type == "setTdlibParameters")
+                 {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

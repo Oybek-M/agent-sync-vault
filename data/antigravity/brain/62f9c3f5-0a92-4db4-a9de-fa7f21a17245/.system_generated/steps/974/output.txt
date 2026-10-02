@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+root           405     2       0      0                     0 I [acpm_update_log]
+root          1044     2       0      0                     0 D [scsi_srpmb_work]
+root          1164     2       0      0                     0 S [irq/281-dp-pmic]
+root          1710     2       0      0                     0 S [irq/268-ppmpu]
+root          1711     2       0      0                     0 S [irq/269-ppmpu]
+root          1712     2       0      0                     0 S [irq/270-ppmpu]
+root          1713     2       0      0                     0 S [irq/271-ppmpu]
+root          1714     2       0      0                     0 S [irq/272-ppmpu]
+root          1715     2       0      0                     0 S [irq/273-ppmpu]
+root          1716     2       0      0                     0 S [irq/274-ppmpu]
+root          1717     2       0      0                     0 S [irq/275-ppmpu]
+root          3688     2       0      0                     0 D [dhd_rpm_state_t]
+50476        19588  5688 1418740  80252                     0 D dex2oat32
+u0_a184      26782  5470 16441080 111256                    0 S com.sec.android.app.clockpackage
+

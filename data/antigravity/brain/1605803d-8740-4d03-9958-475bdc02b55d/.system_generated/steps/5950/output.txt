@@ -1,0 +1,37 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -838,7 +838,7 @@
+             MaxBytes = 10485760
+         };
+ 
+-        var handler = new CaptureUpdateHandler(cache, scope, mediaConfig: mediaConfig);
++        var handler = new CaptureUpdateHandler(cache, scope, accountId: "acc1", mediaConfig: mediaConfig);
+         handler.HandleUpdate(CreatePhotoUpdate(1000, 111, 1024));
+ 
+         var mediaRow = cache.GetCapturedMedia("111", 1000);
+@@ -859,7 +859,7 @@
+ 
+         // 1. Break h: Disabled config
+         var disabledConfig = new MediaCaptureConfig { Enabled = false, PeerIds = new HashSet<string> { "111" } };
+-        var handler1 = new CaptureUpdateHandler(cache, scope, mediaConfig: disabledConfig);
++        var handler1 = new CaptureUpdateHandler(cache, scope, accountId: "acc1", mediaConfig: disabledConfig);
+         handler1.HandleUpdate(CreatePhotoUpdate(1001, 111, 1024));
+         Assert.Null(cache.GetCapturedMedia("111", 1001));
+ 
+@@ -866,5 +866,5 @@
+         var peerNotAllowedConfig = new MediaCaptureConfig { Enabled = true, PeerIds = new HashSet<string> { "222" } };
+-        var handler2 = new CaptureUpdateHandler(cache, scope, mediaConfig: peerNotAllowedConfig);
++        var handler2 = new CaptureUpdateHandler(cache, scope, accountId: "acc1", mediaConfig: peerNotAllowedConfig);
+         handler2.HandleUpdate(CreatePhotoUpdate(1002, 111, 1024));
+         Assert.Null(cache.GetCapturedMedia("111", 1002));
+ 
+@@ -871,5 +871,5 @@
+         var enabledConfig = new MediaCaptureConfig { Enabled = true, PeerIds = new HashSet<string> { "111" }, MaxBytes = 500 };
+-        var handler3 = new CaptureUpdateHandler(cache, scope, mediaConfig: enabledConfig);
++        var handler3 = new CaptureUpdateHandler(cache, scope, accountId: "acc1", mediaConfig: enabledConfig);
+         handler3.HandleUpdate(CreatePhotoUpdate(1003, 111, 1024)); // 1024 > 500
+         Assert.Null(cache.GetCapturedMedia("111", 1003));
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

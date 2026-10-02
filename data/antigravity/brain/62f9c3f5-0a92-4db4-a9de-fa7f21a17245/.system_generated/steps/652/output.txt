@@ -1,0 +1,108 @@
+
+The command exited with code 0.
+Output:
+<truncated 79386 lines>
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at 
+android.app.ActivityThread.handleBindApplication(ActivityThread.java:7511)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at android.app.ActivityThread.access$1700(ActivityThread.java:310)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at 
+android.app.ActivityThread$H.handleMessage(ActivityThread.java:2281)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:226)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:313)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8663)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at 
+com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:567)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1135)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at android.app.JobSchedulerImpl.enqueue(JobSchedulerImpl.java:56)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at 
+androidx.core.app.JobIntentService$JobWorkEnqueuer.enqueueWork(JobIntentService.java:347)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at 
+androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:527)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at 
+androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:505)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at 
+android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1211)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	at 
+android.app.ActivityThread.handleBindApplication(ActivityThread.java:7506)
+09-26 02:37:45.246 15113 15113 E AndroidRuntime: 	... 9 more
+09-26 02:37:45.250 15113 15147 I Process : Sending signal. PID: 15113 SIG: 9
+09-26 02:37:45.261  5780  9468 I bauth_FPBAuthService: pcf : 0x1012, 0 ,1 ,0 ,0 ,0 ,0, 6.0.0.4
+09-26 02:37:45.261  5780  9468 I bauth_FPBAuthService: thread id : 1, preenroll_flag : 0, nd cnt : 0, cso : 0, et : 0
+09-26 02:37:45.261  5780  9468 I bauth_FPBAuthService: FPBAuthService, 11701
+09-26 02:37:45.265  5470  5470 I Zygote  : Process 15113 exited due to signal 9 (Killed)
+09-26 02:37:45.266  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 15113 in 0ms
+09-26 02:37:45.268  5937 11851 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 1000; state: 
+DISABLED
+09-26 02:37:45.268  5937 11851 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 1000; state: 
+DISABLED
+09-26 02:37:45.268  5937 11851 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 1000; state: 
+DISABLED
+09-26 02:37:45.268  5937 11851 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 1000; state: 
+ENABLED
+09-26 02:37:45.284  5470  5470 D Zygote  : Forked child process 15149
+09-26 02:37:45.342 15149 15149 E id.diagmonagen: Not starting debugger since process cannot load the jdwp agent.
+09-26 02:37:45.353 15149 15149 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:37:45.361 15149 15149 D ActivityThread: setConscryptValidator
+09-26 02:37:45.361 15149 15149 D ActivityThread: setConscryptValidator - put
+09-26 02:37:45.378 15149 15149 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 1000; state: 
+ENABLED
+09-26 02:37:45.432  5937 11851 I GenerationRegistry: mBackingStore.isClosed() : false
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: FATAL EXCEPTION: main
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at 
+android.app.ActivityThread.handleBindApplication(ActivityThread.java:7511)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at android.app.ActivityThread.access$1700(ActivityThread.java:310)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at 
+android.app.ActivityThread$H.handleMessage(ActivityThread.java:2281)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:226)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:313)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8663)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at 
+com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:567)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1135)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at android.app.JobSchedulerImpl.enqueue(JobSchedulerImpl.java:56)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at 
+androidx.core.app.JobIntentService$JobWorkEnqueuer.enqueueWork(JobIntentService.java:347)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at 
+androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:527)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at 
+androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:505)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at 
+android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1211)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	at 
+android.app.ActivityThread.handleBindApplication(ActivityThread.java:7506)
+09-26 02:37:45.439 15149 15149 E AndroidRuntime: 	... 9 more
+09-26 02:37:45.444 15149 15172 I Process : Sending signal. PID: 15149 SIG: 9
+09-26 02:37:45.464  5470  5470 I Zygote  : Process 15149 exited due to signal 9 (Killed)
+09-26 02:37:45.466  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 15149 in 0ms
+09-26 02:37:45.467  5937 11851 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 1000; state: 
+DISABLED
+09-26 02:37:45.467  5937 11851 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 1000; state: 
+DISABLED
+09-26 02:37:45.467  5937 11851 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 1000; state: 
+DISABLED
+09-26 02:37:45.467  5937 11851 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 1000; state: 
+ENABLED
+09-26 02:37:45.469  5937 11851 W ProcessStats: Tracking association SourceState{a9221e com.google.android.gms/10076 
+BTopFgs #46992} whose proc state 2 is better than process ProcessState{19cdaff com.android.vending/10101 
+pkg=com.android.vending} proc state 3 (64 skipped)
+09-26 02:37:45.477  5470  5470 D Zygote  : Forked child process 15173
+
+
+

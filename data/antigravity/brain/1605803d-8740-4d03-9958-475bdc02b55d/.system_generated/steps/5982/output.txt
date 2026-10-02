@@ -1,0 +1,64 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -897,32 +897,33 @@
+ 
+     private static string CreatePhotoUpdate(long msgId, long chatId, long size)
+     {
+-        return JsonSerializer.Serialize(new
+-        {
+-            @type = "updateNewMessage",
+-            message = new
+-            {
+-                id = msgId << 20,
+-                chat_id = chatId,
+-                date = 1700000000L,
+-                sender_id = new { @type = "messageSenderUser", user_id = chatId },
+-                is_outgoing = false,
+-                content = new
+-                {
+-                    @type = "messagePhoto",
+-                    photo = new
+-                    {
+-                        sizes = new[]
+-                        {
+-                            new
++        return $$"""
++        {
++            "@type": "updateNewMessage",
++            "message": {
++                "id": {{msgId << 20}},
++                "chat_id": {{chatId}},
++                "date": 1700000000,
++                "sender_id": { "@type": "messageSenderUser", "user_id": {{chatId}} },
++                "is_outgoing": false,
++                "content": {
++                    "@type": "messagePhoto",
++                    "photo": {
++                        "sizes": [
+                             {
+-                                photo = new { @type = "file", id = 55, size }
+-                            }
+-                        }
+-                    }
+-                }
+-            }
+-        });
++                                "photo": {
++                                    "@type": "file",
++                                    "id": 55,
++                                    "size": {{size}},
++                                    "expected_size": {{size}}
++                                }
++                            }
++                        ]
++                    }
++                }
++            }
++        }
++        """;
+     }
+ 
+     // Test 13: Non-deleted record or record without downloaded media pushes without media ref
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

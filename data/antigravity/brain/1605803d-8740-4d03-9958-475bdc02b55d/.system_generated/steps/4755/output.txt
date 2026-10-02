@@ -1,0 +1,15 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4749
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4749.log
+Log output:
+<truncated 8 lines>
+cts programming\Telegram\customsync-server\tests\CustomSync.Tests\CustomSync.Tests.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs(303,14): warning xUnit1031: Test methods should not use blocking task operations, as they can cause deadlocks. Use an async test method and await instead. (https://xunit.net/xunit.analyzers/rules/xUnit1031) [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CustomSync.Tests.csproj]
+  CustomSync.Tests -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll
+Test run for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+
+Last progress: 3s ago

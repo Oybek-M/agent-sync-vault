@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+pos: 84818
+b'ile obscured by any other window or overlay\x00eeThe hidden Magisk app cannot continue to work because root was lost. Please restore the original APK.\x00\n\nTheme Mode\x00\x06\x06Themes\x00..This device does not have a fingerprint sensor\x0077This device does not support '
+

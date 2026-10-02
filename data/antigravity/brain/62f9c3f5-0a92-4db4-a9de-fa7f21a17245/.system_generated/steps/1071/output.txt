@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+  mCurrentFocus=Window{a72985 u0 NotificationShade}
+  mFocusedApp=ActivityRecord{729e14 u0 com.topjohnwu.magisk/.ui.MainActivity t4293}
+

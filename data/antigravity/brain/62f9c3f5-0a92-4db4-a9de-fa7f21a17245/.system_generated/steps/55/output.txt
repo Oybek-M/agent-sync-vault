@@ -1,0 +1,39 @@
+
+The command exited with code 0.
+Output:
+
+Name                                                                   Length   LastWriteTime      
+----                                                                   ------   -------------      
+Telegram Desktop                                                                9/25/26 12:21:02 AM
+generic-sequence-generator.zip                                         28142    9/22/26 11:04:52 PM
+CexExport - O'zbekiston B2B To'qimachilik Marketpleysi.pptx            937904   9/15/26 11:16:50 AM
+Tibbiy_jihoz_transport_va_insonparvarlik_yordami_suhbat_savollari.docx 49907    9/13/26 11:25:22 PM
+Tibbiy_yordamni_tashkillashtirish_sohasi_suhbat_savollari_1_100.docx   54772    9/13/26 11:21:30 PM
+Orta_tibbiyot_xodimlari_uchun_savol_javoblar_101_200.docx              51766    9/13/26 11:16:05 PM
+Orta_tibbiyot_xodimlari_uchun_savol_javoblar_1_100.docx                52119    9/13/26 11:13:11 PM
+Soliq_qomitasi_suhbat_savollari_8_qism.docx                            40557    9/12/26 11:20:33 PM
+Soliq_qomitasi_suhbat_savollari_7_qism.docx                            45807    9/12/26 11:19:24 PM
+Soliq_qomitasi_suhbat_savollari_6_qism.docx                            46458    9/12/26 11:17:57 PM
+Soliq_qomitasi_suhbat_savollari_5_qism.docx                            46550    9/12/26 11:13:37 PM
+Soliq_qomitasi_suhbat_savollari_4_qism.docx                            48057    9/12/26 11:02:24 PM
+Soliq_qomitasi_suhbat_savollari_3_qism.docx                            51901    9/12/26 10:57:55 PM
+Soliq_qomitasi_suhbat_savollari_2_qism.docx                            56594    9/12/26 10:53:30 PM
+Soliq_qomitasi_suhbat_savollari_1_qism.docx                            52295    9/12/26 10:41:31 PM
+AnyTrans                                                                        9/9/26 06:42:08 PM 
+Telegram_AntiDelete                                                             9/7/26 02:04:01 PM 
+com.symantec.applock_1.5.3.525-525_minAPI23(nodpi)_apkmirror.com.apk   5381794  9/6/26 09:00:54 AM 
+twrp-3.7.0_9-1-beyondx.img.tar                                         57487360 9/4/26 01:58:12 AM 
+magisk_stub.apk                                                        26345    9/4/26 01:19:21 AM 
+Bolalarni_ijtimoiy_himoya_qilish_shobasi_suhbat_savollari_200ta.docx   65630    9/2/26 10:32:22 PM 
+psiphon3.exe                                                           11310160 8/30/26 04:03:12 PM
+Video by mercedesofindianapolis.mp4                                    4142422  8/30/26 03:59:16 PM
+Iqtisodiyot_va_moliya_vazirligi_Xizmatlar_sohasi_suhbat_savollari.pdf  93758    8/29/26 03:01:41 PM
+Iqtisodiyot_va_moliya_vazirligi_Xizmatlar_sohasi_suhbat_savollari.docx 60178    8/29/26 03:01:40 PM
+Oybek_Mukhtaraliyev_CV.docx                                            35466    8/27/26 05:58:59 PM
+Oybek_Mukhtaraliyev_CV (1).pdf                                         32893    8/27/26 04:10:59 PM
+Gumbaz_MFY_pasporti.docx                                               26504    8/26/26 05:54:56 PM
+platform-tools-latest-windows.zip                                      8044989  8/24/26 01:13:21 PM
+Phone Link                                                                      8/13/26 03:23:37 PM
+
+
+

@@ -1,0 +1,54 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -138,10 +138,10 @@
+         );
+     }
+ 
+-    private (IConfiguration Config, string StatePath, string KeyPath) CreateSyncTestEnv(bool enabled = true)
++    private (IConfiguration Config, string StatePath, string KeyPath, string DbPath) CreateSyncTestEnv(bool enabled = true)
+     {
+         var keyPath = TempPath(".key");
+-        File.WriteAllText(keyPath, "master-test-key-32-chars-long!");
++        File.WriteAllText(keyPath, new string('a', 64));
+ 
+         var statePath = TempPath(".state.json");
+         var stateJson = JsonSerializer.Serialize(new { device_id = "test-device-id", refresh_token = "refresh-token-xyz" });
+@@ -148,4 +148,7 @@
+ 
++        var dbPath = TempPath(".db");
++        new MessageCache(dbPath).Initialize();
++
+         var config = new ConfigurationBuilder().AddInMemoryCollection(new Dictionary<string, string?>
+         {
+             ["Capture:Sync:Enabled"] = enabled ? "true" : "false",
+@@ -152,8 +152,9 @@
+             ["Capture:Sync:MasterKeyPath"] = keyPath,
+-            ["Capture:Sync:StatePath"] = statePath
++            ["Capture:Sync:StatePath"] = statePath,
++            ["Capture:CacheDatabasePath"] = dbPath
+         }).Build();
+ 
+-        return (config, statePath, keyPath);
++        return (config, statePath, keyPath, dbPath);
+     }
+ 
+     // 10. PostHealthAsync sends POST /api/v1/devices/health with the bearer token and a body
+@@ -168,7 +168,7 @@
+         var status = await client.PostHealthAsync("http://customsync.local", "test-bearer-token", snapshot);
+ 
+         Assert.Equal(PostHealthStatus.Success, status);
+-        var req = Assert.Single(handler.Requests);
++        var (req, bodyJson) = Assert.Single(handler.Requests);
+         Assert.Equal(HttpMethod.Post, req.Method);
+         Assert.Equal("http://customsync.local/api/v1/devices/health", req.RequestUri?.ToString());
+         Assert.Equal("Bearer", req.Headers.Authorization?.Scheme);
+@@ -175,5 +175,5 @@
+ 
+-        var bodyJson = await req.Content!.ReadAsStringAsync();
++        Assert.NotNull(bodyJson);
+         using var doc = JsonDocument.Parse(bodyJson);
+         var root = doc.RootElement;
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

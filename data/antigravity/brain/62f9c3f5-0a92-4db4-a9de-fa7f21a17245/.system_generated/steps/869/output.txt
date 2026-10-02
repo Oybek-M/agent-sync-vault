@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+/data/app/~~JkOJvkyxTF8wjZG7KCorOg==/lazoq.jt.vruebm.g-Tr2zufg6m45cdBLoPlr9EA==/base.apk: 1 file pulled, 0 skipped. 6.7 MB/s (26599 bytes in 0.004s)
+

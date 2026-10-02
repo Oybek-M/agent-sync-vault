@@ -3,3 +3,4 @@
 - [Faqat o'zbek tilida](feedback_language.md) — javoblar o'zbekcha; texnik terminlar inglizcha qolishi mumkin
 - [Server ishga tushirma](feedback_no_servers.md) — `dotnet test` mumkin; yagona istisno: HawkScan (hozircha sozlanmagan)
 - [Kompyuterga bog'liq yo'llar](reference_machines_paths.md) — laptop/PC yo'llari farq qiladi; hostname + tdesktop docs/MACHINES.md; xotira agent-sync-vault orqali
+- [Ulanmagan himoya](project_ulanmagan_himoya.md) — delegate ishlarida doimiy: himoya ulanmagan yoki chetlab o'tiladigan eshik qolgan; tekshirishda ulanishni o'chirish va ikkinchi eshikni qidirish

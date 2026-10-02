@@ -1,0 +1,19 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdRequestPolicy.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -30,7 +30,12 @@
+         "setOption",
+         "getOption",
+         // downloading a file does not mark it viewed or listened; openMessageContent / openStory stay forbidden
+-        "downloadFile"
++        "downloadFile",
++        // Local operations for storage maintenance and logging; they make no request to Telegram's servers,
++        // mark nothing as read or viewed and do not change the online status.
++        "optimizeStorage",
++        "getStorageStatisticsFast",
++        "setLogVerbosityLevel"
+     };
+ 
+     public static JsonObject ValidateAndNormalize(string requestJson, ILogger? logger = null)
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

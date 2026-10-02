@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+{
+  "_comment": [
+    "Track C platformalararo test vektorlari.",
+    "BESHALA app ham shu natijalarni AYNAN qayta hosil qila olishi SHART:",
+    "tdesktop (C++/OpenSSL), server-backend (.NET), server-controller (Web Crypto),",
+    "tmobile-android, tmobile-ios.",
+    "Bir platformada base64 padding yoki nonce tartibi boshqacha bo'lsa,",
+    "hamma narsa JIMGINA buziladi. Bu fayl buni birinchi kunda ushlaydi."
+  ],
+  "version": 1,
+  "hkdf": {
+    "_note": "HKDF-SHA256, salt = 32 bayt nol, info = quyidagi satr",
+    "master_key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "derived": {
+      "customsync-content-v1": "ef4be29ded0e7c37dc2c3c948747e972f9613b40520f8c24d27df02e07e357b9",
+      "customsync-media-v1": "7547ea679827403c03b4ccb99ec458370b769176df951aa25d20151b781553e8",
+      "customsync-peer-v1": "b6d7bc756486a457603a2d9980d5588b0f91001882a29ee832335a0f497a3cf6",
+      "customsync-account-v1": "8761ba1a1a59d15c378dd674258b99eba3c8749fa17dd48376c77070590e0863"
+    }
+  },
+

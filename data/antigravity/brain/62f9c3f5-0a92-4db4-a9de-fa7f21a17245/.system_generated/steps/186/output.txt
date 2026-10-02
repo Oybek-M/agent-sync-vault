@@ -1,0 +1,22 @@
+The search for ""azrom.net" "SM-N976B" "BOOT" "U7"" returned the following summary:
+The website **azROM.net** provides various firmware and system files for the Samsung Galaxy Note 10+ 5G (SM-N976B), including stock boot, recovery, and repair files[1][2].
+
+For the **SM-N976B** with **U7** (Bit 7) security, the site hosts several related files under their "Stock Boot & Recovery" and "Full Firmware" sections[1][2]. Below is a summary of the types of files available:
+
+### Available Files for SM-N976B (U7)
+*   **Stock Boot & Recovery:** azROM lists specific AP (Boot/Recovery), BL, CP (Modem), and CSC files for various U7-based versions (e.g., U7H, U7G, U7F)[1][3]. These are typically used to repair devices that are stuck in a bootloop or have logo issues[1][2].
+*   **Full Firmware:** There are full stock ROMs available that include all necessary components for repair[2][4].
+*   **Engineering Files:** While the site mentions "ENG BOOT" for the N976B in some contexts, ensure you are selecting the file that specifically matches your device's exact firmware binary version (U7) to avoid issues[5][6].
+
+### Important Considerations
+*   **Binary Matching:** Always ensure the "U" (binary/bit) version of the file you download matches the current binary version installed on your device (in your case, **U7**). Flashing a file with a lower binary version will typically fail.
+*   **Official Source:** You can find these files by visiting [azROM.net](https://azrom.net) and searching for "SM-N976B"[1][2].
+*   **Caution:** Flashing firmware or system files carries a risk of "bricking" your device. Ensure you have backed up your data and are using the correct tools (such as Odin for Samsung devices) and procedures for your specific model and region.
+
+Sources:
+[1] [azrom.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaKyJIuO8glLOymtRAC2Xi_wVk-TLg2a4-uC46pdTMoxvPv2tEgAcjgzQHFGUKd3DQcSzERZDj1RbkH2aNggUOAMaWG4gz4RFn0LxMNVqV6jWVhXc4es-aiPKuciyYQK63fFMjj5lMvFl_58x26W81gN5cPA==)
+[2] [azrom.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH6Aj4wtuae_wKtGaqDOBDTz-HBM4X7Ky077qpjzI0OKlGQ2VE2z8UOQF16D8nLO1_vVza8x7fSykJckb7yfZEH2zqyfh0mpQdAutX4m3XvuY5cAs0vK2ly_CMUcTa7616JvuieBKkx3MqcNU_KqLGsES4ojsoL8oP3tZu6AOkRC5ggjU=)
+[3] [azrom.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaKyJIuO8glLOymtRAC2Xi_wVk-TLg2a4-uC46pdTMoxvPv2tEgAcjgzQHFGUKd3DQcSzERZDj1RbkH2aNggUOAMaWG4gz4RFn0LxMNVqV6jWVhXc4es-aiPKuciyYQK63fFMjj5lMvFl_58x26W81gN5cPA==)
+[4] [azrom.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH6Aj4wtuae_wKtGaqDOBDTz-HBM4X7Ky077qpjzI0OKlGQ2VE2z8UOQF16D8nLO1_vVza8x7fSykJckb7yfZEH2zqyfh0mpQdAutX4m3XvuY5cAs0vK2ly_CMUcTa7616JvuieBKkx3MqcNU_KqLGsES4ojsoL8oP3tZu6AOkRC5ggjU=)
+[5] [azrom.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM8TLwmenb3hCut5iEx91S2VNuUsnrf88cFWJ1OcuOikQ8alAdxHqswOAIQRvMf90GIDNgiJ-xd11o-PPifDi5istAc1wepkgTxgioPb7PyIPqpHgkyKpdnVJyipCbApRuYMr6NwQ5vEcgyODhcwc9UdIw3ErvHvCdPK-fVbXrGOQCfIvL)
+[6] [azrom.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcsAjO9lskCxMnVaJsEkRr_wZXELC-05xa5lOXZ8S4Lm001bPzy6P1_rSdLQzT0CZ7tJgrTQh4oK1EhM_KsPBmBpOHchY2hI23-UAzVnRto1UaFDlOIeM=)

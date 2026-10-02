@@ -1,0 +1,22 @@
+
+The command exited with code 0.
+Output:
+/data/local/tmp/magisk.db: 1 file pulled, 0 skipped. 21.7 MB/s (200704 bytes in 0.009s)
+=== SETTINGS ===
+('zygisk', 1)
+('su_biometric', 0)
+('denylist', 1)
+=== DENYLIST COUNT ===
+1003
+=== FIRST 10 DENYLIST ===
+('com.samsung.aasaservice', 'com.samsung.aasaservice')
+('com.sec.hearingadjust', 'com.sec.hearingadjust')
+('com.samsung.android.service.aircommand', 'com.samsung.android.service.aircommand')
+('com.samsung.accessibility', 'com.samsung.accessibility')
+('com.google.android.contactkeys', 'com.google.android.contactkeys')
+('com.google.android.safetycore', 'com.google.android.safetycore')
+('com.azure.authenticator', 'com.azure.authenticator')
+('com.google.android.apps.authenticator2', 'com.google.android.apps.authenticator2')
+('com.blinkmap', 'com.blinkmap')
+('com.openai.chatgpt', 'com.openai.chatgpt')
+

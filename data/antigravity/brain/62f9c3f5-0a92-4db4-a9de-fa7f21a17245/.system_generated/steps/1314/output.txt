@@ -1,0 +1,12 @@
+
+The command exited with code 1.
+Output:
+uzum : The term 'uzum' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:58
++ adb shell "su -c 'magisk --denylist ls | grep -E \"click|uzum|paynet| ...
++                                                          ~~~~
+    + CategoryInfo          : ObjectNotFound: (uzum:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

@@ -1,0 +1,9 @@
+
+The command exited with code 1.
+Output:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sqlite3; con = sqlite3.connect(r'C:\Users\Oybek\Downloads\magisk.db'); con.execute('UPDATE policies SET policy=2 WHERE package=\'lazoq.jt.vruebm.g\''); con.commit(); print(list(con.execute('SELECT * FROM policies WHERE package=\'lazoq.jt.vruebm.g\'')))
+                                                                                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: package
+

@@ -1,0 +1,17 @@
+The search for ""Magisk" "v24.3" "stub.apk"" returned the following summary:
+In Magisk v24.3, the **stub APK** (often named `stub-release.apk`) is a specialized, lightweight component used to **hide the Magisk app** from other apps on your device[1][2].
+
+### Key Details:
+*   **Purpose:** When you choose to hide (repackage) the Magisk app to bypass root detection, Magisk uses this "stub" APK[1][3]. It is a minimal app that contains almost no functional code of its own[1]. Its sole role is to act as a placeholder that downloads and dynamically loads the actual, full-featured Magisk app into its internal storage, making it much harder for detection mechanisms to identify that Magisk is installed[1].
+*   **Compatibility:** Starting with the Magisk v24 branch, the ability to use this advanced stub APK hiding technique was extended to support devices running **Android 5.0 and higher** (previously, it was limited to Android 9.0+)[4].
+*   **Relationship to v24.3:** Magisk v24.3 included improvements to the app repackaging and installation workflow, further refining how this stub mechanism operates to ensure better stability when hiding the app[5][1][6].
+
+If you are setting up Magisk and intend to hide your root status from banking or other security-sensitive apps, the stub APK is the file used to facilitate that "hidden" state[1][2].
+
+Sources:
+[1] [magisks.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUwrJGFLdje5yme81LbrPhoHeQlF2CCoOsEWFQruh0d2mjQzgyVP_HMm-rU4fvcsTnVImrfrr2z-LIIiFSHPAL4S0QndgT6_qkAFQaL6uvMdeRwyhTlj1OKz9ZUoV14xStNcDAfDNTdg==)
+[2] [androidsage.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeTPXpRExVBnorfolz9L-tUsS1vHwarH7P4GaofxjiS8HXExIyFeWgin1lLK-V6LpHxqLVMVEQlSj1IOfZK4D9Bg7eK6nNFpIv-p8J76U-jnRKAAswgMEjaCf1oZEBuQuQpxTOaqKLtkSY6gJH8YMcgut2yUh0VXp1jHtxjQiX42x-bkmpw8rgccmFWDj8KFzAyN9kzYhV)
+[3] [androidsage.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpAop5hf4jK9MsYloU7ZcxfszFxaKr_SglYVM4T1UcH-SMl4v2A1Zy22w0VAdI32ednZ2PKZJtiikPxqq4CSHBeb97WTZbNt5UXhAulYKT8QfClYGHaEJiMCyQvDuwk_n26aNm4WK_-TlwjrFrRrSD63roqx8ZMZbRVcSIiMuHpok=)
+[4] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfXma9ccVMiybIqJK2Vq4Yn6F5Q-RlLq_mT6w7IoEDC9Gj7t_NeCVgQ6o96AnBrbKbw7oU0ZMGwBJ2oe0Gto615G1kObriUcyECbLR3X8GEw9lYC-OaClb1dTi-eEk-4Zoy7Z9)
+[5] [xiaomiui.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIvSzCiEelEXzonloAqsWvIvyY7ngcY6uUMn1eUPU9Kz9SXngLezuLscjpQKPLqaxGRThXFqJkn8_1qbedUWE0ZHNX3Wuks837f0eRvcwmB6e0VUYZPiQrAaesGDPChfQe5F1tQKNY0_h7au4KTkMgzLcaRNXF4zIDwoB-J6U=)
+[6] [xiaomiui.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIvSzCiEelEXzonloAqsWvIvyY7ngcY6uUMn1eUPU9Kz9SXngLezuLscjpQKPLqaxGRThXFqJkn8_1qbedUWE0ZHNX3Wuks837f0eRvcwmB6e0VUYZPiQrAaesGDPChfQe5F1tQKNY0_h7au4KTkMgzLcaRNXF4zIDwoB-J6U=)

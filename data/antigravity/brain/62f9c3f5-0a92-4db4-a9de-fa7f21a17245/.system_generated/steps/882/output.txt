@@ -1,0 +1,35 @@
+The search for "site:github.com/topjohnwu/Magisk "The hidden Magisk app cannot continue to work because root was lost"" returned the following summary:
+The error message **"The hidden Magisk app cannot continue to work because root was lost. Please restore the original APK"** typically indicates that the Magisk app has lost communication with the Magisk root daemon[1][2]. This often occurs after an Android OTA update, a reboot, or if the hidden "stub" app has become desynchronized from the actual Magisk installation[3][4][5].
+
+### Common Causes
+*   **OTA Updates:** Installing a system update often overwrites the boot partition where Magisk is installed, resulting in lost root[6][5][7].
+*   **Hidden App Desync:** If you updated or reinstalled Magisk while it was hidden, the system may be confused between the old hidden stub and the new app version[8][4].
+*   **Accidental Data Clearing:** Clearing the data of the hidden Magisk app can break its ability to manage root[1].
+
+### Recommended Steps to Resolve
+1.  **Locate and Remove Existing Magisk Apps:**
+    *   Search your installed apps for any instances of Magisk (sometimes renamed to "Settings" or a custom name you chose)[8].
+    *   If you find multiple instances or the hidden stub, uninstall them[4][9]. You may need to use ADB to ensure they are completely removed from the package list[10][9].
+
+2.  **Reinstall the Magisk App:**
+    *   Download the official Magisk APK and install it as a standard app[4]. 
+    *   Once installed, the app should be able to detect the status of your root installation[9].
+
+3.  **Restore Root (If Needed):**
+    *   If Magisk still shows "Installed: N/A" or fails to detect root, you will likely need to re-root the device[11][5].
+    *   The standard procedure is to patch your device's `boot.img` (or `init_boot.img` for newer devices) using the Magisk app and then flash the patched image via Fastboot or custom recovery[3][4][5].
+
+**Important Note:** Always ensure you have a backup of your important data before performing operations that involve flashing boot images or modifying system partitions[6][8]. For further guidance, check the official [Magisk FAQ](https://topjohnwu.github.io/Magisk/) on GitHub[2][5].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEARz7lfA4f-k8JgHozzQazD5peKqxrV8CZISZdBzrZmLMrcqgRujsEjUYQCeMacc74GCoRDfRnRKVgrDBL4oeKQ-NvmjjzF5_xU-GtnlIpVqOkj7tbDeN3FiuvVscDPYUhZrLNv6InmuilgPn2bHBoEX_sgqHeOi7KTDR_)
+[2] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ4St794a3OQzO9hgHU18EY8hh4NusGQBQVAmk7v7SoGq3ihWCgcIwg-VbOpdYp8KFxnvV_vbS4haZGBz9OUNP5ee6LTGY83onqjRS_hIzmRGr1rtO6wMZwV-KonkO4iwe)
+[3] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPWQhf1X0v8rgE6iOxMv6MebemnHG86Z6zdsyx9n7Tp1WJ1sH_qEs0qEVa-lG77HnN3zYmXsEq90srIVKyAzLc3-Wu1xVyT4UqQNoqOMaeo5HbyGIJqPb8BiOlOpAZ2t2yPyv7X2zNbXTl15m6QklpCUh1PR9LViBAm4a2Gg==)
+[4] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNXG8b4vxxDbkq61kACLkniPHcZbT6QTJpkv55ywrRe3ihpMWYFNh9u3WYGgelKfhhggNzVZpE2ckh8coPGr-XKCixqj7uJdxWtNc6-Sgi1KterQ3pA8XMf1WhCxWpyLvNb22Gb11Dq2xcDWJZD31F_R_DsjHjCZyQOlAVj1HIX4ehinoBXxjUQXA77rchIqaWYtgYnaGKK3w=)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiIOO91A4pF_M7dkjgvjFLViOoQr_r8Ht2y5vP5AhHWHFY2-MhLav2804M2fMBNVKs87JixMP4RT3TKOEP41Qsg-C6oi2a3mzyUsAlUQrA_IbiHN-ktmTzEHW4sxTfJfUJ7zjWPw==)
+[6] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDst_OfmUk0_kqESsHmg_y-YikiEaWbM23MyHclTALVkQuXkGI4LVlhu8tqW21ZmxzTlzI8DaeI1I-4Gf5xUrapjK__yaOaP4FWu0NubmV2hwXD6xhYuKbHfdXW51Sixw7cmAlKEsuftoSXfuJs_enfNF_ovy66_uaN-WZEZUi9GmjA-v6TF9_91y-kKOJzpT6cjfmBcpDg1D3BJHe7V7dDY2i)
+[7] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPWQhf1X0v8rgE6iOxMv6MebemnHG86Z6zdsyx9n7Tp1WJ1sH_qEs0qEVa-lG77HnN3zYmXsEq90srIVKyAzLc3-Wu1xVyT4UqQNoqOMaeo5HbyGIJqPb8BiOlOpAZ2t2yPyv7X2zNbXTl15m6QklpCUh1PR9LViBAm4a2Gg==)
+[8] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMa5pYZgxlaeSCW2ZlZFeSI9S27eIrPa5yg2X35oshda_TnJO7P3QkKjW71hCqUeRlnUJwgQDI-7Ldwbwa-GqV3ovxlCRtHT048SgZgKKCY4LoECtIY149WxnLcxijPuZaVdIveXdJe5C6bJZQIIHjT6sr2J0wFaiB2j5-QzU2mpxxqNoVjOPxBv7a3RAbIU8u-5rr3fCXZBCg)
+[9] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoC7ZRl28W3JYHNhaui98Mq6wAgAC3_0N3Vu5VV07v3bZP7ufynJsyF0oSpH-joRxL9_poz8D70ai_RPZk67vaLHGEjMZtiKp4wnOlWjxEXI7EMb9qhoTfT9fPW49uDNp8TPG-sC1gSf0_KNA9F2wmaxjKsFw=)
+[10] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZus8unLp9zLCH-j-8K7agQ-Y9w5klM-IN02sAjkXcUfUHE6VXjr3deWcpgs4DEhCmsyhh0l6knbzEFuigIa711hEJzspU03XJSywis6TH__siPfokh6r4HXAy_063Ujs-9SDv00VjIAqdV3UZUMgZsm3g-uou4T_WdfAiRp5O638uOY1Ab_2VPpcKwlp_9vU2)
+[11] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZus8unLp9zLCH-j-8K7agQ-Y9w5klM-IN02sAjkXcUfUHE6VXjr3deWcpgs4DEhCmsyhh0l6knbzEFuigIa711hEJzspU03XJSywis6TH__siPfokh6r4HXAy_063Ujs-9SDv00VjIAqdV3UZUMgZsm3g-uou4T_WdfAiRp5O638uOY1Ab_2VPpcKwlp_9vU2)

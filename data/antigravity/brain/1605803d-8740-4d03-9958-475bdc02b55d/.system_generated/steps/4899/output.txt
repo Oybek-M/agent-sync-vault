@@ -1,0 +1,20 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4894
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4894.log
+Log output:
+<truncated 14 lines>
+0:00:00.46]     CustomSync.Tests.CaptureCacheTests.Test14_Logging_does_not_contain_message_text [FAIL]
+  Failed CustomSync.Tests.CaptureCacheTests.Test14_Logging_does_not_contain_message_text [86 ms]
+  Error Message:
+   Assert.DoesNotContain() Failure: Sub-string found
+                                ↓ (pos 46)
+String: ···"from cache (sample: PRIVATE_CHAT_MESSAGE_"···
+Found:  "PRIVATE_CHAT_MESSAGE_PAYLOAD_ABC"
+  Stack Trace:
+     at CustomSync.Tests.CaptureCacheTests.Test14_Logging_does_not_contain_message_text() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 443
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Failed!  - Failed:     1, Passed:     2, Skipped:     0, Total:     3, Duration: 4 s - CustomSync.Tests.dll (net8.0)
+
+Last progress: 6s ago

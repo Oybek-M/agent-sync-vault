@@ -1,0 +1,11 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+  CustomSync.Capture -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\bin\Debug\net8.0\CustomSync.Capture.dll
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\Endpoints\DeviceEndpoints.cs(256,37): error CS0019: Operator '??' cannot be applied to operands of type 'int' and 'int' [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\CustomSync.Api.csproj]
+

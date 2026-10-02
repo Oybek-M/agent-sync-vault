@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+14080+0 records in
+14080+0 records out
+57671680 bytes (55.0MB) copied, 0.492948 seconds, 111.6MB/s
+

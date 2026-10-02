@@ -1,0 +1,21 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-4859
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-4859.log
+Log output:
+<truncated 12 lines>
+g test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.63]     CustomSync.Tests.CaptureCacheTests.Test07_Prune_deletes_older_rows_keeps_boundary_and_newer [FAIL]
+  Failed CustomSync.Tests.CaptureCacheTests.Test07_Prune_deletes_older_rows_keeps_boundary_and_newer [99 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 1
+Actual:   2
+  Stack Trace:
+     at CustomSync.Tests.CaptureCacheTests.Test07_Prune_deletes_older_rows_keeps_boundary_and_newer() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs:line 215
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Failed!  - Failed:     1, Passed:     0, Skipped:     0, Total:     1, Duration: < 1 ms - CustomSync.Tests.dll (net8.0)
+
+Last progress: 2s ago

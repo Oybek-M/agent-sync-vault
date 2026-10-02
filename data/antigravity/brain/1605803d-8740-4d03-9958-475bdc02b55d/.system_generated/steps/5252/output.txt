@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+tests/CustomSync.Tests/CaptureClientTests.cs:84:        var taskA = client.SendAsync("{\"@type\":\"methodA\"}");
+tests/CustomSync.Tests/CaptureClientTests.cs:85:        var taskB = client.SendAsync("{\"@type\":\"methodB\"}");
+tests/CustomSync.Tests/CaptureClientTests.cs:136:            await client.SendAsync("{\"@type\":\"getNonExistent\"}");
+tests/CustomSync.Tests/CaptureClientTests.cs:152:            await client.SendAsync("{\"@type\":\"hangingRequest\"}");
+tests/CustomSync.Tests/CaptureClientTests.cs:164:        var reqTask = client.SendAsync("{\"@type\":\"pendingBeforeDispose\"}");
+tests/CustomSync.Tests/CaptureKeyWrapTests.cs:63:        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+tests/CustomSync.Tests/CaptureKeyWrapVerificationTests.cs:48:        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken ct)
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:75:        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:792:        public Task<string> SendAsync(string requestJson, TimeSpan? timeout = null, CancellationToken ct = default) => Task.FromResult("{}");
+tests/CustomSync.Tests/CaptureSyncTests.cs:62:        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+tests/CustomSync.Tests/CaptureSyncVerificationTests.cs:41:        protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken ct)
+tests/CustomSync.Tests/CaptureVerificationTests.cs:103:        await client.SendAsync(request, TimeSpan.FromSeconds(5));
+tests/CustomSync.Tests/MediaEndpointsTests.cs:72:        var headBeforeResp = await client.SendAsync(headBefore);
+tests/CustomSync.Tests/MediaEndpointsTests.cs:81:        var putResp = await client.SendAsync(putRequest);
+tests/CustomSync.Tests/MediaEndpointsTests.cs:86:        var headAfterResp = await client.SendAsync(headAfter);
+tests/CustomSync.Tests/MediaEndpointsTests.cs:113:            var putResp = await client.SendAsync(putRequest);
+tests/CustomSync.Tests/MediaEndpointsTests.cs:148:            var resp1 = await client.SendAsync(req1);
+tests/CustomSync.Tests/MediaEndpointsTests.cs:158:            var resp2 = await client.SendAsync(req2);
+tests/CustomSync.Tests/MediaEndpointsTests.cs:186:            var resp1 = await client1.SendAsync(req1);
+tests/CustomSync.Tests/MediaEndpointsTests.cs:195:            var resp2 = await client1.SendAsync(req2);
+tests/CustomSync.Tests/MediaEndpointsTests.cs:204:            var resp3 = await client2.SendAsync(req3);
+tests/CustomSync.Tests/MediaEndpointsTests.cs:220:        var headResp = await client.SendAsync(head);
+tests/CustomSync.Tests/MediaEndpointsTests.cs:230:        var putResp = await client.SendAsync(put);
+

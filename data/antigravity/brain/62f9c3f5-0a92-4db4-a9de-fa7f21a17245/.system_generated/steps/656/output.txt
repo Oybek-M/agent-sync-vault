@@ -1,0 +1,105 @@
+
+The command exited with code 0.
+Output:
+<truncated 1 lines>
+component: ComponentInfo{com.sec.android.diagmonagent/com.sec.android.diagmonagent.dma.selflog.ExceptionService}
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.app.JobSchedulerImpl.enqueue(JobSchedulerImpl.java:56)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+androidx.core.app.JobIntentService$JobWorkEnqueuer.enqueueWork(JobIntentService.java:347)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:527)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:505)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+com.sec.android.diagmonagent.dma.selflog.ExceptionService.enqueueWork(ExceptionService.java:59)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+com.sec.android.diagmonagent.DiagMonAgentApplication.onCreate(DiagMonAgentApplication.java:45)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1211)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+android.app.ActivityThread.handleBindApplication(ActivityThread.java:7506)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.app.ActivityThread.access$1700(ActivityThread.java:310)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2281)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Looper.loopOnce(Looper.java:226)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Looper.loop(Looper.java:313)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.app.ActivityThread.main(ActivityThread.java:8663)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at java.lang.reflect.Method.invoke(Native Method)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:567)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1135)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: Caused by: android.os.RemoteException: Remote stack trace:
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Binder.execTransactInternal(Binder.java:1215)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Binder.execTransact(Binder.java:1179)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 
+09-26 02:29:07.202 14933 14933 E DMASA[D]: android.os.RemoteException: Remote stack trace:
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Binder.execTransactInternal(Binder.java:1215)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Binder.execTransact(Binder.java:1179)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 
+09-26 02:29:07.204 14933 14957 W DMASA[D]: [UncaughtExceptionHandler]Need more time to collect FC
+09-26 02:29:07.205 14933 14957 I Process : Sending signal. PID: 14933 SIG: 9
+09-26 02:29:07.228  5937 10202 I ActivityManager: Process com.sec.android.diagmonagent (pid 14933) has died: pers PER 
+(534,5559)
+09-26 02:29:07.228  5470  5470 I Zygote  : Process 14933 exited due to signal 9 (Killed)
+09-26 02:29:07.229  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 14933 in 0ms
+09-26 02:29:07.230  5937 10202 W ActivityManager: Re-adding persistent process ProcessRecord{554e603 
+14933:com.sec.android.diagmonagent/1000}
+09-26 02:32:45.764  5470  5470 D Zygote  : Forked child process 14933
+09-26 02:32:45.765  5937  5981 I ActivityManager: Start proc 14933:com.topjohnwu.magisk/u0a320 for activelaunch 
+{com.topjohnwu.magisk/com.topjohnwu.magisk.ui.MainActivity}
+09-26 02:32:45.812 14933 14933 E opjohnwu.magis: Not starting debugger since process cannot load the jdwp agent.
+09-26 02:32:45.815 14933 14933 E USNET   : USNET: appName: com.topjohnwu.magisk
+09-26 02:32:45.816 14933 14933 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-26 02:32:45.822 14933 14933 D ActivityThread: setConscryptValidator
+09-26 02:32:45.822 14933 14933 D ActivityThread: setConscryptValidator - put
+09-26 02:32:45.831  5937 10992 D ActivityManager: attachApplicationLocked() app=ProcessRecord{f50820e 
+14933:com.topjohnwu.magisk/u0a320} app.isolatedEntryPoint=null instr2=null
+09-26 02:32:45.835 14933 14933 D ActivityThread: handleBindApplication()++ app=com.topjohnwu.magisk
+09-26 02:32:45.836 14933 14933 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10320; state: 
+ENABLED
+09-26 02:32:45.858 14933 14933 V GraphicsEnvironment: ANGLE Developer option for 'com.topjohnwu.magisk' set to: 
+'default'
+09-26 02:32:45.859 14933 14933 V GraphicsEnvironment: App is not on the allowlist for updatable production driver.
+09-26 02:32:45.860 14933 14933 D LoadedApk: LoadedApk::makeApplication() 
+appContext.mOpPackageName=com.topjohnwu.magisk appContext.mBasePackageName=com.topjohnwu.magisk
+09-26 02:32:45.860 14933 14933 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+09-26 02:32:45.866 14933 14933 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+09-26 02:32:45.890 14933 14933 D ActivityThread: handleBindApplication() --
+09-26 02:32:49.687  5143  5143 I lmkd    : check proc pid launching app : 14933
+09-26 02:33:24.389  5937  5993 D FreecessController: FZ : com.topjohnwu.magisk(14933)
+09-26 02:33:57.367  5937 12902 D FreecessController: UFZ : com.topjohnwu.magisk(14933)
+09-26 02:33:57.398 14933 14967 I AppIconSolution: night mode is changed to true
+09-26 02:33:57.409 14933 14933 D CompatibilityChangeReporter: Compat change id reported: 147798919; UID 10320; state: 
+ENABLED
+09-26 02:33:57.436 14933 14933 V Toast   : show: caller = a.qu.run:1 
+09-26 02:33:57.436 14933 14933 V Toast   : show: focusDisplayId = 0, isFocusInDesktop = false mCustomDisplayId=-1 
+isDexDualMode=false
+09-26 02:33:57.436 14933 14933 V Toast   : show: isActivityContext = false
+09-26 02:35:33.710  5937  5993 D FreecessController: FZ : com.topjohnwu.magisk(14933)
+09-26 02:36:20.568  5937 11639 D FreecessController: UFZ : com.topjohnwu.magisk(14933)
+09-26 02:36:20.605 14933 14933 V Toast   : show: caller = a.qu.run:1 
+09-26 02:36:20.605 14933 14933 V Toast   : show: focusDisplayId = 0, isFocusInDesktop = false mCustomDisplayId=-1 
+isDexDualMode=false
+09-26 02:36:20.605 14933 14933 V Toast   : show: isActivityContext = false
+09-26 02:37:06.150 14933 14933 V Toast   : show: caller = a.qu.run:1 
+09-26 02:37:06.150 14933 14933 V Toast   : show: focusDisplayId = 0, isFocusInDesktop = false mCustomDisplayId=-1 
+isDexDualMode=false
+09-26 02:37:06.150 14933 14933 V Toast   : show: isActivityContext = false
+
+
+

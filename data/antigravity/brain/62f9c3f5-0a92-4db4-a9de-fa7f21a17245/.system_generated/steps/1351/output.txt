@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+#!/system/bin/sh
+# Persistent VM performance optimization for Galaxy Note 10+
+sleep 15
+sysctl -w vm.swappiness=60
+sysctl -w vm.vfs_cache_pressure=80
+sysctl -w vm.dirty_ratio=20
+sysctl -w vm.dirty_background_ratio=5
+

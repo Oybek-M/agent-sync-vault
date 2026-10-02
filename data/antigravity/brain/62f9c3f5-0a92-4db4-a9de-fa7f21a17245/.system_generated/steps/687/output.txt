@@ -1,0 +1,23 @@
+The search for "site:github.com/topjohnwu/Magisk "hide" "stub" "repack"" returned the following summary:
+The terms "hide," "stub," and "repack" in the context of the Magisk repository on GitHub refer to the mechanism used to disguise the Magisk app to prevent detection[1][2].
+
+### Key Concepts
+*   **Repack:** Historically, this referred to the process of renaming and reinstalling the Magisk app with a randomized package name to evade detection[3][2].
+*   **Stub APK:** Modern versions of Magisk use a "stub" APK loading technique[2]. When you choose to "hide" the Magisk app, it installs a minimal stub APK that acts as a wrapper, which then loads the actual full Magisk app in a way that is less easily detected by other apps[2].
+*   **Hide:** This is the general feature within the Magisk app settings that utilizes the stub/repacking mechanism to mask the presence of Magisk on the system[1][2].
+
+### Common Troubleshooting
+If you encounter issues where the Magisk app cannot be found or the stub fails, users have historically resolved this by following these steps[3][4]:
+1.  **Remove** the currently repacked/hidden Magisk app[3][4].
+2.  **Reboot** the device; this often triggers the system to revert to the base "stub" state[3][4].
+3.  **Update/Reinstall** the manager if necessary[3][4].
+4.  **Re-run** the "hide" or "repack" process from within the app settings[3][4].
+
+For official changes and technical history, you can refer to the `docs/changes.md` file in the [Magisk GitHub repository](https://github.com/topjohnwu/Magisk)[1][5].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmoSuSC4PNM17GibAkTCDOfzyMHUw0f_fGwcHaPT-xPHhhOvJXXykb9hzB8wMXwhVdNw2FRLbiWkJBAHCHftZvHa2QBzERrlWbR0rOb9sgb48xqxISQw2qGdjqMsAm1zZo2gK7YNqa4sSzp0FYBVNiIB-EPA==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmoSuSC4PNM17GibAkTCDOfzyMHUw0f_fGwcHaPT-xPHhhOvJXXykb9hzB8wMXwhVdNw2FRLbiWkJBAHCHftZvHa2QBzERrlWbR0rOb9sgb48xqxISQw2qGdjqMsAm1zZo2gK7YNqa4sSzp0FYBVNiIB-EPA==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_2yiRC_UjFC1YAzGFbwVQGT70Y3oNbPMpGQZv6Z54u-_fqtbEw8TcM5D9XbId_rq4QzLtOYdSbQwWyD1vRIJ87jybFNj7sPSyxkvukoseNvcGsEXsJj1mGIDoaYseeSHS9KOz)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_2yiRC_UjFC1YAzGFbwVQGT70Y3oNbPMpGQZv6Z54u-_fqtbEw8TcM5D9XbId_rq4QzLtOYdSbQwWyD1vRIJ87jybFNj7sPSyxkvukoseNvcGsEXsJj1mGIDoaYseeSHS9KOz)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmoSuSC4PNM17GibAkTCDOfzyMHUw0f_fGwcHaPT-xPHhhOvJXXykb9hzB8wMXwhVdNw2FRLbiWkJBAHCHftZvHa2QBzERrlWbR0rOb9sgb48xqxISQw2qGdjqMsAm1zZo2gK7YNqa4sSzp0FYBVNiIB-EPA==)

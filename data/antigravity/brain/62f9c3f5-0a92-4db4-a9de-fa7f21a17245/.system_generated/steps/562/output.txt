@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+total 4127
+-rwxr-xr-x 1 root root    3530 2026-09-26 02:28 addon.d.sh
+-rwxr-xr-x 1 root root    5738 2026-09-26 02:28 boot_patch.sh
+-rwxr-xr-x 1 root root 2102536 2026-09-26 02:28 busybox
+drwxr-xr-x 2 root root    3488 2026-09-25 23:44 chromeos
+-rwxr-xr-x 1 root root    5208 2026-09-25 23:44 init-ld
+-rwxr-xr-x 1 root root  222928 2026-09-26 02:28 magisk
+-rwxr-xr-x 1 root root  139188 2026-09-26 02:28 magisk32
+-rwxr-xr-x 1 root root  616696 2026-09-26 02:28 magiskboot
+-rwxr-xr-x 1 root root  672928 2026-09-26 02:28 magiskinit
+-rwxr-xr-x 1 root root  372928 2026-09-25 23:44 magiskpolicy
+-rwxr-xr-x 1 root root   33149 2026-09-25 23:44 stub.apk
+-rwxr-xr-x 1 root root   23789 2026-09-26 02:28 util_functions.sh
+

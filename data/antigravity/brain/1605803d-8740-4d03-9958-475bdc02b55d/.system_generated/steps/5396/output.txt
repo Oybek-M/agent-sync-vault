@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+[Oybek 64b10f3] feat: keep the capture session invisible
+ 11 files changed, 1205 insertions(+), 28 deletions(-)
+ create mode 100644 src/CustomSync.Capture/Tdlib/INativeLibraryProbe.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/SessionInvisibility.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/TdRequestNotAllowedException.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/TdRequestPolicy.cs
+ create mode 100644 src/CustomSync.Capture/Tdlib/TdlibRegistration.cs
+ create mode 100644 tests/CustomSync.Tests/CaptureInvisibilityTests.cs
+

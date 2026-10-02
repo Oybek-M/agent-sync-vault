@@ -1,0 +1,24 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -278,6 +278,18 @@
+         Assert.False(File.Exists(store.TempPathFor("456", 101)));
+     }
+ 
++    [Fact]
++    public async Task Test03b_MediaStore_CopyInAsync_throws_when_file_larger_than_maxBytes()
++    {
++        var storeDir = CreateTempDir();
++        var store = new MediaStore(storeDir);
++        var sourceFile = Path.Combine(CreateTempDir(), "source.bin");
++        await File.WriteAllBytesAsync(sourceFile, new byte[500]);
++
++        await Assert.ThrowsAsync<MediaFileTooLargeException>(() =>
++            store.CopyInAsync("456", 1, sourceFile, 100));
++    }
++
+     // 4. Linux only: store directory is 0700, stored file is 0600
+     [Fact]
+     public async Task Test04_UnixFileMode_0700_and_0600_on_Linux()
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

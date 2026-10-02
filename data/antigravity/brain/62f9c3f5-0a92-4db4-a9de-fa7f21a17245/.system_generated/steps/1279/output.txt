@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 4
+    for r in con.execute('SELECT package_name, process FROM denylist WHERE package_name LIKE " %google%\'):
+                         ^
+SyntaxError: unterminated string literal (detected at line 4); perhaps you escaped the end quote?
+

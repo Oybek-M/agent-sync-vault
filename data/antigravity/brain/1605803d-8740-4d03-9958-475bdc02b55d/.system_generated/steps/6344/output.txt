@@ -1,0 +1,111 @@
+
+The command exited with code 0.
+Output:
+<truncated 14 lines>
+1787000010, 1787000010, @payload, 1787000010);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:303:            cmd.Parameters.AddWithValue("@payload", originalPayload);
+  tests\CustomSync.Tests\CaptureSyncTests.cs:304:            cmd.ExecuteNonQuery();
+  tests\CustomSync.Tests\CaptureSyncTests.cs:305:        }
+  tests\CustomSync.Tests\CaptureSyncTests.cs:306:
+> tests\CustomSync.Tests\CaptureSyncTests.cs:384:                    INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:385:                    VALUES (@id, 'edited', '111', '222', @msgId, 
+@occ, @occ, @payload, @occ);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:386:                cmd.Parameters.AddWithValue("@id", i);
+  tests\CustomSync.Tests\CaptureSyncTests.cs:387:                cmd.Parameters.AddWithValue("@msgId", i * 10);
+  tests\CustomSync.Tests\CaptureSyncTests.cs:388:                cmd.Parameters.AddWithValue("@occ", 100 + i);
+  tests\CustomSync.Tests\CaptureSyncTests.cs:389:                cmd.Parameters.AddWithValue("@payload", 
+$"{{\"account_id\":\"111\",\"peer_id\":\"222\",\"i\":{i}}}");
+> tests\CustomSync.Tests\CaptureSyncTests.cs:472:                INSERT INTO capture_outbox (kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:473:                VALUES ('edited', '111', '222', 10, 100, 100, 
+@payload, 100);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:474:            cmd.Parameters.AddWithValue("@payload", 
+"{\"account_id\":\"111\",\"peer_id\":\"222\",\"version\":1}");
+  tests\CustomSync.Tests\CaptureSyncTests.cs:475:            cmd.ExecuteNonQuery();
+  tests\CustomSync.Tests\CaptureSyncTests.cs:476:        }
+  tests\CustomSync.Tests\CaptureSyncTests.cs:477:
+> tests\CustomSync.Tests\CaptureSyncTests.cs:559:                INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:560:                VALUES (1, 'edited', '111', '222', 10, 100, 100, @p1, 
+100);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:561:            cmd.Parameters.AddWithValue("@p1", 
+"{\"account_id\":\"111\",\"peer_id\":\"222\"}");
+  tests\CustomSync.Tests\CaptureSyncTests.cs:562:            cmd.ExecuteNonQuery();
+  tests\CustomSync.Tests\CaptureSyncTests.cs:563:        }
+  tests\CustomSync.Tests\CaptureSyncTests.cs:564:
+> tests\CustomSync.Tests\CaptureSyncTests.cs:635:                INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:636:                VALUES (2, 'edited', '111', '222', 20, 105, 105, @p2, 
+105);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:637:            cmd.Parameters.AddWithValue("@p2", 
+"{\"account_id\":\"111\",\"peer_id\":\"222\"}");
+  tests\CustomSync.Tests\CaptureSyncTests.cs:638:            cmd.ExecuteNonQuery();
+  tests\CustomSync.Tests\CaptureSyncTests.cs:639:        }
+  tests\CustomSync.Tests\CaptureSyncTests.cs:640:
+> tests\CustomSync.Tests\CaptureSyncTests.cs:668:                INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:669:                VALUES (1, 'edited', '111', '222', 10, 100, 100, @p1, 
+100);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:670:            cmd.Parameters.AddWithValue("@p1", 
+"{\"account_id\":\"111\",\"peer_id\":\"222\"}");
+  tests\CustomSync.Tests\CaptureSyncTests.cs:671:            cmd.ExecuteNonQuery();
+  tests\CustomSync.Tests\CaptureSyncTests.cs:672:        }
+  tests\CustomSync.Tests\CaptureSyncTests.cs:673:
+> tests\CustomSync.Tests\CaptureSyncTests.cs:734:                INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:735:                VALUES (@id, 'edited', '111', '222', @id, @id, @id, 
+@payload, @id);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:736:            cmd.Parameters.AddWithValue("@id", i);
+  tests\CustomSync.Tests\CaptureSyncTests.cs:737:            cmd.Parameters.AddWithValue("@payload", 
+$"{{\"account_id\":\"111\",\"peer_id\":\"222\",\"i\":{i}}}");
+  tests\CustomSync.Tests\CaptureSyncTests.cs:738:            cmd.ExecuteNonQuery();
+  tests\CustomSync.Tests\CaptureSyncTests.cs:739:        }
+> tests\CustomSync.Tests\CaptureSyncTests.cs:825:                INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:826:                VALUES (1, 'edited', '111', '222', 10, 100, 100, @p1, 
+100);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:827:            cmd.Parameters.AddWithValue("@p1", 
+"{\"account_id\":\"111\",\"peer_id\":\"222\"}");
+  tests\CustomSync.Tests\CaptureSyncTests.cs:828:            cmd.ExecuteNonQuery();
+  tests\CustomSync.Tests\CaptureSyncTests.cs:829:        }
+  tests\CustomSync.Tests\CaptureSyncTests.cs:830:
+> tests\CustomSync.Tests\CaptureSyncTests.cs:898:                INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:899:                VALUES (2, 'edited', '111', '222', 20, 200, 200, @p2, 
+200);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:900:            cmd.Parameters.AddWithValue("@p2", 
+"{\"account_id\":\"111\",\"peer_id\":\"222\"}");
+  tests\CustomSync.Tests\CaptureSyncTests.cs:901:            cmd.ExecuteNonQuery();
+  tests\CustomSync.Tests\CaptureSyncTests.cs:902:        }
+  tests\CustomSync.Tests\CaptureSyncTests.cs:903:
+> tests\CustomSync.Tests\CaptureSyncTests.cs:997:                INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:998:                VALUES (1, 'edited', '111', '222', 10, 100, 100, @p1, 
+100);
+  tests\CustomSync.Tests\CaptureSyncTests.cs:999:            ";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1000:            cmd.Parameters.AddWithValue("@p1", 
+"{\"account_id\":\"111\",\"peer_id\":\"222\"}");
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1001:            cmd.ExecuteNonQuery();
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1002:        }
+> tests\CustomSync.Tests\CaptureSyncTests.cs:1081:                INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1082:                VALUES (1, 'edited', '111', '222', 10, 100, 100, 
+@p1, 100);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1083:            cmd.Parameters.AddWithValue("@p1", 
+"{\"account_id\":\"111\",\"peer_id\":\"222\"}");
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1084:            cmd.ExecuteNonQuery();
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1085:        }
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1086:
+> tests\CustomSync.Tests\CaptureSyncTests.cs:1182:                INSERT INTO capture_outbox (id, kind, account_id, 
+peer_id, msg_id, occurred_at, observed_at, payload_json, created_at)
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1183:                VALUES (1, 'edited', @acc, @peer, 10, 100, 100, 
+@payload, 100);";
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1184:            cmd.Parameters.AddWithValue("@acc", sensitiveAccountId);
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1185:            cmd.Parameters.AddWithValue("@peer", sensitivePeerId);
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1186:            cmd.Parameters.AddWithValue("@payload", 
+$"{{\"account_id\":\"{sensitiveAccountId}\",\"peer_id\":\"{sensitivePeerId}\",\"text\":\"{sensitivePayload}\"}}");
+  tests\CustomSync.Tests\CaptureSyncTests.cs:1187:            cmd.ExecuteNonQuery();
+
+
+

@@ -1,0 +1,45 @@
+
+The command exited with code 0.
+Output:
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureEditDateTests.cs:            var handler1 = new CaptureUpdateHandler(cache1, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureEditDateTests.cs:            var handler2 = new CaptureUpdateHandler(cache2, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), timeProvider, accountId: "7053823996", editPairingTimeoutSeconds: 60);
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), timeProvider, accountId: "7053823996", editPairingTimeoutSeconds: 60);
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureEditDateTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), timeProvider: null, logger, accountId: "7053823996");
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: AccountId);
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: AccountId);
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), time, accountId: AccountId);
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), time, accountId: AccountId);
+tests/CustomSync.Tests/CaptureEditDateVerificationTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), time, accountId: AccountId);
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:public class AllowAllCaptureScope : ICaptureScope
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), timeProvider, accountId: "7053823996");
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        services.AddSingleton<ICaptureScope>(new AllowAllCaptureScope());
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var scope = new AllowAllCaptureScope();
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        services.AddSingleton<ICaptureScope>(new AllowAllCaptureScope());
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: "7053823996");
+tests/CustomSync.Tests/CaptureUpdateHandlerTests.cs:        var handler = new CaptureUpdateHandler(cache, new AllowAllCaptureScope(), accountId: null);
+

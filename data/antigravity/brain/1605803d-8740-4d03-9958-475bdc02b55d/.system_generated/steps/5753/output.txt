@@ -1,0 +1,71 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Media\MediaExtractor.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -129,5 +129,65 @@
+ 
+         return 0;
+     }
++
++    public static bool TryGetSelectedFileElement(string type, JsonElement content, long maxBytes, out JsonElement fileElem)
++    {
++        fileElem = default;
++        if (type == "messagePhoto")
++        {
++            if (!content.TryGetProperty("photo", out var photoProp) || photoProp.ValueKind != JsonValueKind.Object)
++                return false;
++
++            if (!photoProp.TryGetProperty("sizes", out var sizesProp) || sizesProp.ValueKind != JsonValueKind.Array)
++                return false;
++
++            long bestSize = -1;
++            JsonElement bestElem = default;
++
++            foreach (var sizeElem in sizesProp.EnumerateArray())
++            {
++                if (!sizeElem.TryGetProperty("photo", out var fElem) || fElem.ValueKind != JsonValueKind.Object)
++                    continue;
++
++                long size = ExtractFileSize(fElem);
++                if (size > 0 && size <= maxBytes)
++                {
++                    if (size > bestSize)
++                    {
++                        bestSize = size;
++                        bestElem = fElem;
++                    }
++                }
++            }
++
++            if (bestSize > 0)
++            {
++                fileElem = bestElem;
++                return true;
++            }
++            return false;
++        }
++
++        return TryGetFileElement(type, content, out fileElem);
++    }
++
++    public static bool TryGetLocalFile(JsonElement fileElem, out string? path, out bool isCompleted)
++    {
++        path = null;
++        isCompleted = false;
++        if (fileElem.TryGetProperty("local", out var local) && local.ValueKind == JsonValueKind.Object)
++        {
++            if (local.TryGetProperty("is_downloading_completed", out var comp) && comp.ValueKind == JsonValueKind.True)
++            {
++                isCompleted = true;
++            }
++            if (local.TryGetProperty("path", out var p) && p.ValueKind == JsonValueKind.String)
++            {
++                path = p.GetString();
++            }
++            return true;
++        }
++        return false;
++    }
+ }
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

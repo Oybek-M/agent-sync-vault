@@ -1,0 +1,109 @@
+
+The command exited with code 1.
+Output:
+<truncated 38 lines>
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test04_PostHealth_invalid_bodies_return_400_and_row_unchanged(caseName: "negative_rss", json: "{\"rss_bytes\": -1, \"cache_db_bytes\": 100, \"med"···) [8 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: NoContent
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test04_PostHealth_invalid_bodies_return_400_and_row_unchanged(String caseName, String json) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 173
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test04_PostHealth_invalid_bodies_return_400_and_row_unchanged(caseName: "number_as_string", json: "{\"rss_bytes\": \"100\", \"cache_db_bytes\": 100, "···) [4 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: NoContent
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test04_PostHealth_invalid_bodies_return_400_and_row_unchanged(String caseName, String json) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 173
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test04_PostHealth_invalid_bodies_return_400_and_row_unchanged(caseName: "too_large_rss", json: "{\"rss_bytes\": 9007199254740992, \"cache_db_bytes"···) [5 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: NoContent
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test04_PostHealth_invalid_bodies_return_400_and_row_unchanged(String caseName, String json) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 173
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test04_PostHealth_invalid_bodies_return_400_and_row_unchanged(caseName: "missing_required", json: "{\"rss_bytes\": 100, \"cache_db_bytes\": 100, \"me"···) [4 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: NoContent
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test04_PostHealth_invalid_bodies_return_400_and_row_unchanged(String caseName, String json) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 173
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test04_PostHealth_invalid_bodies_return_400_and_row_unchanged(caseName: "negative_nullable", json: "{\"rss_bytes\": 100, \"cache_db_bytes\": 100, \"me"···) [5 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: NoContent
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test04_PostHealth_invalid_bodies_return_400_and_row_unchanged(String caseName, String json) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 173
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test01_PostHealth_valid_token_stores_row_and_uses_server_now [7 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: NoContent
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test01_PostHealth_valid_token_stores_row_and_uses_server_now() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 63
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test03_PostHealth_two_posts_upserts_single_row [6 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: NoContent
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test03_PostHealth_two_posts_upserts_single_row() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 129
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:02.08]     CustomSync.Tests.DeviceHealthEndpointsTests.Test02_PostHealth_body_naming_another_device_stores_under_caller_only [FAIL]
+[xUnit.net 00:00:02.09]     CustomSync.Tests.DeviceHealthEndpointsTests.Test07_GetHealth_as_admin_returns_metrics_and_respects_stale_setting [FAIL]
+[xUnit.net 00:00:02.09]     CustomSync.Tests.DeviceHealthEndpointsTests.Test06_PostHealth_no_token_or_revoked_token_returns_401 [FAIL]
+[xUnit.net 00:00:02.10]     CustomSync.Tests.DeviceHealthEndpointsTests.Test05_PostHealth_body_larger_than_4096_bytes_returns_413 [FAIL]
+[xUnit.net 00:00:02.10]     CustomSync.Tests.DeviceHealthEndpointsTests.Test08_GetHealth_with_device_role_token_returns_403 [FAIL]
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test02_PostHealth_body_naming_another_device_stores_under_caller_only [11 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: NoContent
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test02_PostHealth_body_naming_another_device_stores_under_caller_only() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 102
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test07_GetHealth_as_admin_returns_metrics_and_respects_stale_setting [12 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: NoContent
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test07_GetHealth_as_admin_returns_metrics_and_respects_stale_setting() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 254
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test06_PostHealth_no_token_or_revoked_token_returns_401 [1 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: Unauthorized
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test06_PostHealth_no_token_or_revoked_token_returns_401() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 223
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test05_PostHealth_body_larger_than_4096_bytes_returns_413 [6 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: RequestEntityTooLarge
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test05_PostHealth_body_larger_than_4096_bytes_returns_413() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 201
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.DeviceHealthEndpointsTests.Test08_GetHealth_with_device_role_token_returns_403 [6 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: Forbidden
+Actual:   MethodNotAllowed
+  Stack Trace:
+     at CustomSync.Tests.DeviceHealthEndpointsTests.Test08_GetHealth_with_device_role_token_returns_403() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\DeviceHealthEndpointsTests.cs:line 313
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:    14, Passed:     1, Skipped:     0, Total:    15, Duration: 1 s - CustomSync.Tests.dll (net8.0)
+

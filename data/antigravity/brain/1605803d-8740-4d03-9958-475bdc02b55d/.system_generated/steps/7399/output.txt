@@ -1,0 +1,29 @@
+
+The command exited with code 0.
+Output:
+commit cb9dc2d3cfbf6b00a108e93641761a8e9be2ba2f
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Fri Oct 2 08:02:35 2026 +0500
+
+    Add capture health reporting to backend (Plan 05 Task 9b)
+    
+    Plan 05 Task 9 step 3 requires the capture service to measure its own
+    memory and storage and report it to the backend through a separate health
+    endpoint so that the web control plane can monitor capture service status
+    outside the E2EE sync protocol.
+    
+    - Add POST /api/v1/devices/health to receive operational metrics (RSS,
+      memory limit, cache DB, media store, TDLib sizes, free disk) bounded to
+      4096 bytes and strict range validation (0..2^53-1). Device identity is
+      strictly derived from the caller's JWT token, and reported_at is set to
+      the server's UTC clock.
+    - Add GET /api/v1/devices/health restricted to admin role to list device
+      health metrics ordered by device name with stale status computed from
+      health.stale_after_seconds setting (default 1800).
+    - Add device_health database table and EF Core migration
+      20261002023636_AddDeviceHealth with cascade delete on devices.
+    - Add ICaptureHealthReporter, NullCaptureHealthReporter, and
+      CaptureHealthReporter integrating with CaptureSyncRunner and
+      StorageMaintenance step 6 with 401 token refresh retry and quiet
+      exception handling.
+

@@ -1,0 +1,43 @@
+The search for ""Hide the Magisk app" "Failed" 24.3" returned the following summary:
+The "Hide the Magisk app" feature (often called "repackaging" or "stub" installation) in Magisk v24.3 frequently encounters failures due to underlying bugs in the app's repackaging logic[1][2] or interference from system security settings[3].
+
+If you are experiencing a "Failed" error, consider the following troubleshooting steps:
+
+### 1. Common Workarounds
+*   **Disable Play Protect:** Some users report that Google Play Protect blocks the renaming/repackaging process[3]. Temporarily disable it in the Google Play Store settings, attempt to hide the Magisk app again, and then re-enable it[3].
+*   **Clear App Data:** Before retrying, ensure you have cleared the cache and data for the Magisk app through your device's main system settings[4][5].
+*   **Manual Reinstall:** If the in-app feature continues to fail, some users have success by uninstalling the current Magisk app and performing a clean re-installation of the APK[6][3]. 
+*   **Check Storage/Permissions:** Ensure that the Magisk app has all necessary storage permissions, as it requires these to write the renamed APK file[7].
+
+### 2. Understanding "Hiding" in v24.3+
+It is important to clarify that "Hide the Magisk app" (renaming) and "MagiskHide" (which masked root) are different features[8][9]. 
+*   **MagiskHide is removed:** Starting with version 24.0, the old "MagiskHide" feature was removed and replaced by **Zygisk** and the **DenyList**[10][11].
+*   **Zygisk & DenyList:** To hide root from banking apps or games, you should now[12]:
+    1.  Enable **Zygisk** in Magisk settings[12].
+    2.  Enable **Enforce DenyList**[12].
+    3.  Go into **Configure DenyList** and select the apps you want to hide root from[12][13].
+    4.  Install a module like **Universal SafetyNet Fix** (Zygisk version) or **Shamiko** to provide more robust hiding capabilities beyond what the native DenyList offers[14][5][15].
+
+### 3. If the Issue Persists
+*   **Avoid "Hiding" if not necessary:** If you do not strictly need to rename the app to pass detection, it is often recommended to leave the app as "Magisk" to avoid these repackaging bugs, especially since the actual root hiding is handled by Zygisk/DenyList, not the app's name[16][8].
+*   **Use Debug/Canary builds:** Some users on XDA Forums have noted that the Debug or Canary builds of the Magisk app often contain fixes for the repackaging/hiding feature that are not yet present in the stable release[2][17].
+*   **Alternative:** If you continue to have trouble, some advanced users opt for alternative builds (like Magisk Delta/Kitsune Mask) which are designed with different or more persistent hiding mechanisms, though these are unofficial[9][15].
+
+Sources:
+[1] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZoFWaQ6w_Ssvougsbxuz33qY8yCwb53Yk6qUM1kP4GhW_XboS5GpfEau4hCNwSBl4_yttiiRq2oNI5SypdcgtKKOye9_jMeyuelyq_Us9KJy08yAA4uiIWyFCt2_FqSHVu750UddzKJgE_h5xB0MBzjkUbF7s-0PKMidUlDv13g==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd8hnWcA1tqgD44ATF1OzY9SjEYVgrDyiiGw_xwdRiusBve6y8PECyI2qx07f0dNOY7BUyCD2jnNJXA2dKQ0epJ2I5F3Cp83xuX7D4dbVTJar-WKlPfmCNuj6lLt4A03um0C8E)
+[3] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMmb7auyRTTb2m4GDKNUQziAK9R4mkBi8W5hgByTxja5XktgXog3Y-T4itypFP8Cz7UsU0b0CV3FmRPf4M2-IhTsNfnKLfs_TQmQnU4piOmqEvx8KGcXMJWnh4HEOiNZheddIcE8ajL305_Zl3O1Cf11-u5cZcz7zxgM9vVHml4poNM9sHocU=)
+[4] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETbqWiJ_jAlRV3YgluN8RL4ArjI4rzC-7ElPnQr1S61WiskWraTvXxbWCCfLE-ulzEQkmVG6Ys-IXxjfovcXvbOz7rc5S1SAxJxHz5djHmN45_lJogp_kCPUed9bVExo3A5uEEl9xmsdeOMSd3jkvGYVM_PTXV0pc5vHyWocVUV-hnAjYAT8ry_V5bkWXhCmIxFQ==)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjG1lyE1z8gcLw4yDHjkQwRr_UU_c26HEhKhctZcz-uR5zmv8zMteiHturn0mxnXnF9gs74E-yhD44aF4GiGYP0ZSTTzV4VSXM_i9l1FavGlyEkMNaKpnr_uc9jCWmGqlW83VMRA==)
+[6] [stackexchange.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS9zHu8BGngC5Y6gsXwXCx9r6sA2h65VVgNKLgfFO3U5LwE37pN123AGddnwGrIB-l9pO7Fo3cMeDkZNy_d8UwStRWdvxnOkAPHnHOedrvN-616jxl83Z7yPEk3JPIScutStWl9cfr-SY2StLA8IvafCN4KGJyJgdBV3iNQFisuz0d9KNOzgUBvh6Oi37HN5gBI6ZUplqQd4wKSXClUMpLLplN_vmH1u3EacoPEiYhesPYsI6NaA==)
+[7] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECeH5PH5SmTVGHlutooawn34GFhPmENygBPedVf64PjU7o2wa6QNs61zYsj6MuRIpC75HNfXFQx0tOuef6Nc5qnTDAHEPhpa811eMXYCMQsaRfzoHGZ8chcnLRq0D2D_Ki_L7fAdclBqO7Pc-a6wAHCJZUFF_ycCLL3XCR9-0RPW47_sPFsN7BnSRzQGrh6WFdjiMsxvm44J8=)
+[8] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxC_oBh7fOHXb3kQNCyGucmLYYtB_kAgRKtknXaPuE4K3MTGINpdy0b7312EnJm1hXFe88TKhoGUzglS0apJUOYHE8MaW0F7zyLXc6a1KnYGY6ePqAxy0ZMhIyC4pZ7KHfhTKFpZX34vpGIjI5MY5_pmAaeytEc_Pax6CNdbUdcg==)
+[9] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyTCcbyzzZnF3x2MzvAi8F3MZ7tf3oN3_4rkooIWDhlOHuivAnKXfRg58i3Uc37HXWcsrg2btKSbCJtyY6df7ZQtf0IANi8eg958AZ_Jqj69DS9B9E5Kg2E_o35_oXY1xlko1cHFeyibbEXn8UmkVjN6da_NOnWqSqzoMsuXycRU0=)
+[10] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdYvwU0q_jxPUeQKqCLezQjvaobAIJzshsF2GLeu6fViYupQ_U-hBBwpJh8yqIn5ALTwL9FR7U8SwFH3KGEUXGLmOD4xiRTbvF6Q4NwuFuFPTml07KXdWTzXH2Yo6VYtQwivF_gDO8gcXDx5sPfT9UHIB-YpB_4Kff-InK3RMfcg==)
+[11] [gsmchina.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKGP7Yl9D0BM-o5CugD0jeD9ryPlMbpvPiJk0jatKQugLHDDNQmopuSRercw5mtKRLtSvOAO0sPkUt58rEQAT-AcFN8ryhEMbH4_WWvLY4RAcsEOi64XoaJl5UgUMb4dm_2iWXD-o=)
+[12] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEINVegtNhq6WrCQNgUvKY8rmMwvlsYEbDU2HM6frDhU9dxf3cP_MPu56G28VP-KPJtXuJIvfhH4aqw-xD2YGEV3PHaNq55RWx0YhKmNa6TXG_h8wD4P7Go4JjFeU41mcoI4vy_bAYTSHy6rv9Y7AnF8jTyhUy98LjdVHIp_fI=)
+[13] [e.foundation](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGDTGd0Efz7gn-JAlJ1X1wQJ00npZt6fFpbEunxnYVAGBmsI6YJaa0W6hgXA9nrFtMxOUW0NEfKZKPeDagvM7Rmv8kOcR2WxbLlsYQquonO15fRcdIk4j65Ei-QPmmXjUi0gsPa7XKEciGz1JLj8W41EgAArYh2zbTu9MSII5jX9zZZ0C7W1VG_O645o5PUPulsnze)
+[14] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGZroiZ_m3tfLx1rNvuLEtFaam0NCHej7gmwDYO4l6nHSedc6BpBTU4BslEPLk-nrVt7BN3sjkQExDKcPLbabDaTfSZ9L_VlrAqczEkxS1LRWmptjphWjs3ZXr3jOT7WKX8aQcvvnYc-3Nj0b_Gov3Pj2M4XhgXCN5OhkbBgoR96Hyn5YnP_oq3VJ5kCgSO4cn39wnMQY=)
+[15] [facebook.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB_-TCRMka9G-Qhyqm0vY7b3V-Y6BBxK9Brp6b5zh8bGjWfBTrU3BqiEuzG2-wRxiKdVTvH435cqfQE6C0JPBSu4CPCEjMGBOI1cktYoDnU32y6pz4ThofycH1f0h5nB15prdz2NBjrb22C13Mv8il1XBZ)
+[16] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO5wcwlC6IgDgT_Oy-1qPAwbORfUwmBV4Ek8cq3P5MqbzGBobZAFxkv5CttlIBeVHVhL2Wt7anBOhUqSLCbJLU5Y3IvEwjO3VhueYxWbiyBmq9NRg0j5hVuxbAsbmqu5O7vqhPjwes33dI8NfyYwwji5mE88yi6YXBYPfebwmYWnvWQwNdUqhhcf4_mJPOgz9MNJ0eXoq94udcbKxX32Y7-w==)
+[17] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHllQKu3BVnYxrXcQD3lNx_9xPJIw7TQm9MbJ5Zk4t3G5pgJGQzQ-YUT9cUMFqdZpIKNvte3LwCPE_EOXeDc5P4QH9VdCJnidvk28mnOnUBzFM9pKX7E9llsVduVX8ZThRVVGyp)

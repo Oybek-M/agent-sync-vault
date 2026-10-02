@@ -1,0 +1,38 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           10/1/26   9:56 PM           9176 TdRequestPolicy.cs                                                   
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\Entities
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/10/26  12:23 PM           2268 RetentionPolicyEntity.cs                                             
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\Storage
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/15/26   5:38 PM           9382 RetentionPolicy.cs                                                   
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/10/26  12:22 PM          11437 RetentionPolicyTests.cs                                              
+
+
+

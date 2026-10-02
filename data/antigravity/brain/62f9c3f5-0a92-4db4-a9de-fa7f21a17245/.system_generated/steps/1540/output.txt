@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+#!/system/bin/sh
+pm unhide com.topjohnwu.magisk
+monkey -p com.topjohnwu.magisk -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1
+echo ">>> Magisk muvaffaqiyatli ochildi va ishga tushirildi!"
+

@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+
+Folder  Size(GB)
+------  --------
+files        6.2
+videos      2.78
+images      0.85
+stories     0.22
+voices      0.14
+musics      0.11
+avatars        0
+
+
+

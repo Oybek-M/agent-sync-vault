@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+-rw------- 1 root root 200704 2026-09-27 13:16 /data/adb/magisk.db
+

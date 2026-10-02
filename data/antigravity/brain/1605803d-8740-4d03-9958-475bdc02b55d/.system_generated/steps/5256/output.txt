@@ -1,0 +1,54 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureClientTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -81,8 +81,8 @@
+ 
+         using var client = new TdClient(transport);
+ 
+-        var taskA = client.SendAsync("{\"@type\":\"methodA\"}");
+-        var taskB = client.SendAsync("{\"@type\":\"methodB\"}");
++        var taskA = client.SendAsync("{\"@type\":\"getMe\"}");
++        var taskB = client.SendAsync("{\"@type\":\"getOption\",\"name\":\"online\"}");
+ 
+         var resA = await taskA;
+         var resB = await taskB;
+@@ -89,8 +89,8 @@
+         var nodeA = JsonNode.Parse(resA)!;
+         var nodeB = JsonNode.Parse(resB)!;
+ 
+-        Assert.Equal("methodA", nodeA["method"]?.ToString());
+-        Assert.Equal("methodB", nodeB["method"]?.ToString());
++        Assert.Equal("getMe", nodeA["method"]?.ToString());
++        Assert.Equal("getOption", nodeB["method"]?.ToString());
+     }
+ 
+     [Fact]
+@@ -131,7 +131,7 @@
+ 
+         var ex = await Assert.ThrowsAsync<TdException>(async () =>
+         {
+-            await client.SendAsync("{\"@type\":\"getNonExistent\"}");
++            await client.SendAsync("{\"@type\":\"getMe\"}");
+         });
+ 
+         Assert.Equal(404, ex.Code);
+@@ -146,7 +146,7 @@
+ 
+         await Assert.ThrowsAsync<TimeoutException>(async () =>
+         {
+-            await client.SendAsync("{\"@type\":\"hangingRequest\"}");
++            await client.SendAsync("{\"@type\":\"getMe\"}");
+         });
+ 
+         Assert.Equal(0, client.PendingRequestCount);
+@@ -157,7 +157,7 @@
+         var transport = new FakeTdTransport();
+         var client = new TdClient(transport, defaultTimeout: TimeSpan.FromSeconds(60));
+ 
+-        var reqTask = client.SendAsync("{\"@type\":\"pendingBeforeDispose\"}");
++        var reqTask = client.SendAsync("{\"@type\":\"getMe\"}");
+         Assert.Equal(1, client.PendingRequestCount);
+ 
+         client.Dispose();
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

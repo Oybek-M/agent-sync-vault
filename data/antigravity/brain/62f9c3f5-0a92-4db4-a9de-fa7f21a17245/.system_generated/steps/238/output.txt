@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+Name                                                                                       Length LastWriteTime     
+----                                                                                       ------ -------------     
+AP_N976NKSU2HXJ2_CL27170661_QB92100536_REV01_user_low_ship_meta_OS12.tar.md5           5447577790 2/4/25 10:42:22 AM
+BL_N976NKSU2HXJ2_CL27170661_QB92100536_REV01_user_low_ship.tar.md5                        5836977 2/4/25 10:42:20 AM
+CP_N976NKOU2HWH3_CP24755515-24755516_CL27170661_QB69164212_REV01_user_low_ship.tar.md5   36362438 2/4/25 10:50:36 AM
+CSC_OKW_N976NOKW2HXJ2_CL27170661_QB92100708_REV01_user_low_ship.tar.md5                 123443384 2/4/25 10:50:48 AM
+HOME_CSC_OKW_N976NOKW2HXJ2_CL27170661_QB92100708_REV01_user_low_ship.tar.md5            123433149 2/4/25 10:50:38 AM
+USERDATA_KOO_N976NKSU2HXJ2_CL27170661_QB92100708_REV01_user_low_ship.tar.md5           1584527550 2/4/25 10:50:56 AM
+
+
+

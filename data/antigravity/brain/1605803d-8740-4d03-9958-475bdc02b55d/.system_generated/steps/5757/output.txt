@@ -1,0 +1,38 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\CaptureHandlerRegistration.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -40,6 +40,22 @@
+                 : new ActivityScopeEvaluator(null, null, false, settingsSource);
+         });
+ 
++        services.TryAddSingleton<MediaCaptureConfig>(sp =>
++        {
++            var config = sp.GetService<IConfiguration>();
++            return MediaCaptureConfig.From(config);
++        });
++
++        services.TryAddSingleton<MediaDownloader>(sp =>
++        {
++            return new MediaDownloader(
++                sp.GetRequiredService<ITdClient>(),
++                sp.GetRequiredService<MessageCache>(),
++                sp.GetRequiredService<MediaCaptureConfig>(),
++                sp.GetService<TimeProvider>(),
++                sp.GetService<ILogger<MediaDownloader>>());
++        });
++
+         services.AddSingleton(sp =>
+         {
+             var config = sp.GetService<IConfiguration>();
+@@ -52,7 +52,8 @@
+                 sp.GetRequiredService<IActivityScope>(),
+                 sp.GetService<TimeProvider>(),
+                 sp.GetService<ILogger<CaptureUpdateHandler>>(),
+-                editPairingTimeoutSeconds: pairingTimeout);
++                editPairingTimeoutSeconds: pairingTimeout,
++                mediaConfig: sp.GetService<MediaCaptureConfig>());
+         });
+ 
+         services.Remove(clientDescriptor);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,65 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\Downloads
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----           9/26/26   2:27 AM                magisk_24_files                                                      
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+
+Scanning the drive for archives:
+1 file, 10878069 bytes (11 MiB)
+
+Extracting archive: C:\Users\Oybek\Downloads\Magisk-v24.3.apk
+--
+Path = C:\Users\Oybek\Downloads\Magisk-v24.3.apk
+Type = zip
+Physical Size = 10878069
+Embedded Stub Size = 132
+Characteristics = Local Central apk Minor_Extra_ERROR
+
+Everything is Ok
+
+Files: 8
+Size:       3787333
+Compressed: 10878069
+
+Name   : addon.d.sh
+Length : 3530
+
+
+Name   : boot_patch.sh
+Length : 5738
+
+
+Name   : busybox
+Length : 2102536
+
+
+Name   : magisk
+Length : 222928
+
+
+Name   : magisk32
+Length : 139188
+
+
+Name   : magiskboot
+Length : 616696
+
+
+Name   : magiskinit
+Length : 672928
+
+
+Name   : util_functions.sh
+Length : 23789
+
+
+
+

@@ -1,0 +1,65 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureSyncRunner.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -589,11 +589,57 @@
+         return pushOk && pullOk;
+     }
+ 
+-    public virtual Task<bool> ReportHealthAsync(
++    public virtual async Task<bool> ReportHealthAsync(
+         CustomSync.Capture.Maintenance.StorageSnapshot snapshot,
+         CancellationToken ct = default)
+     {
+-        throw new NotImplementedException();
++        if (!IsEnabled || _isStopped)
++        {
++            return false;
++        }
++
++        if (!EnsureCredentialsLoaded())
++        {
++            return false;
++        }
++
++        var serverUrl = _config["Capture:Sync:ServerUrl"];
++        if (string.IsNullOrWhiteSpace(serverUrl))
++        {
++            return false;
++        }
++
++        try
++        {
++            var token = await EnsureAccessTokenAsync(forceRefresh: false, ct);
++            if (token == null)
++            {
++                return false;
++            }
++
++            var status = await _client.PostHealthAsync(serverUrl, token, snapshot, ct);
++            if (status == PostHealthStatus.Unauthorized)
++            {
++                token = await EnsureAccessTokenAsync(forceRefresh: true, ct);
++                if (token == null)
++                {
++                    return false;
++                }
++
++                status = await _client.PostHealthAsync(serverUrl, token, snapshot, ct);
++            }
++
++            return status == PostHealthStatus.Success;
++        }
++        catch (OperationCanceledException) when (ct.IsCancellationRequested)
++        {
++            throw;
++        }
++        catch (Exception ex)
++        {
++            _logger?.LogWarning("Health report failed: {ExceptionType}", ex.GetType().Name);
++            return false;
++        }
+     }
+ 
+     private sealed record PreparedMedia(MediaRef? Ref, string? HoldReason);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

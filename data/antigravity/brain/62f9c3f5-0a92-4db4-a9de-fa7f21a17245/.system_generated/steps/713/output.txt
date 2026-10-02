@@ -1,0 +1,10 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-711
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-711.log
+Log output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+exit: True
+-rw-r--r-- 1 root root 27444 2026-09-26 02:40 /data/local/tmp/test.apk
+
+Last progress: 2s ago

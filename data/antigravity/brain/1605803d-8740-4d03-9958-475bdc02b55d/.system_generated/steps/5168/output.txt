@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:290:        var serverMsgId = TdIdMapper.ToServerMessageId(tdlibId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:359:                var srvId = TdIdMapper.ToServerMessageId(tdId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:387:        var serverMsgId = TdIdMapper.ToServerMessageId(tdlibId);
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:479:        var serverMsgId = TdIdMapper.ToServerMessageId(tdlibId);
+src/CustomSync.Capture/Capture/TdIdMapper.cs:53:    public static long? ToServerMessageId(long tdlibMessageId)
+

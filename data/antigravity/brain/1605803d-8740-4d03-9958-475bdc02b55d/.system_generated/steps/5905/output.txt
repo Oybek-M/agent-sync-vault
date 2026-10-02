@@ -1,0 +1,28 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureSyncRunner.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -372,6 +372,7 @@
+                     continue;
+                 }
+ 
++                bool hasMedia = recordMap.TryGetValue(result.RecordId, out var pushedRec) && pushedRec.Media.Count > 0;
+                 if (result.Status == PushOutcome.Created)
+                 {
+                     PushedCount++;
+@@ -378,4 +378,4 @@
+-                    if (row.Kind == "deleted")
++                    if (row.Kind == "deleted" && hasMedia)
+                     {
+                         _cache.UpdateMediaUploaded(row.PeerId, row.MsgId);
+                     }
+@@ -383,7 +383,7 @@
+                 {
+                     DuplicateCount++;
+                     _cache.DeleteOutboxRowById(row.Id);
+-                    if (row.Kind == "deleted")
++                    if (row.Kind == "deleted" && hasMedia)
+                     {
+                         _cache.UpdateMediaUploaded(row.PeerId, row.MsgId);
+                     }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,30 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\PROGRESS.md. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -5,7 +5,7 @@
+ > Bu fayl `customsync-server` ichidagi ish holatini kuzatadi.
+ > Protokol holati (barcha loyihalar bo'ylab) — `tdesktop/docs/sync-protocol/STATUS.md`.
+ 
+-**Hozir:** `dotnet test` → **493 test, hammasi o'tadi**. `dotnet build` → 0 warning.
++**Hozir:** `dotnet test` → **514 test, hammasi o'tadi**. `dotnet build` → 0 warning.
+ Branch `Oybek`, ish daraxti toza.
+ 
+ ### ▶️ Qayerda to'xtadik (2026-10-02, laptop `DESKTOP-L2J53IK`)
+@@ -12,11 +12,12 @@
+ | | |
+ |---|---|
+ | **Oxirgi tekshirib qabul qilingan** | **Plan 05 Task 9a** — capture diski: media ombori, retention, TDLib `optimizeStorage`, systemd unit (`c07ae35` + tekshiruv tuzatishi `a4d74a4`) |
+-| **Keyingi bajariladigan** | **Plan 05 Task 9b** (health hisobot backend'ga) — prompt TAYYOR: `docs/05-task9b-prompt.md` (2026-10-02 da 9a ning haqiqiy kodiga moslandi) — Gemini'ga berish mumkin |
+-| Undan keyin | Task 10, `photo` maydoni, sessiya himoyasi vazifasi |
++| **Oxirgi bajarilgan** | **Plan 05 Task 9b** — health hisobot backend'ga (bu commit) — tekshiruv kutilmoqda |
++| **Keyingi bajariladigan** | Task 9b tekshiruvi (TeamLead) / Task 10 |
++| Undan keyin | `photo` maydoni, sessiya himoyasi vazifasi |
+ | 🔴 DEPLOY TO'XTATILGAN | VPS 2026-09 da buzilgan (miner). Birgalikdagi to'liq xavfsizlik auditisiz VPS'ga hech narsa deploy qilinmaydi va ishga tushirilmaydi — pastdagi "Deploy oldidan xavfsizlik auditi" bo'limi |
+ | ✅ tdesktop javoblari (2026-09-29, `7db70efae8`) | (1) scope `setting` lar tdesktop'da GLOBAL, har startda har akkaunt nomidan qayta yuboriladi (spec §3.2.1a) → **6b qarori:** `account_hash` bo'yicha FILTRLANMAYDI, har kalit uchun eng katta `occurred_at` (teng bo'lsa `record_id`) g'olib; (2) master kalit faqat parol o'ramidan (spec §4.4.0) — vektorlarni 2026-09-30 da o'zim mustaqil tekshirdim (FP 3/3, unwrap 2/2, noto'g'ri parol rad etiladi) |
+-| Plan 05 holati | 1–2 ✅, 3 ✅, 4a ✅, 4b ✅, 5 ✅, 4c ✅, 6a ✅, 6a-2 ✅, 6b ✅, 7 ✅, 8 ✅, 9a ✅, 9b–10 ⏸ |
++| Plan 05 holati | 1–2 ✅, 3 ✅, 4a ✅, 4b ✅, 5 ✅, 4c ✅, 6a ✅, 6a-2 ✅, 6b ✅, 7 ✅, 8 ✅, 9a ✅, 9b (bu commit), 10 ⏸ |
+ | Kelishilgan umumiy tartib | `04 → 05 → 03 → read_at → TO'LIQ DEPLOY` |
+ | ⚠️ PC muhiti | NuGet fallback papkasi E: da yo'qolgan — build yiqilsa §7 dagi aylanib o'tish |
+ | ⚠️ Laptop muhiti (2026-10-01) | Laptop'dagi tdesktop nusxasi `origin` dan 18 commit orqada, ya'ni `test-vectors.json` da `key_wrap`/`fingerprint`/`discriminator` yo'q va 17 test yiqiladi (kod emas). tdesktop'ga bu sessiyadan tegilmaydi: `git -C C:\TBuild\tdesktop show origin/Oybek:docs/sync-protocol/test-vectors.json > <repo tashqarisi>` va `CUSTOMSYNC_TEST_VECTORS` — shunda hammasi o'tadi. Doimiy yechim: tdesktop o'z sessiyasida pull qilinsin. Eski test yurishlari qoldirgan papkalar (repo'ga aloqasiz, egasi o'chirishi mumkin): `C:\var\lib\customsync-capture` (`message-cache.db` 2026-09-26, bo'sh `media` 2026-10-02) va `C:\var\lib\customsync\media` (server testlari hali ham yozadi — §5) |
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

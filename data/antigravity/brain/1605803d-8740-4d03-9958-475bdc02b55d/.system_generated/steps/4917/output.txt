@@ -1,0 +1,25 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -366,7 +366,7 @@
+ 
+         int pruneCallCount = 0;
+         int delayCallCount = 0;
+-        using var cts = new CancellationTokenSource();
++        using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(5));
+ 
+         // Subclass or wrap to observe prune calls and inject an error on call #1
+         var throwingCache = new ThrowingTestCache(dbPath, () =>
+@@ -389,6 +389,10 @@
+             delay: (interval, ct) =>
+             {
+                 delayCallCount++;
++                if (delayCallCount >= 3)
++                {
++                    cts.Cancel();
++                }
+                 return Task.CompletedTask;
+             });
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

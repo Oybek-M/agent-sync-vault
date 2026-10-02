@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+/data/local/tmp/stub.apk: 1 file pulled, 0 skipped. 5.4 MB/s (27444 bytes in 0.005s)
+

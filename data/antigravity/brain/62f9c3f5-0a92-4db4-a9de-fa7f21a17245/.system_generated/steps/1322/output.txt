@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+u0_a316       8154  5471 19774392 168316                    0 S air.com.ssdsoftwaresolutions.clickuz
+u0_a404      21660  5471 18896236 178120                    0 S uz.uzum.app
+

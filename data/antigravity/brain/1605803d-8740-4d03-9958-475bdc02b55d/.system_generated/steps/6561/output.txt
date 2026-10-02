@@ -1,0 +1,25 @@
+
+The command exited with code 1.
+Output:
+Test run for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:03.62]     CustomSync.Tests.CaptureStorageMaintenanceTests.Test24_Worker_ordering_on_shared_timeline [FAIL]
+  Failed CustomSync.Tests.CaptureStorageMaintenanceTests.Test24_Worker_ordering_on_shared_timeline [3 s]
+  Error Message:
+   setTdlibParameters was not sent.
+  Stack Trace:
+     at CustomSync.Tests.CaptureStorageMaintenanceTests.Test24_Worker_ordering_on_shared_timeline() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs:line 1395
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:04.09]     CustomSync.Tests.CaptureStorageMaintenanceTests.Test20_Maintenance_step_isolation [FAIL]
+  Failed CustomSync.Tests.CaptureStorageMaintenanceTests.Test20_Maintenance_step_isolation [137 ms]
+  Error Message:
+   Logs: TDLib optimizeStorage failed: TdException | Storage maintenance snapshot: RSS=83.5MB, CacheDB=0.2MB, Store=0.0MB (0 files), TDLibFiles=0.0MB, TDLibDB=0.0MB, FreeDisk=10240.0MB, PrunedRows=0, DeletedFiles=0, OptimizeFreed=0.0MB (0 files) | TDLib optimizeStorage failed: TdException | Storage maintenance snapshot: RSS=83.5MB, CacheDB=0.2MB, Store=0.0MB (0 files), TDLibFiles=0.0MB, TDLibDB=0.0MB, FreeDisk=10240.0MB, PrunedRows=0, DeletedFiles=0, OptimizeFreed=0.0MB (0 files) | TDLib optimizeStorage failed: TdException | Storage maintenance snapshot: RSS=83.5MB, CacheDB=0.2MB, Store=0.0MB (0 files), TDLibFiles=0.0MB, TDLibDB=0.0MB, FreeDisk=10240.0MB, PrunedRows=0, DeletedFiles=0, OptimizeFreed=0.0MB (0 files) | TDLib optimizeStorage failed: TdException | TDLib getStorageStatisticsFast failed: TaskCanceledException | Storage maintenance snapshot: RSS=83.5MB, CacheDB=0.2MB, Store=0.0MB (0 files), TDLibFiles=n/aMB, TDLibDB=n/aMB, FreeDisk=10240.0MB, PrunedRows=0, DeletedFiles=0, OptimizeFreed=0.0MB (0 files)
+  Stack Trace:
+     at CustomSync.Tests.CaptureStorageMaintenanceTests.Test20_Maintenance_step_isolation() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs:line 1126
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     2, Passed:    39, Skipped:     0, Total:    41, Duration: 4 s - CustomSync.Tests.dll (net8.0)
+

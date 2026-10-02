@@ -1,0 +1,16 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\Endpoints\DeviceEndpoints.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -215,10 +215,6 @@
+                     return Results.BadRequest(new { error = "invalid_free_disk_bytes" });
+                 }
+                 var now = DateTime.UtcNow;
+-                if (doc.RootElement.TryGetProperty("reported_at", out var repEl) && repEl.TryGetDateTime(out var clientDt))
+-                {
+-                    now = clientDt;
+-                }
+                 var existing = await db.DeviceHealth.FirstOrDefaultAsync(h => h.DeviceId == callerId);
+                 if (existing is not null)
+                 {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

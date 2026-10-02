@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+src/CustomSync.Capture/Capture/CaptureUpdateHandler.cs:79:        client.UpdateReceived += HandleUpdate;
+src/CustomSync.Capture/Tdlib/AuthorizationGate.cs:54:        client.UpdateReceived += OnUpdate;
+src/CustomSync.Capture/Tdlib/AuthorizationGate.cs:72:            client.UpdateReceived -= OnUpdate;
+src/CustomSync.Capture/Tdlib/ITdClient.cs:7:    event Action<string>? UpdateReceived;
+src/CustomSync.Capture/Tdlib/TdClient.cs:29:    public event Action<string>? UpdateReceived;
+src/CustomSync.Capture/Tdlib/TdClient.cs:173:            UpdateReceived?.Invoke(raw);
+src/CustomSync.Capture/Tdlib/TdClient.cs:177:            _logger?.LogError(ex, "Error in UpdateReceived event handler");
+

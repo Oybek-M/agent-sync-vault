@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+MAGISKBIN=; [ -f /data/adb/magisk/magiskinit ]
+magiskinit_exists
+

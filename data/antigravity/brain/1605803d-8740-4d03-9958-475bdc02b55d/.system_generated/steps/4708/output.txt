@@ -1,0 +1,2 @@
+Created file file:///C:/Users/Oybek/Documents/Projects%20programming/Telegram/customsync-server/src/CustomSync.Capture/Capture/MessageCacheException.cs with requested content.
+If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.

@@ -1,0 +1,21 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-652
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-652.log
+Log output:
+<truncated 11012 lines>
+21)
+09-26 02:34:29.973 26400 26400 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:34:29.973 26400 26400 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:34:29.973 26400 26400 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:29.973 26400 26400 E AndroidRuntime: 	at android.app.JobSchedulerImpl.enqueue(JobSchedulerImpl.java:56)
+09-26 02:34:29.973 26400 26400 E AndroidRuntime: 	at 
+androidx.core.app.JobIntentService$JobWorkEnqueuer.enqueueWork(JobIntentService.java:347)
+09-26 02:34:29.973 26400 26400 E AndroidRuntime: 	at 
+androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:527)
+09-26 02:34:29.973 26400 26400 E AndroidRuntime: 	at 
+androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:505)
+09-26 02:34:29.973 26400 26400 E AndroidRuntime: 	at 
+android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1211)
+
+Last progress: 0s ago

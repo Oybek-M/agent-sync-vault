@@ -1,0 +1,20 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-597
+Status: DONE
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-597.log
+Log output:
+<truncated 69 lines>
+ E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:34:48.704 28346 28346 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.709 28346 28346 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.709 28346 28346 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.820 28374 28374 I Magisk  : zygisk64: [com.google.android.setupwizard] is on the denylist
+
+
+
+Last progress: 3s ago

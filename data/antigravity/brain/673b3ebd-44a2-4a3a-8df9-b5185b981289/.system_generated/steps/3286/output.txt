@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+Name Free(GB) Used(GB)
+---- -------- --------
+C       48.91   427.91
+
+
+

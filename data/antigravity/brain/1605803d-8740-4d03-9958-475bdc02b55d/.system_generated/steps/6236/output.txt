@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+
+> src\CustomSync.Capture\Media\MediaStore.cs:198:    public (long TotalBytes, int FileCount) MeasureStore()
+  src\CustomSync.Capture\Media\MediaStore.cs:199:    {
+  src\CustomSync.Capture\Media\MediaStore.cs:200:        if (!Directory.Exists(_storageDirectory))
+  src\CustomSync.Capture\Media\MediaStore.cs:201:            return (0, 0);
+  src\CustomSync.Capture\Media\MediaStore.cs:202:
+  src\CustomSync.Capture\Media\MediaStore.cs:203:        long totalBytes = 0;
+> src\CustomSync.Capture\Media\MediaStore.cs:231:    public int SweepOrphans(MessageCache cache, long now, ILogger? 
+logger = null)
+  src\CustomSync.Capture\Media\MediaStore.cs:232:    {
+  src\CustomSync.Capture\Media\MediaStore.cs:233:        if (!Directory.Exists(_storageDirectory))
+  src\CustomSync.Capture\Media\MediaStore.cs:234:            return 0;
+  src\CustomSync.Capture\Media\MediaStore.cs:235:
+  src\CustomSync.Capture\Media\MediaStore.cs:236:        int deletedCount = 0;
+
+
+

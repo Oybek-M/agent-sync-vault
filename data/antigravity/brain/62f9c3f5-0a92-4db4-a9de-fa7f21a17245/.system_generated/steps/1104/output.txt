@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                                                                     Size(GB)
+--------                                                                                     --------
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac                  0
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part1.rar        3
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part2.rar     2.24
+
+
+

@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+DESKTOP-L2J53IK
+
+Name Used(GB) Free(GB)
+---- -------- --------
+C      448.92     27.9
+
+
+

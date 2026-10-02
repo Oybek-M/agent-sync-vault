@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureCacheTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -65,7 +65,7 @@
+         using var cmd = conn.CreateCommand();
+         cmd.CommandText = "PRAGMA user_version;";
+         var version = Convert.ToInt32(cmd.ExecuteScalar());
+-        Assert.Equal(3, version);
++        Assert.Equal(4, version);
+     }
+ 
+     [Fact]
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+
+Scanning the drive for archives:
+1 file, 10878069 bytes (11 MiB)
+
+Listing archive: C:\Users\Oybek\Downloads\Magisk-v24.3.apk
+
+--
+Path = C:\Users\Oybek\Downloads\Magisk-v24.3.apk
+Type = zip
+Physical Size = 10878069
+Embedded Stub Size = 132
+Characteristics = Local Central apk Minor_Extra_ERROR
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+------------------- ----- ------------ ------------  ------------------------
+                                     0            0  0 files
+

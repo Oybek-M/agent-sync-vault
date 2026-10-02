@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+
+Name                        Size(MB)
+----                        --------
+boot.img.lz4                   22.36
+boot_recovery_stock_fix.tar    59.86
+boot_stock_fix.tar             22.36
+recovery.img.lz4                37.5
+vbmeta.img.lz4                     0
+
+
+

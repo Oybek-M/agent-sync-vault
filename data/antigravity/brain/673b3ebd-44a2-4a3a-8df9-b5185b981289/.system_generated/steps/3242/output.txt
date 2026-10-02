@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+
+Name                                               Size(MB) LastWriteTime      
+----                                               -------- -------------      
+SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part1.rar     3072 9/26/26 01:26:54 AM
+SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part2.rar  2291.97 9/26/26 01:37:38 AM
+inzone.zip                                            90.35 8/1/26 09:16:03 AM 
+@itsoftwareuz Bandicam 5.4.2.1921.zip                 27.95 3/12/25 03:01:13 PM
+11-� �. 2026 (3) (3).xlsx                       24.99 8/25/26 09:24:42 PM
+video_2026-09-09_12-06-25.mp4                         19.99 9/9/26 12:06:43 PM 
+video_2026-08-24_23-50-01.mp4                         19.47 8/24/26 11:50:06 PM
+video_2026-09-08_13-29-15.mp4                         19.17 9/8/26 01:29:28 PM 
+IMG_3337.MP4                                          18.75 8/25/26 12:30:52 AM
+?�ࠬ� 18-100 � ⮨䠫�.xlsx                       18.63 8/3/26 02:02:08 PM 
+?�ࠬ� 18-100 � ⮨䠫� (2).xlsx                   18.63 8/26/26 03:40:35 PM
+Axmadjonova Ma'muraxon Arabboy qizi.pdf                13.9 8/25/26 10:44:09 PM
+video_2026-09-16_21-58-39.mp4                         13.34 9/16/26 09:59:54 PM
+video_2026-08-25_00-31-18.mp4                         12.99 8/25/26 12:31:23 AM
+video_2026-08-24_15-24-49.mp4                         11.64 8/24/26 03:24:58 PM
+
+
+

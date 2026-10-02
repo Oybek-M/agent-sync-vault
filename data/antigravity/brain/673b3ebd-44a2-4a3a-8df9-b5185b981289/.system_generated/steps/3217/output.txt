@@ -1,0 +1,55 @@
+
+The command exited with code 0.
+Output:
+
+Folder                   Size(GB)
+------                   --------
+Telegram.dir                22.66
+td_ui.dir                    4.13
+lib_ui                       1.57
+td_iv.dir                    1.24
+td_export.dir                1.08
+lib_base                     0.72
+codegen                      0.59
+td_mtproto.dir               0.59
+lib_storage                  0.37
+lib_webrtc                   0.34
+lib_spellcheck               0.31
+td_scheme.dir                0.26
+td_lang.dir                  0.24
+lib_stripe.dir               0.23
+Release                      0.18
+lib_tgcalls.dir              0.16
+Telegram_autogen             0.12
+lib_webview                  0.09
+lib_lottie                   0.06
+gen                          0.04
+td_tde2e.dir                 0.02
+td_webauthn.dir              0.01
+Packer.dir                   0.01
+lib_prisma.dir               0.01
+Updater.dir                     0
+x64                             0
+Telegram_midl.dir               0
+Telegram_update_keys.dir        0
+td_ui_styles.dir                0
+td_scheme_scheme.dir            0
+Telegram_autogen.dir            0
+td_lang_lang.dir                0
+lib_crl                         0
+lib_ffmpeg.dir                  0
+lib_fido2.dir                   0
+INSTALL.dir                     0
+CMakeFiles                      0
+compile_shaders.dir             0
+fido2_gen                       0
+bake_models.dir                 0
+models                          0
+shaders                         0
+lib_translate                   0
+lib_qr                          0
+lib_rpl                         0
+lib_tl                          0
+
+
+

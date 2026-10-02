@@ -1,0 +1,16 @@
+The search for "site:github.com "bifrost" "samsung" releases" returned the following summary:
+The primary GitHub repository for **Bifrost**, a cross-platform tool for downloading Samsung mobile device firmware, is maintained by **zacharee**[1][2].
+
+You can access the releases for this project directly at the following link:
+**[https://github.com/zacharee/Bifrost/releases](https://github.com/zacharee/Bifrost/releases)**[1][2]
+
+### About Bifrost
+*   **Functionality:** It is a graphical, cross-platform firmware downloader for Samsung devices, built using Kotlin Multiplatform and Jetpack Compose[2][3].
+*   **Compatibility:** It supports Windows, macOS, Linux, and Android[2][3].
+*   **Important Note:** As of recent updates, some users have reported issues with downloading firmware due to changes on Samsung's backend (such as requirements for matching IMEIs/serial numbers or Samsung only serving the latest available firmware), which are often discussed in the project's issues section[3][4].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTyVa_d4jbT6P9WRQrWtlb5wBVSswNXGci5GCPW6J1NcwcSaFutIbL4okQns7Br-a3dJ_skL9uGi-O0brU_3Odk1MxLHp_HZ5YLmybqt6yj4tGNhmsAAvcsEb4wxIIxQKgUw==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgLlyQA8vzhDGYrbpZ1tTvJLNC7J2n59XT4EdTCyduV-M4cd_vV0N57d9nKMiDHQzaBGRxAsR1-caVsP1nxllW9ExZwV46iY8ue79GinpounNNlv0Sm4MS8w==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHve_s557YMFqgONsqGpzSUVDsLQ92vRD_ug3GHgyl42zxnm9_kfgknCEIdA-5ogvp4CWJUK1w4IjozqKaejh8u8Bnz7wJ0fN_0ggfyfTmcZAJUtCLcsxL5kMzAJguGOhqG04wrJQEwDKdehY=)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWU7lvHZArdDlAaK4gkK4K1XwUdinlGX-cI-_ZV-RbzJCZ-RybkZJE3RtZld_Uoftod3f0A9p7pefv5Yc84vrvmzfV-SJ4dbnl1MjWB1H-4Psr_UIp-rRWx2VVXf5bBNRxpkpJ)

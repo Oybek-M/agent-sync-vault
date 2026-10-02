@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\Downloads\Odin_Fix_Note10
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----            2/3/25   1:15 PM       23446255 boot.img.lz4                                                         
+-a----            2/3/25   1:15 PM       39320368 recovery.img.lz4                                                     
+-a----            2/3/25   1:17 PM           3653 vbmeta.img.lz4                                                       
+
+
+

@@ -1,0 +1,99 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -472,51 +472,47 @@
+                 var type = doc.RootElement.GetProperty("@type").GetString();
+                 if (type == "getMessage")
+                 {
+-                    return JsonSerializer.Serialize(new
+-                    {
+-                        @type = "message",
+-                        id = 200L,
+-                        chat_id = 777L,
+-                        content = new
+-                        {
+-                            @type = "messagePhoto",
+-                            photo = new
+-                            {
+-                                sizes = new[]
+-                                {
+-                                    new
++                    return $$"""
++                    {
++                        "@type": "message",
++                        "id": 200,
++                        "chat_id": 777,
++                        "content": {
++                            "@type": "messagePhoto",
++                            "photo": {
++                                "sizes": [
+                                     {
+-                                        photo = new
+-                                        {
+-                                            @type = "file",
+-                                            id = 1234,
+-                                            size = (long)fileBytes.Length,
+-                                            expected_size = (long)fileBytes.Length,
+-                                            local = new
+-                                            {
+-                                                path = "",
+-                                                is_downloading_completed = false
++                                        "photo": {
++                                            "@type": "file",
++                                            "id": 1234,
++                                            "size": {{fileBytes.Length}},
++                                            "expected_size": {{fileBytes.Length}},
++                                            "local": {
++                                                "path": "",
++                                                "is_downloading_completed": false
+                                             }
+                                         }
+                                     }
+-                                }
+-                            }
+-                        }
+-                    });
++                                ]
++                            }
++                        }
++                    }
++                    """;
+                 }
+                 if (type == "downloadFile")
+                 {
+-                    return JsonSerializer.Serialize(new
+-                    {
+-                        @type = "file",
+-                        id = 1234,
+-                        size = (long)fileBytes.Length,
+-                        local = new
+-                        {
+-                            path = mediaFile,
+-                            is_downloading_completed = true
+-                        }
+-                    });
++                    var escaped = mediaFile.Replace("\\", "\\\\");
++                    return $$"""
++                    {
++                        "@type": "file",
++                        "id": 1234,
++                        "size": {{fileBytes.Length}},
++                        "local": {
++                            "path": "{{escaped}}",
++                            "is_downloading_completed": true
++                        }
++                    }
++                    """;
+                 }
+                 return "{\"@type\":\"ok\"}";
+             }
+@@ -620,6 +620,7 @@
+             };
+ 
+             var services = new ServiceCollection();
++            services.AddLogging();
+             services.AddSingleton<IConfiguration>(config);
+             services.AddSingleton<INativeLibraryProbe>(new FixedProbe(true));
+             services.AddSingleton<ITdTransport>(transport);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

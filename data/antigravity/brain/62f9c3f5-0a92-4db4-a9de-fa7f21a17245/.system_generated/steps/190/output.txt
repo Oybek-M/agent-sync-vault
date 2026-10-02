@@ -1,0 +1,13 @@
+The search for ""samfw.com/firmware/SM-N976B/" OR "samfw.com/firmware/SM-N976B"" returned the following summary:
+The firmware for the **Samsung Galaxy Note 10+ 5G (SM-N976B)** can be found on SamFw and other firmware repository sites[1][2][3].
+
+You can access the relevant pages directly via these links:
+*   **SamFw:** [Samsung Galaxy Note10+ 5G (SM-N976B) Firmware Download](https://samfw.com/firmware/SM-N976B)[1]
+
+These sites typically provide official stock firmware, allowing you to filter by region (CSC) and Android version to find the specific update needed for your device[2][3][4].
+
+Sources:
+[1] [samfw.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxpYqCiiNoOoJuhtbE9oQDPTjFfFOViteIireJNAkN5WenO2ZptUG9qZeS0SZYsiYBxNL-LnxVG2azvnKaTuZKDI951JMKlM_RY-uxed78Pr2wyjaDF7VARQ==)
+[2] [samsony.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0TafUQGec1-LbAEWFYFUxyAWzAzOfPMEVbzZweIGAmVsq3XSHfbWfPLvwZeeBWjghd8lYVyPDGMF2xWlghMdyB1Ws8fa8PMLGex6Da_e9zPMPwspyYC1i75g94brnrjjiD8yleGbi)
+[3] [sfirmware.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOonxBjqLqUSVBmFNVJcvmMdRd9hvOWGePWGHhRYSI4UyLAMWjIfeVNIk__tpdkTsPVTQcokyM6xGtgnYUG2uSP05dtd8CL48PYB8nkUmypRxbbIJDnSEartAccIk=)
+[4] [sfirmware.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOonxBjqLqUSVBmFNVJcvmMdRd9hvOWGePWGHhRYSI4UyLAMWjIfeVNIk__tpdkTsPVTQcokyM6xGtgnYUG2uSP05dtd8CL48PYB8nkUmypRxbbIJDnSEartAccIk=)

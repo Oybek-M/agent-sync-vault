@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is up to date with 'origin/Oybek'.
+
+nothing to commit, working tree clean
+origin	https://github.com/Oybek-M/customsync-server.git (fetch)
+origin	https://github.com/Oybek-M/customsync-server.git (push)
+e05ca42 docs: add the plan 05 task 8 prompt and record the media contract gaps
+d02811a docs: record the plan 05 task 7 verification round
+e3c2ac0 fix(capture): gate the native boundary and keep preflight catching a missing library
+

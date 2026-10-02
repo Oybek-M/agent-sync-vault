@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+
+Path                              Size(GB)
+----                              --------
+C:\TBuild                            54.99
+C:\Users\Oybek\AppData\Local\Temp     1.78
+C:\Users\Oybek\.gemini                0.88
+C:\Users\Oybek\Pictures\Release       2.18
+C:\Users\Oybek\Pictures\custom...    11.29
+C:\Users\Oybek\Downloads             13.42
+C:\Users\Oybek\AppData\Local\C...     0.55
+C:\Users\Oybek\AppData\Local\M...     0.48
+C:\Users\Oybek\Documents\Proje...    11.03
+
+
+

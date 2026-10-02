@@ -1,0 +1,16 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\SessionInvisibility.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -79,6 +79,10 @@
+ 
+             return new SessionInvisibilityResult(true);
+         }
++        catch (TdException ex)
++        {
++            return new SessionInvisibilityResult(false, $"TDLib error: {ex.Message}");
++        }
+         catch (OperationCanceledException) when (!ct.IsCancellationRequested)
+         {
+             return new SessionInvisibilityResult(false, $"Timed out waiting for session invisibility confirmation after {timeout.TotalSeconds}s.");
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

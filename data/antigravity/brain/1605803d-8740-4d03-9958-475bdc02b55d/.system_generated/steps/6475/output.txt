@@ -1,0 +1,31 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1591,12 +1591,19 @@
+     [Fact]
+     public void Test27_Systemd_unit_file_verification()
+     {
+-        var unitPath = Path.Combine(Directory.GetCurrentDirectory(), "deploy", "customsync-capture.service");
+-        if (!File.Exists(unitPath))
+-        {
+-            // Try parent dirs
+-            unitPath = Path.GetFullPath(Path.Combine(Directory.GetCurrentDirectory(), "..", "..", "..", "..", "deploy", "customsync-capture.service"));
+-        }
++        var dir = new DirectoryInfo(Directory.GetCurrentDirectory());
++        string? root = null;
++        while (dir != null)
++        {
++            if (File.Exists(Path.Combine(dir.FullName, "CustomSync.sln")))
++            {
++                root = dir.FullName;
++                break;
++            }
++            dir = dir.Parent;
++        }
++        Assert.NotNull(root);
++        var unitPath = Path.Combine(root, "deploy", "customsync-capture.service");
+         Assert.True(File.Exists(unitPath), $"Unit file not found at {unitPath}");
+ 
+         var bytes = File.ReadAllBytes(unitPath);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

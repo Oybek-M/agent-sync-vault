@@ -1,0 +1,52 @@
+
+The command exited with code 0.
+Output:
+
+> src\CustomSync.Services\Storage\PurgeService.cs:47:    private readonly MediaService _media;
+  src\CustomSync.Services\Storage\PurgeService.cs:48:    private readonly AuditService _audit;
+  src\CustomSync.Services\Storage\PurgeService.cs:49:    private readonly IEnumerable<Targets.IArchiveTarget> _targets;
+> src\CustomSync.Services\Storage\PurgeService.cs:62:        _media = media;
+  src\CustomSync.Services\Storage\PurgeService.cs:63:        _audit = audit;
+  src\CustomSync.Services\Storage\PurgeService.cs:64:        _targets = targets;
+> src\CustomSync.Services\Storage\PurgeService.cs:1086:    /// Nega alohida tranzaksiya va nima uchun LOCK TABLE 
+record_media IN SHARE MODE:
+  src\CustomSync.Services\Storage\PurgeService.cs:1087:    /// Yozuvlarni o'chirish tranzaksiyasi uzoqroq davom etishi 
+mumkin. Agar LOCK TABLE
+  src\CustomSync.Services\Storage\PurgeService.cs:1088:    /// yozuvlar o'chirish tranzaksiyasi boshida olinsa, 
+concurrent mijoz push'lari
+> src\CustomSync.Services\Storage\PurgeService.cs:1091:    /// Boshida `LOCK TABLE record_media IN SHARE MODE` 
+chaqiriladi -- bu faqat
+> src\CustomSync.Services\Storage\PurgeService.cs:1092:    /// concurrent push'lar yangi record_media kiritishini bir 
+necha millisoniyaga to'xtatib turadi,
+  src\CustomSync.Services\Storage\PurgeService.cs:1093:    /// lekin o'qish (SELECT) so'rovlarini to'smaydi.
+  src\CustomSync.Services\Storage\PurgeService.cs:1094:    /// O'chirish esa bitta atomar DELETE ... RETURNING so'rovi 
+bilan bajariladi:
+> src\CustomSync.Services\Storage\PurgeService.cs:1112:            const string lockSql = "LOCK TABLE record_media IN 
+SHARE MODE;";
+  src\CustomSync.Services\Storage\PurgeService.cs:1113:            await using (var cmd = new NpgsqlCommand(lockSql, 
+connection, tx))
+  src\CustomSync.Services\Storage\PurgeService.cs:1114:            {
+> src\CustomSync.Services\Storage\PurgeService.cs:1124:                      SELECT 1 FROM record_media rm WHERE 
+rm.hash = mb.hash
+  src\CustomSync.Services\Storage\PurgeService.cs:1125:                  )
+  src\CustomSync.Services\Storage\PurgeService.cs:1126:                RETURNING mb.storage_path;
+> src\CustomSync.Services\Storage\PurgeService.cs:1234:                    SELECT DISTINCT hash FROM record_media 
+WHERE record_id = ANY(@deleted_ids::text[]);
+  src\CustomSync.Services\Storage\PurgeService.cs:1235:                    """;
+  src\CustomSync.Services\Storage\PurgeService.cs:1236:                await using (var cmd = new 
+NpgsqlCommand(selectMediaSql, connection, tx))
+> src\CustomSync.Services\Storage\PurgeService.cs:1246:                // record_media faqat HAQIQATAN o'chgan 
+yozuvlar uchun o'chiriladi
+  src\CustomSync.Services\Storage\PurgeService.cs:1247:                const string deleteRecordMediaSql = """
+> src\CustomSync.Services\Storage\PurgeService.cs:1248:                    DELETE FROM record_media WHERE record_id = 
+ANY(@deleted_ids::text[]);
+  src\CustomSync.Services\Storage\PurgeService.cs:1249:                    """;
+  src\CustomSync.Services\Storage\PurgeService.cs:1250:                await using (var cmd = new 
+NpgsqlCommand(deleteRecordMediaSql, connection, tx))
+> src\CustomSync.Services\Storage\PurgeService.cs:1265:                              SELECT 1 FROM record_media rm 
+WHERE rm.hash = mb.hash
+  src\CustomSync.Services\Storage\PurgeService.cs:1266:                          );
+  src\CustomSync.Services\Storage\PurgeService.cs:1267:                        """;
+
+
+

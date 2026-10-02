@@ -1,0 +1,18 @@
+The search for "site:github.com/topjohnwu/Magisk/blob/v24.3 "HideAPK" OR "hide"" returned the following summary:
+In Magisk version 24.3 and the v24 branch, the legacy **MagiskHide** feature was officially **removed**[1][2].
+
+It was replaced by **Zygisk** and the **DenyList** feature[1], which allow users to hide root and Magisk-related activities from specific apps[3]. Because MagiskHide was removed, you will not find "HideAPK" or "MagiskHide" functionality in the codebase for v24.3 in the same way it existed in older versions (like v23 and below)[1][4].
+
+### Key Context for Magisk v24.3:
+*   **Removal of MagiskHide:** Starting with the v24 release, the developer removed the centralized MagiskHide feature[1].
+*   **App Repackaging:** The feature to "hide the Magisk app" (by giving it a random package name) is still present and was improved in v24.3 to fix issues with the repackaging workflow[5][3].
+*   **Alternative Solutions:** Users seeking to hide root detection often use **Zygisk** along with additional modules like *Shamiko* or *Universal SafetyNet Fix* to achieve results similar to or better than the original MagiskHide[6][7][2].
+
+Sources:
+[1] [itechguides.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvfvUThy3ZWxF0HLZd3ysi12VOULhO5dUjF0mPP6LGy8rITK8Wx1xN2hJtJyUIKXovhi3hTy7gcfDkru52D7D9u-yVaEqQKVrT8Pvbcd3MhmBaJIPTqEsQA_DjlfSR8TwPKhjmv8WD9WQfnzOyTKIEpA390os4Il-9u1kWHVwXePh7YW6dAPVnokjz2OBMAtYItee2)
+[2] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDBYdRkAmXXXPxDlGpKHY5o8oJMi7K7wAgAfllBGjwKTESRAUvcYNJdpXYfJelyQENmNiIvXyTGWI1rDGNq5UGJoFmLbKjcR0I1TbZw6cOmawJqqwcKYuCy9SiFEUIMsfp4bK5Uq8692cmQxLL_jtMuCavKl-GwiZqjlQbObr0_A==)
+[3] [xiaomiui.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVIngJ3cDNsT125cbzPhbBUWKC_MVGYZRAQWEf-OBpZ8xx7UszjjtcCPl54Fjvg2h6_OFcon7nDDgwlfGsdK4Z38I72-iMCar1Mm-2LSZNlJjdk3U5TQMpWv-_dVAQ0HQZwYT9LiE-qRp8O-_UOSV2dAF0rRscHDDlqTB969Yh)
+[4] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0vTUpTB4VBGQ3GOYxolonPDv4MVAdZPRuTTVUjJMG2eM382LjOMyGncpCb0gBCQKC38mPsgbYAnMcojOwUyZYISNjDSSS3YzjQyz_3HtJybYXZwZ9MhJxoBM2sX2To-tn)
+[5] [gcam.top](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIX-wDYxolg9RrcLS3KMpJphos1vAGlj5KrwbuyuPoQZ0BDmYECqsJAIm62ynbw2dhIiSPqcTWBd9vdGMeFEnkzn-DhqC_6sgTlw6a26FhsPq5D4edzNc0S5Q=)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA44SaZ_pd7IbFsMmt5Xmp-54DtzApXxso1jgvrGVg8YfjsxTkFjA4dHtAtRZgA0vN90deIo4uGP4knh9a_bcXNaNFUrfBsZQfyeQPuXikBT5IoAZJi1hNfAJCIA==)
+[7] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrgx7G9DesbKgHzb1RJQI0Mx-CGZIKya9iKCBZ4AGya80Yqb7_MTFGMLx2ctpQlfD9aw8B47shH7NDp7p9z006MEnwNLjuC3QruLjHcmBl4hNdbIFSe9TNXxgZz6p2hHB2)

@@ -1,0 +1,17 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\.gitattributes. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -2,7 +2,8 @@
+ # "Environment=ASPNETCORE_URLS=http://127.0.0.1:5080\r" ni o'qiydi va
+ # \r qiymatning bir qismiga aylanadi -- Kestrel bunday manzilda
+ # tinglay olmaydi. Nginx ham CRLF da tushunarsiz parse xatosi beradi.
+-deploy/customsync.service    text eol=lf
+-deploy/nginx-customsync.conf text eol=lf
+-*.sh                         text eol=lf
++deploy/customsync.service        text eol=lf
++deploy/customsync-capture.service text eol=lf
++deploy/nginx-customsync.conf     text eol=lf
++*.sh                             text eol=lf
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

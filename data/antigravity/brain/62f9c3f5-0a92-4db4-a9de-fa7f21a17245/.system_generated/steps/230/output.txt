@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Program Files
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----           2/23/26   1:52 AM                7-Zip                                                                
+d-----           12/1/23   6:05 PM                WinRAR                                                               
+
+
+

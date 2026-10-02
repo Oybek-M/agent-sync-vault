@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+tests/CustomSync.Tests/CaptureAuthTests.cs:74:            await auth.ProcessAuthorizationStateAsync("{\"@type\":\"authorizationStateWaitTdlibParameters\"}");
+tests/CustomSync.Tests/CaptureAuthTests.cs:80:            await auth.ProcessAuthorizationStateAsync("{\"@type\":\"authorizationStateWaitPhoneNumber\"}");
+tests/CustomSync.Tests/CaptureAuthTests.cs:87:            await auth.ProcessAuthorizationStateAsync("{\"@type\":\"authorizationStateWaitCode\"}");
+tests/CustomSync.Tests/CaptureAuthTests.cs:94:            await auth.ProcessAuthorizationStateAsync("{\"@type\":\"authorizationStateWaitPassword\"}");
+tests/CustomSync.Tests/CaptureAuthTests.cs:101:            await auth.ProcessAuthorizationStateAsync("{\"@type\":\"authorizationStateReady\"}");
+tests/CustomSync.Tests/CaptureAuthTests.cs:114:                await auth.ProcessAuthorizationStateAsync("{\"@type\":\"authorizationStateWaitRegistration\"}");
+tests/CustomSync.Tests/CaptureAuthTests.cs:129:                await auth.ProcessAuthorizationStateAsync("{\"@type\":\"authorizationStateWaitEmailCode\"}");
+tests/CustomSync.Tests/CaptureAuthTests.cs:142:            await auth.ProcessAuthorizationStateAsync("{\"@type\":\"authorizationStateWaitTdlibParameters\"}");
+tests/CustomSync.Tests/CaptureAuthTests.cs:162:                await auth.ProcessAuthorizationStateAsync("{\"@type\":\"authorizationStateWaitPhoneNumber\"}");
+tests/CustomSync.Tests/CaptureAuthTests.cs:177:            var res = await auth.ProcessAuthorizationStateAsync("{\"@type\":\"authorizationStateClosed\"}");
+

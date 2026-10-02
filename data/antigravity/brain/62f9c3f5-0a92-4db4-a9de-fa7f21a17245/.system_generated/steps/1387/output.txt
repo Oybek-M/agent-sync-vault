@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+C:\Users\Oybek\.gemini\antigravity\scratch\magisk.db: 1 file pushed, 0 skipped. 38.7 MB/s (200704 bytes in 0.005s)
+

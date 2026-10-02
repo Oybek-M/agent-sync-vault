@@ -1,0 +1,34 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\Migrations
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           8/26/26   4:44 PM          10296 20260826114427_InitialSchema.cs                                      
+-a----           8/26/26   4:44 PM          13389 20260826114427_InitialSchema.Designer.cs                             
+-a----           8/27/26   2:08 PM           1149 20260827090832_AddAuthorizationRoles.cs                              
+-a----           8/27/26   2:08 PM          13790 20260827090832_AddAuthorizationRoles.Designer.cs                     
+-a----           8/27/26   3:51 PM           1070 20260827105132_AddAuditActorDeviceId.cs                              
+-a----           8/27/26   3:51 PM          14070 20260827105132_AddAuditActorDeviceId.Designer.cs                     
+-a----           8/28/26   4:31 PM            773 20260828113126_AddTombstoneTarget.cs                                 
+-a----           8/28/26   4:31 PM          14233 20260828113126_AddTombstoneTarget.Designer.cs                        
+-a----           8/28/26   5:02 PM            833 20260828120258_AddTombstoneTargetIndex.cs                            
+-a----           8/28/26   5:02 PM          14438 20260828120258_AddTombstoneTargetIndex.Designer.cs                   
+-a----           8/28/26   5:26 PM            797 20260828122635_AddMediaUploadedByDevice.cs                           
+-a----           8/28/26   5:26 PM          14618 20260828122635_AddMediaUploadedByDevice.Designer.cs                  
+-a----            9/3/26   5:03 PM           4538 20260903120339_AddReleases.cs                                        
+-a----            9/3/26   5:03 PM          20546 20260903120339_AddReleases.Designer.cs                               
+-a----           9/10/26  12:00 PM           2035 20260910070021_AddRetentionPolicies.cs                               
+-a----           9/10/26  12:00 PM          22795 20260910070021_AddRetentionPolicies.Designer.cs                      
+-a----           9/13/26  11:20 PM           3286 20260913182035_AddArchiveRunsAndOrphanedMedia.cs                     
+-a----           9/13/26  11:20 PM          26075 20260913182035_AddArchiveRunsAndOrphanedMedia.Designer.cs            
+-a----           9/15/26   5:07 PM           1351 20260915120700_AddArchiveJobRuns.cs                                  
+-a----           9/15/26   5:07 PM          27206 20260915120700_AddArchiveJobRuns.Designer.cs                         
+-a----           9/15/26   5:07 PM          27095 SyncDbContextModelSnapshot.cs                                        
+
+
+

@@ -1,0 +1,65 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureSyncHttpClient.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -508,7 +508,7 @@
+         return new PutMediaResult(MediaUploadStatus.Error, ErrorMessage: $"HTTP {(int)response.StatusCode}: {err}");
+     }
+ 
+-    public virtual Task<PostHealthStatus> PostHealthAsync(
++    public virtual async Task<PostHealthStatus> PostHealthAsync(
+         string serverUrl,
+         string token,
+         CustomSync.Capture.Maintenance.StorageSnapshot snapshot,
+@@ -515,5 +515,49 @@
+     {
+-        throw new NotImplementedException();
++        var endpoint = $"{serverUrl.TrimEnd('/')}/api/v1/devices/health";
++        using var request = new HttpRequestMessage(HttpMethod.Post, endpoint);
++        request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
++
++        var body = new Dictionary<string, object?>
++        {
++            ["rss_bytes"] = snapshot.ProcessRssBytes,
++            ["memory_limit_bytes"] = snapshot.MemoryLimitBytes,
++            ["cache_db_bytes"] = snapshot.CacheDatabaseBytes,
++            ["media_store_bytes"] = snapshot.MediaStoreBytes,
++            ["media_store_files"] = snapshot.MediaStoreFiles,
++            ["tdlib_files_bytes"] = snapshot.TdlibFilesBytes,
++            ["tdlib_database_bytes"] = snapshot.TdlibDatabaseBytes,
++            ["free_disk_bytes"] = snapshot.FreeDiskBytes
++        };
++
++        var json = JsonSerializer.Serialize(body);
++        request.Content = new StringContent(json, Encoding.UTF8, "application/json");
++
++        HttpResponseMessage response;
++        try
++        {
++            response = await _httpClient.SendAsync(request, ct);
++        }
++        catch (OperationCanceledException) when (ct.IsCancellationRequested)
++        {
++            throw;
++        }
++        catch (Exception ex)
++        {
++            _logger?.LogWarning("Health report HTTP request failed: {ExceptionType}", ex.GetType().Name);
++            return PostHealthStatus.Error;
++        }
++
++        if (response.StatusCode == HttpStatusCode.Unauthorized)
++        {
++            return PostHealthStatus.Unauthorized;
++        }
++
++        if (response.IsSuccessStatusCode)
++        {
++            return PostHealthStatus.Success;
++        }
++
++        return PostHealthStatus.Error;
+     }
+ }
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

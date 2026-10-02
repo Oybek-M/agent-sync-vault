@@ -1,0 +1,55 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\CaptureHandlerRegistration.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -42,6 +42,8 @@
+                 : new ActivityScopeEvaluator(null, null, false, settingsSource);
+         });
+ 
++        services.TryAddSingleton<IDiskSpaceProbe, SystemDiskSpaceProbe>();
++
+         services.TryAddSingleton<MediaCaptureConfig>(sp =>
+         {
+             var config = sp.GetService<IConfiguration>();
+@@ -48,5 +48,11 @@
+         });
+ 
++        services.TryAddSingleton<MediaStore>(sp =>
++        {
++            var cfg = sp.GetRequiredService<MediaCaptureConfig>();
++            return new MediaStore(cfg.StorageDirectory);
++        });
++
+         services.TryAddSingleton<MediaDownloader>(sp =>
+         {
+             return new MediaDownloader(
+@@ -53,5 +53,7 @@
+                 sp.GetRequiredService<MessageCache>(),
+                 sp.GetRequiredService<MediaCaptureConfig>(),
++                sp.GetRequiredService<MediaStore>(),
++                sp.GetRequiredService<IDiskSpaceProbe>(),
+                 sp.GetService<TimeProvider>(),
+                 sp.GetService<ILogger<MediaDownloader>>());
+         });
+@@ -58,3 +58,20 @@
++        services.TryAddSingleton<CustomSync.Capture.Maintenance.StorageMaintenance>(sp =>
++        {
++            var config = sp.GetService<IConfiguration>();
++            int retentionDays = CaptureCacheRegistration.ReadPositiveInt(
++                config?["Capture:CacheRetentionDays"], 30);
++
++            return new CustomSync.Capture.Maintenance.StorageMaintenance(
++                sp.GetRequiredService<MessageCache>(),
++                sp.GetRequiredService<MediaStore>(),
++                sp.GetRequiredService<ITdClient>(),
++                sp.GetRequiredService<IDiskSpaceProbe>(),
++                sp.GetRequiredService<MediaCaptureConfig>(),
++                retentionDays,
++                sp.GetService<ILogger<CustomSync.Capture.Maintenance.StorageMaintenance>>(),
++                timeProvider: sp.GetService<TimeProvider>());
++        });
++
+         services.AddSingleton(sp =>
+         {
+             var config = sp.GetService<IConfiguration>();
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

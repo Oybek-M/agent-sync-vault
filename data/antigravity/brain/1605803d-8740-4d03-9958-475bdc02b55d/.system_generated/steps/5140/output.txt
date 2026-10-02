@@ -1,0 +1,78 @@
+
+The command exited with code 1.
+Output:
+<truncated 55 lines>
+Actual:   typeof(System.NotImplementedException)
+---- System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Tests.CaptureInvisibilityTests.Test06_Malformed_requests_are_rejected() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs:line 374
+--- End of stack trace from previous location ---
+----- Inner Stack Trace -----
+   at CustomSync.Capture.Tdlib.TdRequestPolicy.ValidateAndNormalize(String requestJson, ILogger logger) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdRequestPolicy.cs:line 35
+   at CustomSync.Capture.Tdlib.TdClient.SendAsync(String requestJson, Nullable`1 timeout, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdClient.cs:line 55
+[xUnit.net 00:00:03.44]     CustomSync.Tests.CaptureInvisibilityTests.Test12_Worker_success_executes_invisibility_before_authorized_and_running_log [FAIL]
+  Failed CustomSync.Tests.CaptureInvisibilityTests.Test12_Worker_success_executes_invisibility_before_authorized_and_running_log [3 s]
+  Error Message:
+   Assert.False() Failure
+Expected: False
+Actual:   True
+  Stack Trace:
+     at CustomSync.Tests.CaptureInvisibilityTests.Test12_Worker_success_executes_invisibility_before_authorized_and_running_log() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs:line 619
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:03.46]     CustomSync.Tests.CaptureInvisibilityTests.Test04_SetOption_online_false_passes_and_others_rejected [FAIL]
+[xUnit.net 00:00:03.48]     CustomSync.Tests.CaptureInvisibilityTests.Test09_EnsureAsync_returns_success_only_on_ok_and_false [FAIL]
+[xUnit.net 00:00:03.50]     CustomSync.Tests.CaptureInvisibilityTests.Test01_Existing_six_request_types_pass_the_gate [FAIL]
+[xUnit.net 00:00:03.53]     CustomSync.Tests.CaptureInvisibilityTests.Test10_Production_path_rejects_forbidden_requests [FAIL]
+[xUnit.net 00:00:03.57]     CustomSync.Tests.CaptureInvisibilityTests.Test02_Forbidden_requests_are_rejected_and_transport_receives_nothing [FAIL]
+  Failed CustomSync.Tests.CaptureInvisibilityTests.Test04_SetOption_online_false_passes_and_others_rejected [25 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Tdlib.TdRequestPolicy.ValidateAndNormalize(String requestJson, ILogger logger) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdRequestPolicy.cs:line 35
+   at CustomSync.Capture.Tdlib.TdClient.SendAsync(String requestJson, Nullable`1 timeout, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdClient.cs:line 55
+   at CustomSync.Tests.CaptureInvisibilityTests.Test04_SetOption_online_false_passes_and_others_rejected() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs:line 319
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureInvisibilityTests.Test09_EnsureAsync_returns_success_only_on_ok_and_false [15 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Tdlib.SessionInvisibility.EnsureAsync(ITdClient client, TimeSpan timeout, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\SessionInvisibility.cs:line 18
+   at CustomSync.Tests.CaptureInvisibilityTests.Test09_EnsureAsync_returns_success_only_on_ok_and_false() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs:line 439
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureInvisibilityTests.Test01_Existing_six_request_types_pass_the_gate [15 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Tdlib.TdRequestPolicy.ValidateAndNormalize(String requestJson, ILogger logger) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdRequestPolicy.cs:line 35
+   at CustomSync.Capture.Tdlib.TdClient.SendAsync(String requestJson, Nullable`1 timeout, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdClient.cs:line 55
+   at CustomSync.Capture.Tdlib.TdAuthenticator.HandleWaitTdlibParametersAsync(CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdAuthenticator.cs:line 124
+   at CustomSync.Capture.Tdlib.TdAuthenticator.ProcessAuthorizationStateAsync(String rawStateJson, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdAuthenticator.cs:line 59
+   at CustomSync.Tests.CaptureInvisibilityTests.Test01_Existing_six_request_types_pass_the_gate() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs:line 202
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureInvisibilityTests.Test10_Production_path_rejects_forbidden_requests [29 ms]
+  Error Message:
+   Assert.Throws() Failure: Exception type was not an exact match
+Expected: typeof(CustomSync.Capture.Tdlib.TdRequestNotAllowedException)
+Actual:   typeof(System.NotImplementedException)
+---- System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Tests.CaptureInvisibilityTests.Test10_Production_path_rejects_forbidden_requests() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs:line 527
+--- End of stack trace from previous location ---
+----- Inner Stack Trace -----
+   at CustomSync.Capture.Tdlib.TdRequestPolicy.ValidateAndNormalize(String requestJson, ILogger logger) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdRequestPolicy.cs:line 35
+   at CustomSync.Capture.Tdlib.TdClient.SendAsync(String requestJson, Nullable`1 timeout, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdClient.cs:line 55
+  Failed CustomSync.Tests.CaptureInvisibilityTests.Test02_Forbidden_requests_are_rejected_and_transport_receives_nothing [25 ms]
+  Error Message:
+   Assert.Throws() Failure: Exception type was not an exact match
+Expected: typeof(CustomSync.Capture.Tdlib.TdRequestNotAllowedException)
+Actual:   typeof(System.NotImplementedException)
+---- System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Tests.CaptureInvisibilityTests.Test02_Forbidden_requests_are_rejected_and_transport_receives_nothing() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs:line 282
+--- End of stack trace from previous location ---
+----- Inner Stack Trace -----
+   at CustomSync.Capture.Tdlib.TdRequestPolicy.ValidateAndNormalize(String requestJson, ILogger logger) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdRequestPolicy.cs:line 35
+   at CustomSync.Capture.Tdlib.TdClient.SendAsync(String requestJson, Nullable`1 timeout, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdClient.cs:line 55
+
+Failed!  - Failed:    10, Passed:     4, Skipped:     0, Total:    14, Duration: 3 s - CustomSync.Tests.dll (net8.0)
+

@@ -1,0 +1,32 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -299,7 +299,7 @@
+     // 14. Real registrations: AddCaptureHandlers + AddCaptureSyncClient -> the reporter is the real one;
+     // AddCaptureHandlers alone -> the null one.
+     [Fact]
+-    public async Task Test14_Real_registrations_wire_null_and_real_reporters()
++    public void Test14_Real_registrations_wire_null_and_real_reporters()
+     {
+         var (config, _, _) = CreateSyncTestEnv(enabled: true);
+ 
+@@ -307,7 +307,7 @@
+         services1.AddSingleton<IConfiguration>(config);
+         services1.AddSingleton<ITdTransport>(new FakeRecordingTdTransport());
+         services1.AddSingleton<ITdClient, TdClient>();
+-        CaptureCacheRegistration.AddCaptureCache(services1, TempPath(".db"));
++        CaptureCacheRegistration.AddMessageCache(services1, config);
+         CaptureHandlerRegistration.AddCaptureHandlers(services1);
+ 
+         var sp1 = services1.BuildServiceProvider();
+@@ -318,7 +318,7 @@
+         services2.AddSingleton<IConfiguration>(config);
+         services2.AddSingleton<ITdTransport>(new FakeRecordingTdTransport());
+         services2.AddSingleton<ITdClient, TdClient>();
+-        CaptureCacheRegistration.AddCaptureCache(services2, TempPath(".db"));
++        CaptureCacheRegistration.AddMessageCache(services2, config);
+         CaptureHandlerRegistration.AddCaptureHandlers(services2);
+         CaptureSyncRegistration.AddCaptureSyncClient(services2, config);
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

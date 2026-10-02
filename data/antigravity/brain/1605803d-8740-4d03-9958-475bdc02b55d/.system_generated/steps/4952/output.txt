@@ -1,0 +1,31 @@
+
+The command exited with code 0.
+Output:
+
+src\CustomSync.Capture\Worker.cs:36:                _logger.LogError("Preflight error: {Error}", err);
+src\CustomSync.Capture\Worker.cs:64:            _logger.LogError(
+src\CustomSync.Capture\Worker.cs:72:        _logger.LogInformation("Capture service authorized and running.");
+src\CustomSync.Capture\Capture\PeriodicCachePruner.cs:32:            _logger?.LogInformation("Pruned {Count} expired 
+messages from cache (retention: {RetentionDays} days).", count, _retentionDays);
+src\CustomSync.Capture\Capture\PeriodicCachePruner.cs:37:            _logger?.LogError(ex, "Failed to prune message 
+cache.");
+src\CustomSync.Capture\Tdlib\AuthorizationGate.cs:65:                    logger?.LogError("Authorization not 
+completed: {Message}", outcome.Message);
+src\CustomSync.Capture\Tdlib\TdAuthenticator.cs:75:                _logger?.LogInformation("TDLib authorization 
+ready.");
+src\CustomSync.Capture\Tdlib\TdAuthenticator.cs:80:                _logger?.LogInformation("TDLib authorization 
+closed.");
+src\CustomSync.Capture\Tdlib\TdAuthenticator.cs:95:            _logger?.LogError("Session is not authorized. Run 
+CustomSync.Capture with --login on the VPS to authenticate.");
+src\CustomSync.Capture\Tdlib\TdAuthenticator.cs:123:        _logger?.LogInformation("Sending setTdlibParameters to 
+TDLib.");
+src\CustomSync.Capture\Tdlib\TdClient.cs:101:            _logger?.LogDebug("TDLib -> {Payload}", 
+TdRedactor.Redact(payload));
+src\CustomSync.Capture\Tdlib\TdClient.cs:125:                _logger?.LogDebug("TDLib <- {Payload}", 
+TdRedactor.Redact(raw));
+src\CustomSync.Capture\Tdlib\TdClient.cs:132:                    _logger?.LogError(ex, "Error in TDLib receive loop");
+src\CustomSync.Capture\Tdlib\TdClient.cs:176:            _logger?.LogError(ex, "Error in UpdateReceived event 
+handler");
+
+
+

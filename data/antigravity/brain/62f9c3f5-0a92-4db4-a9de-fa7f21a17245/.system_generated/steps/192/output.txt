@@ -1,0 +1,1 @@
+Encountered error in step execution: Failed to fetch document content at https://samfw.com/firmware/SM-N976B/EVR/N976BXXU7HVC6: failed to get URL https://samfw.com/firmware/SM-N976B/EVR/N976BXXU7HVC6: status code 403

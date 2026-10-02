@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+schedutil
+schedutil
+schedutil
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+vm.swappiness = 60
+vm.vfs_cache_pressure = 80
+vm.dirty_ratio = 20
+vm.dirty_background_ratio = 5
+vm.swappiness = 60
+vm.vfs_cache_pressure = 80
+vm.dirty_ratio = 20
+vm.dirty_background_ratio = 5
+

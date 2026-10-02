@@ -1,0 +1,19 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-5674
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-5674.log
+Log output:
+<truncated 49 lines>
+, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+[xUnit.net 00:00:04.73]     CustomSync.Tests.CaptureSyncVerificationTests.S05_A_database_from_before_pending_edits_upgrades_completely [FAIL]
+  Failed CustomSync.Tests.CaptureSyncVerificationTests.S05_A_database_from_before_pending_edits_upgrades_completely [289 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 3
+Actual:   4
+  Stack Trace:
+     at CustomSync.Tests.CaptureSyncVerificationTests.S05_A_database_from_before_pending_edits_upgrades_completely() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureSyncVerificationTests.cs:line 366
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Last progress: 1s ago

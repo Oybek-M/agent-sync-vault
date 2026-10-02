@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                                                                                        Size(MB
+                                                                                                                      )
+--------                                                                                                        -------
+C:\Users\Oybek\Pictures\customizationMainFolder\medias\files\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part1.rar    3072
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part1.rar                       3072
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part2.rar                    2291.97
+C:\Users\Oybek\Pictures\customizationMainFolder\medias\files\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part2.rar 2291.97
+C:\Users\Oybek\Pictures\customizationMainFolder\medias\files\Special.part2.rar                                      585
+C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_recovery_stock_fix.tar                                              59.86
+C:\Users\Oybek\Pictures\customizationMainFolder\db\actioned_messages.db                                           59.81
+C:\Users\Oybek\Downloads\twrp-3.7.0_9-1-d2x.img.tar                                                                56.4
+C:\Users\Oybek\.gemini\antigravity\conversations\673b3ebd-44a2-4a3a-8df9-b5185b981289.db                          52.99
+
+
+

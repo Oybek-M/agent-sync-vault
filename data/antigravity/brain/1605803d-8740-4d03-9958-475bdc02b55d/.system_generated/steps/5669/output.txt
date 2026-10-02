@@ -1,0 +1,51 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -277,6 +277,45 @@
+             return;
+ 
+         CacheMessage(msg, addOnly: false);
++        ConsiderQueueMedia(msg);
++    }
++
++    private void ConsiderQueueMedia(JsonElement msg)
++    {
++        // 1. Enabled is true
++        if (!_mediaConfig.Enabled)
++            return;
++
++        if (!msg.TryGetProperty("chat_id", out var chatProp) || !msg.TryGetProperty("id", out var idProp))
++            return;
++
++        long chatId = chatProp.GetInt64();
++        long tdlibId = idProp.GetInt64();
++
++        var peerId = TdIdMapper.ToPeerId(chatId);
++        if (peerId is null)
++            return;
++
++        var serverMsgId = TdIdMapper.ToServerMessageId(tdlibId);
++        if (serverMsgId is null)
++            return;
++
++        // 2. Its tdesktop peer id is in PeerIds
++        if (!_mediaConfig.PeerIds.Contains(peerId))
++            return;
++
++        // 3. The capture scope says AntiDelete applies to that chat (ShouldAntiDelete)
++        if (!_scope.ShouldAntiDelete(peerId))
++            return;
++
++        // 4. Content type is one of 7 allowed, and 5. Known size > 0 and <= MaxBytes
++        if (!msg.TryGetProperty("content", out var contentProp))
++            return;
++
++        if (!MediaExtractor.TryGetMediaInfo(contentProp, _mediaConfig.MaxBytes, out var contentType, out var knownSize, out _))
++            return;
++
++        _cache.QueueCapturedMedia(peerId, serverMsgId.Value, chatId, tdlibId, contentType!, knownSize);
+     }
+ 
+     // addOnly: getMessage javobi uchun — bor qator ustiga yozilmaydi.
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

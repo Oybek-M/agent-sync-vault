@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+Count TotalSize(GB)
+----- -------------
+ 1730         13.42
+
+
+

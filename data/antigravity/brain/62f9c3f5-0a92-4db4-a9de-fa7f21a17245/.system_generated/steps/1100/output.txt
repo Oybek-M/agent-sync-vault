@@ -1,0 +1,29 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\AP_N976NKSU2HXJ2_CL27170661_QB921...
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part1.rar                           
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part2.rar                           
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\USERDATA_KOO_N976NKSU2HXJ2_CL2717...
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\CSC_OKW_N976NOKW2HXJ2_CL27170661_...
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\HOME_CSC_OKW_N976NOKW2HXJ2_CL2717...
+C:\Users\Oybek\Downloads\Telegram Desktop\inzone.zip                                                                   
+C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_recovery_stock_fix.tar                                                   
+C:\Users\Oybek\Downloads\twrp-3.7.0_9-1-d2x.img.tar                                                                    
+C:\Users\Oybek\Downloads\twrp-3.7.0_9-1-beyondx.img.tar                                                                
+C:\Users\Oybek\Downloads\Odin_Fix_Note10\recovery.img.lz4                                                              
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\CP_N976NKOU2HWH3_CP24755515-24755...
+C:\Users\Oybek\Downloads\Telegram Desktop\@itsoftwareuz Bandicam 5.4.2.1921\Bandicam.5.4.2.1921\Bandicam.v5.4.2.1921...
+C:\Users\Oybek\Downloads\Telegram Desktop\@itsoftwareuz Bandicam 5.4.2.1921.zip                                        
+C:\Users\Oybek\Downloads\Telegram Desktop\11-� �. 2026 (3) (3).xlsx                                              
+C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot_stock_fix.tar                                                            
+C:\Users\Oybek\Downloads\Odin_Fix_Note10\boot.img.lz4                                                                  
+C:\Users\Oybek\Downloads\Telegram Desktop\video_2026-09-09_12-06-25.mp4                                                
+C:\Users\Oybek\Downloads\Telegram Desktop\ChatExport_2026-04-21\video_files\video_2@20-04-2026_19-10-19.mp4            
+C:\Users\Oybek\Downloads\Telegram Desktop\video_2026-08-24_23-50-01.mp4                                                
+
+
+

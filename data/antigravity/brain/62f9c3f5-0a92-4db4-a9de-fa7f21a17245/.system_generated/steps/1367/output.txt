@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+total 9
+drwx------ 3 u0_a474 u0_a474 3488 2026-09-18 00:17 .
+drwxrwx--x 4 u0_a474 u0_a474 3488 2026-09-18 14:46 ..
+drwx------ 3 u0_a474 u0_a474 3488 2026-09-18 00:17 .config
+

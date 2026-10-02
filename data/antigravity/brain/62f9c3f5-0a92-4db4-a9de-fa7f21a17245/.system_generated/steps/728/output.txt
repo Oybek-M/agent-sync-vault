@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+https://api.github.com/
+https://github.com/topjohnwu/Magisk
+https://raw.githubusercontent.com/
+https://topjohnwu.github.io/Magisk/releases/24300.md
+https://topjohnwu.github.io/magisk-files/
+

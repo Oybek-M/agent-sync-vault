@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+
+src\CustomSync.Capture\Capture\MessageCache.cs:1663:    public virtual bool QueueCapturedMedia(
+src\CustomSync.Capture\Capture\MessageCache.cs:1693:            throw new MessageCacheException("Failed to queue 
+captured media.", ex);
+
+
+

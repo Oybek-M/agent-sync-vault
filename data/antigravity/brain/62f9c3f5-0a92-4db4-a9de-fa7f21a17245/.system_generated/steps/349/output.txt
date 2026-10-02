@@ -1,0 +1,53 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+drwxr-xr-x    3 root     root          3488 Aug 12 09:25 .
+drwx------    6 root     root          3488 Aug 11 07:22 ..
+drwxr-xr-x    3 root     root          3488 Aug 12 10:25 hosts
+drwxr-xr-x    3 root     root          3488 Sep 25 18:44 .
+drwx------    6 root     root          3488 Aug 11 07:22 ..
+-rwxr-xr-x    1 root     root          4034 Sep 25 18:44 addon.d.sh
+-rwxr-xr-x    1 root     root          7197 Sep 25 18:44 boot_patch.sh
+-rwxr-xr-x    1 root     root       1710600 Sep 25 18:44 busybox
+drwxr-xr-x    2 root     root          3488 Sep 25 18:44 chromeos
+-rwxr-xr-x    1 root     root          5208 Sep 25 18:44 init-ld
+-rwxr-xr-x    1 root     root        400568 Sep 25 18:44 magisk
+-rwxr-xr-x    1 root     root        259688 Sep 25 18:44 magisk32
+-rwxr-xr-x    1 root     root       1015160 Sep 25 18:44 magiskboot
+-rwxr-xr-x    1 root     root        254584 Sep 25 18:44 magiskinit
+-rwxr-xr-x    1 root     root        372928 Sep 25 18:44 magiskpolicy
+-rwxr-xr-x    1 root     root         33149 Sep 25 18:44 stub.apk
+-rwxr-xr-x    1 root     root         20418 Sep 25 18:44 util_functions.sh
+SQLite format 3
+Ctabledenylistdenylist	CREATE TABLE denylist (package_name TEXT, process TEXT, PRIMARY KEY(package_name, process))/
+indexsqlite_autoindex_denylist_1denylist
+tablestringsstrings
+CREATE TABLE strings (key TEXT, value TEXT, PRIMARY KEY(key))-
+indexsqlite_autoindex_strings_1strings
+tablesettingssettings
+CREATE TABLE settings (key TEXT, value INT, PRIMARY KEY(key))/
+indexsqlite_autoindex_settings_1settings
+tablepoliciespolicies
+CREATE TABLE policies (uid INT, package_name TEXT, policy INT, until INT, logging INT, notification INT, PRIMARY KEY(uid))/
+indexsqlite_autoindex_policies_1policies
+		(Mcom.hamkorbank.mobile
+com.android.shell
+su_biometric
+	denylist	
+	zygisk
+su_biometric
+denylist
+zygisk
+)requesterhr.pcp.fpprtrl
+keystoreH4sIAAAAAAAAAG2WdVAUDNfFlwWW7kVSlE5hAUGWXjolpKVDQAQllo5l6RCXTumS5qGkQ5aSFKRTQLq7P59nvnrnfe/M/eecmfPHnTlzfxAEEAMTggDhcYUqhV4QYeBgZCNYEFhIzE0I4j/LSLyJPzsKIvhvixAfA5iNxPP5I3pAOEH4/yP/iaXDAitMOs+9NNvinaQoX6AmZskkJ5viAGIC+gBYSDwlLo3upP7Ggj3UUdAh+VNJ57e48V35kQz9Ayqf5r+0hDx0TCRgJg1ef6gx+mpT0BGD2uk90UHG8/nXk+TLnx8uh3JRENjSlMg8zmTIBT48imitfGHv4MNJc3k23rxn3jh6NCrGcYd2nh9eilo0iqA81Dt6f8sq1JAjuDK49Ry66lUesfdT4JapZ0l7As1+TTiOFsz8PUt8cb2KMa/GfpwFXJ3rmg7hypzriw0JTlwTh8+DirWUXtNjGKsqS4bj4Y/VB75vbwhyfFxmK0FxQ7zYk9AKhMBNz718S6d+ujbfbChWOYadcsfThyq1b7MoR4k99dCKimteN1suvd7KuhNlu5+yzfno/1J8H4exuV1e/iAHn5ROdOxpYUtnxNZ+yaD2jYuPxbto9Fnlwqo1ehLhzTsbjODHoxxIJYbsE9IJpaYdPFjh1reYtAeXD6a69Rh5G4/i8ARSvesu/XzJtTE+HvZ4jaO7hw+beP5TvzzxCFOAMB1BvJF7vUmdKIjpgBKoExHTd7U00+4nJ9bj7y9sIyy2RNVMFgsmrSZrElMSpFV+2P+WMkAc5iiRHqNsT1qIY8b7hOnbjG2XqCIzz6uqhoR1THp5Tm+Aw/6yyAEPZzUtwpRXY5XTio7w4slQD3XegFpHFSjLWxKZqGpGGj/XysgkQF/u33dJdyPIDuOnf+q8KXwvp7PFxgU8flnpLU7/vLa6xbyopUE+pIYRdZ7kH7A9o4rThsPyotLV+a301ATshh0LSvpiIrl+qYVaxzEZ/+SY+0B9Kzygc7ueTsbC21vyhZUuIpHKaUfUOF3vESCh0A+SSHPP8aGQ2UZBQJ2mzMuehnuwNayJMB4s87aImT8aJ7KnZj51WTdf8Qzb65tfu98i6w7A+Bqb8d6qolImyl+1RajovGBNXhB7++W6T2UGhKLixZA9kaKS7dhQMRweh0YF1PGW3Ui2mTaypo9FerskgcvKJAqM2j5hD2n0CebeXXWi9zN8w/q2hGTbnT3Baw6fKRC7v9vu4Uqr89zfPJeqNpNzlc0gK5nGaOueDIff6cgRLpM99nGVcb735B5s3xjGBGgzpFYHFWppaHRbVq17GnGFvzfiuvya2xE/sbb2MKzA82rha14z2QFv5tk9Oxh2eMYylYrnP5e98LXWKVTBimWrmFL8SdzHIHw6jJ1ERV7Q8Zz7hBNJbhnHR+pKGidTeOffpXYH40+fLOne2yMjO0x6+KdtybTaqG+gf1uBXcvhPdbsrp8luaBBs9zgbAYoor8aKnryNfalOsPR9aTh0d1qaZXmNbdofQDa1oK6bVrRTFpRxkMEEHjJV/lc9qk2l+/GvAB10KTXChrOErbfEpc/REmukjRW3ZOh6dG3ZOA47yp
+requester
+	keystore
+com.android.providers.calendarcom.android.providers.calendar
+com.android.bookmarkprovidercom.android.bookmarkprovider
+isolatedcom.android.chrome:sandboxed_process14:org.chromium.content.app.SandboxedProcessService14
+com.facebook.katanacom.facebook.katana:pretosproc
+com.samsung.android.tapack.authfwcom.samsung.android.tapack.authfw
+com.samsung.android.app.ledbackcovercom.samsung.android.app.ledbackcover
+

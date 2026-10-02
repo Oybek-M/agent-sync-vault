@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -219,7 +219,7 @@
+                     using var upgradeCmd4 = conn.CreateCommand();
+                     upgradeCmd4.Transaction = upgradeTx4;
+ 
+-                    long now = _timeProvider.GetUtcNow().ToUnixTimeSeconds();
++                    long now = (_timeProvider ?? TimeProvider.System).GetUtcNow().ToUnixTimeSeconds();
+ 
+                     // Tuzoq: Initialize CREATE TABLE IF NOT EXISTS ni versiya
+                     // qadamlaridan oldin yurgizadi, shuning uchun v1-v3 bazalar
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

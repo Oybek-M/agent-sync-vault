@@ -1,0 +1,51 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -185,7 +185,7 @@
+             if (replyType == "user") obj["id"] = 12345678;
+             if (replyType == "message")
+             {
+-                obj["id"] = 42;
++                obj["id"] = 42L << 20;
+                 obj["chat_id"] = 100;
+                 obj["content"] = new JsonObject
+                 {
+@@ -235,8 +235,12 @@
+             ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateReady" }
+         }.ToJsonString());
+ 
+-        // Wait a little for getMe to process
+-        await Task.Delay(50);
++        // Wait for getMe to process
++        for (int i = 0; i < 50; i++)
++        {
++            if (transport.SentPayloads.Any(p => p.Contains("getMe"))) break;
++            await Task.Delay(20);
++        }
+ 
+         // Edit update for uncached message triggers getMessage
+         transport.IncomingQueue.Enqueue(new JsonObject
+@@ -243,6 +243,6 @@
+             ["@type"] = "updateMessageContent",
+             ["chat_id"] = 100,
+-            ["message_id"] = 42,
++            ["message_id"] = 42L << 20,
+             ["new_content"] = new JsonObject
+             {
+                 ["@type"] = "messageText",
+@@ -249,7 +249,12 @@
+             }
+         }.ToJsonString());
+ 
+-        await Task.Delay(100);
++        // Wait for getMessage to process
++        for (int i = 0; i < 50; i++)
++        {
++            if (transport.SentPayloads.Any(p => p.Contains("getMessage"))) break;
++            await Task.Delay(20);
++        }
+ 
+         var sentTypes = transport.SentPayloads.Select(p =>
+         {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

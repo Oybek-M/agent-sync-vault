@@ -1,0 +1,32 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1238,18 +1238,18 @@
+         await maintenance.RunOnceAsync();
+ 
+         var summaryLog = logger.Logs.FirstOrDefault(l => l.Level == LogLevel.Information && l.Message.Contains("Storage maintenance snapshot"));
+-        Assert.NotNull(summaryLog);
++        Assert.False(string.IsNullOrEmpty(summaryLog.Message));
+ 
+         // Summary log contains MB and counts
+-        Assert.Contains("RSS=", summaryLog.Value.Message);
+-        Assert.Contains("CacheDB=", summaryLog.Value.Message);
+-        Assert.Contains("Store=", summaryLog.Value.Message);
++        Assert.Contains("RSS=", summaryLog.Message);
++        Assert.Contains("CacheDB=", summaryLog.Message);
++        Assert.Contains("Store=", summaryLog.Message);
+ 
+         // Contains NONE of store path, file names, or ids
+-        Assert.DoesNotContain(storeDir, summaryLog.Value.Message);
+-        Assert.DoesNotContain("999888", summaryLog.Value.Message);
+-        Assert.DoesNotContain("12345", summaryLog.Value.Message);
+-        Assert.DoesNotContain(secretMarker, summaryLog.Value.Message);
++        Assert.DoesNotContain(storeDir, summaryLog.Message);
++        Assert.DoesNotContain("999888", summaryLog.Message);
++        Assert.DoesNotContain("12345", summaryLog.Message);
++        Assert.DoesNotContain(secretMarker, summaryLog.Message);
+ 
+         // Low free disk warning
+         Assert.Contains(logger.Logs, l => l.Level == LogLevel.Warning && l.Message.Contains("Low free disk space"));
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

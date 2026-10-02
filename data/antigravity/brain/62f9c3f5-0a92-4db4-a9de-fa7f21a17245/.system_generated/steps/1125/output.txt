@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+
+Folder        Size(GB)
+------        --------
+Google          520.87
+Docker           13.95
+Arduino15         8.11
+Programs          6.07
+Packages          4.83
+npm-cache         4.51
+Microsoft          3.6
+CapCut            3.16
+Temp              1.78
+Yandex            1.34
+Wondershare       0.93
+Postman           0.89
+ms-playwright     0.68
+NuGet             0.65
+puccinialin       0.64
+
+
+

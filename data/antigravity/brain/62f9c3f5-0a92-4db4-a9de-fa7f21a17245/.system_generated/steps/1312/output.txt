@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+package:uz.uzum.app
+package:com.ipakyulibank.mobile
+package:com.hamkorbank.mobile
+package:uz.paynet.app
+package:uz.uzum.tezkor
+package:uz.kapitalbank.android
+package:air.com.ssdsoftwaresolutions.clickuz
+

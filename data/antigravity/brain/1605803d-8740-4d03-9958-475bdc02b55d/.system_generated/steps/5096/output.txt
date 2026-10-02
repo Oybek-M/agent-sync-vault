@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+src/CustomSync.Capture/Preflight/CapturePreflight.cs:14:    public static PreflightReport Check(IConfiguration config, Func<string?, bool>? nativeLibChecker = null)
+src/CustomSync.Capture/Worker.cs:47:        var preflight = CapturePreflight.Check(_configuration);
+

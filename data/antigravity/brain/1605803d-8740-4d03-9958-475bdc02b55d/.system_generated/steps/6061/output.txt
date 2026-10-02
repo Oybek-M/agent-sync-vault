@@ -1,0 +1,10 @@
+
+The command exited with code 0.
+Output:
+[Oybek 6f54c10] Implement Plan 05 Task 8: opt-in media capture for deleted messages
+ 27 files changed, 2885 insertions(+), 68 deletions(-)
+ create mode 100644 src/CustomSync.Capture/Media/MediaCaptureConfig.cs
+ create mode 100644 src/CustomSync.Capture/Media/MediaDownloader.cs
+ create mode 100644 src/CustomSync.Capture/Media/MediaExtractor.cs
+ create mode 100644 tests/CustomSync.Tests/CaptureMediaTests.cs
+

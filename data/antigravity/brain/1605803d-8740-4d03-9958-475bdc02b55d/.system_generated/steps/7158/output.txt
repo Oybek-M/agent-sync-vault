@@ -1,0 +1,15 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\Endpoints\DeviceEndpoints.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -113,9 +113,6 @@
+             if (string.IsNullOrEmpty(callerId))
+                 return Results.Unauthorized();
+ 
+-            // BREAK A: take device id from body
+-            if (context.Request.Headers.TryGetValue("X-Break-A", out _)) { }
+-
+             const int maxBytes = 4096;
+             if (context.Request.ContentLength > maxBytes)
+                 return Results.StatusCode(StatusCodes.Status413PayloadTooLarge);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

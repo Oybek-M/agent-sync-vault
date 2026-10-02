@@ -1,0 +1,53 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdRequestPolicy.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -28,7 +28,9 @@
+         "getMe",
+         "getMessage",
+         "setOption",
+-        "getOption"
++        "getOption",
++        // downloading a file does not mark it viewed or listened; openMessageContent / openStory stay forbidden
++        "downloadFile"
+     };
+ 
+     public static JsonObject ValidateAndNormalize(string requestJson, ILogger? logger = null)
+@@ -134,7 +134,7 @@
+             throw new TdRequestNotAllowedException($"TDLib request '@type' is not allowed: '{requestType}'.");
+         }
+ 
+-        // 4. Special validation for setOption and getOption
++        // 4. Special validation for setOption, getOption, and downloadFile
+         if (requestType == "setOption")
+         {
+             ValidateSetOption(obj, logger);
+@@ -142,6 +142,10 @@
+         {
+             ValidateGetOption(obj, logger);
+         }
++        else if (requestType == "downloadFile")
++        {
++            ValidateDownloadFile(obj, logger);
++        }
+ 
+         return obj;
+     }
+@@ -148,3 +148,16 @@
++    private static void ValidateDownloadFile(JsonObject obj, ILogger? logger)
++    {
++        if (!obj.TryGetPropertyValue("file_id", out var fileIdNode) ||
++            fileIdNode is not JsonValue fileIdVal ||
++            fileIdVal.TryGetValue<string>(out _) ||
++            !long.TryParse(fileIdVal.ToString(), System.Globalization.NumberStyles.None, System.Globalization.CultureInfo.InvariantCulture, out var fileId) ||
++            fileId <= 0)
++        {
++            logger?.LogWarning("TDLib request '@type' is not allowed: downloadFile without valid file_id");
++            throw new TdRequestNotAllowedException("downloadFile requires an integer file_id > 0.");
++        }
++    }
++
+     private static void ValidateSetOption(JsonObject obj, ILogger? logger)
+     {
+         if (!obj.TryGetPropertyValue("name", out var nameNode) ||
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

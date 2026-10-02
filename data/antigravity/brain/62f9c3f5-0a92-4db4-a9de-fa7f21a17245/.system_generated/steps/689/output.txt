@@ -1,0 +1,10 @@
+The search for "site:github.com/topjohnwu/Magisk "HideAPK"" returned the following summary:
+There is no official feature within the **topjohnwu/Magisk** repository called "HideAPK."
+
+Based on your search query, it is likely you are encountering one of the following:
+
+*   **"Hide the Magisk app" (Official Feature):** Within the Magisk app settings, there is a built-in feature to "Hide the Magisk app." This functionality renames and reinstalls the Magisk app with a random package name to make it less conspicuous to apps that check for its presence.
+*   **Third-Party Tools/Modules:** There are third-party projects (such as those by developers like *PShocker* or *Thehepta* found on GitHub) that use terms like "HideAPK" or "HideApk" to describe tools for modifying APK package names or injecting code to bypass detection. These are **not** part of the official Magisk project.
+*   **MagiskHide (Legacy Feature):** Magisk previously included a feature called *MagiskHide*, which was designed to hide root status from specific apps. This feature was officially removed from Magisk in 2021. Users now typically use other solutions like *Shamiko* (a Zygisk module) or similar tools to achieve root concealment.
+
+If you are looking for instructions on how to hide the Magisk app itself, you should use the "Hide the Magisk app" option directly within the official Magisk application settings.

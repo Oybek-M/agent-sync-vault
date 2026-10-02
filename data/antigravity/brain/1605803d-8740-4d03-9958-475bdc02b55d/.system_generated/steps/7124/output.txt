@@ -1,0 +1,46 @@
+
+The command exited with code 0.
+Output:
+tests/CustomSync.Tests/CaptureKeyWrapTests.cs:        var runner = new CaptureSyncRunner(cache, syncHttpClient, config);
+tests/CustomSync.Tests/CaptureKeyWrapTests.cs:        var runnerStop = new CaptureSyncRunner(cache, syncHttpClientStop, config);
+tests/CustomSync.Tests/CaptureKeyWrapTests.cs:        var runner = new CaptureSyncRunner(cache, syncHttpClient, configRunner);
+tests/CustomSync.Tests/CaptureMediaTests.cs:        var runner = new CaptureSyncRunner(cache, client, config, logger: loggerFactory.CreateLogger<CaptureSyncRunner>());
+tests/CustomSync.Tests/CaptureMediaTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureMediaTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureMediaTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureMediaTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureMediaTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureMediaTests.cs:        var runner = new CaptureSyncRunner(cache, client, config, logger: loggerFactory.CreateLogger<CaptureSyncRunner>());
+tests/CustomSync.Tests/CaptureMediaVerificationTests.cs:        public required CaptureSyncRunner Runner { get; init; }
+tests/CustomSync.Tests/CaptureMediaVerificationTests.cs:    private RunnerSetup CreateRunner(ILogger<CaptureSyncRunner>? logger = null)
+tests/CustomSync.Tests/CaptureMediaVerificationTests.cs:        var runner = new CaptureSyncRunner(cache, new CaptureSyncHttpClient(new HttpClient(server)), config, logger: logger);
+tests/CustomSync.Tests/CaptureMediaVerificationTests.cs:        var logger = new RenderingLogger<CaptureSyncRunner>();
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = sp.GetRequiredService<CaptureSyncRunner>();
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:            var runner = sp.GetRequiredService<CaptureSyncRunner>();
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, client, config, TimeProvider.System, loggerFactory.CreateLogger<CaptureSyncRunner>());
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, new CaptureSyncHttpClient(new HttpClient(handler)), config);
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        : CaptureSyncRunner(cache, new CaptureSyncHttpClient(new HttpClient()), config)
+tests/CustomSync.Tests/CaptureSyncPullTests.cs:        var runner = new CaptureSyncRunner(cache, new CaptureSyncHttpClient(new HttpClient(handler)), config);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config, TimeProvider.System, loggerFactory.CreateLogger<CaptureSyncRunner>());
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config, timeProvider);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config, timeProvider);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var revokedRunner = new CaptureSyncRunner(cache, revokedClient, config);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = sp.GetRequiredService<CaptureSyncRunner>();
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, emptyConfig);
+tests/CustomSync.Tests/CaptureSyncTests.cs:        var runner = new CaptureSyncRunner(cache, client, config, TimeProvider.System, loggerFactory.CreateLogger<CaptureSyncRunner>());
+tests/CustomSync.Tests/CaptureSyncVerificationTests.cs:    private static CaptureSyncRunner Runner(MessageCache cache, Handler handler, IConfiguration config)
+tests/CustomSync.Tests/CaptureSyncVerificationTests.cs:        var runner = new CaptureSyncRunner(cache, new CaptureSyncHttpClient(new HttpClient(handler)), Config(key, state), time);
+

@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+tests/CustomSync.Tests/CaptureCacheVerificationTests.cs:244:        var worker = new Worker(config, provider, lifetime, NullLogger<Worker>.Instance);
+

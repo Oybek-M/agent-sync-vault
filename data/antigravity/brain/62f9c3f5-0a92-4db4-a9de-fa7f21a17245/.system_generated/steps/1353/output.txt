@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+0
+1
+user
+release-keys
+
+

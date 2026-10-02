@@ -1,0 +1,100 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+uid=0(root) gid=0(root) groups=1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0
+rootfs on / type rootfs (rw,seclabel)
+tmpfs on /dev type tmpfs (rw,seclabel,nosuid,relatime,size=5549904k,nr_inodes=1387476,mode=755)
+devpts on /dev/pts type devpts (rw,seclabel,relatime,mode=600,ptmxmode=000)
+proc on /proc type proc (rw,relatime,gid=3009,hidepid=2)
+sysfs on /sys type sysfs (rw,seclabel,relatime)
+selinuxfs on /sys/fs/selinux type selinuxfs (rw,relatime)
+tmpfs on /mnt type tmpfs (rw,seclabel,nosuid,nodev,noexec,relatime,size=5549904k,nr_inodes=1387476,mode=755,gid=1000)
+none on /acct type cgroup (rw,relatime,cpuacct)
+tmpfs on /tmp type tmpfs (rw,seclabel,relatime,size=5549904k,nr_inodes=1387476)
+none on /sys/kernel/config type configfs (rw,relatime)
+adb on /dev/usb-ffs/adb type functionfs (rw,relatime)
+mtp on /dev/usb-ffs/mtp type functionfs (rw,relatime)
+pstore on /sys/fs/pstore type pstore (rw,seclabel,relatime)
+/dev/block/platform/13d60000.ufs/by-name/userdata on /data type f2fs (rw,lazytime,seclabel,relatime,background_gc=on,discard,no_heap,user_xattr,inline_xattr,acl,inline_data,inline_dentry,extent_cache,mode=adaptive,active_logs=6,alloc_mode=default,fsync_mode=posix)
+/dev/block/platform/13d60000.ufs/by-name/userdata on /sdcard type f2fs (rw,lazytime,seclabel,relatime,background_gc=on,discard,no_heap,user_xattr,inline_xattr,acl,inline_data,inline_dentry,extent_cache,mode=adaptive,active_logs=6,alloc_mode=default,fsync_mode=posix)
+/dev/block/platform/13d60000.ufs/by-name/cache on /cache type ext4 (rw,seclabel,relatime)
+drwxrwx--x   69 system   system        4096 Sep 25 18:44 .
+drwxr-xr-x   28 root     root             0 Sep 25 21:06 ..
+drwx------    2 system   system        3488 Aug 11 07:07 .fido
+drwxrwxr-x    7 system   system        3488 Aug 11 07:07 DownFilters
+drwx------    6 root     root          3488 Aug 11 07:22 adb
+drwxrwxr-x    2 system   system        3488 Sep 16 15:17 anr
+drwxr-xr-x    8 root     system        3488 Aug 11 07:07 apex
+drwxrwx--x  245 system   system       24576 Sep 25 18:43 app
+drwx------    2 root     root          3488 Aug 11 07:07 app-asec
+drwxrwx--x    2 system   system        3488 Aug 11 07:07 app-ephemeral
+drwxrwx--x    3 system   system        3488 Aug 11 07:07 app-lib
+drwxrwx--x    2 system   system        3488 Aug 11 07:07 app-private
+drwxr-x--x    6 system   system        3488 Sep 23 20:56 app-staging
+drwxrwxr-x    2 system   system        3488 Aug 11 07:07 app_fonts
+drwxrwxrwx    2 system   system        3488 Aug 11 07:07 attribution
+drwx------    7 system   system        3488 Sep 25 18:43 backup
+drwxr-xr-x    2 shell    shell         3488 Aug 11 07:07 bootchart
+drwxrwx---    5 system   cache         3488 Aug 11 07:07 cache
+drwxrwx--x    4 root     root          3488 Aug 11 07:07 dalvik-cache
+drwxrwx--x  546 system   system       57344 Sep 21 02:29 data
+drwxrwx---    5 drm      drm           3488 Aug 11 07:10 drm
+drwxrwx--x    3 system   system        3488 Aug 11 07:09 enc_user
+drwxrwx--x    4 root     root          3488 Aug 11 07:07 fonts
+drwxrwx---    2 system   system        3488 Aug 11 07:07 fota
+drwx------    5 root     root          3488 Aug 11 07:07 gsi
+-rw-------    1 system   system           1 Sep 18 10:26 gsi_persistent_data
+drwxrwx--x    2 system   system        3488 Aug 11 07:07 incremental
+drwxrwx--x   14 system   system        3488 Aug 11 07:07 knox
+drwxr-x--x    6 root     root          3488 Aug 11 07:07 local
+drwxrwxr-x   14 system   log           8192 Sep 25 13:13 log
+drwxrwx---    2 root     root          3488 Aug 11 07:07 lost+found
+drwxr-xr-x    2 root     root          3488 Sep 25 18:44 magisk_backup_011574a0227521c7469b38c5bd33795fba466d14
+drwxrwx---    5 media_rw media_rw      3488 Aug 12 19:46 media
+drwxrwx---    2 mediadrm mediadrm      3488 Aug 11 07:07 mediadrm
+drwxrwx--t   68 system   misc          3488 Sep 18 10:27 misc
+drwxrwx--t    4 system   misc          3488 Aug 12 19:46 misc_ce
+drwxrwx--t    4 system   misc          3488 Aug 12 19:46 misc_de
+drwxrwx---    2 system   system        3488 Aug 11 10:13 mptcp
+drwxrwx---    3 nfc      nfc           3488 Aug 11 07:34 nfc
+drwxr-x---    2 nfc      system        3488 Aug 11 07:07 nfc_log
+drwxrwx--x    2 root     root          3488 Aug 11 07:07 ota
+drwxrwx---    2 system   cache         3488 Aug 11 07:07 ota_package
+drwxr-xr-x   20 system   system        3488 Aug 12 02:19 overlays
+drwxr-----    5 system   system        3488 Aug 11 07:10 pdp_bkup
+drwx------    2 system   system        3488 Sep 18 10:26 per_boot
+drwxrwxr-x    2 system   system        3488 Aug 11 07:07 preloads
+drwx------    2 root     root          3488 Sep 25 18:44 property
+drwxrwx---    2 root     system        3488 Sep 18 10:26 rdx_dump
+drwxrwx--x    2 system   system       24576 Sep 18 09:47 resource-cache
+drwx------    5 system   system        3488 Sep 23 20:56 rollback
+drwx------    3 system   system        3488 Aug 11 20:44 rollback-history
+drwx------    2 system   system        3488 Aug 11 07:07 rollback-observer
+drwxr-xr-x    2 system   system        3488 Aug 11 07:07 sblockchain
+drwx------    3 system   system        3488 Aug 11 07:07 seams
+drwxrwx--x    9 root     oem_5050      3488 Sep 11 10:55 sec
+drwxrwxr-x    2 system   system        3488 Sep 18 15:15 semclipboard
+drwxrwxr-x    4 system   system        3488 Sep  4 05:53 semprivateshare
+drwxrwxr-x    2 system   system        3488 Aug 11 07:07 server_configurable_flags
+drwxrwx---    2 audioser system        3488 Aug 11 07:07 snd
+drwx------    2 system   system        3488 Aug 11 07:07 ss
+drwxrwxr-x   36 system   system        8192 Sep 25 18:44 system
+drwxrwx---    4 system   system        3488 Aug 12 19:46 system_ce
+drwxrwx---    5 system   system        3488 Sep 25 18:44 system_de
+drwxrwx---    3 system   system        3488 Aug 12 01:40 tad
+drwxrwx--x    2 system   system        3488 Sep 25 18:44 tombstones
+drwx--x--x    4 system   system        3488 Aug 12 19:46 user
+drwx--x--x    4 system   system        3488 Aug 12 19:46 user_de
+drwxrwx--x   28 system   system        3488 Aug 11 07:07 vendor
+drwxrwx--x    4 root     root          3488 Aug 12 19:46 vendor_ce
+drwxrwx--x    4 root     root          3488 Aug 12 19:46 vendor_de
+drwx------    6 root     root          3488 Aug 11 07:22 .
+drwxrwx--x   69 system   system        4096 Sep 25 18:44 ..
+drwxr-xr-x    3 root     root          3488 Sep 25 18:44 magisk
+-rw-------    1 root     root        204800 Sep 24 09:21 magisk.db
+drwxr-xr-x    3 root     root          3488 Aug 12 09:25 modules
+drwxr-xr-x    2 root     root          3488 Aug 11 07:22 post-fs-data.d
+drwxr-xr-x    2 root     root          3488 Sep  5 12:13 service.d
+

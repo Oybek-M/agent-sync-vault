@@ -1,0 +1,19 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Media\MediaStore.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -237,6 +237,13 @@
+         return (totalBytes, count);
+     }
+ 
++    public void MeasureStore(out long totalBytes, out int fileCount)
++    {
++        var res = MeasureStore();
++        totalBytes = res.TotalBytes;
++        fileCount = res.FileCount;
++    }
++
+     public int SweepOrphans(MessageCache cache, long now, ILogger? logger = null)
+     {
+         if (!Directory.Exists(_storageDirectory))
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

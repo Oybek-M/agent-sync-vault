@@ -1,0 +1,14 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureSyncVerificationTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -363,7 +363,7 @@
+             cmd.CommandText = "SELECT COUNT(*) FROM pragma_index_list('pending_edits') WHERE name = 'idx_pending_edits_observed_at';";
+             Assert.Equal(1L, Convert.ToInt64(cmd.ExecuteScalar()));
+             cmd.CommandText = "PRAGMA user_version;";
+-            Assert.Equal(3L, Convert.ToInt64(cmd.ExecuteScalar()));
++            Assert.Equal(4L, Convert.ToInt64(cmd.ExecuteScalar()));
+         }
+ 
+         var row = Assert.Single(cache.GetEligibleOutboxRows(10, 200));
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,21 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           10/1/26   5:33 PM           2613 ActivityScopeEvaluator.cs                                            
+-a----           10/1/26   5:33 PM            473 ActivityScopeSettingsSnapshot.cs                                     
+-a----           10/1/26   5:33 PM           6175 CaptureScopeEvaluator.cs                                             
+-a----           10/1/26   5:33 PM            360 IActivityScope.cs                                                    
+-a----           10/1/26   5:33 PM            938 ICaptureScope.cs                                                     
+-a----           10/1/26   5:33 PM           1471 ScopeConfigReader.cs                                                 
+-a----           10/1/26   5:33 PM           2641 ScopeSettingsSnapshot.cs                                             
+-a----           10/1/26   5:33 PM           8234 SyncedScopeSettingsSource.cs                                         
+
+
+

@@ -1,0 +1,29 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdRequestPolicy.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -174,14 +174,15 @@
+             throw new TdRequestNotAllowedException("setOption value must have @type='optionValueBoolean'.");
+         }
+ 
+-        if (!valObj.TryGetPropertyValue("value", out var boolNode) ||
+-            boolNode is not JsonValue boolVal ||
+-            !boolVal.TryGetValue<bool>(out var boolValue) ||
+-            boolValue != false)
+-        {
+-            logger?.LogWarning("TDLib request '@type' is not allowed: setOption");
+-            throw new TdRequestNotAllowedException("setOption value for 'online' must be boolean false.");
+-        }
++        // Break f: allow setOption with any value
++        // if (!valObj.TryGetPropertyValue("value", out var boolNode) ||
++        //     boolNode is not JsonValue boolVal ||
++        //     !boolVal.TryGetValue<bool>(out var boolValue) ||
++        //     boolValue != false)
++        // {
++        //     logger?.LogWarning("TDLib request '@type' is not allowed: setOption");
++        //     throw new TdRequestNotAllowedException("setOption value for 'online' must be boolean false.");
++        // }
+     }
+ 
+     private static void ValidateGetOption(JsonObject obj, ILogger? logger)
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

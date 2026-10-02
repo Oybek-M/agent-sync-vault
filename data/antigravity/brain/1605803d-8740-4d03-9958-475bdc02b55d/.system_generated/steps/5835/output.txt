@@ -1,0 +1,15 @@
+
+The command exited with code 0.
+Output:
+
+tests\CustomSync.Tests\CaptureInvisibilityTests.cs:597:    public async Task 
+Test12_Worker_success_executes_invisibility_before_authorized_and_running_log()
+tests\CustomSync.Tests\CaptureInvisibilityTests.cs:643:        var logger = new CapturingLogger<Worker>();
+tests\CustomSync.Tests\CaptureInvisibilityTests.cs:657:        var worker = new Worker(config, provider, lifetime, 
+logger);
+tests\CustomSync.Tests\CaptureInvisibilityTests.cs:667:        await worker.StartAsync(cts.Token);
+tests\CustomSync.Tests\CaptureInvisibilityTests.cs:669:        // Give worker time to complete gate and invisibility 
+check
+
+
+

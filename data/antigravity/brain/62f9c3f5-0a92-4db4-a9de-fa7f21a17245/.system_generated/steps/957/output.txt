@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+  mCurrentFocus=Window{a72985 u0 NotificationShade}
+  mFocusedApp=ActivityRecord{c65e0e4 u0 com.symantec.applock/.AppLockMainActivity t4290}
+

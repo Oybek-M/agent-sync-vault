@@ -1,0 +1,76 @@
+
+The command exited with code 0.
+Output:
+<truncated 1 lines>
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.JobSchedulerImpl.enqueue(JobSchedulerImpl.java:56)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at androidx.core.app.JobIntentService$JobWorkEnqueuer.enqueueWork(JobIntentService.java:347)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:527)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:505)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.sec.android.diagmonagent.dma.selflog.ExceptionService.enqueueWork(ExceptionService.java:59)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.sec.android.diagmonagent.DiagMonAgentApplication.onCreate(DiagMonAgentApplication.java:45)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1211)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:7506)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	... 9 more
+09-26 02:35:44.434  2042  2042 E DMASA[D]: Caused by: android.os.RemoteException: Remote stack trace:
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Binder.execTransactInternal(Binder.java:1215)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Binder.execTransact(Binder.java:1179)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 
+09-26 02:35:44.434  2042  2042 E DMASA[D]: java.lang.IllegalArgumentException: Tried to schedule job for non-existent component: ComponentInfo{com.sec.android.diagmonagent/com.sec.android.diagmonagent.dma.selflog.ExceptionService}
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2441)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Parcel.createException(Parcel.java:2421)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Parcel.readException(Parcel.java:2404)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Parcel.readException(Parcel.java:2346)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.JobSchedulerImpl.enqueue(JobSchedulerImpl.java:56)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at androidx.core.app.JobIntentService$JobWorkEnqueuer.enqueueWork(JobIntentService.java:347)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:527)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at androidx.core.app.JobIntentService.enqueueWork(JobIntentService.java:505)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.sec.android.diagmonagent.dma.selflog.ExceptionService.enqueueWork(ExceptionService.java:59)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.sec.android.diagmonagent.DiagMonAgentApplication.onCreate(DiagMonAgentApplication.java:45)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1211)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:7506)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.ActivityThread.access$1700(ActivityThread.java:310)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2281)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Looper.loopOnce(Looper.java:226)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Looper.loop(Looper.java:313)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.ActivityThread.main(ActivityThread.java:8663)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at java.lang.reflect.Method.invoke(Native Method)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:567)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1135)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: Caused by: android.os.RemoteException: Remote stack trace:
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Binder.execTransactInternal(Binder.java:1215)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Binder.execTransact(Binder.java:1179)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 
+09-26 02:35:44.434  2042  2042 E DMASA[D]: android.os.RemoteException: Remote stack trace:
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Binder.execTransactInternal(Binder.java:1215)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 	at android.os.Binder.execTransact(Binder.java:1179)
+09-26 02:35:44.434  2042  2042 E DMASA[D]: 
+09-26 02:35:44.437  2042  2067 W DMASA[D]: [UncaughtExceptionHandler]Need more time to collect FC
+09-26 02:35:44.437  2042  2067 I Process : Sending signal. PID: 2042 SIG: 9
+09-26 02:35:44.472  5937 10202 I ActivityManager: Process com.sec.android.diagmonagent (pid 2042) has died: pers PER (458,5609)
+09-26 02:35:44.473  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2042 in 0ms
+09-26 02:35:44.473  5470  5470 I Zygote  : Process 2042 exited due to signal 9 (Killed)
+09-26 02:35:44.474  5937 10202 W ActivityManager: Re-adding persistent process ProcessRecord{554e603 2042:com.sec.android.diagmonagent/1000}
+09-26 02:35:44.478  5937 10202 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 1000; state: DISABLED
+09-26 02:35:44.479  5937 10202 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 1000; state: DISABLED
+09-26 02:35:44.479  5937 10202 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 1000; state: DISABLED
+09-26 02:35:44.479  5937 10202 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 1000; state: ENABLED
+09-26 02:35:44.485  2069  2069 I teecl   : NW> Starting log for teecl
+09-26 02:35:44.486  2069  2069 I SecureStorage: [SPID(00000000)      daemon_version_print:88] Secure Storage Daemon version 3.1.1, release, TEEgris.
+09-26 02:35:44.486  2069  2069 I SecureStorage: [SPID(00000000)                      main:96] Secure Storage Daemon is preparing to run
+

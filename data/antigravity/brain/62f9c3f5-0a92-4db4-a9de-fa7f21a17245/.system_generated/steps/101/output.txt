@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+  AppDomain-com.alipay.iphoneclient -> Documents/Chat/9c7c560b34de477b.db (f420390f86b609203bb24403c3595c4598cab7fa)
+  AppDomain-com.alipay.iphoneclient -> Documents/Contact/3a2273a5549ae739.db (6a73735273bafcb60ce7a02704e74f11727b5954)
+  AppDomain-com.alipay.iphoneclient -> Documents/Chat/3a2273a5549ae739.db (662db44742c039798632a87211abe81f1cdaa817)
+  AppDomainGroup-group.net.whatsapp.WhatsApp.shared -> CallHistory.sqlite (1b432994e958845fffe8e2f190f26d1511534088)
+  AppDomainGroup-group.net.whatsapp.WhatsApp.shared -> ContactsV2.sqlite (b8548dc30aa1030df0ce18ef08b882cf7ab5212f)
+  AppDomainGroup-group.net.whatsapp.WhatsApp.shared -> ChatStorage.sqlite (7c7fba66680ef796b916b067077cc246adacf01d)
+  AppDomainGroup-group.net.whatsapp.WhatsApp.shared -> channels-fts/NewsletterChatSearchV1f.sqlite (76d31d75997da294957dfbb9c8cbf071750fc12c)
+  AppDomainGroup-group.net.whatsapp.WhatsApp.shared -> fts/ChatSearchV5f.sqlite (a69073fba22a29b90249021c0825dc64198318e6)
+  AppDomainGroup-group.net.whatsapp.WhatsApp.shared -> ExtChatDB/ExtChatDatabase.sqlite (f7a9b73ae69bfe0d85d2d38dfe892a062358faed)
+  AppDomain-com.google.GoogleMobile -> Library/Application Support/Google/Users/da1976498c43c1f82cd323f6384f6b1c3bf67c09aefbdf7174cc8555f5952c9c/GMO.SkylinerTabsPersistence/tabs.sqlite3 (41a366b589434162664bab597aba6ddddecce2a6)
+  AppDomain-com.google.GoogleMobile -> Library/Application Support/Google/Users/da1976498c43c1f82cd323f6384f6b1c3bf67c09aefbdf7174cc8555f5952c9c/GMO.FederatedAnalyticsDatabaseService/federated_analytics.sqlite3 (26cc6f6453febb23dc18fd26a8b351b30dbc68fb)
+  AppDomain-com.google.GoogleMobile -> Library/Application Support/Google/Users/367989f82465774cd93e274d9fa8918709056f023c7bfcfc3e01880c09a09e66/GMO.SkylinerTabsPersistence/tabs.sqlite3 (f8aa2eb457ba6a8eec608eb4c457b6252891408f)
+  AppDomain-com.google.GoogleMobile -> Library/Application Support/Google/Users/da1976498c43c1f82cd323f6384f6b1c3bf67c09aefbdf7174cc8555f5952c9c/GMO.PaneSerializationPersistence/pane_archives.sqlite3 (5f9fbb2814a6669f8f693784e279eddcfec61609)
+  AppDomain-com.google.GoogleMobile -> Library/Application Support/Google/Users/367989f82465774cd93e274d9fa8918709056f023c7bfcfc3e01880c09a09e66/GMO.PaneSerializationPersistence/pane_archives.sqlite3 (62b178bf6d16c7b09aa3461af2041d44de6aaa3d)
+  AppDomain-com.google.GoogleMobile -> Library/Application Support/Google/Users/5431eed10f7feedf4385e7bb8b35c8e0d5b4754f5bb34a1f6fe3571ea902374b/GMO.SkylinerTabsPersistence/tabs.sqlite3 (bf8621daeaa494c8b0494cda749a508cc833e485)
+  AppDomainGroup-group.com.google.Gmail -> Populous/Autocomplete/com_google_Gmail/Contacts_15_101417361787273556004.db (859d0d6ebc67e25c2c21dfe93da1309947eff093)
+

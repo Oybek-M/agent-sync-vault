@@ -1,0 +1,25 @@
+The search for ""SM-N976B" firmware list latest Android 12" returned the following summary:
+For the Samsung Galaxy Note 10+ 5G (**SM-N976B**), **Android 12** is the final major OS update provided for this model.
+
+### Key Firmware Information
+*   **Final Android Version:** Android 12 (One UI 4.x)[1][2]
+*   **Latest Build Versions:** Recent firmware releases for the SM-N976B typically feature build numbers ending in **HXJ1** (released around October 2024)[3] or **HWHA** (released in late 2023)[1][2], depending on your specific region and carrier.
+
+### How to Find Firmware for Your Region
+Because firmware is region-specific, you should search for the build number corresponding to your device's CSC (Country Specific Code). You can find updated, official stock firmware through reputable databases:
+
+*   **[SamFw](https://samfw.com/firmware/SM-N976B)**: Provides a comprehensive list of firmwares for the SM-N976B, sortable by region/country, with details on the Android version and build number[3][2].
+*   **[Samfrew](https://samfrew.com/model/SM-N976B/)**: Another reliable source to download official stock firmware for your specific region[3][4].
+
+### Important Notes
+*   **Official Updates:** Always ensure you are downloading firmware that matches your exact model (SM-N976B) and your device's original region (CSC) to avoid issues like boot loops or lost network functionality.
+*   **Flashing:** Installing firmware manually usually requires **Odin**[5][6]. Please be aware that flashing firmware carries a risk of "bricking" your device if done incorrectly; ensure you have a backup of your data before proceeding[3][5].
+*   **Security:** Since the device is no longer receiving major OS updates, you should prioritize installing the latest available security patch for your region to keep the device protected[3].
+
+Sources:
+[1] [samsungmobile.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3Pz91PRVAhuJ1EvnuB5-HN-lQB7aTvRIFCvRM_YvzXt74ra-fEYeH_NK6Z8L3BUFyuABzxgIOPPXcjG6WinVQbpuuDAxxIT3gUDW_lTdELmTlZnzbQwuw-QiI9mlveJeHCLoDA85aaw==)
+[2] [samfw.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEOuko-dwkEHeZNpXdCUu4sEuNdl_8zVXOlzw_IkFOG4Bme-w8tfv7b3tNVDSHmk40DzDq8fpMnVQ3KCUAzdCF2sJPxS1RM4Yxp6zVubYIAqEiDUs1jtFWbIoiQH8ET4PTilmogL-9dHpX)
+[3] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9RPnXhWkduz2i0LhhDR0_tFj_q6db52MkM5ZX20ZyzkQLzUb5bqLGGZ_yNGin4cSIV2zxwBq2NiuTBHx-hw_SDxOAEAJz06XydQnFR8fKoJ0xpbenIxX3YBDCyJ1rHTcKHtrmnmKn_c1-JkwWWCF-hQ==)
+[4] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmlXZ8yCshJG4acyuwCanvGHtCKZ51_2d16UHCSaVsieM5WWtRngjDpF3xYZiZ2k7asTFDX1UtPA0ZDkbp8RR0cpt4dNV5VAGqxjOZCM1-b0b403de4fRA_Mdq47wcecF4xQOlPQeo6Ea1WCahmt44qlNFT4mRnvIwulSh1xgCZ7LrL1kBmRvdLawfyA==)
+[5] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD7ujTRSfKH84qjiQJ6fA3ys9bUlBtZxYgApJV_7AfyBTepiqiJ_-AUk0QzMf5GEOERzd8-NWnb0LO1JN24PXaxsWsoCKgoEWJVtJcbI0XFjPZvoyALL9Rrr-Fpd343txlky0nqlotXRaOxws-GN3mxH5RZkB7mGdU)
+[6] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEyVOyiy_k1nH_jESdmBBNpJSjiY23df6hZ9ReqlyW0Ii3fCSCaDdI9weMh-0hjPciUv3NyzP_6I46NFhUjuGzTjjXFrsYP7fKBiZ9Y8VASELdl6uTk4LK3zAQOmkK_UA=)

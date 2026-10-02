@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+
+src\CustomSync.Capture\Capture\CaptureHandlerRegistration.cs:50:            return new CaptureUpdateHandler(
+src\CustomSync.Capture\Capture\CaptureHandlerRegistration.cs:55:                
+sp.GetService<ILogger<CaptureUpdateHandler>>(),
+src\CustomSync.Capture\Capture\CaptureHandlerRegistration.cs:63:            
+sp.GetRequiredService<CaptureUpdateHandler>().Attach(client);
+src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:14:public class CaptureUpdateHandler
+src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:21:    private readonly ILogger<CaptureUpdateHandler>? _logger;
+src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:40:    public CaptureUpdateHandler(
+src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:44:        ILogger<CaptureUpdateHandler>? logger = null,
+src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:51:    public CaptureUpdateHandler(
+src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:56:        ILogger<CaptureUpdateHandler>? logger = null,
+
+
+

@@ -1,0 +1,28 @@
+The search for ""23727237" "N976N" OR "SM-N976N"" returned the following summary:
+The number **23727237** refers to a specific **changelist identifier** associated with Samsung firmware for various Galaxy Note 10 series devices, including the **SM-N976N** (Galaxy Note 10+ 5G)[1][2][3][4].
+
+### Key Details Regarding "23727237"
+*   **Samsung Firmware Changelist:** This number frequently appears in Samsung firmware metadata as a "Changelist" value[1][3][5]. It is often found in the build information for Android 12 firmware releases (typically from around March/April 2022) for models such as the SM-N976N, SM-N975F, and SM-N971N[1][3][6][4][5].
+*   **Kernel/Build Information:** Users of these devices may see this number in their phone's "About Phone" or kernel version information (e.g., `4.14.113-23727237`), indicating the specific software build installed on the device[7][8][9].
+*   **Other Contexts:** In unrelated contexts, "23727237" is also found as:
+    *   A business registration number (Taiwan)[10].
+    *   A phone number for a law firm in Taichung, Taiwan[11].
+    *   A contact number for a technology company (iWawa)[12].
+    *   A numeric ID for a stock photo on Vecteezy[13].
+
+If you are researching this in relation to a Samsung device, it confirms that your device is running a specific version of the official Samsung firmware[1][3].
+
+Sources:
+[1] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6_VynVcCEAFpfG4XYQaeCT7arroEaCUaetmHO4BNZaBBENWRxxJAm-rmSBpcZCaRsndnOqBM5OrfP5o4_QNjgARFxw9W9HlJiOlPd95j361JZkXbaFQc-45Wo1jdOtBgu_PzcwwBLpfj_oZHhZe94MdRSs7N2dRpLXbTOTA==)
+[2] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxfcpq9iVLsK4_gkeWCn3D68LxkcX18n0T2NEowr8E_8Bz52xFYdAnKZlIcuzIpnt1E7ruaWu5yzPLNFzDB421A_XGqlQuJ9uabPb0n6U66uiFXKSQ8qzTRlTQwqiEFZpzXra5-5iVJB8NnwLW9uCx_2LPKcI45jXr_h-xvQ==)
+[3] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER62ChtZAEVUidHS7HodzYNsgUm9aKYvSvcHthhrrkjguh1ljh0TdrYa7DZUzMyfoLj4wmrHJADg3tTfHE1vUDwqKdtxMXasXPd1Jb8s6nvQjgNJr8jWFbPVW1733jHwHg7qnq7a97UKt6aAS57cfWoFgwMh6C-tGKDhm1vOeA0uPT6ZB0EQHSD62PUcc=)
+[4] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7dqt9cAlxPt6MU_VLYyMP_f8kFw3QIG0UEexkIUASWL4hgZ04I_2aEnsMA-1SGyVm_Ogxv4DkJMyBiLIyz4xWMOUfeSRd1Th8lwSJaj74luLyiDYYYEeTZZfpPbcExYvl0aDO7r0x-wjf5Kr2LhOP3uMpaHnyzFC-QNb7knYXtm4U5Vpnz1QGc26PhA==)
+[5] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrYccwR6ZPcSLWlvGPrWmBeoNwqEuE8LEYLbkmbI46qqYfQn-Ed8TEmoZ_2bcBT0KjYqdBKj1v7u2D9Kv-mJEa3-lfe2y5ktIPMgvd6-SfqHvofrSOga45YmKMFcxct9daZ-0h3FMzdY6QaORbOd5eWXGzTqryzIKftsesPQ==)
+[6] [sammobile.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDlSd_3je5Za091_lpj5x0wf9LE1iFFbpDbUvj6l6jbwtKLY0n93Tctn0NFSo7sxx2k49Ylh1DKmfQvoi8Y8N5zWBHM5g_0O35iWX3-KW7VwKrkpXfYfKu6Pl4LiZKUCBGttkNojwpjt52_nWSQUW9dgIroNQYNRMH7Bbo3IJqZA1c4ayEgRhaDPnc9kbTbKLb0nL7WfqGB3K5mi-YkHhOGQ==)
+[7] [4pda.to](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMnNg5U99iTzSo--aYXrSPSMsLIK_2C71GkxI-06iCYscw8PelxmoxovFAbWXyi8b3B766kNKt0nSc8I-1z8STMV8ZErthEwwNPp9u7Tqw8gwuNxcEp7V66PkDwp67rJ5G36qGIVeEIsznzWrNog==)
+[8] [deviceinfohw.ru](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnxsfUfShNOvBbCU7ZuBYmvti_fUKcqEWGXMZPAsqvs5Q2Bd28_OZiLKdCnNoHWI1nXmoS4lKQUxADGwjzcW7ArtFX_W1FBkKxoiIu7sCmAiZYTaXmrFBVatWXMZEuKsoVmHAxUW1OSzs=)
+[9] [ixbt.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNtPeZNnjDDs-WSNkqUmfaOCQD93HVJ3cc5oSGsN3xz8leb-ZFzDCNlZhoKTNG6D_944MUoAch_grvd2U6Ua5xbzokz4Zzx0P7-ZrozWc7kRvk-uFTqMJPBEY9CcKeS_h1811f)
+[10] [nat.gov.tw](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2-UM6HFoYxiTN6LGxqdLs83wu5yi7WoQ1WGHO9fN3AYbkYJnIbZFRiViwgAwqu31wTSEozVZ6XbZug75DszVy5FDZnNY-QznHAKLl_3lKgaLauh4_ivfz1ZOcI9B_Wg8j1FWJKQ==)
+[11] [anhenglawfirm.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSYKv66keI44SGjuXRu9Em0qaP0emC18Fvy8F0-DgJ7gCECOw9HuV1HsVzv9GizOncLwO96MEmLcsIAjXGT18_emhNwbpgnaDrefw6JEljmvBtYi4=)
+[12] [iwawakids.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9GRGtjZL0CvnJ8HlamsUvLV0edIdHEsmV02yeCvDSkZyjRwWfMSet6RWDitxNsa8y_SjSR1SsMSE0RAPXYDt8fTwhbIkSpqsW-8Z5n0cdfeCW22nSz63KqtA=)
+[13] [vecteezy.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQEcxH3B-ObsoOnyPpCjOvJJWycO0GWHGhZ-lRX8qbYsds0g9SdlkYMkmmR5ZD63hUL1ukgpjZOsheLmqMOc9_zqfqbdGWlxp6Ap0fRYayCCAzlC8O-0pzIkZJsliax3sMcklQ8Pz9f-4hTA1AASDKGC0ZCDQBN0SbY_3Hk-L_kFsyfuNFE8fEvlgyz2ThjHInP4uGOdpUOcuj4cHn)

@@ -1,0 +1,24 @@
+
+The command exited with code 0.
+Output:
+
+Folder             Size(GB)
+------             --------
+out                   39.89
+.git                   0.78
+Telegram               0.19
+cmake                  0.01
+docs                      0
+tools                     0
+snap                      0
+lib                       0
+.claude-dev-helper        0
+.claude                   0
+.agents                   0
+.github                   0
+.worktrees                0
+.superpowers              0
+.grok                     0
+
+
+

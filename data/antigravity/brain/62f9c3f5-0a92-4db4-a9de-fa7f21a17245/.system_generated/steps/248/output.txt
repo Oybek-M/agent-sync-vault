@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+04224d186c600000700300000000274d
+

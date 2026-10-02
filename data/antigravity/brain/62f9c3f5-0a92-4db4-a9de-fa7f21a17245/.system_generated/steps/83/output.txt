@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+
+FriendlyName                                                     InstanceId                                            
+------------                                                     ----------                                            
+Camera DFU Device                                                USB\VID_13D3&PID_5458&MI_02\7&139903B1&0&0002         
+�⠭� �᫥�⥫� � � ᮥ� Bluetooth (COM5) BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&...
+�⠭� �᫥�⥫� � � ᮥ� Bluetooth (COM4) BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCA...
+
+
+

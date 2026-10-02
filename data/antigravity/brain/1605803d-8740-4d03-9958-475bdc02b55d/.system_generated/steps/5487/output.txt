@@ -1,0 +1,115 @@
+
+The command exited with code 0.
+Output:
+<truncated 38 lines>
+-a----           9/26/26   1:35 PM          17772 CustomSync.Core.pdb                                                  
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           10/1/26   5:33 PM           8234 SyncedScopeSettingsSource.cs                                         
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\obj
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/16/26  10:58 PM           5963 CustomSync.Capture.csproj.nuget.dgspec.json                          
+-a----           9/16/26  10:53 PM           1740 CustomSync.Capture.csproj.nuget.g.props                              
+-a----           9/16/26  10:58 PM           1819 CustomSync.Capture.csproj.nuget.g.targets                            
+
+
+    Directory: C:\Users\Oybek\Documents\Projects 
+    programming\Telegram\customsync-server\src\CustomSync.Capture\obj\Debug\net8.0
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           10/1/26   8:16 PM           1177 CustomSync.Capture.AssemblyInfo.cs                                   
+-a----           10/1/26   8:16 PM             66 CustomSync.Capture.AssemblyInfoInputs.cache                          
+-a----           9/16/26  11:01 PM          30110 CustomSync.Capture.assets.cache                                      
+-a----           10/1/26   8:16 PM          17913 CustomSync.Capture.csproj.AssemblyReference.cache                    
+-a----           10/1/26   6:41 PM             66 CustomSync.Capture.csproj.CoreCompileInputs.cache                    
+-a----           10/1/26   6:41 PM          11942 CustomSync.Capture.csproj.FileListAbsolute.txt                       
+-a----           10/1/26   8:16 PM         238080 CustomSync.Capture.dll                                               
+-a----           10/1/26   6:41 PM            652 CustomSync.Capture.GeneratedMSBuildEditorConfig.editorconfig         
+-a----           10/1/26   6:41 PM             66 CustomSync.Capture.genruntimeconfig.cache                            
+-a----           9/16/26  11:01 PM            521 CustomSync.Capture.GlobalUsings.g.cs                                 
+-a----           10/1/26   8:16 PM          77272 CustomSync.Capture.pdb                                               
+-a----           10/1/26   8:16 PM            204 CustomSync.Capture.sourcelink.json                                   
+
+
+    Directory: C:\Users\Oybek\Documents\Projects 
+    programming\Telegram\customsync-server\src\CustomSync.Capture\obj\Debug\net8.0\ref
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           10/1/26   8:16 PM          48640 CustomSync.Capture.dll                                               
+
+
+    Directory: C:\Users\Oybek\Documents\Projects 
+    programming\Telegram\customsync-server\src\CustomSync.Capture\obj\Debug\net8.0\refint
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           10/1/26   8:16 PM          48640 CustomSync.Capture.dll                                               
+
+
+    Directory: C:\Users\Oybek\Documents\Projects 
+    programming\Telegram\customsync-server\src\CustomSync.Capture\obj\Release\net8.0
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/26/26   1:35 PM           1179 CustomSync.Capture.AssemblyInfo.cs                                   
+-a----           9/26/26   1:35 PM             66 CustomSync.Capture.AssemblyInfoInputs.cache                          
+-a----           9/26/26   1:35 PM          30110 CustomSync.Capture.assets.cache                                      
+-a----           9/26/26   1:35 PM          17915 CustomSync.Capture.csproj.AssemblyReference.cache                    
+-a----           9/26/26   1:35 PM             66 CustomSync.Capture.csproj.CoreCompileInputs.cache                    
+-a----           9/26/26   1:35 PM          12096 CustomSync.Capture.csproj.FileListAbsolute.txt                       
+-a----           9/26/26   1:35 PM          56320 CustomSync.Capture.dll                                               
+-a----           9/26/26   1:35 PM            652 CustomSync.Capture.GeneratedMSBuildEditorConfig.editorconfig         
+-a----           9/26/26   1:35 PM             66 CustomSync.Capture.genruntimeconfig.cache                            
+-a----           9/26/26   1:35 PM            521 CustomSync.Capture.GlobalUsings.g.cs                                 
+-a----           9/26/26   1:35 PM          25500 CustomSync.Capture.pdb                                               
+-a----           9/26/26   1:35 PM            204 CustomSync.Capture.sourcelink.json                                   
+
+
+    Directory: C:\Users\Oybek\Documents\Projects 
+    programming\Telegram\customsync-server\src\CustomSync.Capture\obj\Release\net8.0\ref
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/26/26   1:35 PM          18432 CustomSync.Capture.dll                                               
+
+
+    Directory: C:\Users\Oybek\Documents\Projects 
+    programming\Telegram\customsync-server\src\CustomSync.Capture\obj\Release\net8.0\refint
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/26/26   1:35 PM          18432 CustomSync.Capture.dll                                               
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           10/1/26   5:33 PM          15011 CaptureSyncHttpClient.cs                                             
+-a----           10/1/26   5:33 PM           1938 CaptureSyncLoop.cs                                                   
+-a----           10/1/26   5:33 PM           2345 CaptureSyncRegistration.cs                                           
+-a----           10/1/26   5:33 PM          21204 CaptureSyncRunner.cs                                                 
+-a----           10/1/26   5:33 PM          13846 SyncCliCommands.cs                                                   
+-a----           10/1/26   5:33 PM           8315 SyncCrypto.cs                                                        
+
+
+

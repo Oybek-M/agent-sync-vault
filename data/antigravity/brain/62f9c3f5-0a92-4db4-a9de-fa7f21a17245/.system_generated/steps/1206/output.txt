@@ -1,0 +1,17 @@
+
+The command exited with code 0.
+Output:
+"Landroid/content/res/AssetManager;
+"Ljava/util/NoSuchElementException;
+Ljava/io/File;
+Ljava/io/FileInputStream;
+Ljava/io/FileOutputStream;
+Ljava/net/HttpURLConnection;
+addSuppressed
+getAssets
+getCacheDir
+openConnection
+openSession
+openWrite
+~~R8{"backend":"dex","compilation-mode":"release","has-checksums":false,"min-api":21,"pg-map-id":"ff9ed37","r8-mode":"compatibility","version":"3.1.66"}
+

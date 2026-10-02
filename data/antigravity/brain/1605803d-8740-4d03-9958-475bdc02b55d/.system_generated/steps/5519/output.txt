@@ -1,0 +1,126 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\Endpoints\MediaEndpoints.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -12,8 +12,17 @@
+         // Klient yuklashdan oldin shu bilan tekshiradi — boshqa qurilma
+         // allaqachon yuklagan bo'lsa trafik behuda sarflanmaydi.
+         group.MapMethods("/{hash}", ["HEAD"], async (
+-            string hash, MediaService media) =>
+-            await media.ExistsAsync(hash) ? Results.Ok() : Results.NotFound());
++            string hash, HttpResponse response, MediaService media, CancellationToken ct) =>
++        {
++            if (!MediaService.IsValidHash(hash))
++                return Results.BadRequest();
++
++            var blob = await media.GetBlobAsync(hash, ct);
++            if (blob is null) return Results.NotFound();
++
++            response.Headers["X-Nonce"] = Convert.ToBase64String(blob.Nonce);
++            return Results.Ok();
++        });
+ 
+         group.MapPut("/{hash}", async (
+             string hash,
+@@ -20,7 +20,28 @@
+             ClaimsPrincipal user,
+             MediaService media,
+-            SettingsService settings) =>
+-        {
++            SettingsService settings,
++            CancellationToken ct) =>
++        {
++            if (!MediaService.IsValidHash(hash))
++                return Results.BadRequest();
++
++            var nonceHeader = request.Headers["X-Nonce"].ToString();
++            if (string.IsNullOrEmpty(nonceHeader))
++                return Results.BadRequest();
++
++            byte[] nonce;
++            try
++            {
++                nonce = Convert.FromBase64String(nonceHeader);
++            }
++            catch (FormatException)
++            {
++                return Results.BadRequest();
++            }
++
++            if (nonce.Length != 12)
++                return Results.BadRequest();
++
+             var deviceId = user.FindFirstValue(ClaimTypes.NameIdentifier)!;
+ 
+             var max = await settings.GetIntAsync("media.max_upload_bytes");
+@@ -27,4 +27,4 @@
+-            await request.Body.CopyToAsync(buffer);
++            await request.Body.CopyToAsync(buffer, ct);
+             if (buffer.Length > max)
+                 return Results.StatusCode(StatusCodes.Status413PayloadTooLarge);
+ 
+@@ -31,5 +31,5 @@
+             // ta'sir qilmaydi (dedup).
+-            if (!await media.ExistsAsync(hash))
++            if (!await media.ExistsAsync(hash, ct))
+             {
+                 var quotaTotalMb = await settings.GetIntAsync("storage.quota_total_mb");
+                 if (quotaTotalMb > 0)
+@@ -36,4 +36,4 @@
+-                    var totalBytes = await media.GetTotalStoredBytesAsync();
++                    var totalBytes = await media.GetTotalStoredBytesAsync(ct);
+                     if (totalBytes + buffer.Length > (long)quotaTotalMb * 1024L * 1024L)
+                         return Results.StatusCode(StatusCodes.Status507InsufficientStorage);
+                 }
+@@ -40,7 +40,7 @@
+                 var quotaPerDeviceMb = await settings.GetIntAsync("storage.quota_per_device_mb");
+                 if (quotaPerDeviceMb > 0)
+                 {
+-                    var deviceBytes = await media.GetDeviceStoredBytesAsync(deviceId);
++                    var deviceBytes = await media.GetDeviceStoredBytesAsync(deviceId, ct);
+                     if (deviceBytes + buffer.Length > (long)quotaPerDeviceMb * 1024L * 1024L)
+                         return Results.StatusCode(StatusCodes.Status507InsufficientStorage);
+                 }
+@@ -47,9 +47,4 @@
+ 
+-            var nonceHeader = request.Headers["X-Nonce"].ToString();
+-            var nonce = string.IsNullOrEmpty(nonceHeader)
+-                ? new byte[12]
+-                : Convert.FromBase64String(nonceHeader);
+-
+             // Eslatma (spec §0.5): server hash'ni shifrlangan baytlar ustidan
+             // tekshira OLMAYDI, chunki hash ochiq matn (plaintext) ustidan
+             // shifrlashdan oldin hisoblangan. Shifrni ochgandan so'ng tekshirish
+@@ -56,14 +56,24 @@
+             // qurilmalardagi turli nonce'lar tufayli dedup butunlay buziladi.
+-            await media.StoreAsync(hash, buffer.ToArray(), nonce, deviceId);
++            await media.StoreAsync(hash, buffer.ToArray(), nonce, deviceId, ct);
+             return Results.Ok();
+         }).DisableAntiforgery();
+ 
+-        group.MapGet("/{hash}", async (string hash, MediaService media) =>
+-        {
+-            var content = await media.ReadAsync(hash);
+-            return content is null
+-                ? Results.NotFound()
+-                : Results.File(content, "application/octet-stream");
++        group.MapGet("/{hash}", async (
++            string hash, HttpResponse response, MediaService media, CancellationToken ct) =>
++        {
++            if (!MediaService.IsValidHash(hash))
++                return Results.BadRequest();
++
++            var blob = await media.GetBlobAsync(hash, ct);
++            if (blob is null)
++                return Results.NotFound();
++
++            var content = await media.ReadAsync(hash, ct);
++            if (content is null)
++                return Results.NotFound();
++
++            response.Headers["X-Nonce"] = Convert.ToBase64String(blob.Nonce);
++            return Results.File(content, "application/octet-stream");
+         });
+     }
+ }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

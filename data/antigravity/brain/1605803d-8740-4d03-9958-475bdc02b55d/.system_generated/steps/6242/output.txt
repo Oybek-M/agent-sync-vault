@@ -1,0 +1,19 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Media\MediaStore.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -133,7 +133,7 @@
+         {
+             if (!OperatingSystem.IsWindows())
+             {
+-                destination = new FileStream(tempPath, FileMode.Create, FileAccess.Write, FileShare.None, 4096, new FileStreamOptions
++                destination = new FileStream(tempPath, new FileStreamOptions
+                 {
+                     Mode = FileMode.Create,
+                     Access = FileAccess.Write,
+@@ -140,3 +140,4 @@
++                    BufferSize = 4096,
+                     UnixCreateMode = UnixFileMode.UserRead | UnixFileMode.UserWrite
+                 });
+             }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

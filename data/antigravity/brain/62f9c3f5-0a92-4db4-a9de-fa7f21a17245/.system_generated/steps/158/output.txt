@@ -1,0 +1,30 @@
+The search for ""N976BXXU7HVC6" boot.img OR AP OR "boot"" returned the following summary:
+The identifier **N976BXXU7HVC6** refers to a specific official firmware build for the **Samsung Galaxy Note10+ 5G (model SM-N976B)**[1][2][3].
+
+### Key Details
+*   **Device:** Samsung Galaxy Note10+ 5G (SM-N976B)[1][4]
+*   **Build/PDA Version:** N976BXXU7HVC6[2][5]
+*   **Android Version:** Android 12 (One UI 4.1)[2][3][5]
+*   **Release Date:** Approximately March 2022[2][3][5]
+
+### Firmware & Boot.img Information
+*   **AP (Application Processor):** In Samsung firmware, the **AP** file contains the main system software, including the **boot.img** (boot partition), system, recovery, and other critical partitions[6][7].
+*   **Structure:** When downloading official Samsung firmware, you typically receive a multi-file package (AP, BL, CP, CSC)[6][8]. The `boot.img` is contained within the **AP** file[6][7].
+*   **Usage:** If you are looking for the `boot.img` specifically (e.g., for rooting via Magisk), you must extract the **AP** file (usually a `.tar.md5` file) using a tool like 7-Zip or WinRAR. Inside the extracted folder, you will find `boot.img.lz4` (or just `boot.img`), which can then be patched[9].
+
+### Important Warning
+*   **Flashing Risk:** Flashing firmware or modified boot images (like patched `boot.img` files for root) carries a risk of "bricking" your device or tripping the Samsung Knox security flag, which may permanently disable certain features like Samsung Pay or Secure Folder[10][11].
+*   **Verification:** Always ensure that the firmware version (specifically the binary version, indicated by the "7" in `N976BXXU7...`) matches your current device state to avoid downgrade protection errors.
+
+Sources:
+[1] [samfw.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9BwSRl8VAHhDjqalZ1tNbb9d99NdJoqlpAxGaaEO0XDtgarhdunGHiehbgdHyieaS4_BDxyrW4hv88_oAnlf2a5v_0dUXZikN4UZOznHoJBcuxMcdU5HE1g==)
+[2] [samfw.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQOwLDzWcYjDYSdKw6k2EzBc1ivHIG7nkdHll8WusbFe9-XP0wqJtiGqG7zDR-4xSDsS3BvYFMUlBxbnIfJtfet7Y7sytKXTLwNr_kaBYt3RaE8hc0tMOpqxYzsXg5YqrYwBBqQkyIGhL3sw==)
+[3] [sammobile.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN2vjIW-Hgck3oAp92chnbjbDbz9VxPEL1cGhQu_6M5GJuIru2-B5pWgxd-or6okbbRAWiS9PJKD0JwhU1fzBpSkNKMcCGphSTYVK5dLSE9XFUfDRcJmCr8Ll6Ezwni5P6hRE937GJjC2TDlJBHzChS92jkWL5ys_C81OkLw0iW9mb-7pP0-O21Id3a-x5)
+[4] [movilplanet.eu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvMlu5HmoIPg7xA0jI2F05EE3uzqbksXM349UC8qL6tx4y8Ez6CQ44E79xUfqh4C71vn0tSfkWr2hxQjvoaT2JS-JZyEzK6opLXqb-OrD6KIOMm7j0kXULODEd5hakJ6gzfNS0mh6N974z0tv-XbJ2ZxUC37vYOM4Vw_Qsj9HrN6v1E5_IJES83g==)
+[5] [samsungmobile.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4gHzxIAT8JMEM14zlY1MAQjfkUUqPoTaXFHsnKMw9PNz4LMpDG6dE6U2dk5HVKliyjDg6qVU4eNOQAQLccz3AdCLzgcQsE3JfQfo-lBynMxdwnVoMq-II8_xYG9Y1I_yqd0H5SoEtsuc=)
+[6] [samfw.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9BwSRl8VAHhDjqalZ1tNbb9d99NdJoqlpAxGaaEO0XDtgarhdunGHiehbgdHyieaS4_BDxyrW4hv88_oAnlf2a5v_0dUXZikN4UZOznHoJBcuxMcdU5HE1g==)
+[7] [samfw.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQOwLDzWcYjDYSdKw6k2EzBc1ivHIG7nkdHll8WusbFe9-XP0wqJtiGqG7zDR-4xSDsS3BvYFMUlBxbnIfJtfet7Y7sytKXTLwNr_kaBYt3RaE8hc0tMOpqxYzsXg5YqrYwBBqQkyIGhL3sw==)
+[8] [gsm-firmware.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGspqTJfhvl7Mer2PPLc7RKbQgd79CoiJRbAYcWlmLEgu-CkBuV_ltA27hPO7PrCiyqWJ8M2rR8Tx-tMs6s1AyVDL_jgAB3ajVx_dVmeIkmS2oZxpYTA-As_xJuU37iVSWUBdFEDbCe8uA4JQhYE_kNF4OcLqn7)
+[9] [azrom.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqGVrBdKIHg040jrLTi3rJrBnF3tSlXBZD5m7HpUt7FnJb3FV6dUtSufpSM0e9Snohr0Hb9EUE_rSJRws3Qh1YwKkLUxizM5XjEGiZIH1XvdNHGIrftidjzV4TPnY0-dZix4TxEiyo6t3q-i9niVMNAg4Bi9I=)
+[10] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYVqEGu08fkZ_0yBL8PvaU7f1Se-Th1rjKQc_ErqgKsCoWD3frlF19gaw9W_ObbtaOTovoFsEdYENgU6h3Zy0Fy-hcEuR0CPK9r9yr5G1n1-7RDhsfm6dWgCjx6S6Rc3sYJJn0cqiE0dUQLW-luGz3mrm96shurwiOl0aCTyzbeewHn_zCQPcW_o7qffk=)
+[11] [samfrew.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5mBAI3i86BhNyUgEuBTDNSuqq9yV8VsFvjOy8ZWG7R1rMFvraTU30chy2glMwmD_Rx_gohSjH_1zuh9UUJjoKPjPEN0Xxi64AmVwK5TvZDSOmWPnBB53hanFtFQv66pigDMJ6R6zrJYkXOMOdc-TJeqNvlBOFpteMMxcLOqEGzTzhOI8DGKh8miFvJvU=)

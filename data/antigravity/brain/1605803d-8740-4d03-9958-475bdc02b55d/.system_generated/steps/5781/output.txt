@@ -1,0 +1,127 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureSyncRunner.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -194,6 +194,18 @@
+             totalPayloadBytes += byteCount;
+         }
+ 
++        var serverUrl = _config["Capture:Sync:ServerUrl"];
++        if (string.IsNullOrWhiteSpace(serverUrl))
++        {
++            return false;
++        }
++
++        var token = await EnsureAccessTokenAsync(forceRefresh: false, ct);
++        if (token == null)
++        {
++            return false;
++        }
++
+         var validRecords = new List<SyncRecord>();
+         var rowMap = new Dictionary<string, OutboxRow>();
+ 
+@@ -210,6 +210,83 @@
+             }
+ 
+             var record = SyncCrypto.BuildRecord(row, _masterKey!, _deviceState!.DeviceId);
++
++            // Plan 05 Task 8: Opt-in media capture for deleted messages
++            if (row.Kind == "deleted")
++            {
++                var mediaRow = _cache.GetCapturedMedia(row.PeerId, row.MsgId);
++                if (mediaRow != null && mediaRow.Status == "downloaded")
++                {
++                    if (string.IsNullOrEmpty(mediaRow.LocalPath) || !File.Exists(mediaRow.LocalPath))
++                    {
++                        // File missing on disk: do NOT keep record forever; push without media (break j)
++                        _logger?.LogWarning("Captured media file is missing on disk. Pushing record without media.");
++                    }
++                    else
++                    {
++                        byte[] plaintextBytes;
++                        string calculatedSha256;
++                        using (var stream = File.OpenRead(mediaRow.LocalPath))
++                        {
++                            var hashBytes = await SHA256.HashDataAsync(stream, ct);
++                            calculatedSha256 = Convert.ToHexString(hashBytes).ToLowerInvariant();
++                        }
++
++                        plaintextBytes = await File.ReadAllBytesAsync(mediaRow.LocalPath, ct);
++
++                        var headResult = await _client.HeadMediaAsync(serverUrl, token, calculatedSha256, ct);
++                        byte[]? mediaNonce = null;
++
++                        if (headResult.Exists && !string.IsNullOrEmpty(headResult.NonceBase64))
++                        {
++                            // Stored nonce from server (break k: must use stored nonce, not a fresh one)
++                            mediaNonce = Convert.FromBase64String(headResult.NonceBase64);
++                        }
++                        else
++                        {
++                            // 404: encrypt with HKDF(master, "customsync-media-v1") + fresh nonce
++                            var mediaKey = SyncCrypto.DeriveMediaKey(_masterKey!);
++                            var (wireBlob, freshNonce) = SyncCrypto.EncryptMedia(mediaKey, plaintextBytes);
++                            var nonceB64 = Convert.ToBase64String(freshNonce);
++
++                            var putResult = await _client.PutMediaAsync(serverUrl, token, calculatedSha256, wireBlob, nonceB64, ct);
++                            if (putResult.Status == MediaUploadStatus.InsufficientStorage) // 507
++                            {
++                                // Keep outbox row for retry, skip pushing this record now
++                                var delay = CalculateRowBackoff(row.RetryCount + 1);
++                                _cache.MarkOutboxRowError(row.Id, "507 Insufficient Storage", now + delay);
++                                continue;
++                            }
++                            else if (putResult.Status == MediaUploadStatus.PayloadTooLarge) // 413
++                            {
++                                // Push record without media, mark media row skipped (break i)
++                                _cache.UpdateMediaSkipped(row.PeerId, row.MsgId);
++                            }
++                            else if (putResult.Status == MediaUploadStatus.Success)
++                            {
++                                mediaNonce = freshNonce;
++                            }
++                        }
++
++                        if (mediaNonce != null)
++                        {
++                            record = record with
++                            {
++                                Media = new[]
++                                {
++                                    new MediaRef
++                                    {
++                                        Hash = calculatedSha256,
++                                        Size = plaintextBytes.Length,
++                                        Nonce = mediaNonce
++                                    }
++                                }
++                            };
++                        }
++                    }
++                }
++            }
++
+             validRecords.Add(record);
+             rowMap[record.RecordId] = row;
+         }
+@@ -218,18 +218,6 @@
+             return true;
+         }
+ 
+-        var serverUrl = _config["Capture:Sync:ServerUrl"];
+-        if (string.IsNullOrWhiteSpace(serverUrl))
+-        {
+-            return false;
+-        }
+-
+-        var token = await EnsureAccessTokenAsync(forceRefresh: false, ct);
+-        if (token == null)
+-        {
+-            return false;
+-        }
+-
+         var response = await _client.PushRecordsAsync(serverUrl, token, validRecords, ct);
+ 
+         if (response.Status == PushStatus.Unauthorized)
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

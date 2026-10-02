@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+Speed: 3.37 MB/s
+

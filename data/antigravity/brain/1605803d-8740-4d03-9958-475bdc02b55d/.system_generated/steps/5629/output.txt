@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+
+tests\CustomSync.Tests\CaptureCacheTests.cs:55:    public void Test01_Initialize_twice_is_noop_and_sets_user_version()
+tests\CustomSync.Tests\CaptureCacheTests.cs:66:        cmd.CommandText = "PRAGMA user_version;";
+tests\CustomSync.Tests\CaptureSyncPullTests.cs:1166:                PRAGMA user_version = 2;
+tests\CustomSync.Tests\CaptureSyncPullTests.cs:1185:        // Check user_version upgraded to 3
+tests\CustomSync.Tests\CaptureSyncPullTests.cs:1190:            cmd.CommandText = "PRAGMA user_version;";
+tests\CustomSync.Tests\CaptureSyncTests.cs:996:                PRAGMA user_version = 1;
+tests\CustomSync.Tests\CaptureSyncTests.cs:1012:            vCmd.CommandText = "PRAGMA user_version;";
+tests\CustomSync.Tests\CaptureSyncVerificationTests.cs:349:                PRAGMA user_version = 1;";
+tests\CustomSync.Tests\CaptureSyncVerificationTests.cs:365:            cmd.CommandText = "PRAGMA user_version;";
+
+
+

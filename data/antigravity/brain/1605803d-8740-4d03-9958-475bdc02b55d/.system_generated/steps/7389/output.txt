@@ -1,0 +1,202 @@
+
+The command exited with code 0.
+Output:
+<truncated 376 lines>
+index 4d37ca2..36db4cb 100644
+--- a/src/CustomSync.Capture/Sync/CaptureSyncRegistration.cs
++++ b/src/CustomSync.Capture/Sync/CaptureSyncRegistration.cs
+@@ -36,6 +36,9 @@ public static class CaptureSyncRegistration
+ 
+         services.AddSingleton<CaptureSyncLoop>();
+ 
++        services.AddSingleton<CaptureHealthReporter>();
++        services.Replace(ServiceDescriptor.Singleton<CustomSync.Capture.Maintenance.ICaptureHealthReporter>(sp => sp.GetRequiredService<CaptureHealthReporter>()));
++
+         return services;
+     }
+ }
+diff --git a/src/CustomSync.Capture/Sync/CaptureSyncRunner.cs b/src/CustomSync.Capture/Sync/CaptureSyncRunner.cs
+index 10bf500..a6ecd0a 100644
+--- a/src/CustomSync.Capture/Sync/CaptureSyncRunner.cs
++++ b/src/CustomSync.Capture/Sync/CaptureSyncRunner.cs
+@@ -589,6 +589,59 @@ public class CaptureSyncRunner
+         return pushOk && pullOk;
+     }
+ 
++    public virtual async Task<bool> ReportHealthAsync(
++        CustomSync.Capture.Maintenance.StorageSnapshot snapshot,
++        CancellationToken ct = default)
++    {
++        if (!IsEnabled || _isStopped)
++        {
++            return false;
++        }
++
++        if (!EnsureCredentialsLoaded())
++        {
++            return false;
++        }
++
++        var serverUrl = _config["Capture:Sync:ServerUrl"];
++        if (string.IsNullOrWhiteSpace(serverUrl))
++        {
++            return false;
++        }
++
++        try
++        {
++            var token = await EnsureAccessTokenAsync(forceRefresh: false, ct);
++            if (token == null)
++            {
++                return false;
++            }
++
++            var status = await _client.PostHealthAsync(serverUrl, token, snapshot, ct);
++            if (status == PostHealthStatus.Unauthorized)
++            {
++                token = await EnsureAccessTokenAsync(forceRefresh: true, ct);
++                if (token == null)
++                {
++                    return false;
++                }
++
++                status = await _client.PostHealthAsync(serverUrl, token, snapshot, ct);
++            }
++
++            return status == PostHealthStatus.Success;
++        }
++        catch (OperationCanceledException) when (ct.IsCancellationRequested)
++        {
++            throw;
++        }
++        catch (Exception ex)
++        {
++            _logger?.LogWarning("Health report failed: {ExceptionType}", ex.GetType().Name);
++            return false;
++        }
++    }
++
+     private sealed record PreparedMedia(MediaRef? Ref, string? HoldReason);
+ 
+     /// <summary>
+diff --git a/src/CustomSync.Data/Migrations/SyncDbContextModelSnapshot.cs b/src/CustomSync.Data/Migrations/SyncDbContextModelSnapshot.cs
+index 9dd6d5f..ec4c7a0 100644
+--- a/src/CustomSync.Data/Migrations/SyncDbContextModelSnapshot.cs
++++ b/src/CustomSync.Data/Migrations/SyncDbContextModelSnapshot.cs
+@@ -213,6 +213,54 @@ namespace CustomSync.Data.Migrations
+                     b.ToTable("devices", (string)null);
+                 });
+ 
++            modelBuilder.Entity("CustomSync.Data.Entities.DeviceHealthEntity", b =>
++                {
++                    b.Property<string>("DeviceId")
++                        .HasColumnType("text")
++                        .HasColumnName("device_id");
++
++                    b.Property<long>("CacheDbBytes")
++                        .HasColumnType("bigint")
++                        .HasColumnName("cache_db_bytes");
++
++                    b.Property<long?>("FreeDiskBytes")
++                        .HasColumnType("bigint")
++                        .HasColumnName("free_disk_bytes");
++
++                    b.Property<long>("MediaStoreBytes")
++                        .HasColumnType("bigint")
++                        .HasColumnName("media_store_bytes");
++
++                    b.Property<long>("MediaStoreFiles")
++                        .HasColumnType("bigint")
++                        .HasColumnName("media_store_files");
++
++                    b.Property<long?>("MemoryLimitBytes")
++                        .HasColumnType("bigint")
++                        .HasColumnName("memory_limit_bytes");
++
++                    b.Property<DateTime>("ReportedAt")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("reported_at");
++
++                    b.Property<long>("RssBytes")
++                        .HasColumnType("bigint")
++                        .HasColumnName("rss_bytes");
++
++                    b.Property<long?>("TdlibDatabaseBytes")
++                        .HasColumnType("bigint")
++                        .HasColumnName("tdlib_database_bytes");
++
++                    b.Property<long?>("TdlibFilesBytes")
++                        .HasColumnType("bigint")
++                        .HasColumnName("tdlib_files_bytes");
++
++                    b.HasKey("DeviceId")
++                        .HasName("pk_device_health");
++
++                    b.ToTable("device_health", (string)null);
++                });
++
+             modelBuilder.Entity("CustomSync.Data.Entities.EnrollmentCodeEntity", b =>
+                 {
+                     b.Property<string>("CodeHash")
+@@ -668,6 +716,18 @@ namespace CustomSync.Data.Migrations
+                     b.ToTable("upload_sessions", (string)null);
+                 });
+ 
++            modelBuilder.Entity("CustomSync.Data.Entities.DeviceHealthEntity", b =>
++                {
++                    b.HasOne("CustomSync.Data.Entities.DeviceEntity", "Device")
++                        .WithOne()
++                        .HasForeignKey("CustomSync.Data.Entities.DeviceHealthEntity", "DeviceId")
++                        .OnDelete(DeleteBehavior.Cascade)
++                        .IsRequired()
++                        .HasConstraintName("fk_device_health_devices_device_id");
++
++                    b.Navigation("Device");
++                });
++
+             modelBuilder.Entity("CustomSync.Data.Entities.ReleaseMirrorEntity", b =>
+                 {
+                     b.HasOne("CustomSync.Data.Entities.ReleaseEntity", "Release")
+diff --git a/src/CustomSync.Data/SyncDbContext.cs b/src/CustomSync.Data/SyncDbContext.cs
+index 53dff67..c852b52 100644
+--- a/src/CustomSync.Data/SyncDbContext.cs
++++ b/src/CustomSync.Data/SyncDbContext.cs
+@@ -20,6 +20,7 @@ public class SyncDbContext(DbContextOptions<SyncDbContext> options)
+     public DbSet<RetentionPolicyEntity> RetentionPolicies => Set<RetentionPolicyEntity>();
+     public DbSet<ArchiveRunEntity>     ArchiveRuns       => Set<ArchiveRunEntity>();
+     public DbSet<ArchiveJobRunEntity>  ArchiveJobRuns    => Set<ArchiveJobRunEntity>();
++    public DbSet<DeviceHealthEntity>   DeviceHealth      => Set<DeviceHealthEntity>();
+ 
+     protected override void OnModelCreating(ModelBuilder b)
+     {
+@@ -134,5 +135,15 @@ public class SyncDbContext(DbContextOptions<SyncDbContext> options)
+             e.ToTable("archive_job_runs");
+             e.HasKey(x => x.RunDate);
+         });
++
++        b.Entity<DeviceHealthEntity>(e =>
++        {
++            e.ToTable("device_health");
++            e.HasKey(x => x.DeviceId);
++            e.HasOne(x => x.Device)
++             .WithOne()
++             .HasForeignKey<DeviceHealthEntity>(x => x.DeviceId)
++             .OnDelete(DeleteBehavior.Cascade);
++        });
+     }
+ }
+diff --git a/src/CustomSync.Services/SettingsService.cs b/src/CustomSync.Services/SettingsService.cs
+index e7a2365..7d5f5fe 100644
+--- a/src/CustomSync.Services/SettingsService.cs
++++ b/src/CustomSync.Services/SettingsService.cs
+@@ -82,6 +82,9 @@ public class SettingsService(SyncDbContext db)
+         // Plan 06 -- releases
+         New("releases.mirrors",              "[]",    "json", "releases", "Relizlarni tarqatish mirror'lari ro'yxati"),
+         New("releases.verify_after_publish", "false", "bool", "releases", "Tarqatilgandan so'ng HTTP GET orqali sha256 ni tekshirish"),
++
++        // Plan 05 Task 9b -- device health
++        New("health.stale_after_seconds",    "1800",  "int",  "health",   "Qurilma salomatligi hisoboti eskirgan deb hisoblanadigan muddat (soniya)"),
+     ];
+ 
+     private static ServerSettingEntity New(
+

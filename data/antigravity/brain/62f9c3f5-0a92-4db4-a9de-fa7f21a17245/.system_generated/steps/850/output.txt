@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+=== POLICIES ===
+(2000, 'com.android.shell', 2, 0, 1, 1)
+(10317, 'com.hamkorbank.mobile', 1, 0, 1, 1)
+(10475, 'lazoq.jt.vruebm.g', 1, 0, 1, 1)
+=== SETTINGS ===
+('zygisk', 1)
+('su_biometric', 0)
+('denylist', 1)
+

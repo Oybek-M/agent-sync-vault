@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+[Oybek c07ae35] Add capture storage maintenance, media store, and systemd unit
+ 20 files changed, 3417 insertions(+), 35 deletions(-)
+ create mode 100644 deploy/customsync-capture.service
+ create mode 100644 src/CustomSync.Capture/Maintenance/StorageMaintenance.cs
+ create mode 100644 src/CustomSync.Capture/Media/IDiskSpaceProbe.cs
+ create mode 100644 src/CustomSync.Capture/Media/MediaStore.cs
+ create mode 100644 tests/CustomSync.Tests/CaptureStorageMaintenanceTests.cs
+

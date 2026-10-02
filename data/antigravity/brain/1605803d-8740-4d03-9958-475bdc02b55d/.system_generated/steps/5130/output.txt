@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+src/CustomSync.Capture/Capture/CaptureCacheRegistration.cs:19:    public static IServiceCollection AddMessageCache(this IServiceCollection services, IConfiguration config)
+src/CustomSync.Capture/Program.cs:32:builder.Services.AddMessageCache(builder.Configuration);
+

@@ -1,0 +1,5 @@
+
+The command exited with code 0.
+Output:
+C:\Users\Oybek\open-magisk: 1 file pushed, 0 skipped. 0.5 MB/s (215 bytes in 0.000s)
+

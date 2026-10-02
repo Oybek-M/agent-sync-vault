@@ -1,0 +1,44 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\PROGRESS.md. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1009,21 +1009,23 @@
+ 
+ ---
+ 
+-## 2. 🔴 KEYINGI QADAM — plan 05 Task 9b (health hisobot backend'ga)
+-
+-Prompt: `docs/05-task9b-prompt.md` (2026-10-01 yozilgan, 2026-10-02 da
+-9a ning haqiqiy kodiga moslandi) — Gemini'ga berish mumkin.
+-
+-**9b — health hisobot:** `POST /api/v1/devices/health` (qurilma ID
+-faqat tokendan, vaqt server soatidan, 4 KB chegara), `GET` (faqat admin,
+-`stale` = `health.stale_after_seconds`, standart 1800), `device_health`
+-jadvali (har qurilmaga oxirgi hisobot). Capture: `ICaptureHealthReporter`
+-(null + `services.Replace`, Task 6b naqshi), har maintenance siklida
+-6-qadam sifatida. 9a tekshiruvidan keyin `RunOnceAsync` bekor qilishni
+-qayta tashlaydi — 6-qadam ham uni yutmasligi kerak (promptda).
+-
+-9b dan keyin tdesktop sessiyasiga: yangi API endpoint'lari (sync
+-protokoli emas) haqida bir qator.
++## 2. 🟡 TEKSHIRUV KUTILMOQDA — plan 05 Task 9b (health hisobot backend'ga)
++
++Prompt: `docs/05-task9b-prompt.md`.
++
++**9b — health hisobot (bu commit, tekshiruv kutilmoqda):**
++- **Server**:
++  - `POST /api/v1/devices/health`: autentifikatsiyalangan har qanday qurilma o'z metrikalarini yuboradi. Qurilma ID faqat tokendan (`NameIdentifier`), vaqt serverning `DateTime.UtcNow` (body'dagi `reported_at` yoki `device_id` e'tiborga olinmaydi). 4096 bayt oqimli chegara (`Content-Length` bo'lmaganda ham bufer limitida ushlanadi, `413 Payload Too Large`), raqamlar qat'iy tekshiriladi (0..2^53-1, `media_store_files` 0..10^9), majburiy 4 ta maydon (`rss_bytes`, `cache_db_bytes`, `media_store_bytes`, `media_store_files`) va 4 ta ixtiyoriy (`memory_limit_bytes`, `tdlib_files_bytes`, `tdlib_database_bytes`, `free_disk_bytes`). 204 NoContent qaytaradi, audit yozuvlari yozilmaydi.
++  - `GET /api/v1/devices/health`: faqat admin roli (`RequireAuthorization("admin")`). `device_health` jadvalidagi har bir yozuv qurilma nomi bo'yicha alifbo tartibida qaytariladi. `health.stale_after_seconds` (standart 1800 soniya) sozlamasi bo'yicha `stale = (now - reported_at) > stale_seconds` hisoblanadi. Audit yozuvlari yozilmaydi.
++  - Ma'lumotlar bazasi: `device_health` jadvali (`DeviceHealthEntity`), `device_id` PK va `devices.device_id` ga CASCADE FK. EF Core migratsiyasi: `20261002023636_AddDeviceHealth`.
++  - Sozlama: `health.stale_after_seconds = 1800` (`SettingsService.CreateDefaults()`, category "health", type "int").
++- **Capture**:
++  - `ICaptureHealthReporter` va `NullCaptureHealthReporter` (`src/CustomSync.Capture/Maintenance/ICaptureHealthReporter.cs`), `CaptureHandlerRegistration.AddCaptureHandlers` da `TryAddSingleton` bilan ro'yxatga olinadi.
++  - `CaptureHealthReporter` (`src/CustomSync.Capture/Sync/CaptureHealthReporter.cs`), `CaptureSyncRegistration.AddCaptureSyncClient` chaqirilganda `services.Replace` orqali ulanadi.
++  - `CaptureSyncHttpClient.PostHealthAsync`: POST `/api/v1/devices/health` so'rovini faqat ruxsat etilgan 8 ta maydon bilan yuboradi.
++  - `CaptureSyncRunner.ReportHealthAsync`: Sync yoqilgan bo'lsa (`Capture:Sync:Enabled` true) va to'xtatilmagan bo'lsa ishlaydi. 401 Unauthorized olinganda mavjud token oqimidan foydalanib bir marta majburiy yangilaydi (`forceRefresh: true`) va bitta qayta urinish qiladi (siklsiz). Bekor qilish (`OperationCanceledException`) tashqariga qayta uzatiladi, boshqa istisnolar loglanib `false` qaytariladi (maintenance siklini buzmaydi). Loglarga URL, manzil, token yoki maxfiy ma'lumotlar tushmaydi (faqat istisno turi).
++  - `StorageMaintenance`: 6-qadam sifatida `_reporter.ReportAsync(snapshot, ct)` chaqiriladi. Istisnolar siklni buzmaydi, bekor qilish (`ct.IsCancellationRequested`) toza uzatiladi.
++- **Testlar**: 21 ta yangi test yozildi (`DeviceHealthEndpointsTests` 15 ta, `CaptureHealthReportingTests` 6 ta), jami testlar soni 493 dan 514 taga yetdi. Barcha 12 ta ataylab buzish (a–l) mustaqil tasdiqlandi. Uch marta to'liq `dotnet test` muvaffaqiyatli o'tdi (514/514). Tekshiruv kutilmoqda.
+ 
+ ### Oldingi qadam tarixi — plan 05 Task 9a (capture diski)
+ 
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

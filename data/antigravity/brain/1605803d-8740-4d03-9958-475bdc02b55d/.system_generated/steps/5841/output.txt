@@ -1,0 +1,99 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+  CustomSync.Capture -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\bin\Debug\net8.0\CustomSync.Capture.dll
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+  CustomSync.Api -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\bin\Debug\net8.0\CustomSync.Api.dll
+  CustomSync.Tests -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll
+Test run for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.62]     CustomSync.Tests.CaptureMediaTests.Test13_Non_deleted_record_or_record_without_downloaded_media_pushes_without_media_ref [FAIL]
+[xUnit.net 00:00:01.18]     CustomSync.Tests.CaptureMediaTests.Test09_On_Put_413_payload_too_large_marks_media_skipped_and_pushes_without_media [FAIL]
+[xUnit.net 00:00:01.37]     CustomSync.Tests.CaptureMediaTests.Test04_Deleted_record_with_downloaded_media_calls_Head_uses_X_Nonce_and_pushes_with_media_ref [FAIL]
+  Failed CustomSync.Tests.CaptureMediaTests.Test13_Non_deleted_record_or_record_without_downloaded_media_pushes_without_media_ref [424 ms]
+  Error Message:
+   Assert.True() Failure
+Expected: True
+Actual:   False
+  Stack Trace:
+     at CustomSync.Tests.CaptureMediaTests.Test13_Non_deleted_record_or_record_without_downloaded_media_pushes_without_media_ref() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs:line 1020
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureMediaTests.Test09_On_Put_413_payload_too_large_marks_media_skipped_and_pushes_without_media [261 ms]
+  Error Message:
+   Assert.True() Failure
+Expected: True
+Actual:   False
+  Stack Trace:
+     at CustomSync.Tests.CaptureMediaTests.Test09_On_Put_413_payload_too_large_marks_media_skipped_and_pushes_without_media() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs:line 738
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureMediaTests.Test04_Deleted_record_with_downloaded_media_calls_Head_uses_X_Nonce_and_pushes_with_media_ref [191 ms]
+  Error Message:
+   Assert.True() Failure
+Expected: True
+Actual:   False
+  Stack Trace:
+     at CustomSync.Tests.CaptureMediaTests.Test04_Deleted_record_with_downloaded_media_calls_Head_uses_X_Nonce_and_pushes_with_media_ref() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs:line 245
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:01.67]     CustomSync.Tests.CaptureMediaTests.Test07_MediaDownloader_downloads_file_computes_sha256_and_marks_downloaded [FAIL]
+[xUnit.net 00:00:02.02]     CustomSync.Tests.CaptureMediaTests.Test10_On_missing_local_file_pushes_record_without_media_and_does_not_block [FAIL]
+[xUnit.net 00:00:02.67]     CustomSync.Tests.CaptureMediaTests.Test06_On_Put_507_insufficient_storage_keeps_outbox_row_for_retry [FAIL]
+  Failed CustomSync.Tests.CaptureMediaTests.Test07_MediaDownloader_downloads_file_computes_sha256_and_marks_downloaded [301 ms]
+  Error Message:
+   Assert.Equal() Failure: Strings differ
+           ↓ (pos 0)
+Expected: "downloaded"
+Actual:   "pending"
+           ↑ (pos 0)
+  Stack Trace:
+     at CustomSync.Tests.CaptureMediaTests.Test07_MediaDownloader_downloads_file_computes_sha256_and_marks_downloaded() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs:line 536
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureMediaTests.Test10_On_missing_local_file_pushes_record_without_media_and_does_not_block [345 ms]
+  Error Message:
+   Assert.True() Failure
+Expected: True
+Actual:   False
+  Stack Trace:
+     at CustomSync.Tests.CaptureMediaTests.Test10_On_missing_local_file_pushes_record_without_media_and_does_not_block() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs:line 807
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureMediaTests.Test06_On_Put_507_insufficient_storage_keeps_outbox_row_for_retry [292 ms]
+  Error Message:
+   Assert.True() Failure
+Expected: True
+Actual:   False
+  Stack Trace:
+     at CustomSync.Tests.CaptureMediaTests.Test06_On_Put_507_insufficient_storage_keeps_outbox_row_for_retry() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs:line 441
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:02.97]     CustomSync.Tests.CaptureMediaTests.Test08_Worker_starts_downloader_only_after_invisibility_check [FAIL]
+[xUnit.net 00:00:03.30]     CustomSync.Tests.CaptureMediaTests.Test05_Deleted_record_with_Head_404_encrypts_and_Puts_media_and_pushes_record [FAIL]
+[xUnit.net 00:00:03.62]     CustomSync.Tests.CaptureMediaTests.Test11_Capture_queueing_adds_to_captured_media_when_enabled_and_peer_allowed [FAIL]
+  Failed CustomSync.Tests.CaptureMediaTests.Test08_Worker_starts_downloader_only_after_invisibility_check [298 ms]
+  Error Message:
+   Invisibility setOption was never called
+  Stack Trace:
+     at CustomSync.Tests.CaptureMediaTests.Test08_Worker_starts_downloader_only_after_invisibility_check() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs:line 663
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureMediaTests.Test05_Deleted_record_with_Head_404_encrypts_and_Puts_media_and_pushes_record [336 ms]
+  Error Message:
+   Assert.True() Failure
+Expected: True
+Actual:   False
+  Stack Trace:
+     at CustomSync.Tests.CaptureMediaTests.Test05_Deleted_record_with_Head_404_encrypts_and_Puts_media_and_pushes_record() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs:line 359
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureMediaTests.Test11_Capture_queueing_adds_to_captured_media_when_enabled_and_peer_allowed [314 ms]
+  Error Message:
+   Assert.NotNull() Failure: Value is null
+  Stack Trace:
+     at CustomSync.Tests.CaptureMediaTests.Test11_Capture_queueing_adds_to_captured_media_when_enabled_and_peer_allowed() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs:line 861
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Failed!  - Failed:     9, Passed:     2, Skipped:     0, Total:    11, Duration: 3 s - CustomSync.Tests.dll (net8.0)
+

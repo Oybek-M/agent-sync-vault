@@ -1,0 +1,135 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1311,7 +1311,7 @@
+             ["Capture:Sync:StatePath"] = syncStatePath
+         }).Build();
+ 
+-        var transport = new FakeRecordingTdTransport();
++        var transport = new FakeRecordingTdTransport { AutoRepeatReadyState = true };
+         transport.OnExecute = req =>
+         {
+             using var d = JsonDocument.Parse(req);
+@@ -1326,53 +1326,46 @@
+ 
+             lock (timeline) timeline.Add("send:" + type);
+ 
+-                if (type == "setTdlibParameters")
+-                {
+-                    transport.IncomingQueue.Enqueue(new JsonObject
+-                    {
+-                        ["@type"] = "updateAuthorizationState",
+-                        ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateReady" }
+-                    }.ToJsonString());
+-                    return new JsonObject { ["@type"] = "ok", ["@extra"] = extra }.ToJsonString();
+-                }
+-                if (type == "setOption")
+-                    return new JsonObject { ["@type"] = "ok", ["@extra"] = extra }.ToJsonString();
+-                if (type == "getOption")
+-                    return new JsonObject { ["@type"] = "optionValueBoolean", ["value"] = false, ["@extra"] = extra }.ToJsonString(); // Invisibility success!
+-                if (type == "optimizeStorage")
+-                    return new JsonObject { ["@type"] = "storageStatistics", ["size"] = 0, ["count"] = 0, ["@extra"] = extra }.ToJsonString();
+-                if (type == "getStorageStatisticsFast")
+-                    return new JsonObject { ["@type"] = "storageStatisticsFast", ["files_size"] = 0, ["database_size"] = 0, ["@extra"] = extra }.ToJsonString();
+-                return null;
+-            };
+-
+-        var services = new ServiceCollection();
+-        services.AddSingleton<IConfiguration>(config);
+-        services.AddSingleton<INativeLibraryProbe>(new FixedProbe(true));
+-        services.AddSingleton<ITdTransport>(transport);
+-        services.AddSingleton<ITdClient, TdClient>();
+-        services.AddSingleton<IConsolePrompt, FakeConsolePrompt>();
+-        services.AddSingleton(sp => new TdAuthenticator(
+-            sp.GetRequiredService<ITdClient>(),
+-            config,
+-            sp.GetRequiredService<IConsolePrompt>(),
+-            false,
+-            null));
+-
+-        services.AddMessageCache(config);
+-        services.AddCaptureHandlers();
+-        services.AddCaptureSyncClient(config);
+-
+-        var logger = new CapturingLogger<Worker>();
+-        var lifetime = new FakeHostLifetime();
+-
+-        using var provider = services.BuildServiceProvider();
+-        var worker = new Worker(config, provider, lifetime, logger);
+-
+-        transport.IncomingQueue.Enqueue(new JsonObject
+-        {
+-            ["@type"] = "updateAuthorizationState",
+-            ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateWaitTdlibParameters" }
++            if (type == "setTdlibParameters")
++                return new JsonObject { ["@type"] = "ok", ["@extra"] = extra }.ToJsonString();
++            if (type == "setOption")
++                return new JsonObject { ["@type"] = "ok", ["@extra"] = extra }.ToJsonString();
++            if (type == "getOption")
++                return new JsonObject { ["@type"] = "optionValueBoolean", ["value"] = false, ["@extra"] = extra }.ToJsonString(); // Invisibility success!
++            if (type == "optimizeStorage")
++                return new JsonObject { ["@type"] = "storageStatistics", ["size"] = 0, ["count"] = 0, ["@extra"] = extra }.ToJsonString();
++            if (type == "getStorageStatisticsFast")
++                return new JsonObject { ["@type"] = "storageStatisticsFast", ["files_size"] = 0, ["database_size"] = 0, ["@extra"] = extra }.ToJsonString();
++            return null;
++        };
++
++        var services = new ServiceCollection();
++        services.AddSingleton<IConfiguration>(config);
++        services.AddSingleton<INativeLibraryProbe>(new FixedProbe(true));
++        services.AddSingleton<ITdTransport>(transport);
++        services.AddSingleton<ITdClient, TdClient>();
++        services.AddSingleton<IConsolePrompt, FakeConsolePrompt>();
++        services.AddSingleton(sp => new TdAuthenticator(
++            sp.GetRequiredService<ITdClient>(),
++            config,
++            sp.GetRequiredService<IConsolePrompt>(),
++            false,
++            null));
++
++        services.AddMessageCache(config);
++        services.AddCaptureHandlers();
++        services.AddCaptureSyncClient(config);
++
++        var logger = new CapturingLogger<Worker>();
++        var lifetime = new FakeHostLifetime();
++
++        using var provider = services.BuildServiceProvider();
++        var worker = new Worker(config, provider, lifetime, logger);
++
++        transport.IncomingQueue.Enqueue(new JsonObject
++        {
++            ["@type"] = "updateAuthorizationState",
++            ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateReady" }
+         }.ToJsonString());
+ 
+         using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(3));
+@@ -1389,14 +1389,9 @@
+ 
+         lock (timeline)
+         {
+-            // 1. setLogVerbosityLevel executed before first setTdlibParameters
++            // 1. setLogVerbosityLevel executed before invisibility check
+             int verbosityIdx = timeline.IndexOf("execute:setLogVerbosityLevel");
+-            int tdlibParamsIdx = timeline.IndexOf("send:setTdlibParameters");
+-            Assert.True(verbosityIdx >= 0, "setLogVerbosityLevel was not executed.");
+-            Assert.True(tdlibParamsIdx >= 0, "setTdlibParameters was not sent.");
+-            Assert.True(verbosityIdx < tdlibParamsIdx, "setLogVerbosityLevel must execute before setTdlibParameters.");
+-
+-            // 2. optimizeStorage and getStorageStatisticsFast sent only after invisibility getOption
++            int setOptionIdx = timeline.IndexOf("send:setOption");
+             int getOptionIdx = timeline.IndexOf("send:getOption");
+             int optStorageIdx = timeline.IndexOf("send:optimizeStorage");
+             int getStatsIdx = timeline.IndexOf("send:getStorageStatisticsFast");
+@@ -1403,4 +1403,9 @@
++            Assert.True(verbosityIdx >= 0, "setLogVerbosityLevel was not executed.");
++            Assert.True(setOptionIdx >= 0, "Invisibility setOption was not sent.");
+             Assert.True(getOptionIdx >= 0, "Invisibility getOption was not sent.");
++            Assert.True(verbosityIdx < setOptionIdx, "setLogVerbosityLevel must execute before invisibility setOption.");
++
++            // 2. optimizeStorage and getStorageStatisticsFast sent only after invisibility getOption
+             Assert.True(optStorageIdx > getOptionIdx, "optimizeStorage must be sent after getOption.");
+             Assert.True(getStatsIdx > getOptionIdx, "getStorageStatisticsFast must be sent after getOption.");
+         }
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

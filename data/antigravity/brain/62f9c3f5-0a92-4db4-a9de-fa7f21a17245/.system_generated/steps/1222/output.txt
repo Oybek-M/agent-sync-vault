@@ -1,0 +1,20 @@
+The search for "site:github.com/topjohnwu/Magisk "su_manager"" returned the following summary:
+In the context of the Magisk source code and configuration, `su_manager` refers to an internal key used to manage or identify the application responsible for handling superuser (root) requests[1][2].
+
+Key details regarding `su_manager`:
+
+*   **Internal Configuration:** In the Magisk App's source code (e.g., `Config.kt`), `SU_MANAGER` is a constant key defined as `"requester"`[1][3]. It is used within the app's settings and preference management to track or configure which application acts as the request manager for root permissions[1][4].
+*   **Source Code Usage:** The term appears in the native C/C++ source code of `MagiskSU` (the component responsible for handling root requests), where it is used in logic related to notifying the manager app when a root request occurs or needs to be processed[5][6].
+*   **Settings Persistence:** Settings related to Magisk's behavior are often stored in `com.topjohnwu.magisk_preferences.xml`[1][7]. While users typically interact with these settings via the Magisk App UI, advanced users sometimes reference these internal keys when auditing or modifying configuration files directly[1][8].
+
+In summary, `su_manager` is an internal identifier used by Magisk to facilitate communication between the root daemon (`MagiskSU`) and the Magisk user interface app[5][1][6].
+
+Sources:
+[1] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEmfBkxN-0f8o_o1VWRbXE9lB0oecV6uGd5q0IFttUD8dbG7WIH4VZxRbcYc0bvVx77oqoNGIrdoNWMmm30wb3ylCISGfcluRzjnLyVfS-B2jv9tAC0zhVsKg-OCnG9lbslq80cQ_sym6eXi-jc4EMPStj1pANXovpIybkP36ucrhLusPBHSXc4Q==)
+[2] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEmfBkxN-0f8o_o1VWRbXE9lB0oecV6uGd5q0IFttUD8dbG7WIH4VZxRbcYc0bvVx77oqoNGIrdoNWMmm30wb3ylCISGfcluRzjnLyVfS-B2jv9tAC0zhVsKg-OCnG9lbslq80cQ_sym6eXi-jc4EMPStj1pANXovpIybkP36ucrhLusPBHSXc4Q==)
+[3] [bnsmb.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZgbpu6b7H-nK3gutNSIrAvvlRw96ha2GmkTc5qJwrmuAb7LtckUs14vnsJ9_eoEqA3YimW9-HVjinLib2qaiPt0ETxME7AO2wxb97JSDPHNnjwbakps8ha-DlDz69JVQ=)
+[4] [bnsmb.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZgbpu6b7H-nK3gutNSIrAvvlRw96ha2GmkTc5qJwrmuAb7LtckUs14vnsJ9_eoEqA3YimW9-HVjinLib2qaiPt0ETxME7AO2wxb97JSDPHNnjwbakps8ha-DlDz69JVQ=)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1SXzvpyUm-JTx2kNtvIzTR-pgzi-0dY3m9INjYTJqkZD-ewzj-Ho8sQX21J50F5g3xMTuJkyrksLz5nprIHWiARKqONBJqfMEDYYNQSPAeaVmnqA9D__MO1PiEJrrx03E3oY3bY9wG2NnMLLgZN9kUsg=)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1SXzvpyUm-JTx2kNtvIzTR-pgzi-0dY3m9INjYTJqkZD-ewzj-Ho8sQX21J50F5g3xMTuJkyrksLz5nprIHWiARKqONBJqfMEDYYNQSPAeaVmnqA9D__MO1PiEJrrx03E3oY3bY9wG2NnMLLgZN9kUsg=)
+[7] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEmfBkxN-0f8o_o1VWRbXE9lB0oecV6uGd5q0IFttUD8dbG7WIH4VZxRbcYc0bvVx77oqoNGIrdoNWMmm30wb3ylCISGfcluRzjnLyVfS-B2jv9tAC0zhVsKg-OCnG9lbslq80cQ_sym6eXi-jc4EMPStj1pANXovpIybkP36ucrhLusPBHSXc4Q==)
+[8] [xdaforums.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEmfBkxN-0f8o_o1VWRbXE9lB0oecV6uGd5q0IFttUD8dbG7WIH4VZxRbcYc0bvVx77oqoNGIrdoNWMmm30wb3ylCISGfcluRzjnLyVfS-B2jv9tAC0zhVsKg-OCnG9lbslq80cQ_sym6eXi-jc4EMPStj1pANXovpIybkP36ucrhLusPBHSXc4Q==)

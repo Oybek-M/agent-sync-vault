@@ -1,0 +1,16 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-46
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-46.log
+Log output:
+<truncated 176 lines>
+cess_bbl_0.28.json            
+C:\Program Files\Creality\Creality Print 6.1\resources\profiles\OrcaArena\process\fdm_process_bbl_0.30_nozzle_0.6.json 
+C:\Program Files\Creality\Creality Print 6.1\resources\profiles\OrcaArena\process\fdm_process_bbl_0.32_nozzle_0.8.json 
+C:\Program Files\Creality\Creality Print 6.1\resources\profiles\OrcaArena\process\fdm_process_bbl_0.36_nozzle_0.6.json 
+C:\Program Files\Creality\Creality Print 6.1\resources\profiles\OrcaArena\process\fdm_process_bbl_0.40_nozzle_0.8.json 
+C:\Program Files\Creality\Creality Print 6.1\resources\profiles\OrcaArena\process\fdm_process_bbl_0.42_nozzle_0.6.json 
+C:\Program Files\Creality\Creality Print 6.1\resources\profiles\OrcaArena\process\fdm_process_bbl_0.48_nozzle_0.8.json 
+C:\Program Files\Creality\Creality Print 6.1\resources\profiles\OrcaArena\process\fdm_process_bbl_0.56_nozzle_0.8.json 
+C:\Program Files\Creality\Creality Print 6.1\resources\profiles\OrcaArena\process\fdm_process_bbl_common.json          
+
+Last progress: 0s ago

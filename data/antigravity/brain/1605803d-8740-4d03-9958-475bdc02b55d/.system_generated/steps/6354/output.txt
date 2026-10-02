@@ -1,0 +1,44 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -557,7 +557,13 @@
+         cache.UpdateMediaUploaded("456", 99);
+ 
+         // Insert pending deletion in capture_outbox
+-        cache.QueueOutbox("deleted", 456, 99, 0, [1, 2]);
++        using (var conn = new SqliteConnection($"Data Source={dbPath}"))
++        {
++            conn.Open();
++            using var cmd = conn.CreateCommand();
++            cmd.CommandText = "INSERT INTO capture_outbox (kind, account_id, peer_id, msg_id, occurred_at, observed_at, payload_json, created_at) VALUES ('deleted', '111', '456', 99, 100, 100, '{}', 100);";
++            cmd.ExecuteNonQuery();
++        }
+ 
+         // Run retention 100 days in the future
+         long future = 1000000 + 100 * 86400;
+@@ -591,7 +591,7 @@
+         cache.UpdateMediaDownloaded("456", 20, fCached, "h20", 1);
+ 
+         // Put message 20 into message_cache
+-        cache.Put(777, 20, new CachedMessage(777, 20, "text", "user456", 1000, 1000));
++        cache.Put(new CachedMessage(777, 20, "text", "user456", false, false, null, 1000, 1000));
+ 
+         // Retention
+         cache.ApplyMediaRetention(1000, 30, store);
+@@ -620,7 +620,7 @@
+ 
+         // 2. Fresh pending with cached message
+         cache.QueueCapturedMedia("456", 2, 777, 2, "messagePhoto", 100);
+-        cache.Put(777, 2, new CachedMessage(777, 2, "text", "user456", 1000, 1000));
++        cache.Put(new CachedMessage(777, 2, "text", "user456", false, false, null, 1000, 1000));
+ 
+         // 3. Old pending with cached message (older than 30 days)
+         timeProvider.Set(DateTimeOffset.FromUnixTimeSeconds(1000000 - 35 * 86400));
+@@ -627,4 +627,4 @@
+-        cache.Put(777, 3, new CachedMessage(777, 3, "text", "user456", 1000, 1000));
++        cache.Put(new CachedMessage(777, 3, "text", "user456", false, false, null, 1000, 1000));
+ 
+         // Apply retention at 1000000
+         cache.ApplyMediaRetention(1000000, 30, store);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

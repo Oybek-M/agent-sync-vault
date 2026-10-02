@@ -1,0 +1,54 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Maintenance\StorageMaintenance.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -100,10 +100,14 @@
+         int mediaRowsPruned = 0;
+         int mediaFilesDeleted = 0;
+ 
++        long now = _timeProvider.GetUtcNow().ToUnixTimeSeconds();
++
+         // Step 1: Media retention (runs whether Media:Enabled is true or false)
+         try
+         {
+-            _messageCache.ApplyMediaRetention(_mediaStore, _retentionDays, out mediaRowsPruned, out mediaFilesDeleted);
++            var retentionResult = _messageCache.ApplyMediaRetention(now, _retentionDays, _mediaStore, _logger);
++            mediaRowsPruned = retentionResult.RowsPruned;
++            mediaFilesDeleted = retentionResult.FilesDeleted;
+         }
+         catch (Exception ex)
+         {
+@@ -112,7 +112,7 @@
+         // Step 2: Orphan sweep (runs whether Media:Enabled is true or false)
+         try
+         {
+-            _mediaStore.SweepOrphans(refRow => _messageCache.IsMediaReferenced(refRow.peerId, refRow.msgId));
++            _mediaStore.SweepOrphans(_messageCache, now, _logger);
+         }
+         catch (Exception ex)
+         {
+@@ -137,10 +137,7 @@
+                 chat_limit = 0
+             });
+ 
+-            using var cts = CancellationTokenSource.CreateLinkedTokenSource(ct);
+-            cts.CancelAfter(TimeSpan.FromSeconds(120));
+-
+-            var responseJson = await _tdClient.SendAsync(optimizeReq, cts.Token);
++            var responseJson = await _tdClient.SendAsync(optimizeReq, TimeSpan.FromSeconds(120), ct);
+             using var doc = JsonDocument.Parse(responseJson);
+             var root = doc.RootElement;
+             if (root.TryGetProperty("@type", out var typeEl))
+@@ -174,10 +174,7 @@
+         try
+         {
+             var statReq = JsonSerializer.Serialize(new { @type = "getStorageStatisticsFast" });
+-            using var cts = CancellationTokenSource.CreateLinkedTokenSource(ct);
+-            cts.CancelAfter(TimeSpan.FromSeconds(30));
+-
+-            var statJson = await _tdClient.SendAsync(statReq, cts.Token);
++            var statJson = await _tdClient.SendAsync(statReq, TimeSpan.FromSeconds(30), ct);
+             using var doc = JsonDocument.Parse(statJson);
+             var root = doc.RootElement;
+             if (root.TryGetProperty("@type", out var typeEl) &&
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

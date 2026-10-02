@@ -1,0 +1,37 @@
+
+The command exited with code 0.
+Output:
+
+src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:211:            var response = await 
+client.SendAsync("{\"@type\":\"getMe\"}");
+src\CustomSync.Capture\Capture\CaptureUpdateHandler.cs:421:            var response = await 
+client.SendAsync(string.Create(CultureInfo.InvariantCulture,
+src\CustomSync.Capture\Sync\CaptureSyncHttpClient.cs:98:            response = await _httpClient.SendAsync(request, 
+ct);
+src\CustomSync.Capture\Sync\CaptureSyncHttpClient.cs:176:        var response = await _httpClient.SendAsync(request, 
+ct);
+src\CustomSync.Capture\Sync\CaptureSyncHttpClient.cs:210:        var response = await _httpClient.SendAsync(request, 
+ct);
+src\CustomSync.Capture\Sync\CaptureSyncHttpClient.cs:264:            response = await _httpClient.SendAsync(request, 
+ct);
+src\CustomSync.Capture\Sync\CaptureSyncHttpClient.cs:345:            response = await _httpClient.SendAsync(request, 
+ct);
+src\CustomSync.Capture\Sync\SyncCliCommands.cs:324:            var response = await httpClient.SendAsync(request, ct);
+src\CustomSync.Capture\Tdlib\ITdClient.cs:8:    Task<string> SendAsync(string requestJson, TimeSpan? timeout = null, 
+CancellationToken ct = default);
+src\CustomSync.Capture\Tdlib\ITdClient.cs:9:    string? Execute(string requestJson);
+src\CustomSync.Capture\Tdlib\ITdTransport.cs:8:    string? Execute(string requestJson);
+src\CustomSync.Capture\Tdlib\NativeTdTransport.cs:35:    public string? Execute(string requestJson)
+src\CustomSync.Capture\Tdlib\NativeTdTransport.cs:40:            var resPtr = TdJsonInterop.td_execute(ptr);
+src\CustomSync.Capture\Tdlib\TdAuthenticator.cs:124:        return await _client.SendAsync(payload, ct: ct);
+src\CustomSync.Capture\Tdlib\TdAuthenticator.cs:141:        return await _client.SendAsync(payload, ct: ct);
+src\CustomSync.Capture\Tdlib\TdAuthenticator.cs:158:        return await _client.SendAsync(payload, ct: ct);
+src\CustomSync.Capture\Tdlib\TdAuthenticator.cs:175:        return await _client.SendAsync(payload, ct: ct);
+src\CustomSync.Capture\Tdlib\TdClient.cs:51:    public async Task<string> SendAsync(string requestJson, TimeSpan? 
+timeout = null, CancellationToken ct = default)
+src\CustomSync.Capture\Tdlib\TdClient.cs:107:    public string? Execute(string requestJson)
+src\CustomSync.Capture\Tdlib\TdClient.cs:110:        return _transport.Execute(requestJson);
+src\CustomSync.Capture\Tdlib\TdJsonInterop.cs:57:    public static extern IntPtr td_execute(IntPtr request);
+
+
+

@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+commit b456daeb2a2a1a163d93ae1ba017b79e0881ef71
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Sat Sep 26 13:38:43 2026 +0500
+
+    feat: add local message cache for capture service
+    
+    Without a local message cache the capture service cannot preserve deleted message text, because updateDeleteMessages carries only message identifiers. Messages whose text was not stored when they arrived are permanently lost. Additionally, when an edit arrives as updateMessageContent, the old text is needed to construct the edited payload ({old_text, new_text, is_out}).
+    
+    - Implement MessageCache with WAL mode, busy timeout, and PRAGMA user_version = 1
+    - Make Put atomically read and replace in a single transaction, returning previous row
+    - Implement Get returning null on miss, Prune with strictly < cutoff, and Stats
+    - Add PeriodicCachePruner running on configured interval with retention window
+    - Verify Capture:CacheDatabasePath directory in CapturePreflight
+    - Wire cache initialization and periodic pruner in Worker and Program
+    - Ensure message text privacy: never log message text or leak in exceptions
+

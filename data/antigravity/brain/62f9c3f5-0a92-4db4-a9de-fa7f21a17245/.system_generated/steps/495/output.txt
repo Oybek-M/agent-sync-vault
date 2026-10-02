@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+    versionCode=24300 minSdk=21 targetSdk=31
+    versionName=24.3
+

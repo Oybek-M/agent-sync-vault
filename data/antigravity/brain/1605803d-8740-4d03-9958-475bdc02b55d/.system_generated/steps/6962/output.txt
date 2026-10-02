@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/15/26   5:26 PM           4363 DeviceEndpointsTests.cs                                              
+-a----           10/1/26   9:47 PM          25587 MediaEndpointsTests.cs                                               
+-a----           10/1/26   5:33 PM          19154 SyncEndpointsTests.cs                                                
+
+
+

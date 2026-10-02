@@ -1,0 +1,14 @@
+
+The command exited with code 0.
+Output:
+
+> src\CustomSync.Capture\Capture\MessageCache.cs:1800:    public virtual (int RowsPruned, int FilesDeleted) 
+ApplyMediaRetention(
+  src\CustomSync.Capture\Capture\MessageCache.cs:1801:        long now,
+  src\CustomSync.Capture\Capture\MessageCache.cs:1802:        int retentionDays,
+  src\CustomSync.Capture\Capture\MessageCache.cs:1803:        CustomSync.Capture.Media.MediaStore mediaStore,
+  src\CustomSync.Capture\Capture\MessageCache.cs:1804:        Microsoft.Extensions.Logging.ILogger? logger = null)
+  src\CustomSync.Capture\Capture\MessageCache.cs:1805:    {
+
+
+

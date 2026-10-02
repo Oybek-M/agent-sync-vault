@@ -1,0 +1,23 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-5714
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-5714.log
+Log output:
+<truncated 14089 lines>
+pt file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+-like : The term '-like' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:156
++ ... generated\logs\transcript_full.jsonl' | Where-Object {  -like '*Plan  ...
++                                                             ~~~~~
+    + CategoryInfo          : ObjectNotFound: (-like:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+Last progress: 0s ago

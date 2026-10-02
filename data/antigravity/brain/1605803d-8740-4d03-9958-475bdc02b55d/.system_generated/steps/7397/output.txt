@@ -1,0 +1,13 @@
+
+The command exited with code 0.
+Output:
+[Oybek cb9dc2d] Add capture health reporting to backend (Plan 05 Task 9b)
+ 17 files changed, 2065 insertions(+), 19 deletions(-)
+ create mode 100644 src/CustomSync.Capture/Maintenance/ICaptureHealthReporter.cs
+ create mode 100644 src/CustomSync.Capture/Sync/CaptureHealthReporter.cs
+ create mode 100644 src/CustomSync.Data/Entities/DeviceHealthEntity.cs
+ create mode 100644 src/CustomSync.Data/Migrations/20261002023636_AddDeviceHealth.Designer.cs
+ create mode 100644 src/CustomSync.Data/Migrations/20261002023636_AddDeviceHealth.cs
+ create mode 100644 tests/CustomSync.Tests/CaptureHealthReportingTests.cs
+ create mode 100644 tests/CustomSync.Tests/DeviceHealthEndpointsTests.cs
+

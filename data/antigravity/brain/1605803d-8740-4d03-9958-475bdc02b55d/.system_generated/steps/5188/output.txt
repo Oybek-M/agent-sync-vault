@@ -1,0 +1,6 @@
+
+The command exited with code 0.
+Output:
+tests/CustomSync.Tests/CaptureVerificationTests.cs:133:        var gate = new AuthorizationGate(client, auth);
+tests/CustomSync.Tests/CaptureVerificationTests.cs:159:        var gate = new AuthorizationGate(client, auth);
+

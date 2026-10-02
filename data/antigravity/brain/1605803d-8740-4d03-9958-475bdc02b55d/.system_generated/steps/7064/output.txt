@@ -1,0 +1,71 @@
+
+The command exited with code 1.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+  CustomSync.Capture -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\bin\Debug\net8.0\CustomSync.Capture.dll
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+  CustomSync.Api -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\bin\Debug\net8.0\CustomSync.Api.dll
+  CustomSync.Tests -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll
+Test run for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.32]     CustomSync.Tests.CaptureHealthReportingTests.Test15_StorageMaintenance_sends_report_and_handles_exception_and_cancellation [FAIL]
+[xUnit.net 00:00:00.34]     CustomSync.Tests.CaptureHealthReportingTests.Test13_ReportAsync_sync_disabled_sends_no_requests [FAIL]
+[xUnit.net 00:00:00.35]     CustomSync.Tests.CaptureHealthReportingTests.Test14_Real_registrations_wire_null_and_real_reporters [FAIL]
+[xUnit.net 00:00:00.35]     CustomSync.Tests.CaptureHealthReportingTests.Test12_ReportAsync_server_error_and_network_error_returns_false_and_logs_exception_type_only [FAIL]
+[xUnit.net 00:00:00.36]     CustomSync.Tests.CaptureHealthReportingTests.Test11_ReportAsync_401_refreshes_once_and_retries_second_401_returns_false [FAIL]
+[xUnit.net 00:00:00.36]     CustomSync.Tests.CaptureHealthReportingTests.Test10_PostHealthAsync_sends_exact_body_and_bearer_token [FAIL]
+  Failed CustomSync.Tests.CaptureHealthReportingTests.Test15_StorageMaintenance_sends_report_and_handles_exception_and_cancellation [112 ms]
+  Error Message:
+   Assert.Single() Failure: The collection was empty
+  Stack Trace:
+     at CustomSync.Tests.CaptureHealthReportingTests.Test15_StorageMaintenance_sends_report_and_handles_exception_and_cancellation() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs:line 389
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureHealthReportingTests.Test13_ReportAsync_sync_disabled_sends_no_requests [10 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Sync.CaptureSyncRunner.ReportHealthAsync(StorageSnapshot snapshot, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureSyncRunner.cs:line 596
+   at CustomSync.Capture.Sync.CaptureHealthReporter.ReportAsync(StorageSnapshot snapshot, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureHealthReporter.cs:line 8
+   at CustomSync.Tests.CaptureHealthReportingTests.Test13_ReportAsync_sync_disabled_sends_no_requests() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs:line 319
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureHealthReportingTests.Test14_Real_registrations_wire_null_and_real_reporters [10 ms]
+  Error Message:
+   System.InvalidOperationException : No service for type 'CustomSync.Capture.Maintenance.ICaptureHealthReporter' has been registered.
+  Stack Trace:
+     at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at CustomSync.Tests.CaptureHealthReportingTests.Test14_Real_registrations_wire_null_and_real_reporters() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs:line 340
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed CustomSync.Tests.CaptureHealthReportingTests.Test12_ReportAsync_server_error_and_network_error_returns_false_and_logs_exception_type_only [2 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Sync.CaptureSyncRunner.ReportHealthAsync(StorageSnapshot snapshot, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureSyncRunner.cs:line 596
+   at CustomSync.Capture.Sync.CaptureHealthReporter.ReportAsync(StorageSnapshot snapshot, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureHealthReporter.cs:line 8
+   at CustomSync.Tests.CaptureHealthReportingTests.Test12_ReportAsync_server_error_and_network_error_returns_false_and_logs_exception_type_only() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs:line 277
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureHealthReportingTests.Test11_ReportAsync_401_refreshes_once_and_retries_second_401_returns_false [2 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Sync.CaptureSyncRunner.ReportHealthAsync(StorageSnapshot snapshot, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureSyncRunner.cs:line 596
+   at CustomSync.Capture.Sync.CaptureHealthReporter.ReportAsync(StorageSnapshot snapshot, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureHealthReporter.cs:line 8
+   at CustomSync.Tests.CaptureHealthReportingTests.Test11_ReportAsync_401_refreshes_once_and_retries_second_401_returns_false() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs:line 247
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureHealthReportingTests.Test10_PostHealthAsync_sends_exact_body_and_bearer_token [1 ms]
+  Error Message:
+   System.NotImplementedException : The method or operation is not implemented.
+  Stack Trace:
+     at CustomSync.Capture.Sync.CaptureSyncHttpClient.PostHealthAsync(String serverUrl, String token, StorageSnapshot snapshot, CancellationToken ct) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureSyncHttpClient.cs:line 517
+   at CustomSync.Tests.CaptureHealthReportingTests.Test10_PostHealthAsync_sends_exact_body_and_bearer_token() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs:line 166
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     6, Passed:     0, Skipped:     0, Total:     6, Duration: 33 ms - CustomSync.Tests.dll (net8.0)
+

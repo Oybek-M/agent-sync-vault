@@ -1,0 +1,30 @@
+
+The command exited with code 0.
+Output:
+commit c07ae35378df11e3b497dbcc00402094fb6c233f
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Fri Oct 2 00:47:45 2026 +0500
+
+    Add capture storage maintenance, media store, and systemd unit
+    
+    Unbounded disk usage in the capture service risked exhausting disk
+    space and spamming system journals. Previously, media remained where
+    TDLib downloaded it without lifecycle pruning, TDLib cache grew
+    indefinitely, downloader ignored available disk capacity, TDLib log
+    verbosity was unconfigured, and no systemd service definition existed.
+    
+    - Introduce MediaStore with canonical naming, streaming copy-in with
+      live SHA-256 and size verification, and safe orphan sweeping.
+    - Add IDiskSpaceProbe and disk guard in MediaDownloader before calling
+      TDLib downloadFile.
+    - Extend MessageCache (schema v5 with created_at) and implement
+      ApplyMediaRetention with 5 atomic rules, strictly protecting pending
+      outbox deletions and never deleting outside the store.
+    - Allow optimizeStorage, getStorageStatisticsFast, and
+      setLogVerbosityLevel in TdRequestPolicy under strict validation.
+    - Add StorageMaintenance periodic background service running retention,
+      orphan sweep, TDLib storage optimization, and fast stats reporting.
+    - Configure log verbosity before auth and run StorageMaintenance after
+      invisibility verification in Worker.
+    - Add hardened deploy/customsync-capture.service systemd unit.
+

@@ -1,0 +1,23 @@
+
+The command exited with code 0.
+Output:
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  CustomSync.Core -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Core\bin\Debug\net8.0\CustomSync.Core.dll
+  CustomSync.Data -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Data\bin\Debug\net8.0\CustomSync.Data.dll
+  CustomSync.Services -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Services\bin\Debug\net8.0\CustomSync.Services.dll
+  CustomSync.Api -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Api\bin\Debug\net8.0\CustomSync.Api.dll
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs(222,32): warning CS8602: Dereference of a possibly null reference. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs(1680,24): warning CS8602: Dereference of a possibly null reference. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj]
+  CustomSync.Capture -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\bin\Debug\net8.0\CustomSync.Capture.dll
+  CustomSync.Tests -> C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll
+
+Build succeeded.
+
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs(222,32): warning CS8602: Dereference of a possibly null reference. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj]
+C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs(1680,24): warning CS8602: Dereference of a possibly null reference. [C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\CustomSync.Capture.csproj]
+    2 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:06.64
+

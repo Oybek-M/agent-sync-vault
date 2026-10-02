@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+total 9
+drwxr-xr-x 3 root root 3488 2026-09-26 02:13 .
+drwx------ 6 root root 3488 2026-08-11 12:22 ..
+drwxr-xr-x 3 root root 3488 2026-08-12 15:25 hosts
+

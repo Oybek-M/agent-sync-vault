@@ -1,0 +1,59 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+
+09-26 02:58:06.371  5145  5145 I hwservicemanager: getTransport: Cannot find entry 
+vendor.samsung.hardware.security.securestorage@3.0::ISehSecureStorage/default in either framework or device VINTF 
+manifest.
+09-26 02:58:06.372 32257 32257 E HidlServiceManagement: Service 
+vendor.samsung.hardware.security.securestorage@3.0::ISehSecureStorage/default must be in VINTF manifest in order to 
+register/get.
+09-26 02:58:06.400  5937  6017 W PackageSettings: Skipping PackageSetting{ecf8f62 
+com.samsung.android.app.tips.en/10284} due to missing metadata
+09-26 02:58:06.400  5937  6017 W PackageSettings: Skipping PackageSetting{3dc18f3 
+com.samsung.android.app.tips.ru/10310} due to missing metadata
+09-26 02:58:06.414  5937  6017 W PackageSettings: Skipping PackageSetting{342d9b0 
+com.samsung.android.aware.service.en/10267} due to missing metadata
+09-26 02:58:06.414  5937  6017 W PackageSettings: Skipping PackageSetting{fea8029 
+com.samsung.android.aware.service.ru/10293} due to missing metadata
+09-26 02:58:06.443  5567  5567 I SurfaceFlinger: SFWD update time=2861932536107
+09-26 02:58:06.598  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32256 in 0ms
+09-26 02:58:06.941  5937  5981 W system_server: Long monitor contention with owner android.bg (5979) at void com.androi
+d.server.pm.PackageManagerService$PackageManagerInternalImpl.forEachPackageSetting(java.util.function.Consumer)(Package
+ManagerService.java:33704) waiters=0 in int 
+com.android.server.pm.PackageManagerService.getPackageStartability(java.lang.String, int, int) for 306ms
+09-26 02:58:06.981  5937 12485 W ProcessStats: Tracking association SourceState{e12ae6 lazoq.jt.vruebm.g/10475 Top 
+#74249} whose proc state 1 is better than process ProcessState{79cc251 com.google.android.gms/10076 
+pkg=com.google.android.gms} proc state 2 (97 skipped)
+09-26 02:58:06.993 29605 30417 W GoogleApiManager: Not showing notification since connectionResult is not user-facing: 
+ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+09-26 02:58:07.093  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32277 in 0ms
+09-26 02:58:07.317  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32303 in 0ms
+09-26 02:58:07.443  5567  5567 I SurfaceFlinger: SFWD update time=2862932681721
+09-26 02:58:07.555  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32326 in 0ms
+09-26 02:58:07.613  5937  5981 I ActivityManager: Start proc 32348:com.samsung.android.privacydashboard/u0a96 for 
+content provider {com.samsung.android.privacydashboard/com.samsung.android.privacydashboard.provider.PermissionAccessIn
+formationContentProvider}
+09-26 02:58:07.617 32348 32348 I Magisk  : zygisk64: [com.samsung.android.privacydashboard] is on the denylist
+09-26 02:58:07.712 32348 32348 E USNET   : USNET: appName: com.samsung.android.privacydashboard
+09-26 02:58:07.726  5937 12485 I ActivityManager: DSS OFF for com.samsung.android.privacydashboard
+09-26 02:58:07.735  5937 12485 D ActivityManager: attachApplicationLocked() app=ProcessRecord{67abe1e 
+32348:com.samsung.android.privacydashboard/u0a96} app.isolatedEntryPoint=null instr2=null
+09-26 02:58:07.742 32348 32348 D ActivityThread: handleBindApplication()++ app=com.samsung.android.privacydashboard
+09-26 02:58:07.809  5937 12110 W Binder  : 	at 
+com.samsung.android.privacydashboard.PermissionAccessInformationWriter.write(PermissionAccessInformationWriter.java:37)
+09-26 02:58:07.809  5937 12110 W Binder  : 	at com.samsung.android.privacydashboard.PermissionAccessInformationControll
+er.flush(PermissionAccessInformationController.java:98)
+09-26 02:58:07.809  5937 12110 W Binder  : 	at com.samsung.android.privacydashboard.PermissionAccessInformationControll
+er$1.run(PermissionAccessInformationController.java:77)
+09-26 02:58:07.809  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32347 in 0ms
+09-26 02:58:08.043  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32389 in 0ms
+09-26 02:58:08.241  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32434 in 0ms
+09-26 02:58:08.443  5567  5567 I SurfaceFlinger: SFWD update time=2863932834913
+09-26 02:58:08.482  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32456 in 2ms
+09-26 02:58:08.700  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 32479 in 0ms
+
+
+

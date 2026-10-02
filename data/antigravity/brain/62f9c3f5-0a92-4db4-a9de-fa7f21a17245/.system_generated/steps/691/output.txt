@@ -1,0 +1,24 @@
+The search for "site:github.com/topjohnwu/Magisk "Hide the Magisk app"" returned the following summary:
+The "Hide the Magisk app" feature (often referred to as repackaging) is designed to help bypass root detection by renaming the Magisk app to a random package name[1][2]. Users frequently encounter issues with this process, and several common troubleshooting steps and known behaviors are documented on the official Magisk GitHub repository:
+
+### Common Issues & Troubleshooting
+*   **"Install Unknown Apps" Permission:** The hiding process often fails if the Magisk app does not have the "Install unknown apps" permission granted[3]. If the process seems to stall or do nothing after you grant permission, ensure this setting is correctly applied in your Android system settings[4].
+*   **Stub Download Failures:** Magisk often attempts to download a "stub" APK (a small placeholder app) from an online repository to complete the hiding process[5][6]. If your "Update Channel" is set to a version that doesn't match the stub or if there are network issues, the process may fail[5][6].
+*   **Legacy/Version Mismatches:** In some older versions of Magisk, the app attempts to pull the latest stub from a JSON file that may no longer be compatible[6]. This is why the process sometimes succeeds on newer versions but fails on older, legacy builds[6].
+*   **Stuck/Broken State:** If the app freezes or fails midway, you may be left with a "half-installed" state where the app icon remains but is non-functional[3][2]. Users have reported that in such cases, it may be necessary to uninstall the residual stub app and attempt to reinstall or restore Magisk[1][2].
+
+### Reported GitHub Issues
+If you are experiencing a specific error, you can search for your device or version-specific symptoms on the [Magisk GitHub Issues page](https://github.com/topjohnwu/Magisk/issues). Common threads include:
+*   **[Issue #7584](https://github.com/topjohnwu/Magisk/issues/7584):** Discussions regarding Android 14 compatibility[4].
+*   **[Issue #5382](https://github.com/topjohnwu/Magisk/issues/5382):** Troubleshooting for legacy builds where stub downloads fail[6].
+*   **[Issue #9567](https://github.com/topjohnwu/Magisk/issues/9567):** Reports of the device freezing during the repackaging process[2].
+
+**Recommendation:** Before attempting to hide the app, ensure your Magisk version is up to date and that you have granted all necessary system permissions. If it fails, check your "Update Channel" settings and ensure you have a stable internet connection for the stub download[5][6].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjYjx6TtlX2COIwh_1mbkDygRxU3mVY-trrBTCjEpw_WmpxyXjLX5Opo57Q4VhCWJkhbFdbnOXsguRYzoziepv0JFcIvab4m7Amh16cl0VxrxJSGS0oTjzQECenZj8yBEtZJB5_A==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX0DdIduRvZMt9leNXIahq9T6V2QYIbOKU4HjniwHWPqEL0MyjRjPdeQNhPeXqvLU2Uf0GLS9MCPlXX1qbyxyRrKIVXYOhD8-O40wa0i8yMvJM2x1tWifq7jfQtXcYzQfJboQZBg==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0YL6jHubYSWNkZLbhGkpIqvTEV00_70qPKf_KYc9aDq4L3Jqmrd5oSWxSJpVnevBBSucIODj0mlyR-aEWEhEsyuM6txdML30CSVlh-AiIfdaup6hJOLR2jkR0t7T-05VS6oSBHQ==)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELIvpgE2u2wuJVhQVMVhLIp2LbOgKXQJbiZ6cBUdua2jmsTBD-ew8AVwCfvRKXTm8YM7zD-Nq--OI18istHkeYsbvc_yD-hj5qWFeOTo2FL-_P3filFVhEBiLr71spOMBAkdZxuQ==)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9ifZm_tbBxYzsUzTfa75TA-u_mc153Q9csKheCNuTJr452bTgC0qv2ehtV2MoQEsjA9LfR8ccs3bFjsE7qgcEo4BXUQGV77JeIgdhwloNrKbSVgRO571PFJcKpCta_ynO-buFBA==)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEatj_a1-sfNtGJ4b-8C0F973O_VWXqVa3AtEvM0TBsGClx1GTbVAVyweP8qbB3nfay-oLLZz20osEIXVpQoSsYym3kr3QGZE4u0rSOJoRAwDXtySxfOxpACWt3h-OSOgY4oE2pIQ==)

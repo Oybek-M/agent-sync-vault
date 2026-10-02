@@ -1,0 +1,47 @@
+
+The command exited with code 0.
+Output:
+  bash arg: -p
+  bash arg: air.com.ssdsoftwaresolutions.clickuz
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, air.com.ssdsoftwaresolutions.clickuz, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "air.com.ssdsoftwaresolutions.clickuz"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="air.com.ssdsoftwaresolutions.clickuz"
+data="android.intent.category.LAUNCHER"
+Events injected: 1
+## Network stats: elapsed time=63ms (0ms mobile, 0ms wifi, 63ms not connected)
+
+09-27 14:14:13.575  5937  6078 D OverlayManager: reconcileSettingsForPackage 
+pkgName=air.com.ssdsoftwaresolutions.clickuz userId=0
+09-27 14:14:13.575  5937  6078 I OverlayManager: updateOverlaysForTarget() called with: targetPackage = 
+[air.com.ssdsoftwaresolutions.clickuz], userId = [0], flags = [0], skipLocaleOverlays = [true]
+09-27 14:14:13.576  5937  5937 D DualDARComnService: reConnectAgentsByPkgName:: package: 
+air.com.ssdsoftwaresolutions.clickuz
+09-27 14:14:13.578  5937  5962 D CompanionDeviceManagerService: onPackageModified(packageName = 
+air.com.ssdsoftwaresolutions.clickuz)
+09-27 14:14:13.588  4242  4242 I SCS@AiSearch user 0: (PackageBroadcastReceiver) packageName: 
+air.com.ssdsoftwaresolutions.clickuz
+09-27 14:14:13.588  4242  4242 I SCS@AiSearch user 0: (PackageBroadcastReceiver) Packages changed: 
+[air.com.ssdsoftwaresolutions.clickuz]
+09-27 14:14:13.591  6346  6346 D FaceWidgetMetadataParser: updatePackage() air.com.ssdsoftwaresolutions.clickuz false
+09-27 14:14:13.592  6346  6346 D FaceWidgetMetadataParser: removePackage() key = air.com.ssdsoftwaresolutions.clickuz
+09-27 14:14:13.613  6346  6346 D TileLifecycleManager: onReceive: Intent { act=android.intent.action.PACKAGE_CHANGED 
+dat=package:air.com.ssdsoftwaresolutions.clickuz flg=0x45000010 (has extras) }
+09-27 14:14:13.614  6346  6346 D TileLifecycleManager: onReceive: Intent { act=android.intent.action.PACKAGE_CHANGED 
+dat=package:air.com.ssdsoftwaresolutions.clickuz flg=0x45000010 (has extras) }
+09-27 14:14:13.616  6312  6312 D ImsResolver: maybeAddedImsService, packageName: air.com.ssdsoftwaresolutions.clickuz
+09-27 14:14:13.617  6346  6346 D TileLifecycleManager: onReceive: Intent { act=android.intent.action.PACKAGE_CHANGED 
+dat=package:air.com.ssdsoftwaresolutions.clickuz flg=0x45000010 (has extras) }
+09-27 14:14:13.617  6346  6346 D TileLifecycleManager: onReceive: Intent { act=android.intent.action.PACKAGE_CHANGED 
+dat=package:air.com.ssdsoftwaresolutions.clickuz flg=0x45000010 (has extras) }
+09-27 14:14:13.678  8154  8187 I lutions.clicku: Background concurrent copying GC freed 1098865(32MB) AllocSpace 
+objects, 42(53MB) LOS objects, 31% free, 51MB/75MB, paused 288us,163us total 428.228ms
+
+
+

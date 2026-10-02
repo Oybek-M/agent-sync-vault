@@ -1,0 +1,7 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+/sdcard/magisk_now.png: 1 file pulled, 0 skipped. 7.1 MB/s (33881 bytes in 0.005s)
+

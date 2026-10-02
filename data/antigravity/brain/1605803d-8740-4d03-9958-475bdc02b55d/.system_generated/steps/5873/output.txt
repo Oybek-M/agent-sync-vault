@@ -1,0 +1,121 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureMediaTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -824,7 +824,7 @@
+         var mediaConfig = new MediaCaptureConfig
+         {
+             Enabled = true,
+-            PeerIds = new HashSet<string> { "user111" },
++            PeerIds = new HashSet<string> { "111" },
+             MaxBytes = 10485760
+         };
+ 
+@@ -831,34 +831,6 @@
+-
+-        var newMsgJson = JsonSerializer.Serialize(new
+-        {
+-            @type = "updateNewMessage",
+-            message = new
+-            {
+-                id = 1000L,
+-                chat_id = 999L,
+-                date = 1700000000L,
+-                sender_id = new { @type = "messageSenderUser", user_id = 111L },
+-                is_outgoing = false,
+-                content = new
+-                {
+-                    @type = "messagePhoto",
+-                    photo = new
+-                    {
+-                        sizes = new[]
+-                        {
+-                            new
+-                            {
+-                                photo = new { @type = "file", id = 55, size = 1024L }
+-                            }
+-                        }
+-                    }
+-                }
+-            }
+-        });
+-
+-        handler.HandleUpdate(newMsgJson);
+-
+-        var mediaRow = cache.GetCapturedMedia("user111", 1000);
++        handler.HandleUpdate(CreatePhotoUpdate(1000, 111, 1024));
++
++        var mediaRow = cache.GetCapturedMedia("111", 1000);
+         Assert.NotNull(mediaRow);
+         Assert.Equal("pending", mediaRow.Status);
+         Assert.Equal(1024, mediaRow.Size);
+@@ -875,22 +875,22 @@
+         var scope = new AllowAllCaptureScope();
+ 
+         // 1. Break h: Disabled config
+-        var disabledConfig = new MediaCaptureConfig { Enabled = false, PeerIds = new HashSet<string> { "user111" } };
++        var disabledConfig = new MediaCaptureConfig { Enabled = false, PeerIds = new HashSet<string> { "111" } };
+         var handler1 = new CaptureUpdateHandler(cache, scope, mediaConfig: disabledConfig);
+         handler1.HandleUpdate(CreatePhotoUpdate(1001, 111, 1024));
+-        Assert.Null(cache.GetCapturedMedia("user111", 1001));
++        Assert.Null(cache.GetCapturedMedia("111", 1001));
+ 
+         // 2. Break h: Peer not in PeerIds
+-        var peerNotAllowedConfig = new MediaCaptureConfig { Enabled = true, PeerIds = new HashSet<string> { "user222" } };
++        var peerNotAllowedConfig = new MediaCaptureConfig { Enabled = true, PeerIds = new HashSet<string> { "222" } };
+         var handler2 = new CaptureUpdateHandler(cache, scope, mediaConfig: peerNotAllowedConfig);
+         handler2.HandleUpdate(CreatePhotoUpdate(1002, 111, 1024));
+-        Assert.Null(cache.GetCapturedMedia("user111", 1002));
++        Assert.Null(cache.GetCapturedMedia("111", 1002));
+ 
+         // 3. Oversized media
+-        var enabledConfig = new MediaCaptureConfig { Enabled = true, PeerIds = new HashSet<string> { "user111" }, MaxBytes = 500 };
++        var enabledConfig = new MediaCaptureConfig { Enabled = true, PeerIds = new HashSet<string> { "111" }, MaxBytes = 500 };
+         var handler3 = new CaptureUpdateHandler(cache, scope, mediaConfig: enabledConfig);
+         handler3.HandleUpdate(CreatePhotoUpdate(1003, 111, 1024)); // 1024 > 500
+-        Assert.Null(cache.GetCapturedMedia("user111", 1003));
++        Assert.Null(cache.GetCapturedMedia("111", 1003));
+ 
+         // 4. Non-allowed content type (messageText)
+         var textUpdate = JsonSerializer.Serialize(new
+@@ -897,8 +897,8 @@
+             @type = "updateNewMessage",
+             message = new
+             {
+-                id = 1004L,
+-                chat_id = 999L,
++                id = 1004L << 20,
++                chat_id = 111L,
+                 date = 1700000000L,
+                 sender_id = new { @type = "messageSenderUser", user_id = 111L },
+                 is_outgoing = false,
+@@ -909,10 +909,10 @@
+             }
+         });
+         handler3.HandleUpdate(textUpdate);
+-        Assert.Null(cache.GetCapturedMedia("user111", 1004));
+-    }
+-
+-    private static string CreatePhotoUpdate(long msgId, long userId, long size)
++        Assert.Null(cache.GetCapturedMedia("111", 1004));
++    }
++
++    private static string CreatePhotoUpdate(long msgId, long chatId, long size)
+     {
+         return JsonSerializer.Serialize(new
+         {
+@@ -919,9 +919,9 @@
+             message = new
+             {
+-                id = msgId,
+-                chat_id = 999L,
+-                date = 1700000000L,
+-                sender_id = new { @type = "messageSenderUser", user_id = userId },
++                id = msgId << 20,
++                chat_id = chatId,
++                date = 1700000000L,
++                sender_id = new { @type = "messageSenderUser", user_id = chatId },
+                 is_outgoing = false,
+                 content = new
+                 {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

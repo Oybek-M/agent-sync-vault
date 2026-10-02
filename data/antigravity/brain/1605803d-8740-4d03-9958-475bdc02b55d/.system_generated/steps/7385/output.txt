@@ -1,0 +1,18 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\PROGRESS.md. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1551,6 +1551,12 @@
+     - **Ochiq qolganlar**: TDLib'ning o'z xabar bazasi (`use_message_database = true`) faqat o'lchanadi, chegaralanmaydi; byudjet to'lganda eski media siqib chiqarilmaydi (yuklash to'xtaydi); ombor yo'li o'zgartirilsa eski papkadagi fayllar "ombordan tashqarida" bo'lib qoladi va hech qachon o'chirilmaydi (qo'lda tozalanadi); disk himoyasi har tekshiruvda bitta faylgacha (≤ `MaxBytes`) oshib ketishga yo'l qo'yadi, TDLib'ning o'z nusxasi esa `optimizeStorage` gacha diskda turadi; `optimizeStorage` yuklanayotgan faylga tegishi mumkinmi — TDLib hujjatida yo'q (himoya: `immunity_delay ≥ 2 × DownloadTimeoutSeconds`).
+     - Delegate 42 test yozgan (jami 461); tekshiruv — §1 "Plan 05 Task 9a tekshiruvi" (7 nuqson, 7 test bo'shlig'i, jami 493).
+ 
++41. **Capture health hisoboti backend'ga (Plan 05 Task 9b, bu commit)** —
++    - **Server endpointlari**: `POST /api/v1/devices/health` (device roli, caller ID tokendan, server `DateTime.UtcNow`, 4096 bayt oqimli chegara, raqamlar 0..2^53-1, 204 NoContent, audit yo'q) va `GET /api/v1/devices/health` (admin roli, `device_health` dagi qatorlar, `health.stale_after_seconds = 1800` asosida `stale` hisoblash, qurilma nomi bo'yicha tartiblangan, audit yo'q).
++    - **Ma'lumotlar bazasi**: `device_health` jadvali (`DeviceHealthEntity`), `device_id` PK/FK (`devices.device_id` CASCADE). EF Core migratsiyasi: `20261002023636_AddDeviceHealth`.
++    - **Capture mijozi va integratsiya**: `ICaptureHealthReporter` va `NullCaptureHealthReporter` (`AddCaptureHandlers`), `CaptureHealthReporter` (`AddCaptureSyncClient` orqali ulanadi). `CaptureSyncHttpClient.PostHealthAsync` (faqat 8 ta ruxsat etilgan maydon). `CaptureSyncRunner.ReportHealthAsync` (sync yoqilganda ishlaydi, 401 da bitta token majburiy yangilash va 1 marta qayta urinish, istisnolardan faqat turi loglanadi, siklni buzmaydi, bekor qilish uzatiladi). `StorageMaintenance` 6-qadam integratsiyasi.
++    - **Testlar va buzishlar**: 21 ta yangi test (`DeviceHealthEndpointsTests` 15 ta, `CaptureHealthReportingTests` 6 ta), jami testlar 514/514. 12 ta ataylab buzish (a–l) mustaqil tasdiqlandi. Tekshiruv kutilmoqda.
++
+ ---
+ 
+ ## 9. Protokol o'zgarishlari (tdesktop repo'sida)
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,8 @@
+
+The command exited with code 0.
+Output:
+Updated POLICIES:
+(2000, 'com.android.shell', 2, 0, 1, 1)
+(10317, 'com.hamkorbank.mobile', 1, 0, 1, 1)
+(10474, 'com.termux', 2, 0, 1, 1)
+

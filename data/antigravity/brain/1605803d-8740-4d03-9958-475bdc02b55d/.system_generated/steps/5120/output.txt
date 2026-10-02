@@ -1,0 +1,34 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureInvisibilityTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -199,20 +199,20 @@
+         var auth = new TdAuthenticator(client, config, prompt, isInteractive: true);
+ 
+         // 1. setTdlibParameters
+-        var r1 = await auth.HandleUpdateAsync(new JsonObject { ["@type"] = "updateAuthorizationState", ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateWaitTdlibParameters" } }.ToJsonString());
+-        Assert.True(r1);
++        var r1 = await auth.ProcessAuthorizationStateAsync(new JsonObject { ["@type"] = "updateAuthorizationState", ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateWaitTdlibParameters" } }.ToJsonString());
++        Assert.NotNull(r1);
+ 
+         // 2. setAuthenticationPhoneNumber
+-        var r2 = await auth.HandleUpdateAsync(new JsonObject { ["@type"] = "updateAuthorizationState", ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateWaitPhoneNumber" } }.ToJsonString());
+-        Assert.True(r2);
++        var r2 = await auth.ProcessAuthorizationStateAsync(new JsonObject { ["@type"] = "updateAuthorizationState", ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateWaitPhoneNumber" } }.ToJsonString());
++        Assert.NotNull(r2);
+ 
+         // 3. checkAuthenticationCode
+-        var r3 = await auth.HandleUpdateAsync(new JsonObject { ["@type"] = "updateAuthorizationState", ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateWaitCode" } }.ToJsonString());
+-        Assert.True(r3);
++        var r3 = await auth.ProcessAuthorizationStateAsync(new JsonObject { ["@type"] = "updateAuthorizationState", ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateWaitCode" } }.ToJsonString());
++        Assert.NotNull(r3);
+ 
+         // 4. checkAuthenticationPassword
+-        var r4 = await auth.HandleUpdateAsync(new JsonObject { ["@type"] = "updateAuthorizationState", ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateWaitPassword" } }.ToJsonString());
+-        Assert.True(r4);
++        var r4 = await auth.ProcessAuthorizationStateAsync(new JsonObject { ["@type"] = "updateAuthorizationState", ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateWaitPassword" } }.ToJsonString());
++        Assert.NotNull(r4);
+ 
+         // 5 & 6. getMe and getMessage via CaptureUpdateHandler
+         var cache = new MessageCache(Path.Combine(tempDir, "cache.db"));
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,11 @@
+
+The command exited with code 0.
+Output:
+
+FriendlyName                             InstanceId                                   Status
+------------                             ----------                                   ------
+SAMSUNG Mobile USB Modem #3              USB\VID_04E8&PID_685D&MODEM\7&6BCC2F5&0&0000 OK    
+SAMSUNG Mobile USB CDC Composite Device  USB\VID_04E8&PID_685D\6&5280D8E&0&1          OK    
+
+
+

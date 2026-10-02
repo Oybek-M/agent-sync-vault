@@ -1,0 +1,100 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Capture\MessageCache.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -125,6 +125,7 @@
+                     local_path TEXT,
+                     sha256 TEXT,
+                     size INTEGER,
++                    created_at INTEGER NOT NULL,
+                     PRIMARY KEY (peer_id, msg_id)
+                 );
+                 CREATE INDEX IF NOT EXISTS idx_captured_media_status_next ON captured_media (status, next_attempt_at);
+@@ -136,7 +136,7 @@
+             if (version == 0)
+             {
+                 using var setVersionCmd = conn.CreateCommand();
+-                setVersionCmd.CommandText = "PRAGMA user_version = 4;";
++                setVersionCmd.CommandText = "PRAGMA user_version = 5;";
+                 setVersionCmd.ExecuteNonQuery();
+             }
+             else
+@@ -199,6 +199,7 @@
+                             local_path TEXT,
+                             sha256 TEXT,
+                             size INTEGER,
++                            created_at INTEGER NOT NULL,
+                             PRIMARY KEY (peer_id, msg_id)
+                         );
+                         CREATE INDEX IF NOT EXISTS idx_captured_media_status_next ON captured_media (status, next_attempt_at);
+@@ -207,6 +207,56 @@
+                     upgradeTx3.Commit();
+                     version = 4;
+                 }
++
++                if (version == 4)
++                {
++                    using var upgradeTx4 = conn.BeginTransaction();
++                    using var upgradeCmd4 = conn.CreateCommand();
++                    upgradeCmd4.Transaction = upgradeTx4;
++
++                    long now = _timeProvider.GetUtcNow().ToUnixTimeSeconds();
++
++                    // Tuzoq: Initialize CREATE TABLE IF NOT EXISTS ni versiya
++                    // qadamlaridan oldin yurgizadi, shuning uchun v1-v3 bazalar
++                    // yangi ta'rifni allaqachon olgan bo'lishi mumkin.
++                    // Faqat created_at ustuni yo'q bo'lsa ALTER TABLE qilinadi.
++                    bool hasCreatedAt = false;
++                    using (var infoCmd = conn.CreateCommand())
++                    {
++                        infoCmd.Transaction = upgradeTx4;
++                        infoCmd.CommandText = "PRAGMA table_info(captured_media);";
++                        using var reader = infoCmd.ExecuteReader();
++                        while (reader.Read())
++                        {
++                            var colName = reader.GetString(1);
++                            if (string.Equals(colName, "created_at", StringComparison.OrdinalIgnoreCase))
++                            {
++                                hasCreatedAt = true;
++                                break;
++                            }
++                        }
++                    }
++
++                    if (!hasCreatedAt)
++                    {
++                        upgradeCmd4.CommandText = $@"
++                            ALTER TABLE captured_media ADD COLUMN created_at INTEGER NOT NULL DEFAULT {now};
++                            PRAGMA user_version = 5;
++                        ";
++                        upgradeCmd4.ExecuteNonQuery();
++                    }
++                    else
++                    {
++                        upgradeCmd4.CommandText = $@"
++                            UPDATE captured_media SET created_at = {now} WHERE created_at = 0;
++                            PRAGMA user_version = 5;
++                        ";
++                        upgradeCmd4.ExecuteNonQuery();
++                    }
++
++                    upgradeTx4.Commit();
++                    version = 5;
++                }
+             }
+ 
+             // Yangi ustunga bog'liq indeks migratsiyadan KEYIN.
+@@ -214,6 +214,12 @@
+                 retryIdxCmd.CommandText = "CREATE INDEX IF NOT EXISTS idx_capture_outbox_retry ON capture_outbox (next_retry_at);";
+                 retryIdxCmd.ExecuteNonQuery();
+             }
++
++            using (var mediaCreatedIdxCmd = conn.CreateCommand())
++            {
++                mediaCreatedIdxCmd.CommandText = "CREATE INDEX IF NOT EXISTS idx_captured_media_created_at ON captured_media (created_at);";
++                mediaCreatedIdxCmd.ExecuteNonQuery();
++            }
+         }
+         catch (SqliteException ex)
+         {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

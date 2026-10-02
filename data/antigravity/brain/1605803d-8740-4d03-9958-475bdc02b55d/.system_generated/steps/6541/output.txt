@@ -1,0 +1,30 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -1326,7 +1326,14 @@
+                 lock (timeline) timeline.Add("send:" + type);
+ 
+                 if (type == "setTdlibParameters")
+-                    return new JsonObject { ["@type"] = "ok", ["@extra"] = extra }.ToJsonString();
++                {
++                    transport.IncomingQueue.Enqueue(new JsonObject
++                    {
++                        ["@type"] = "updateAuthorizationState",
++                        ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateReady" }
++                    }.ToJsonString());
++                    return new JsonObject { ["@type"] = "ok", ["@extra"] = extra }.ToJsonString();
++                }
+                 if (type == "setOption")
+                     return new JsonObject { ["@type"] = "ok", ["@extra"] = extra }.ToJsonString();
+                 if (type == "getOption")
+@@ -1364,7 +1364,7 @@
+         transport.IncomingQueue.Enqueue(new JsonObject
+         {
+             ["@type"] = "updateAuthorizationState",
+-            ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateReady" }
++            ["authorization_state"] = new JsonObject { ["@type"] = "authorizationStateWaitTdlibParameters" }
+         }.ToJsonString());
+ 
+         using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(3));
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

@@ -1,0 +1,18 @@
+Task: 1605803d-8740-4d03-9958-475bdc02b55d/task-5000
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\1605803d-8740-4d03-9958-475bdc02b55d\.system_generated\tasks\task-5000.log
+Log output:
+<truncated 180 lines>
+get, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+[xUnit.net 00:00:02.37]     CustomSync.Tests.CaptureSyncTests.Test05_Outbox_row_to_sync_record_matches_vectors [FAIL]
+  Failed CustomSync.Tests.CaptureSyncTests.Test05_Outbox_row_to_sync_record_matches_vectors [3 ms]
+  Error Message:
+   System.InvalidOperationException : Operation is not valid due to the current state of the object.
+  Stack Trace:
+     at System.Text.Json.JsonElement.GetRawText()
+   at CustomSync.Tests.CaptureSyncTests.Test05_Outbox_row_to_sync_record_matches_vectors() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureSyncTests.cs:line 211
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Last progress: 2s ago

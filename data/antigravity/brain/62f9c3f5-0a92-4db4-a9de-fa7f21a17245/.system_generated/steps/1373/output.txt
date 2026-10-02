@@ -1,0 +1,8 @@
+
+The command exited with code 1.
+Output:
+  File "<string>", line 5
+    for row in cur.execute(" SELECT type name sql FROM sqlite_master\):
+                           ^
+SyntaxError: unterminated string literal (detected at line 5)
+

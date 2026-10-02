@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+
+Name                                           Size(MB)
+----                                           --------
+Telegram Desktop                               13294.92
+Odin_Fix_Note10                                  142.09
+3uTools                                           16.34
+38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App     15.9
+Odin3_v3.14.4                                     10.43
+magisk_24_files                                    3.61
+AnyTrans                                           2.43
+Phone Link                                         1.36
+Telegram_AntiDelete                                   0
+
+
+

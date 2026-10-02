@@ -1,0 +1,27 @@
+
+The command exited with code 0.
+Output:
+On branch Oybek
+Your branch is up to date with 'origin/Oybek'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   PROGRESS.md
+	modified:   src/CustomSync.Api/Endpoints/DeviceEndpoints.cs
+	modified:   src/CustomSync.Capture/Capture/CaptureHandlerRegistration.cs
+	new file:   src/CustomSync.Capture/Maintenance/ICaptureHealthReporter.cs
+	modified:   src/CustomSync.Capture/Maintenance/StorageMaintenance.cs
+	new file:   src/CustomSync.Capture/Sync/CaptureHealthReporter.cs
+	modified:   src/CustomSync.Capture/Sync/CaptureSyncHttpClient.cs
+	modified:   src/CustomSync.Capture/Sync/CaptureSyncRegistration.cs
+	modified:   src/CustomSync.Capture/Sync/CaptureSyncRunner.cs
+	new file:   src/CustomSync.Data/Entities/DeviceHealthEntity.cs
+	new file:   src/CustomSync.Data/Migrations/20261002023636_AddDeviceHealth.Designer.cs
+	new file:   src/CustomSync.Data/Migrations/20261002023636_AddDeviceHealth.cs
+	modified:   src/CustomSync.Data/Migrations/SyncDbContextModelSnapshot.cs
+	modified:   src/CustomSync.Data/SyncDbContext.cs
+	modified:   src/CustomSync.Services/SettingsService.cs
+	new file:   tests/CustomSync.Tests/CaptureHealthReportingTests.cs
+	new file:   tests/CustomSync.Tests/DeviceHealthEndpointsTests.cs
+
+

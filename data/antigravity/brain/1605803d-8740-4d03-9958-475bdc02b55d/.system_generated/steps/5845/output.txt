@@ -1,0 +1,9 @@
+
+The command exited with code 0.
+Output:
+
+src\CustomSync.Capture\Capture\MessageCache.cs:864:    public virtual IReadOnlyList<OutboxRow> 
+GetEligibleOutboxRows(int limit, long now)
+
+
+

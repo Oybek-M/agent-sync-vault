@@ -1,0 +1,19 @@
+The search for "site:github.com/topjohnwu/Magisk/tree/v24.3 "stub"" returned the following summary:
+In Magisk, the **"stub"** refers to a lightweight version of the Magisk app[1]. It is primarily used for **hiding the Magisk app** by leveraging advanced techniques (stub APK loading)[2].
+
+Key details regarding the stub in Magisk v24.3 and general architecture include:
+
+*   **Functionality:** When you hide the Magisk app, it replaces itself with a stub APK[3]. This stub serves as a placeholder that, when launched, can bootstrap or load the full Magisk app[1].
+*   **Source Code Location:** In the Magisk repository (including v24.3), resources and code related to the stub are organized within the app structure[4][5]:
+    *   **Resources:** Default string resources for the stub APK are located in `app/stub-res/src/main/res/values/strings.xml`[4][6].
+*   **Usage:** Users often encounter the stub during the installation process or when the app is in a hidden state[1]. If a user wipes their data, they may see the stub Magisk app upon reboot and use it to bootstrap the complete app[1].
+*   **Development:** When building Magisk from source, there are specific run configurations for the stub[7]. It is a distinct module within the project designed to handle the app's repackaging and stealth capabilities[4][2].
+
+Sources:
+[1] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2cElIs6wLrBC3TykKj6MnS2uBUIBlV6YSeDiSrdZh1gAPbf8J_5y44UE7quNPY17eaSya-FZHV3LTUQob9e7vRAoHEBla8MkekdwZBzDV9mmZaX6-Q-tCd2-RoiJnn8Y_pjtVMQ==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrHlX2NbAV27JJZGSfpkpnxTkY_W43If6SAW_snVYxvZOTnfaj7d_SIMFfLGmL3tF7x1Wi3Z9XYLh49nrk-5odurd0xCse-3O1UxYbguGFMxKnLukpiO1zKHnJJW_sds-Tldm44WYCAxEXOexcDzVlvec9sfA=)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFabKndQv-wiS8pQBmVAheJMoz9eoY920mvmPr_Bf4lcFwoqpxHRCEvILLA5uyUqcQZjk7V4IYlooK8w08GONg1laY-G5OlRbRSLOj8e-ymjxi4i6KpJ6LQ6rKNl50uPiGRwDJqKw==)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvCrNNC9yhqDpKhZ21acvU5I295V-Uy0NmJs49yeDSsQfEE5_vy7I7rvdt08o5p0IS7sUieK3w5_kbqhtufoghVOouDXbjl_CDjnLMdnTIMh_0uZKftojYUA==)
+[5] [apkmirror.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIBTnrzV0VC1uCH0J4EKh8RX3OItM9q6bfsMTHxan7AFWWYSkWD8qgkraq15bTmlKUOYUw7MbKL8i7RcEo_Sr5iSTHAfGZVcA7Y7oreQhMvBgPySbv6yztG59LVmh5slFkTAPmneY8Ui-V86F18wE4Z3RZ3pfLiQh4QCTo81nwCP53JxEZAtjCp4o79krSQwtW4kLKMt4fD2g3pxaAdT35x9Eh5k0nPPsiTw==)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkKq6wRITipfehING9BO7h32snzKsHs6Sba0PpszVzFvZUK3zmYfAPxihJUKJZLx9htsS3Vg7I2KXVAvfSPgGlCycJz2Ji0BkSrbUbsPs7yiixnN4YUm_IssbMFNaZY5veXbSmxZT8UymS0lAzNQZQwwIjlQLAjQ==)
+[7] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0R2EHA2pJnm6QaW82L1TY603x-5Q5IPz0JVVJySDmCCwXEVPnDvX9p9jFrvQWlTFdZ0bJvxrOS9WgOJtkfM-4GAn7mC90ziRyEKQ_-cUEfNHR2IOJd3X69U7eGlqAAECoeQ-txZLMMl4n-SIk_0rwrhttonr6qirVdILyYt7D21afMNPrDOx7By-b4WQ-jF7h156W4r4=)

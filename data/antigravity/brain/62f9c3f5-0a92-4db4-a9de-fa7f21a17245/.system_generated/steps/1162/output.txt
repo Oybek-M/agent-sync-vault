@@ -1,0 +1,20 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                                                                                          Size(
+                                                                                                                    MB)
+--------                                                                                                          -----
+C:\Users\Oybek\Pictures\customizationMainFolder\medias\files\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part1.rar    3072
+C:\Users\Oybek\Pictures\customizationMainFolder\medias\files\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part2.rar   ...97
+C:\Users\Oybek\Pictures\customizationMainFolder\medias\files\Special.part2.rar                                      585
+C:\Users\Oybek\Pictures\customizationMainFolder\db\actioned_messages.db.pre-account-merge-20260911-181903.bak     59.81
+C:\Users\Oybek\Pictures\customizationMainFolder\db\actioned_messages.db.premigrate-v15-manual-20260905-161948.bak 59.81
+C:\Users\Oybek\Pictures\customizationMainFolder\db\actioned_messages.db.manual-20260828-171341.bak                59.81
+C:\Users\Oybek\Pictures\customizationMainFolder\db\actioned_messages.db.photo-cleanup-20260902-102556.bak         59.81
+C:\Users\Oybek\Pictures\customizationMainFolder\db\actioned_messages.db.premigrate-v14-20260907-145414.bak        59.81
+C:\Users\Oybek\Pictures\customizationMainFolder\db\actioned_messages.db.premigrate-v11-20260830-144322.bak        59.81
+C:\Users\Oybek\Pictures\customizationMainFolder\db\actioned_messages.db.premigrate-v12-20260901-014516.bak        59.81
+
+
+

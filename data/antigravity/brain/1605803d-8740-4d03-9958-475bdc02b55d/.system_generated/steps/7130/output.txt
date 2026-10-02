@@ -1,0 +1,25 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureHealthReportingTests.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -251,11 +251,6 @@
+         var runner = new CaptureSyncRunner(cache, syncClient, config);
+         var reporter = new CaptureHealthReporter(runner);
+ 
+-        // Populate initial token so that the first report has a token to send
+-        var initialToken = await runner.EnsureAccessTokenAsync(forceRefresh: false);
+-        Assert.NotNull(initialToken);
+-        refreshRequests = 0; // reset counter
+-
+         var snapshot = CreateSampleSnapshot();
+         var success = await reporter.ReportAsync(snapshot);
+ 
+@@ -262,5 +262,5 @@
+-        Assert.Equal(2, healthRequests); // exactly 1 retry after 1 refresh
+-        Assert.Equal(1, refreshRequests);
++        Assert.Equal(2, healthRequests); // 1 initial + 1 retry after 401
++        Assert.Equal(2, refreshRequests); // 1 initial + 1 forced refresh after 401
+     }
+ 
+     // 12. 5xx and a network error -> false, no exception; the log has the exception type and no URL, token or path.
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

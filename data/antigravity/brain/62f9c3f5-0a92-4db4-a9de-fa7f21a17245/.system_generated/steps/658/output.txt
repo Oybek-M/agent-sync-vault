@@ -1,0 +1,19 @@
+Task: 62f9c3f5-0a92-4db4-a9de-fa7f21a17245/task-656
+Status: RUNNING
+Log: C:\Users\Oybek\.gemini\antigravity\brain\62f9c3f5-0a92-4db4-a9de-fa7f21a17245\.system_generated\tasks\task-656.log
+Log output:
+<truncated 164 lines>
+933 14933 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Binder.execTransactInternal(Binder.java:1215)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 	at android.os.Binder.execTransact(Binder.java:1179)
+09-26 02:29:07.202 14933 14933 E DMASA[D]: 
+09-26 02:29:07.204 14933 14957 W DMASA[D]: [UncaughtExceptionHandler]Need more time to collect FC
+09-26 02:29:07.205 14933 14957 I Process : Sending signal. PID: 14933 SIG: 9
+09-26 02:29:07.228  5937 10202 I ActivityManager: Process com.sec.android.diagmonagent (pid 14933) has died: pers PER 
+(534,5559)
+09-26 02:29:07.228  5470  5470 I Zygote  : Process 14933 exited due to signal 9 (Killed)
+09-26 02:29:07.229  5937  5983 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 14933 in 0ms
+09-26 02:29:07.230  5937 10202 W ActivityManager: Re-adding persistent process ProcessRecord{554e603 
+14933:com.sec.android.diagmonagent/1000}
+
+Last progress: 0s ago

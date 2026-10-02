@@ -1,0 +1,13 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureSyncRunner.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -300,6 +300,7 @@
+ 
+             validRecords.Add(record);
+             rowMap[record.RecordId] = row;
++            recordMap[record.RecordId] = record;
+         }
+ 
+         if (validRecords.Count == 0)
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

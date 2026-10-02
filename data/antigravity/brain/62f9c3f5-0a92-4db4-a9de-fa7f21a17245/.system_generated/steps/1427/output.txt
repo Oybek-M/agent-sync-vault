@@ -1,0 +1,13 @@
+
+The command exited with code 1.
+Output:
+PATH=/debug_ramdisk : The term 'PATH=/debug_ramdisk' is not recognized as the name of a cmdlet, function, script file, 
+or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and 
+try again.
+At line:1 char:30
++ adb shell "su -c 'sed -i \"s|PATH=/debug_ramdisk|PATH=/data/data/com. ...
++                              ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (PATH=/debug_ramdisk:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

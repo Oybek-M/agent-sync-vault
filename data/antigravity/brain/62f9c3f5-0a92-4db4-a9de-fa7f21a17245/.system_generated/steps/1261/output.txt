@@ -1,0 +1,12 @@
+
+The command exited with code 0.
+Output:
+UI hierchary dumped to: /data/local/tmp/hamkor_ui.xml
+/data/local/tmp/hamkor_ui.xml: 1 file pulled, 0 skipped. 8.6 MB/s (18127 bytes in 0.002s)
+text="2"
+text=":"
+text="09"
+text="Sun, September 27"
+text="80%"
+text="2 h 8 m until full"
+

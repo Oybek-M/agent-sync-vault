@@ -1,0 +1,53 @@
+
+The command exited with code 1.
+Output:
+Test run for C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\bin\Debug\net8.0\CustomSync.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:03.69]     CustomSync.Tests.CaptureStorageMaintenanceTests.Test24_Worker_ordering_on_shared_timeline [FAIL]
+  Failed CustomSync.Tests.CaptureStorageMaintenanceTests.Test24_Worker_ordering_on_shared_timeline [3 s]
+  Error Message:
+   setTdlibParameters was not sent.
+  Stack Trace:
+     at CustomSync.Tests.CaptureStorageMaintenanceTests.Test24_Worker_ordering_on_shared_timeline() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs:line 1378
+--- End of stack trace from previous location ---
+[xUnit.net 00:02:33.74]     CustomSync.Tests.CaptureStorageMaintenanceTests.Test13_Retention_and_sweep_run_when_media_disabled [FAIL]
+  Failed CustomSync.Tests.CaptureStorageMaintenanceTests.Test13_Retention_and_sweep_run_when_media_disabled [2 m 30 s]
+  Error Message:
+   Assert.False() Failure
+Expected: False
+Actual:   True
+  Stack Trace:
+     at CustomSync.Tests.CaptureStorageMaintenanceTests.Test13_Retention_and_sweep_run_when_media_disabled() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs:line 710
+--- End of stack trace from previous location ---
+[xUnit.net 00:02:35.66]     CustomSync.Tests.CaptureStorageMaintenanceTests.Test24_Worker_when_invisibility_fails_maintenance_is_not_started [FAIL]
+[xUnit.net 00:02:35.96]     CustomSync.Tests.CaptureStorageMaintenanceTests.Test20_Maintenance_step_isolation [FAIL]
+  Failed CustomSync.Tests.CaptureStorageMaintenanceTests.Test24_Worker_when_invisibility_fails_maintenance_is_not_started [1 s]
+  Error Message:
+   Assert.True() Failure
+Expected: True
+Actual:   False
+  Stack Trace:
+     at CustomSync.Tests.CaptureStorageMaintenanceTests.Test24_Worker_when_invisibility_fails_maintenance_is_not_started() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs:line 1469
+--- End of stack trace from previous location ---
+  Failed CustomSync.Tests.CaptureStorageMaintenanceTests.Test20_Maintenance_step_isolation [132 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 100
+Actual:   null
+  Stack Trace:
+     at CustomSync.Tests.CaptureStorageMaintenanceTests.Test20_Maintenance_step_isolation() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs:line 1114
+--- End of stack trace from previous location ---
+[xUnit.net 00:02:36.01]     CustomSync.Tests.CaptureStorageMaintenanceTests.Test19_Maintenance_sends_optimizeStorage_with_configured_values [FAIL]
+  Failed CustomSync.Tests.CaptureStorageMaintenanceTests.Test19_Maintenance_sends_optimizeStorage_with_configured_values [21 ms]
+  Error Message:
+   CustomSync.Capture.Tdlib.TdRequestNotAllowedException : TDLib request is missing '@type'.
+  Stack Trace:
+     at CustomSync.Capture.Tdlib.TdRequestPolicy.ValidateAndNormalize(String requestJson, ILogger logger) in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Tdlib\TdRequestPolicy.cs:line 130
+   at CustomSync.Tests.CaptureStorageMaintenanceTests.Test19_Maintenance_sends_optimizeStorage_with_configured_values() in C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\tests\CustomSync.Tests\CaptureStorageMaintenanceTests.cs:line 1021
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     5, Passed:    36, Skipped:     0, Total:    41, Duration: 2 m 35 s - CustomSync.Tests.dll (net8.0)
+

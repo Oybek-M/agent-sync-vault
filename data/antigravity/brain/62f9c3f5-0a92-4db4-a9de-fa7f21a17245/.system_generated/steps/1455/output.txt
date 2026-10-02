@@ -1,0 +1,18 @@
+
+The command exited with code 0.
+Output:
+
+
+    Directory: C:\Users\Oybek\Desktop\termux_in_note10+
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----           9/27/26  10:32 PM         405955 Screenshot_20260927-223133_Termux.jpg                                
+-a----           9/27/26  10:34 PM         517515 Screenshot_20260927-223251_Termux.jpg                                
+-a----           9/27/26  10:36 PM         518733 Screenshot_20260927-223255_One UI Home.jpg                           
+-a----           9/27/26  10:34 PM         605075 Screenshot_20260927-223324_Termux.jpg                                
+-a----           9/27/26  10:34 PM         427305 Screenshot_20260927-223328_One UI Home.jpg                           
+
+
+

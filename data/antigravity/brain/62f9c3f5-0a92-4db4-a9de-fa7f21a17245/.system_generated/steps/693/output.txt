@@ -1,0 +1,16 @@
+The search for "site:github.com/topjohnwu/Magisk/issues/5382" returned the following summary:
+GitHub Issue #5382 in the `topjohnwu/Magisk` repository is titled **"Hide the Magisk app function fails in legacy builds"**[1][2].
+
+### Summary of the Issue
+*   **Problem:** Users remaining on older versions of Magisk (such as v23.0) reported that the "Hide the Magisk app" function began failing after the release of later 24.x versions[3][4].
+*   **Cause:** The issue stemmed from the way the Magisk app's update/download mechanism functioned[5][3]. The system would consistently point to the latest available stub (the hidden app component) for download, which often became incompatible with older versions of the Magisk manager[5][3].
+*   **Proposed/Expected Resolution:** It was noted that since version 24.0, Magisk included a "Use the local version of the stub when it cannot be downloaded" feature[6][7]. The suggestion was to ensure the local version of the stub is always used to prevent incompatibility issues in downstream/legacy builds[6][7].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8EnNeZNsgoN8FdWzBTL6KSyyezrekb1gdxdMKzadweka6UMbEZ3F91ZArmnDl3JDOCaTzuBNZX8YpBOkn36Y9PhOt2WSMGH8fb70SykwH1bQwDQQ2O6BclDYp8v_KoPVcBZa_1A==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8EnNeZNsgoN8FdWzBTL6KSyyezrekb1gdxdMKzadweka6UMbEZ3F91ZArmnDl3JDOCaTzuBNZX8YpBOkn36Y9PhOt2WSMGH8fb70SykwH1bQwDQQ2O6BclDYp8v_KoPVcBZa_1A==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8EnNeZNsgoN8FdWzBTL6KSyyezrekb1gdxdMKzadweka6UMbEZ3F91ZArmnDl3JDOCaTzuBNZX8YpBOkn36Y9PhOt2WSMGH8fb70SykwH1bQwDQQ2O6BclDYp8v_KoPVcBZa_1A==)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8EnNeZNsgoN8FdWzBTL6KSyyezrekb1gdxdMKzadweka6UMbEZ3F91ZArmnDl3JDOCaTzuBNZX8YpBOkn36Y9PhOt2WSMGH8fb70SykwH1bQwDQQ2O6BclDYp8v_KoPVcBZa_1A==)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoIgpK7l4FCcDcC3ECBe9OB60pZBK8qkYCE66XTOdl9uewNM_uZ-P8blOXE0EkZ_NH3ClSw-8Rb-34yhkZGhhm4DqkJ8co86H-DKw0uPoqX-LS7Vf8HgVu8WYYRuC7ek2af_F_Yg==)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8EnNeZNsgoN8FdWzBTL6KSyyezrekb1gdxdMKzadweka6UMbEZ3F91ZArmnDl3JDOCaTzuBNZX8YpBOkn36Y9PhOt2WSMGH8fb70SykwH1bQwDQQ2O6BclDYp8v_KoPVcBZa_1A==)
+[7] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8EnNeZNsgoN8FdWzBTL6KSyyezrekb1gdxdMKzadweka6UMbEZ3F91ZArmnDl3JDOCaTzuBNZX8YpBOkn36Y9PhOt2WSMGH8fb70SykwH1bQwDQQ2O6BclDYp8v_KoPVcBZa_1A==)

@@ -1,0 +1,44 @@
+
+The command exited with code 0.
+Output:
+
+  tests\CustomSync.Tests\CaptureMediaTests.cs:451:
+> tests\CustomSync.Tests\CaptureMediaTests.cs:452:    // Test 07: MediaDownloader gets message, calls downloadFile, 
+validates size, hashes, marks downloaded
+  tests\CustomSync.Tests\CaptureMediaTests.cs:453:    [Fact]
+> tests\CustomSync.Tests\CaptureMediaTests.cs:454:    public async Task 
+Test07_MediaDownloader_downloads_file_computes_sha256_and_marks_downloaded()
+  tests\CustomSync.Tests\CaptureMediaTests.cs:455:    {
+  tests\CustomSync.Tests\CaptureMediaTests.cs:456:        var dbPath = CreateTempFile(".db");
+  tests\CustomSync.Tests\CaptureMediaTests.cs:529:        var loggerFactory = LoggerFactory.Create(b => 
+b.AddProvider(loggerProvider).SetMinimumLevel(LogLevel.Trace));
+> tests\CustomSync.Tests\CaptureMediaTests.cs:530:        var downloader = new MediaDownloader(tdClient, cache, 
+config, logger: loggerFactory.CreateLogger<MediaDownloader>());
+  tests\CustomSync.Tests\CaptureMediaTests.cs:531:        bool processed = await downloader.ProcessPendingOnceAsync();
+  tests\CustomSync.Tests\CaptureMediaTests.cs:532:        Assert.True(processed, string.Join(" | ", 
+loggerProvider.Messages));
+  tests\CustomSync.Tests\CaptureMediaTests.cs:541:
+> tests\CustomSync.Tests\CaptureMediaTests.cs:542:    private class SpyingMediaDownloader : MediaDownloader
+  tests\CustomSync.Tests\CaptureMediaTests.cs:543:    {
+  tests\CustomSync.Tests\CaptureMediaTests.cs:544:        private readonly List<string> _timeline;
+  tests\CustomSync.Tests\CaptureMediaTests.cs:545:
+> tests\CustomSync.Tests\CaptureMediaTests.cs:546:        public SpyingMediaDownloader(
+  tests\CustomSync.Tests\CaptureMediaTests.cs:547:            ITdClient client,
+  tests\CustomSync.Tests\CaptureMediaTests.cs:548:            MessageCache cache,
+  tests\CustomSync.Tests\CaptureMediaTests.cs:636:
+> tests\CustomSync.Tests\CaptureMediaTests.cs:637:            // Replace MediaDownloader with SpyingMediaDownloader
+> tests\CustomSync.Tests\CaptureMediaTests.cs:638:            services.Remove(services.First(d => d.ServiceType == 
+typeof(MediaDownloader)));
+> tests\CustomSync.Tests\CaptureMediaTests.cs:639:            services.AddSingleton<MediaDownloader>(sp => new 
+SpyingMediaDownloader(
+  tests\CustomSync.Tests\CaptureMediaTests.cs:640:                sp.GetRequiredService<ITdClient>(),
+  tests\CustomSync.Tests\CaptureMediaTests.cs:641:                sp.GetRequiredService<MessageCache>(),
+  tests\CustomSync.Tests\CaptureMediaTests.cs:1094:        var dlConfig = new MediaCaptureConfig { Enabled = true, 
+PeerIds = new HashSet<string> { "user777888" } };
+> tests\CustomSync.Tests\CaptureMediaTests.cs:1095:        var downloader = new MediaDownloader(tdClient, cache, 
+dlConfig, logger: loggerFactory.CreateLogger<MediaDownloader>());
+  tests\CustomSync.Tests\CaptureMediaTests.cs:1096:        await downloader.ProcessPendingOnceAsync();
+  tests\CustomSync.Tests\CaptureMediaTests.cs:1097:
+
+
+

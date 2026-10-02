@@ -1,0 +1,25 @@
+The following changes were made by the replace_file_content tool to: C:\Users\Oybek\Documents\Projects programming\Telegram\customsync-server\src\CustomSync.Capture\Sync\CaptureSyncRunner.cs. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -360,6 +360,10 @@
+                 {
+                     PushedCount++;
+                     _cache.DeleteOutboxRowById(row.Id);
++                    if (row.Kind == "deleted")
++                    {
++                        _cache.UpdateMediaUploaded(row.PeerId, row.MsgId);
++                    }
+                 }
+                 else if (result.Status == PushOutcome.Duplicate || result.Status == PushOutcome.Superseded)
+                 {
+@@ -366,4 +366,8 @@
+                     _cache.DeleteOutboxRowById(row.Id);
++                    if (row.Kind == "deleted")
++                    {
++                        _cache.UpdateMediaUploaded(row.PeerId, row.MsgId);
++                    }
+                 }
+                 else
+                 {
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

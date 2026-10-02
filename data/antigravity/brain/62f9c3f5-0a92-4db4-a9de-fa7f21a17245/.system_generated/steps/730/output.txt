@@ -1,0 +1,42 @@
+
+The command exited with code 0.
+Output:
+=== stable ===
+{
+  "magisk": {
+    "version": "30.6",
+    "versionCode": "30600",
+    "link": "https://github.com/topjohnwu/Magisk/releases/download/v30.6/Magisk-v30.6.apk",
+    "note": "https://github.com/topjohnwu/Magisk/releases/download/v30.6/notes.md"
+  },
+  "stub": {
+    "versionCode": "0",
+    "link": ""
+  }
+}
+
+=== beta ===
+{
+  "magisk": {
+    "version": "30.6",
+    "versionCode": "30600",
+    "link": "https://github.com/topjohnwu/Magisk/releases/download/v30.6/Magisk-v30.6.apk",
+    "note": "https://github.com/topjohnwu/Magisk/releases/download/v30.6/notes.md"
+  },
+  "stub": {
+    "versionCode": "0",
+    "link": ""
+  }
+}
+
+=== canary ===
+{
+  "magisk": {
+    "version": "30.6",
+    "versionCode": "30600",
+    "link": "https://github.com/topjohnwu/Magisk/releases/download/v30.6/Magisk-v30.6.apk",
+    "note": "https://github.com/topjohnwu/Magisk/releases/download/v30.6/notes.md"
+  }
+}
+
+

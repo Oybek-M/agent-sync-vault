@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0 56.3M    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+HTTP/1.1 200 OK
+Server: nginx/1.10.3 (Ubuntu)
+Date: Fri, 25 Sep 2026 20:52:56 GMT
+Content-Type: application/octet-stream
+Content-Length: 59136000
+Connection: keep-alive
+Last-Modified: Tue, 07 Feb 2023 23:45:33 GMT
+ETag: "63e2e29d-3865800"
+Expires: Fri, 25 Sep 2026 20:52:55 GMT
+Cache-Control: no-cache
+Accept-Ranges: bytes
+
+

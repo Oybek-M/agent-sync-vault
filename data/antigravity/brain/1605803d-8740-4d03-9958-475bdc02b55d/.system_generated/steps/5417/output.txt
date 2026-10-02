@@ -1,0 +1,25 @@
+
+The command exited with code 0.
+Output:
+commit e05ca427d5111d3e0d6d518cc1208ccf539ba584
+Author: Oybek-M <muxtaraliyevoybek@gmail.com>
+Date:   Thu Oct 1 18:55:50 2026 +0500
+
+    docs: add the plan 05 task 8 prompt and record the media contract gaps
+    
+    Preparing task 8 meant reading the server media endpoints, which no
+    client has used yet. As written they cannot work: no response ever
+    carries the blob nonce, a missing X-Nonce silently stores zeros, the
+    hash is not validated although it becomes a file path (a hash like ..x
+    writes outside the media root), and a record may reference a blob the
+    server does not have. The prompt fixes that contract before adding
+    capture on top of it.
+    
+    It also uploads media only when a deleted record references it, and
+    pushes no media_index records yet, because an unreferenced blob is
+    never swept and media_index fields are not agreed with tdesktop.
+
+ PROGRESS.md             |  55 +++++--
+ docs/05-task8-prompt.md | 384 ++++++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 430 insertions(+), 9 deletions(-)
+

@@ -1,0 +1,16 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+magisk
+/.backup/.magisk
+magisk_file
+.magisk/mirror/system_root
+.magisk/mirror/system_root/sbin
+.magisk/config
+Skip loading Magisk because of DSU
+.magisk/rootdir/init
+/sbin/magisk32
+/sbin/.magisk/mirror/sepolicy.rules
+

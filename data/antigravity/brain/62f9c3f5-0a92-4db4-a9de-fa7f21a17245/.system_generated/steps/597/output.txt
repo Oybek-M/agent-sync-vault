@@ -1,0 +1,85 @@
+
+The command exited with code 0.
+Output:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+
+09-26 02:34:46.929 28181 28181 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.153 28202 28202 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.156 28202 28202 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.156 28202 28202 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.390 28225 28225 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.390 28225 28225 E AndroidRuntime: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:34:47.390 28225 28225 E AndroidRuntime: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:34:47.390 28225 28225 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:34:47.394 28225 28225 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:34:47.625 28245 28245 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.629 28245 28245 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.629 28245 28245 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.830 28266 28266 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.833 28266 28266 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:47.833 28266 28266 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.061 28286 28286 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.064 28286 28286 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.064 28286 28286 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.263 28306 28306 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.267 28306 28306 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.267 28306 28306 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.464 28326 28326 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.464 28326 28326 E AndroidRuntime: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:34:48.464 28326 28326 E AndroidRuntime: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:34:48.464 28326 28326 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:2705)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at 
+com.android.server.job.JobSchedulerService$JobSchedulerStub.enqueue(JobSchedulerService.java:2786)
+09-26 02:34:48.467 28326 28326 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:177)
+09-26 02:34:48.704 28346 28346 E AndroidRuntime: 	at 
+android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.709 28346 28346 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.709 28346 28346 E DMASA[D]: 	at android.app.job.IJobScheduler$Stub$Proxy.enqueue(IJobScheduler.java:348)
+09-26 02:34:48.820 28374 28374 I Magisk  : zygisk64: [com.google.android.setupwizard] is on the denylist
+
+
+

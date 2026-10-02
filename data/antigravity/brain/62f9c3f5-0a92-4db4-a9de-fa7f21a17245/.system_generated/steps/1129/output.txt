@@ -1,0 +1,19 @@
+
+The command exited with code 0.
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part1.rar                           
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part2.rar                           
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\AP_N976NKSU2HXJ2_CL27170661_QB921...
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\BL_N976NKSU2HXJ2_CL27170661_QB921...
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\CP_N976NKOU2HWH3_CP24755515-24755...
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\CSC_OKW_N976NOKW2HXJ2_CL27170661_...
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\HOME_CSC_OKW_N976NOKW2HXJ2_CL2717...
+C:\Users\Oybek\Downloads\Telegram Desktop\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac\USERDATA_KOO_N976NKSU2HXJ2_CL2717...
+C:\Users\Oybek\Pictures\customizationMainFolder\medias\files\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part1.rar        
+C:\Users\Oybek\Pictures\customizationMainFolder\medias\files\SAMFW.COM_SM-N976N_KOO_N976NKSU2HXJ2_fac.part2.rar        
+
+
+
